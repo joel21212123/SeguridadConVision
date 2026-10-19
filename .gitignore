@@ -1,0 +1,48 @@
+
+# Seguridad con Vision - Git Ignore
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Archivos privados y credenciales
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.key
+*.jks
+*.keystore
+key.properties
+
+# Evidencias, capturas y grabaciones
+backend/datos/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Flutter / Dart
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.pub-cache/
+**/build/
+**/.gradle/
+**/local.properties
+
+# Temporales
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Configuracion local del editor
+.idea/
+.vscode/

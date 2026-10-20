@@ -46,3 +46,20 @@ Thumbs.db
 # Configuracion local del editor
 .idea/
 .vscode/
+# Modelos de inteligencia artificial
+*.pt
+*.onnx
+
+# Modelos y archivos generados por IA
+*.engine
+*.torchscript
+*.npz
+mobileclip*.ts
+
+# Resultados de entrenamiento y prediccion
+runs/
+
+# Caché de herramientas
+.ruff_cache/
+.coverage
+htmlcov/

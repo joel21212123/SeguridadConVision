@@ -3,7 +3,7 @@
 ## Estado honesto
 
 - **Etapa 01 (implementada):** abre webcam, vídeo o cámara RTSP y permite guardar una fotografía.
-- **Etapa 02 (implementada):** detecta objetos con YOLO11n y muestra cajas en el vídeo.
+- **Etapa 02 (implementada):** detecta objetos con YOLO26n y muestra cajas en el vídeo.
 - **Etapa 03 (implementada):** detecta personas en una zona rectangular, crea alertas *locales*, guarda imagen y añade un evento JSONL.
 - **Etapas 04–08 (pendientes):** seguimiento por identidad, detección de riesgos complejos, API, base de datos, aplicación Flutter y despliegue.
 

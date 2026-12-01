@@ -1,0 +1,730 @@
+{
+  "id": "20261130_184820_fa682b34",
+  "fecha": "2026-11-30T18:48:20.534323-05:00",
+  "configuracion": {
+    "modelo": "yoloe-11s-seg-pf.pt",
+    "fps_objetivo": 10,
+    "segundos_solicitados": 120.0,
+    "confianza": 0.4,
+    "registro_seguimiento": "20261130_184820_fa682b34\\seguimiento.jsonl",
+    "nombre_fuente": "cierre_local_seguimiento",
+    "perfil_especialista": "modelos\\precision_fase2\\perfil_evaluado.json",
+    "tipo_fuente": "webcam",
+    "nota_fuente": "La URL y sus credenciales no se registran en el informe.",
+    "captura_automatica_inicial": true,
+    "muestreo_periodico_s": 60,
+    "limite_capturas_automaticas": 20,
+    "seguimiento": {
+      "algoritmo": "ByteTrack por clase",
+      "ids_emitidos": 91,
+      "cuadros_con_ids": 1084,
+      "reinicios_por_corte": 1,
+      "retencion_s": 1.5,
+      "trayectoria_max_puntos": 30,
+      "limite": "IDs temporales; no identidad real, ReID ni continuidad entre camaras. Puede cambiar IDs en cruces u oclusiones."
+    },
+    "segmentos_mp4": [
+      {
+        "archivo": "20261130_184831_ee59d4b1_ia.mp4",
+        "fps": 10,
+        "fotogramas": 150,
+        "duracion_mp4_s": 15.0,
+        "duracion_reloj_s": 15.0,
+        "fotogramas_repetidos": 7,
+        "motivo": "limite_de_tiempo",
+        "nota": "Repite el ultimo cuadro entre llegadas cortas; corta el segmento ante interrupciones mayores de 1.5s."
+      }
+    ],
+    "reconexiones": 0,
+    "capturas_automaticas": 8,
+    "cuadros_recibidos": 3548,
+    "buffer_maximo_cuadros": 1,
+    "latencia_local_ms_mediana": 78.0,
+    "nota_latencia": "Desde recepcion local hasta resultado; no incluye tiempo previo en telefono/red."
+  },
+  "motivo_fin": "limite_de_tiempo",
+  "error": null,
+  "fotogramas": 1084,
+  "duracion_segundos": 120.52,
+  "fps_promedio": 8.99,
+  "dispositivo": "cuda:0",
+  "resolucion": [
+    640,
+    480
+  ],
+  "ram_proceso_pico_muestreada_MB": 1532.2,
+  "ram_disponible_sistema_min_muestreada_MB": 1661.98046875,
+  "ejemplos_revision": [
+    "20261130_184820_fa682b34\\bd071f2f5486.json",
+    "20261130_184820_fa682b34\\29afb97c990a.json",
+    "20261130_184820_fa682b34\\64b28299ceba.json",
+    "20261130_184820_fa682b34\\e58130cbaf30.json",
+    "20261130_184820_fa682b34\\01776983d7ae.json",
+    "20261130_184820_fa682b34\\7d789b4600cc.json",
+    "20261130_184820_fa682b34\\b9bf45c3185c.json",
+    "20261130_184820_fa682b34\\d007e0f69775.json",
+    "20261130_184820_fa682b34\\31201d513712.json"
+  ],
+  "muestras": [
+    {
+      "segundo": 11.2,
+      "fps_promedio": 0.09,
+      "ram_proceso_MB": 1523.3,
+      "ram_disponible_sistema_MB": 2091.2
+    },
+    {
+      "segundo": 12.26,
+      "fps_promedio": 0.98,
+      "ram_proceso_MB": 1532.2,
+      "ram_disponible_sistema_MB": 2063.0
+    },
+    {
+      "segundo": 13.27,
+      "fps_promedio": 1.66,
+      "ram_proceso_MB": 1531.5,
+      "ram_disponible_sistema_MB": 2076.8
+    },
+    {
+      "segundo": 14.28,
+      "fps_promedio": 2.24,
+      "ram_proceso_MB": 1531.5,
+      "ram_disponible_sistema_MB": 2075.0
+    },
+    {
+      "segundo": 15.29,
+      "fps_promedio": 2.75,
+      "ram_proceso_MB": 1531.5,
+      "ram_disponible_sistema_MB": 2075.1
+    },
+    {
+      "segundo": 16.3,
+      "fps_promedio": 3.19,
+      "ram_proceso_MB": 1531.5,
+      "ram_disponible_sistema_MB": 2073.0
+    },
+    {
+      "segundo": 17.3,
+      "fps_promedio": 3.58,
+      "ram_proceso_MB": 1531.6,
+      "ram_disponible_sistema_MB": 2081.9
+    },
+    {
+      "segundo": 18.31,
+      "fps_promedio": 3.93,
+      "ram_proceso_MB": 1527.8,
+      "ram_disponible_sistema_MB": 2078.2
+    },
+    {
+      "segundo": 19.31,
+      "fps_promedio": 4.25,
+      "ram_proceso_MB": 1527.8,
+      "ram_disponible_sistema_MB": 2081.7
+    },
+    {
+      "segundo": 20.32,
+      "fps_promedio": 4.53,
+      "ram_proceso_MB": 1528.2,
+      "ram_disponible_sistema_MB": 2082.7
+    },
+    {
+      "segundo": 21.33,
+      "fps_promedio": 4.78,
+      "ram_proceso_MB": 1528.1,
+      "ram_disponible_sistema_MB": 2092.9
+    },
+    {
+      "segundo": 22.33,
+      "fps_promedio": 5.02,
+      "ram_proceso_MB": 1528.1,
+      "ram_disponible_sistema_MB": 2081.1
+    },
+    {
+      "segundo": 23.33,
+      "fps_promedio": 5.23,
+      "ram_proceso_MB": 1528.1,
+      "ram_disponible_sistema_MB": 2088.6
+    },
+    {
+      "segundo": 24.34,
+      "fps_promedio": 5.42,
+      "ram_proceso_MB": 1528.1,
+      "ram_disponible_sistema_MB": 2022.4
+    },
+    {
+      "segundo": 25.34,
+      "fps_promedio": 5.6,
+      "ram_proceso_MB": 1527.8,
+      "ram_disponible_sistema_MB": 1961.0
+    },
+    {
+      "segundo": 26.35,
+      "fps_promedio": 5.77,
+      "ram_proceso_MB": 1524.5,
+      "ram_disponible_sistema_MB": 1962.2
+    },
+    {
+      "segundo": 27.36,
+      "fps_promedio": 5.92,
+      "ram_proceso_MB": 1524.8,
+      "ram_disponible_sistema_MB": 1958.8
+    },
+    {
+      "segundo": 28.36,
+      "fps_promedio": 6.06,
+      "ram_proceso_MB": 1524.8,
+      "ram_disponible_sistema_MB": 1951.9
+    },
+    {
+      "segundo": 29.37,
+      "fps_promedio": 6.2,
+      "ram_proceso_MB": 1524.8,
+      "ram_disponible_sistema_MB": 1897.2
+    },
+    {
+      "segundo": 30.37,
+      "fps_promedio": 6.32,
+      "ram_proceso_MB": 1524.5,
+      "ram_disponible_sistema_MB": 1945.8
+    },
+    {
+      "segundo": 31.37,
+      "fps_promedio": 6.44,
+      "ram_proceso_MB": 1524.8,
+      "ram_disponible_sistema_MB": 1957.7
+    },
+    {
+      "segundo": 32.38,
+      "fps_promedio": 6.55,
+      "ram_proceso_MB": 1524.5,
+      "ram_disponible_sistema_MB": 1961.8
+    },
+    {
+      "segundo": 33.38,
+      "fps_promedio": 6.65,
+      "ram_proceso_MB": 1524.5,
+      "ram_disponible_sistema_MB": 1931.4
+    },
+    {
+      "segundo": 34.39,
+      "fps_promedio": 6.75,
+      "ram_proceso_MB": 1524.5,
+      "ram_disponible_sistema_MB": 1954.4
+    },
+    {
+      "segundo": 35.4,
+      "fps_promedio": 6.84,
+      "ram_proceso_MB": 1524.8,
+      "ram_disponible_sistema_MB": 1958.0
+    },
+    {
+      "segundo": 36.5,
+      "fps_promedio": 6.93,
+      "ram_proceso_MB": 1524.8,
+      "ram_disponible_sistema_MB": 1947.3
+    },
+    {
+      "segundo": 37.51,
+      "fps_promedio": 7.01,
+      "ram_proceso_MB": 1524.5,
+      "ram_disponible_sistema_MB": 1953.2
+    },
+    {
+      "segundo": 38.51,
+      "fps_promedio": 7.09,
+      "ram_proceso_MB": 1524.5,
+      "ram_disponible_sistema_MB": 1962.4
+    },
+    {
+      "segundo": 39.52,
+      "fps_promedio": 7.16,
+      "ram_proceso_MB": 1524.5,
+      "ram_disponible_sistema_MB": 1988.2
+    },
+    {
+      "segundo": 40.52,
+      "fps_promedio": 7.23,
+      "ram_proceso_MB": 1524.5,
+      "ram_disponible_sistema_MB": 1975.0
+    },
+    {
+      "segundo": 41.52,
+      "fps_promedio": 7.3,
+      "ram_proceso_MB": 1524.5,
+      "ram_disponible_sistema_MB": 1985.7
+    },
+    {
+      "segundo": 42.53,
+      "fps_promedio": 7.36,
+      "ram_proceso_MB": 1524.8,
+      "ram_disponible_sistema_MB": 2034.4
+    },
+    {
+      "segundo": 43.54,
+      "fps_promedio": 7.42,
+      "ram_proceso_MB": 1524.8,
+      "ram_disponible_sistema_MB": 1950.6
+    },
+    {
+      "segundo": 44.54,
+      "fps_promedio": 7.48,
+      "ram_proceso_MB": 1524.8,
+      "ram_disponible_sistema_MB": 2028.9
+    },
+    {
+      "segundo": 45.55,
+      "fps_promedio": 7.53,
+      "ram_proceso_MB": 1524.5,
+      "ram_disponible_sistema_MB": 1877.2
+    },
+    {
+      "segundo": 46.55,
+      "fps_promedio": 7.58,
+      "ram_proceso_MB": 1524.5,
+      "ram_disponible_sistema_MB": 1909.8
+    },
+    {
+      "segundo": 47.55,
+      "fps_promedio": 7.63,
+      "ram_proceso_MB": 1524.5,
+      "ram_disponible_sistema_MB": 1867.3
+    },
+    {
+      "segundo": 48.56,
+      "fps_promedio": 7.68,
+      "ram_proceso_MB": 1524.5,
+      "ram_disponible_sistema_MB": 1875.5
+    },
+    {
+      "segundo": 49.56,
+      "fps_promedio": 7.73,
+      "ram_proceso_MB": 1524.8,
+      "ram_disponible_sistema_MB": 1912.4
+    },
+    {
+      "segundo": 50.57,
+      "fps_promedio": 7.77,
+      "ram_proceso_MB": 1524.8,
+      "ram_disponible_sistema_MB": 1862.4
+    },
+    {
+      "segundo": 51.57,
+      "fps_promedio": 7.81,
+      "ram_proceso_MB": 1524.0,
+      "ram_disponible_sistema_MB": 1824.8
+    },
+    {
+      "segundo": 52.59,
+      "fps_promedio": 7.85,
+      "ram_proceso_MB": 1524.3,
+      "ram_disponible_sistema_MB": 1757.0
+    },
+    {
+      "segundo": 53.69,
+      "fps_promedio": 7.9,
+      "ram_proceso_MB": 1524.0,
+      "ram_disponible_sistema_MB": 1713.7
+    },
+    {
+      "segundo": 54.69,
+      "fps_promedio": 7.94,
+      "ram_proceso_MB": 1524.3,
+      "ram_disponible_sistema_MB": 1906.3
+    },
+    {
+      "segundo": 55.69,
+      "fps_promedio": 7.97,
+      "ram_proceso_MB": 1524.3,
+      "ram_disponible_sistema_MB": 1937.3
+    },
+    {
+      "segundo": 56.7,
+      "fps_promedio": 8.01,
+      "ram_proceso_MB": 1524.3,
+      "ram_disponible_sistema_MB": 1975.0
+    },
+    {
+      "segundo": 57.7,
+      "fps_promedio": 8.04,
+      "ram_proceso_MB": 1524.3,
+      "ram_disponible_sistema_MB": 2048.9
+    },
+    {
+      "segundo": 58.7,
+      "fps_promedio": 8.07,
+      "ram_proceso_MB": 1524.0,
+      "ram_disponible_sistema_MB": 1912.1
+    },
+    {
+      "segundo": 59.71,
+      "fps_promedio": 8.11,
+      "ram_proceso_MB": 1524.0,
+      "ram_disponible_sistema_MB": 1895.4
+    },
+    {
+      "segundo": 60.72,
+      "fps_promedio": 8.14,
+      "ram_proceso_MB": 1524.0,
+      "ram_disponible_sistema_MB": 2460.0
+    },
+    {
+      "segundo": 61.72,
+      "fps_promedio": 8.17,
+      "ram_proceso_MB": 1524.4,
+      "ram_disponible_sistema_MB": 2461.5
+    },
+    {
+      "segundo": 62.72,
+      "fps_promedio": 8.19,
+      "ram_proceso_MB": 1524.0,
+      "ram_disponible_sistema_MB": 2463.6
+    },
+    {
+      "segundo": 63.73,
+      "fps_promedio": 8.22,
+      "ram_proceso_MB": 1524.4,
+      "ram_disponible_sistema_MB": 2460.0
+    },
+    {
+      "segundo": 64.74,
+      "fps_promedio": 8.25,
+      "ram_proceso_MB": 1524.4,
+      "ram_disponible_sistema_MB": 2445.3
+    },
+    {
+      "segundo": 65.82,
+      "fps_promedio": 8.28,
+      "ram_proceso_MB": 1524.4,
+      "ram_disponible_sistema_MB": 2348.1
+    },
+    {
+      "segundo": 66.83,
+      "fps_promedio": 8.3,
+      "ram_proceso_MB": 1524.4,
+      "ram_disponible_sistema_MB": 2082.2
+    },
+    {
+      "segundo": 67.83,
+      "fps_promedio": 8.33,
+      "ram_proceso_MB": 1524.4,
+      "ram_disponible_sistema_MB": 1939.2
+    },
+    {
+      "segundo": 68.84,
+      "fps_promedio": 8.35,
+      "ram_proceso_MB": 1524.4,
+      "ram_disponible_sistema_MB": 1824.0
+    },
+    {
+      "segundo": 69.84,
+      "fps_promedio": 8.38,
+      "ram_proceso_MB": 1524.4,
+      "ram_disponible_sistema_MB": 1775.5
+    },
+    {
+      "segundo": 70.85,
+      "fps_promedio": 8.4,
+      "ram_proceso_MB": 1524.4,
+      "ram_disponible_sistema_MB": 1662.7
+    },
+    {
+      "segundo": 71.87,
+      "fps_promedio": 8.42,
+      "ram_proceso_MB": 1524.4,
+      "ram_disponible_sistema_MB": 1718.8
+    },
+    {
+      "segundo": 72.87,
+      "fps_promedio": 8.44,
+      "ram_proceso_MB": 1524.4,
+      "ram_disponible_sistema_MB": 1662.0
+    },
+    {
+      "segundo": 73.87,
+      "fps_promedio": 8.46,
+      "ram_proceso_MB": 1524.4,
+      "ram_disponible_sistema_MB": 1808.5
+    },
+    {
+      "segundo": 74.88,
+      "fps_promedio": 8.48,
+      "ram_proceso_MB": 1524.4,
+      "ram_disponible_sistema_MB": 2194.1
+    },
+    {
+      "segundo": 75.89,
+      "fps_promedio": 8.5,
+      "ram_proceso_MB": 1524.4,
+      "ram_disponible_sistema_MB": 2260.9
+    },
+    {
+      "segundo": 76.89,
+      "fps_promedio": 8.52,
+      "ram_proceso_MB": 1524.4,
+      "ram_disponible_sistema_MB": 2265.2
+    },
+    {
+      "segundo": 77.9,
+      "fps_promedio": 8.54,
+      "ram_proceso_MB": 1524.4,
+      "ram_disponible_sistema_MB": 2264.6
+    },
+    {
+      "segundo": 78.9,
+      "fps_promedio": 8.56,
+      "ram_proceso_MB": 1524.4,
+      "ram_disponible_sistema_MB": 2267.6
+    },
+    {
+      "segundo": 79.91,
+      "fps_promedio": 8.57,
+      "ram_proceso_MB": 1524.0,
+      "ram_disponible_sistema_MB": 2285.6
+    },
+    {
+      "segundo": 80.91,
+      "fps_promedio": 8.59,
+      "ram_proceso_MB": 1524.0,
+      "ram_disponible_sistema_MB": 2289.0
+    },
+    {
+      "segundo": 81.92,
+      "fps_promedio": 8.61,
+      "ram_proceso_MB": 1524.0,
+      "ram_disponible_sistema_MB": 2289.0
+    },
+    {
+      "segundo": 82.92,
+      "fps_promedio": 8.62,
+      "ram_proceso_MB": 1524.0,
+      "ram_disponible_sistema_MB": 2293.6
+    },
+    {
+      "segundo": 83.93,
+      "fps_promedio": 8.64,
+      "ram_proceso_MB": 1524.4,
+      "ram_disponible_sistema_MB": 2296.3
+    },
+    {
+      "segundo": 84.93,
+      "fps_promedio": 8.65,
+      "ram_proceso_MB": 1524.4,
+      "ram_disponible_sistema_MB": 2229.2
+    },
+    {
+      "segundo": 85.94,
+      "fps_promedio": 8.67,
+      "ram_proceso_MB": 1524.0,
+      "ram_disponible_sistema_MB": 2232.7
+    },
+    {
+      "segundo": 86.94,
+      "fps_promedio": 8.68,
+      "ram_proceso_MB": 1524.1,
+      "ram_disponible_sistema_MB": 2239.5
+    },
+    {
+      "segundo": 87.94,
+      "fps_promedio": 8.7,
+      "ram_proceso_MB": 1524.1,
+      "ram_disponible_sistema_MB": 2238.4
+    },
+    {
+      "segundo": 88.95,
+      "fps_promedio": 8.71,
+      "ram_proceso_MB": 1524.1,
+      "ram_disponible_sistema_MB": 2243.5
+    },
+    {
+      "segundo": 89.95,
+      "fps_promedio": 8.73,
+      "ram_proceso_MB": 1524.4,
+      "ram_disponible_sistema_MB": 2245.8
+    },
+    {
+      "segundo": 90.96,
+      "fps_promedio": 8.74,
+      "ram_proceso_MB": 1524.1,
+      "ram_disponible_sistema_MB": 2249.8
+    },
+    {
+      "segundo": 91.97,
+      "fps_promedio": 8.75,
+      "ram_proceso_MB": 1524.4,
+      "ram_disponible_sistema_MB": 2251.1
+    },
+    {
+      "segundo": 92.97,
+      "fps_promedio": 8.77,
+      "ram_proceso_MB": 1524.0,
+      "ram_disponible_sistema_MB": 2251.2
+    },
+    {
+      "segundo": 93.97,
+      "fps_promedio": 8.78,
+      "ram_proceso_MB": 1524.0,
+      "ram_disponible_sistema_MB": 2249.3
+    },
+    {
+      "segundo": 94.98,
+      "fps_promedio": 8.79,
+      "ram_proceso_MB": 1524.0,
+      "ram_disponible_sistema_MB": 2251.9
+    },
+    {
+      "segundo": 95.99,
+      "fps_promedio": 8.8,
+      "ram_proceso_MB": 1524.4,
+      "ram_disponible_sistema_MB": 2249.2
+    },
+    {
+      "segundo": 96.99,
+      "fps_promedio": 8.82,
+      "ram_proceso_MB": 1524.1,
+      "ram_disponible_sistema_MB": 2253.1
+    },
+    {
+      "segundo": 98.0,
+      "fps_promedio": 8.83,
+      "ram_proceso_MB": 1524.4,
+      "ram_disponible_sistema_MB": 2306.3
+    },
+    {
+      "segundo": 99.0,
+      "fps_promedio": 8.84,
+      "ram_proceso_MB": 1524.5,
+      "ram_disponible_sistema_MB": 2311.0
+    },
+    {
+      "segundo": 100.01,
+      "fps_promedio": 8.85,
+      "ram_proceso_MB": 1524.2,
+      "ram_disponible_sistema_MB": 2315.5
+    },
+    {
+      "segundo": 101.01,
+      "fps_promedio": 8.86,
+      "ram_proceso_MB": 1524.2,
+      "ram_disponible_sistema_MB": 2324.4
+    },
+    {
+      "segundo": 102.01,
+      "fps_promedio": 8.87,
+      "ram_proceso_MB": 1524.2,
+      "ram_disponible_sistema_MB": 2324.7
+    },
+    {
+      "segundo": 103.02,
+      "fps_promedio": 8.88,
+      "ram_proceso_MB": 1524.5,
+      "ram_disponible_sistema_MB": 2327.0
+    },
+    {
+      "segundo": 104.02,
+      "fps_promedio": 8.89,
+      "ram_proceso_MB": 1524.5,
+      "ram_disponible_sistema_MB": 2362.8
+    },
+    {
+      "segundo": 105.03,
+      "fps_promedio": 8.9,
+      "ram_proceso_MB": 1524.5,
+      "ram_disponible_sistema_MB": 2365.2
+    },
+    {
+      "segundo": 106.03,
+      "fps_promedio": 8.91,
+      "ram_proceso_MB": 1524.2,
+      "ram_disponible_sistema_MB": 2337.9
+    },
+    {
+      "segundo": 107.04,
+      "fps_promedio": 8.92,
+      "ram_proceso_MB": 1524.1,
+      "ram_disponible_sistema_MB": 2368.5
+    },
+    {
+      "segundo": 108.04,
+      "fps_promedio": 8.93,
+      "ram_proceso_MB": 1524.1,
+      "ram_disponible_sistema_MB": 2369.7
+    },
+    {
+      "segundo": 109.05,
+      "fps_promedio": 8.94,
+      "ram_proceso_MB": 1524.1,
+      "ram_disponible_sistema_MB": 2370.8
+    },
+    {
+      "segundo": 110.05,
+      "fps_promedio": 8.95,
+      "ram_proceso_MB": 1524.1,
+      "ram_disponible_sistema_MB": 2369.6
+    },
+    {
+      "segundo": 111.06,
+      "fps_promedio": 8.96,
+      "ram_proceso_MB": 1524.1,
+      "ram_disponible_sistema_MB": 2371.4
+    },
+    {
+      "segundo": 112.06,
+      "fps_promedio": 8.97,
+      "ram_proceso_MB": 1524.1,
+      "ram_disponible_sistema_MB": 2373.1
+    },
+    {
+      "segundo": 113.07,
+      "fps_promedio": 8.98,
+      "ram_proceso_MB": 1524.1,
+      "ram_disponible_sistema_MB": 2373.6
+    },
+    {
+      "segundo": 114.07,
+      "fps_promedio": 8.99,
+      "ram_proceso_MB": 1524.1,
+      "ram_disponible_sistema_MB": 2372.2
+    },
+    {
+      "segundo": 115.08,
+      "fps_promedio": 8.99,
+      "ram_proceso_MB": 1524.1,
+      "ram_disponible_sistema_MB": 2394.5
+    },
+    {
+      "segundo": 116.08,
+      "fps_promedio": 9.0,
+      "ram_proceso_MB": 1524.1,
+      "ram_disponible_sistema_MB": 2394.0
+    },
+    {
+      "segundo": 117.09,
+      "fps_promedio": 9.01,
+      "ram_proceso_MB": 1524.5,
+      "ram_disponible_sistema_MB": 2428.8
+    },
+    {
+      "segundo": 118.09,
+      "fps_promedio": 9.02,
+      "ram_proceso_MB": 1524.5,
+      "ram_disponible_sistema_MB": 2428.8
+    },
+    {
+      "segundo": 119.1,
+      "fps_promedio": 9.03,
+      "ram_proceso_MB": 1524.5,
+      "ram_disponible_sistema_MB": 2429.6
+    }
+  ],
+  "precision_evaluada": false,
+  "notas": [
+    "FPS incluye lectura, inferencia, dibujo y espera del limitador.",
+    "Latencia: lectura, inferencia, dibujo y presentacion, sin espera del limitador; excluye tres cuadros iniciales.",
+    "Percentiles: ultimos 10000 cuadros; muestras RAM: ultimos 3600 segundos.",
+    "Memoria PyTorch no incluye todo el contexto CUDA. Sin etiquetas humanas no se mide precision."
+  ],
+  "latencia_ms_mediana": 55.81,
+  "latencia_ms_p95": 60.77,
+  "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "VRAM_PyTorch_pico_asignada_MB": 186.6,
+  "VRAM_PyTorch_reservada_MB": 228.0
+}

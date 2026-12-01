@@ -1,3 +1,5 @@
+> Entrega de Arturo en esta rama: [documentación, código, modelos y ZIP](entregas/arturo/README.md).
+
 # Seguridad con Visión — base ejecutable por etapas
 
 ## Estado honesto

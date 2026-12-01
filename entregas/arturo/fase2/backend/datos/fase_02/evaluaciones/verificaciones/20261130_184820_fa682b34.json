@@ -1,0 +1,27 @@
+{
+  "sesion": "20261130_184820_fa682b34",
+  "estado": "correcto",
+  "fallos": [],
+  "fotos_verificadas": [
+    "20261130_184820_fa682b34\\bd071f2f5486.json",
+    "20261130_184820_fa682b34\\29afb97c990a.json",
+    "20261130_184820_fa682b34\\64b28299ceba.json",
+    "20261130_184820_fa682b34\\e58130cbaf30.json",
+    "20261130_184820_fa682b34\\01776983d7ae.json",
+    "20261130_184820_fa682b34\\7d789b4600cc.json",
+    "20261130_184820_fa682b34\\b9bf45c3185c.json",
+    "20261130_184820_fa682b34\\d007e0f69775.json",
+    "20261130_184820_fa682b34\\31201d513712.json"
+  ],
+  "videos_verificados": [
+    {
+      "archivo": "20261130_184831_ee59d4b1_ia.mp4",
+      "cuadros_decodificados": 150,
+      "fps": 10.0,
+      "duracion_s": 15.0
+    }
+  ],
+  "fps_IA": 8.99,
+  "reconexiones": 0,
+  "limitacion": "Verifica archivos e inferencia, no precision, estabilidad prolongada ni acceso ZeroTier."
+}

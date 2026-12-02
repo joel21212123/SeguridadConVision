@@ -737,3 +737,29 @@ Por categoría: 14/24 cuadros positivos de pistola, 23/40 de arma larga, 8/40 ne
 **Decisión:** candidato experimental no integrar; no satisface criterio de validación. Se preserva en Drive y no se reajusta con el test consultado. Se prioriza mejorar cobertura temporal de caídas con nuevos participantes y escenarios. Las métricas no prueban detección fiable de delitos, lesiones ni emergencias médicas.
 
 Evidencias: [informe](evidencias_fase7/uclm_colab_informe.json), [calibración](evidencias_fase7/uclm_colab_calibracion.json), [predicciones](evidencias_fase7/uclm_colab_predicciones.json), [CSV](evidencias_fase7/uclm_colab_results.csv).
+
+## 20. Segundo candidato de caídas: CAUCAFall v5 y respaldo geométrico
+
+Fuente: Eraso, Muñoz, Muñoz y Pinto (2025), [CAUCAFall v5](https://doi.org/10.17632/7w7fccy7ky.5), licencia CC BY 4.0 declarada en los metadatos oficiales. Son caídas simuladas y actividades cotidianas, no emergencias clínicas. Incluye variación de iluminación, oclusiones, escenarios y participantes; no demuestra rendimiento ante accidentes infantiles.
+
+Se consultaron las carpetas públicas de Mendeley y se seleccionaron únicamente los 100 videos AVI, evitando descargar las imágenes PNG y sus etiquetas redundantes para esta tarea por clip. Las diez carpetas de actividad por sujeto incluyen cinco caídas (hacia delante, atrás, izquierda, derecha y desde sentado) y cinco actividades normales (caminar, saltar, recoger un objeto, sentarse y arrodillarse). Cada video se descargó con tamaño y SHA256 declarado; tres descargas lentas se recuperaron por el destino oficial de su redirección. Se verificaron los cien archivos finales y no hay duplicados exactos.
+
+| Partición | Participantes | Caída | Actividad normal | Total |
+|---|---|---:|---:|---:|
+| Train | S01–S06 | 30 | 30 | 60 |
+| Val | S07–S08 | 10 | 10 | 20 |
+| Test | S09–S10 | 10 | 10 | 20 |
+
+![Figura 22. Particiones por participante CAUCAFall](figuras/22_cauca_particiones.svg)
+
+La compresión H.264 CRF 20 se aceptó para los 100 archivos: resolución 720×480, 20 FPS, número de cuadros y duración preservados; se verificaron decodificación y SSIM a resolución original (mínimo 0,993674). 135 044 978 bytes originales se redujeron a 76 133 016 bytes de videos (43,62 % de ahorro), paquete ZIP 76 253 431 bytes. No se recortaron los clips. Se reconstruyó y verificó el ZIP completo, con hashes por clip y partición por participante. El paquete se deposita en Drive privado.
+
+![Figura 23. Compresión CAUCAFall](figuras/23_cauca_compresion.svg)
+
+**Extractor V2.** YOLO26n-pose congelado, 32 muestras uniformes por clip; se conserva la asociación espacial de la caja incluso cuando faltan hombros/caderas. Admite reasociación al perder tres muestras; puede asociar otra persona y no representa identidad. Se extraen 40 rasgos de trayectoria (centro, altura, ancho/altura, borde inferior y ancho), orientación del torso disponible y coberturas. Los cambios se normalizan por el intervalo de muestras observadas. Cuando faltan puntos, se mantiene la geometría de la caja sin inventar pose; la cobertura del torso se informa. Se requieren 16 de 32 cajas válidas, de lo contrario el clip se contabiliza sin alarma, no como situación segura.
+
+Se comparan regresión logística (normalización solo train) y bosque aleatorio acotado, con semilla 2026. Se seleccionan candidato y umbral exclusivamente en validación, priorizando recall mínimo de 87,5 % cuando es alcanzable y exactitud equilibrada. El umbral se fija y se guarda antes de calcular test. Se informa sensibilidad, especificidad, precisión, F1, cobertura, desglose por sujeto y actividad. Se guardan caché resumida por clip y pesos en nueva carpeta privada. No se reusan los tests ya consultados de GMDCSA ni se afirma mejora directa entre corpus distintos.
+
+Pasaron seis pruebas unitarias de respaldo por caja, ausencia de pose, cobertura, selección/reasociación y contabilización de omisiones. Se verificó el ZIP con el mismo validador que usará Colab. El entrenamiento neuronal y métricas aún están pendientes; no se inventan resultados. No se activa en el monitor ni se estima latencia por evento.
+
+Evidencias: [selección](evidencias_fase7/cauca_seleccion.json), [manifiesto](evidencias_fase7/cauca_manifest.json), [resumen](evidencias_fase7/cauca_preparacion.json). [Continuación Colab](CONTINUAR_COLAB.md).

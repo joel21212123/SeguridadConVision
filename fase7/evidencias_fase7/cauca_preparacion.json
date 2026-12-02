@@ -1,0 +1,43 @@
+{
+  "videos": 100,
+  "participantes": 10,
+  "particiones": {
+    "train": 60,
+    "val": 20,
+    "test": 20
+  },
+  "por_clase": {
+    "train": {
+      "0": 30,
+      "1": 30
+    },
+    "val": {
+      "0": 10,
+      "1": 10
+    },
+    "test": {
+      "0": 10,
+      "1": 10
+    }
+  },
+  "bytes_original": 135044978,
+  "bytes_final": 76133016,
+  "modos": {
+    "comprimido": 100
+  },
+  "ssim_minimo": 0.993674,
+  "ahorro_porcentaje": 43.62,
+  "doi": "https://doi.org/10.17632/7w7fccy7ky.5",
+  "licencia": "CC BY 4.0; Eraso, Muñoz, Muñoz y Pinto; adaptación: conversión H.264 cuando cumple controles, selección binaria de clips.",
+  "archive_bytes": 76253431,
+  "archive_sha256": "6f2d61d4c36e0999263ea403e54d5c8d012ec8adfa52ae869d59458f9c1c5cf9",
+  "manifest_sha256": "b9c2e836e60ab04e4700b1b94bd8518c585dc48dc2942cc546740aa698ba5c25",
+  "min_cuadros": 86,
+  "resoluciones": [
+    "720x480"
+  ],
+  "fps": [
+    "20/1"
+  ],
+  "resultado": "pendiente Colab"
+}

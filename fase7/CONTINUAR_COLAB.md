@@ -52,3 +52,36 @@ if p.wait() != 0:
 ```
 
 Se ejecutan 15 épocas en CPU o 20 en GPU. Si el entorno se reinició, instalar Ultralytics 8.4.225 antes de la celda. En CPU será más lento que el piloto de 36 cuadros de entrenamiento; conserva checkpoints y no sobrescribe resultados anteriores. La salida está en resultados_armas_reales/. No se promete cumplimiento del umbral de sensibilidad.
+
+## Después de UCLM: caída visible V2
+
+No repetir UCLM; sus resultados están en sección 19 y se conservan como experimento no integrable. Ejecutar en una nueva celda del mismo cuaderno. Datos CAUCAFall con sujetos separados; resultados y caché privados. Si el entorno se reinició, instalar Ultralytics 8.4.225.
+
+```python
+from google.colab import drive
+from pathlib import Path
+import hashlib, zipfile, subprocess, sys
+
+drive.mount("/content/drive")
+base = Path("/content/drive/MyDrive/SeguridadConVision_Entrenamiento/fase7")
+paquete = base / "scv_caidas_cauca_v2.zip"
+assert hashlib.sha256(paquete.read_bytes()).hexdigest() == "2058f4bedfa75e5f8a68dbfa45cf0b48353ff3ebea0f3a13b723c73edf824f48"
+codigo = Path("/content/scv_caidas_cauca_codigo_v2")
+codigo.mkdir(exist_ok=True)
+with zipfile.ZipFile(paquete) as z:
+    z.extractall(codigo)
+
+cmd = [
+    sys.executable, "-u", str(codigo / "entrenar_caidas_cauca.py"),
+    str(base / "caucafall_v2.zip"), str(base),
+    "6f2d61d4c36e0999263ea403e54d5c8d012ec8adfa52ae869d59458f9c1c5cf9"
+]
+p = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                     text=True, bufsize=1)
+for line in p.stdout:
+    print(line, end="", flush=True)
+if p.wait() != 0:
+    raise RuntimeError("El entrenamiento no terminó correctamente")
+```
+
+Salida en resultados_caidas_cauca/. Si la sesión se interrumpe, la celda reutiliza rasgos ya guardados con la misma firma de entorno, versión y dispositivo; no sobrescribe resultados anteriores.

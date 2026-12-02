@@ -107,3 +107,7 @@ El siguiente bloque de Colab entrena un candidato de caída basado en YOLO26n-po
 ## Resultado del piloto integral en Colab
 
 El 02/12/2026 finalizaron las tres etapas: audio (19/21 positivos, 1 FP), caída (6/8 positivos, 1 FP) y arma (2/9 positivos, 0 FP). La sensibilidad de arma sintética fue 22,22 % y la caída tampoco cumplió el objetivo de recall de validación. Ninguno se activa en el monitor. Véase [sección 17](INFORME_TECNICO_FASE7.md#17-resultados-de-la-ejecución-integral-en-colab-02122026). No repetir los tres entrenamientos; siguiente hito: datos de armas anotados y cobertura de pose.
+
+## Siguiente candidato de armas con grabaciones anotadas
+
+Se prepararon 272 cuadros de 68 grabaciones académicas actuadas UCLM, separados por sujeto, con 168 cajas de armas y 104 negativos. El ZIP privado de Drive mide 41,33 MB. Nuevo piloto independiente de YOLO26n, sin resultados aún. Ver [sección 18](INFORME_TECNICO_FASE7.md#18-siguiente-candidato-de-armas-grabaciones-académicas-anotadas-uclm) y el bloque de continuación en Colab.

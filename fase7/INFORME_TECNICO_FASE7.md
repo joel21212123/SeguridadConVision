@@ -690,3 +690,26 @@ La escasez y el dominio sintético, las 15 épocas y objetos pequeños limitan l
 Los tres modelos quedan experimentales, sin activar en el monitor ni fusionar en Fase 8. El de armas sintético se descarta como candidato de integración; el de caídas tampoco supera su criterio de validación. El acústico es prometedor como clasificación de clips, no como sistema de alarma continua. El entrenamiento exitoso no equivale a detección fiable de asaltos, accidentes o emergencias clínicas.
 
 Evidencias: [estado](evidencias_fase7/integral_colab_estado.json), [audio](evidencias_fase7/integral_colab_informe_audio.json), [caídas](evidencias_fase7/integral_colab_informe_caidas.json), [armas](evidencias_fase7/integral_colab_informe_armas.json), [curva YOLO26](evidencias_fase7/integral_colab_armas_results.csv) y predicciones individuales `integral_colab_predicciones_*.json`. Los pesos se conservan únicamente en Drive privado.
+
+## 18. Siguiente candidato de armas: grabaciones académicas anotadas UCLM
+
+A raíz de la baja sensibilidad de 22,22 % del piloto sintético, se preparó un nuevo conjunto a partir de Ruiz-Santaquiteria et al. (2024), [artículo](https://doi.org/10.1016/j.dib.2024.110030) y [dataset v2](https://doi.org/10.17632/bbzpxhd22j.2). Las grabaciones son acciones actuadas de personas, no incidentes delictivos reales. El metadato de anotaciones indica CC BY-NC 3.0; uso académico no comercial. No se subieron las imágenes a GitHub.
+
+Se leyó el directorio central del ZIP remoto de 2 248 654 752 bytes usando peticiones HTTP Range; no se descargó el ZIP completo. Se eligieron 68 grabaciones con diversidad de acciones mediante orden determinista y separación por persona (V1–V4 según el artículo). Se excluyó un video positivo sin anotación; las clases No_Gun no requieren fichero de cajas. En el primer intento, muchas redirecciones Mendeley devolvieron JSON de error en lugar de fragmentos binarios; se recuperó usando el destino S3 oficial de la redirección y se verificaron tamaño y CRC de cada miembro. Las 68 grabaciones finalmente estuvieron completas.
+
+La muestra fuente (490 144 320 bytes de video y etiquetas sin comprimir como miembros ZIP) se convirtió en 272 cuadros JPEG de calidad alta, cuatro por grabación. Se preservaron las resoluciones fuente (212 cuadros 1920×1080 y 60 cuadros 640×480), se verificó correspondencia de ID de cuadro COCO con el número de cuadros del video y se eligieron únicamente cuadros anotados cuando la clase era positiva. Se transformaron las cajas xywh a coordenadas YOLO normalizadas, y las escenas sin arma recibieron etiquetas vacías. Se comprobaron hashes, cajas dentro del cuadro, ausencia de duplicados exactos y ausencia de sujetos/grabaciones compartidos entre particiones; revisión visual de una muestra. 168 cajas positivas. El paquete de imágenes y manifiesto mide 41 326 923 bytes y se depositó en Drive privado. Esto es muestreo de cuadros, no compresión conservando todo el contenido temporal.
+
+| Partición | Sujetos | Videos | Pistola (cuadros) | Arma larga (cuadros) | Sin arma (cuadros) | Total |
+|---|---|---:|---:|---:|---:|---:|
+| train | V1 | 30 | 40 | 40 | 40 | 120 |
+| val | V3 | 12 | 0 | 24 | 24 | 48 |
+| test | V2 y V4 | 26 | 24 | 40 | 40 | 104 |
+| Total | 4 | 68 | 64 | 104 | 104 | 272 |
+
+![Figura 18. Particiones UCLM](figuras/18_uclm_particiones.svg)
+
+Limitaciones importantes: no hay pistolas de V3/V4 en el corpus; reservar V2 para prueba deja validación sin pistolas y entrenamiento de una persona. El test no es totalmente independiente del lugar/cámara; todos los clips del lote tienen etiqueta de luminosidad HB. Se requiere más diversidad y negativos reales de trabajo y hogar antes de integrar.
+
+Se preparó un entrenamiento independiente desde YOLO26n preentrenado, 15 épocas CPU o 20 GPU, tamaño de entrada 640, selección de pesos por validación y calibración de alarma exclusivamente en val (se maximiza especificidad sujeto a sensibilidad de 87,5 % si alcanzable). Se evaluarán mAP50 y mAP50-95 de cajas, matrices por cuadro y por grabación muestreada, y desglose por sujeto/categoría. El test sintético previo no se reutiliza para seleccionar parámetros. No existe todavía resultado medido de este candidato; se debe ejecutar en Colab. No se confunde presencia de arma con asalto ni se estima rendimiento en video continuo.
+
+Evidencias: [selección fija](evidencias_fase7/uclm_seleccion.json), [manifiesto](evidencias_fase7/uclm_manifest_armas.json), [resumen de preparación](evidencias_fase7/uclm_preparacion.json). Código de descarga por rangos, preparación y entrenamiento en backend. Se verificaron funciones de transformación de cajas, métricas, calibración y la integridad de los 272 archivos; los pesos nuevos aún no existen.

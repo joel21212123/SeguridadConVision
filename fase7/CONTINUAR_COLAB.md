@@ -28,3 +28,27 @@ subprocess.run([sys.executable, str(codigo / "colab_seguridad_integral.py"),
 - El script utiliza GPU si está disponible o CPU. No requiere nuevas credenciales de Supabase. Los pilotos nuevos están en Drive privado; lotes anteriores en Supabase privado.
 - Informes, pesos y predicciones bajo resultados_seguridad_integral/<fecha>/. Si alguna etapa falla, las demás continúan y estado.json indica el error. Para volver a ejecutar solamente una etapa, cambiar la lista después de "--etapas".
 - No utilizar test para ajustar. Falta evaluar cámaras, micrófonos, video continuo y escenarios autorizados.
+
+## Siguiente celda después de la ejecución integral de audio, caída y armas
+
+No repetir la primera celda: se ha registrado el resultado de 02/12/2026. El nuevo candidato utiliza 272 cuadros de grabaciones académicas UCLM, con participantes separados. Mantiene la ejecución en el mismo cuaderno y resultados en una carpeta nueva. La licencia de datos es CC BY-NC 3.0.
+
+```python
+from google.colab import drive
+from pathlib import Path
+import sys, subprocess, hashlib
+drive.mount("/content/drive")
+base = Path("/content/drive/MyDrive/SeguridadConVision_Entrenamiento/fase7")
+script = base / "entrenar_armas_uclm_v1.py"
+assert hashlib.sha256(script.read_bytes()).hexdigest() == "081310cf181ab0d73bc797d79f302b4d1b8c5ffa172f7d53612b89c1c084f896"
+cmd = [sys.executable, "-u", str(script), str(base / "armas_uclm_v1.zip"),
+       str(base), "0e0b7627fe99dbce746259a82f84735f6a2860b6f904356486f08f9d8fff8d19"]
+p = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                     text=True, bufsize=1)
+for line in p.stdout:
+    print(line, end="", flush=True)
+if p.wait() != 0:
+    raise RuntimeError("El entrenamiento no terminó correctamente")
+```
+
+Se ejecutan 15 épocas en CPU o 20 en GPU. Si el entorno se reinició, instalar Ultralytics 8.4.225 antes de la celda. En CPU será más lento que el piloto de 36 cuadros de entrenamiento; conserva checkpoints y no sobrescribe resultados anteriores. La salida está en resultados_armas_reales/. No se promete cumplimiento del umbral de sensibilidad.

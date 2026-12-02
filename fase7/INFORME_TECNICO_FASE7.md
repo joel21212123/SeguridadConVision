@@ -654,3 +654,39 @@ En test, 0/39 explosiones, 0/16 sirenas y 1/29 audios casuales activaron alarma.
 ![Figura 14. Matriz de confusión del piloto acústico](figuras/14_audio_matriz.svg)
 
 [Informe medido](evidencias_fase7/sesa_resultado.json) y [predicciones](evidencias_fase7/sesa_predicciones.json). El mismo Colab puede ejecutar audio, caída y armas en orden, guardar cada resultado en carpeta nueva y conservar caché; no necesita repetir V1/V2.
+
+## 17. Resultados de la ejecución integral en Colab (02/12/2026)
+
+Se comprobó la ejecución real de las tres etapas en el mismo cuaderno. Inicio a las 08:06:15 y cierre de estado a las 08:21:33 (hora peruana, UTC−05), aproximadamente 15 min 19 s de tiempo de pared. El archivo de estado confirma audio, caídas y armas terminadas. Los artefactos se preservaron en la carpeta privada de Drive `resultados_seguridad_integral/20261202_130615_126292`. Se extrajeron informes originales, predicciones y curva CSV y se recalcularon las matrices a partir de predicciones individuales, con coincidencia exacta.
+
+| Prueba | N | VP | VN | FP | FN | Precisión | Sensibilidad | F1 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Audio SESA | 105 | 19 | 83 | 1 | 2 | 95,00 % | 90,48 % | 92,68 % |
+| Caída visible GMDCSA24 | 16 | 6 | 7 | 1 | 2 | 85,71 % | 75,00 % | 80,00 % |
+| Armas visibles sintéticas | 12 | 2 | 3 | 0 | 7 | 100,00 % | 22,22 % | 36,36 % |
+
+![Figura 15. Precisión y sensibilidad por piloto](figuras/15_integral_colab_metricas.svg)
+
+![Figura 16. Positivos detectados y errores por módulo](figuras/16_integral_colab_errores.svg)
+
+### 17.1 Audio
+
+La reproducción en Colab tardó 10,97 s (NumPy 2.4.6, SciPy 1.16.3, sklearn 1.6.1). Repitió las cuatro cifras del test local y el umbral 0,60. No es una segunda prueba independiente; persiste la necesidad de audio continuo, nueva procedencia, ruidos de contexto y evaluación por hora.
+
+### 17.2 Caídas
+
+YOLO26n-pose más regresión logística se ejecutó en CPU (304,75 s). Torch 2.14.1+cpu, Ultralytics 8.4.225 y sklearn 1.6.1. Se eligió umbral 0,225 solo con validación. Recall de validación de 75 %: no alcanzó el objetivo preestablecido de 87,5 %. Resultado de test: exactitud equilibrada 81,25 %, especificidad 87,5 %. Cinco clips de 64 no tuvieron pose suficiente (dos train, dos val y uno test), contabilizados sin alarma. Los dos positivos sin pose suficiente de val limitan el recall máximo a 6/8 para ese extractor y regla de cobertura; bajar umbral no subsana datos de pose ausentes. Se necesita mejorar cobertura, añadir participantes y escenarios independientes; no ajustar sobre test ya inspeccionado ni inferir infarto, muerte o seguridad de menores.
+
+### 17.3 Armas
+
+YOLO26n ajustado durante 15 épocas en CPU (567,07 s del programa), Ultralytics 8.4.225. Test de cajas mAP50 = 26,61 % y mAP50-95 = 11,74 %. La alarma por imagen evaluada a confianza 0,25 detectó 2/9 positivos y omitió siete. El 100 % de precisión resulta de únicamente dos alarmas y no compensa la baja sensibilidad. En las tres imágenes negativas del test no hubo alarmas, muestra insuficiente para medir falsos positivos en operación.
+
+![Figura 17. Curva de validación de YOLO26](figuras/17_yolo26_armas_validacion.svg)
+
+La escasez y el dominio sintético, las 15 épocas y objetos pequeños limitan la evidencia; no puede atribuirse cada fallo a una sola causa. El siguiente paso es ampliar con videos reales anotados, separar por origen/escena, conservar resolución de objetos pequeños y seleccionar umbral con validación antes de evaluar un test externo nuevo. La prueba sintética ya observada no será utilizada para ajuste.
+
+### 17.4 Decisión y trazabilidad
+
+Los tres modelos quedan experimentales, sin activar en el monitor ni fusionar en Fase 8. El de armas sintético se descarta como candidato de integración; el de caídas tampoco supera su criterio de validación. El acústico es prometedor como clasificación de clips, no como sistema de alarma continua. El entrenamiento exitoso no equivale a detección fiable de asaltos, accidentes o emergencias clínicas.
+
+Evidencias: [estado](evidencias_fase7/integral_colab_estado.json), [audio](evidencias_fase7/integral_colab_informe_audio.json), [caídas](evidencias_fase7/integral_colab_informe_caidas.json), [armas](evidencias_fase7/integral_colab_informe_armas.json), [curva YOLO26](evidencias_fase7/integral_colab_armas_results.csv) y predicciones individuales `integral_colab_predicciones_*.json`. Los pesos se conservan únicamente en Drive privado.

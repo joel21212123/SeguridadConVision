@@ -103,3 +103,7 @@ ni resultados. Ver secciones 14 y 15 del informe.
 El siguiente bloque de Colab entrena un candidato de caída basado en YOLO26n-pose y otro YOLO26n para armas visibles; CPU o GPU. Son pilotos, no una solución validada de asaltos, infartos, muertes o accidentes infantiles. Las reglas de zona son pruebas funcionales, no una certificación de seguridad.
 
 **Audio SESA:** 585 clips, lote de 26,25 MB; se completó un primer ensayo CPU de sonido compatible con disparo (19/21 positivos, 1/84 falsas alarmas en test). No se permite afirmar detección de eventos reales sin evaluación continua. Véase sección 16.4 y `CONTINUAR_COLAB.md`.
+
+## Resultado del piloto integral en Colab
+
+El 02/12/2026 finalizaron las tres etapas: audio (19/21 positivos, 1 FP), caída (6/8 positivos, 1 FP) y arma (2/9 positivos, 0 FP). La sensibilidad de arma sintética fue 22,22 % y la caída tampoco cumplió el objetivo de recall de validación. Ninguno se activa en el monitor. Véase [sección 17](INFORME_TECNICO_FASE7.md#17-resultados-de-la-ejecución-integral-en-colab-02122026). No repetir los tres entrenamientos; siguiente hito: datos de armas anotados y cobertura de pose.

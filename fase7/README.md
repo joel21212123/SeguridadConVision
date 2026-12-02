@@ -117,3 +117,5 @@ Se prepararon 272 cuadros de 68 grabaciones académicas actuadas UCLM, separados
 ## Segundo candidato de caídas
 
 100 videos CAUCAFall v5 de 10 sujetos (50 caídas simuladas, 50 actividades normales). Particiones 60/20/20 por participante; compresión 135,04 a 76,13 MB sin reducción de resolución o FPS. Extractor YOLO26n-pose V2 con geometría de caja de respaldo, seis pruebas aprobadas. Candidato y calibración sólo en validación; entrenamiento pendiente. Véase sección 20 y CONTINUAR_COLAB.md. No constituye diagnóstico de infarto ni evaluación de incidentes infantiles.
+
+**Resultado CAUCAFall V2:** GPU, 75,31 s; 100/100 clips con cobertura mínima. Regresión logística elegida en val (9/10 positivos, 0/10 FP), test 8/10 positivos y 0/10 FP. Dos caídas hacia delante omitidas. Se conserva como candidato experimental sin integrar. Véase sección 21.

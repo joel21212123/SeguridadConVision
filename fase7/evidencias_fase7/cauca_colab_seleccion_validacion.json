@@ -1,0 +1,34 @@
+{
+  "candidatos": {
+    "regresion_logistica": {
+      "umbral": 0.9,
+      "metricas": {
+        "TP": 9,
+        "FP": 0,
+        "TN": 10,
+        "FN": 1,
+        "precision": 1.0,
+        "recall": 0.9,
+        "especificidad": 1.0,
+        "balanced_accuracy": 0.95,
+        "f1": 0.9473684210526315
+      }
+    },
+    "random_forest": {
+      "umbral": 0.625,
+      "metricas": {
+        "TP": 10,
+        "FP": 1,
+        "TN": 9,
+        "FN": 0,
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "especificidad": 0.9,
+        "balanced_accuracy": 0.95,
+        "f1": 0.9523809523809523
+      }
+    }
+  },
+  "elegido": "regresion_logistica",
+  "umbral": 0.9
+}

@@ -6,8 +6,8 @@
   "ENTRENAR_COLAB_V2.ipynb": "a799ce8d3aa3c44072340225236abc5f724ef4d3c91e9db8b7dd756457cc0aa6",
   "ENTRENAR_VIDEOS_DRIVE.ipynb": "b146a26609c26a9c001b97fc273e869b3c0db8731ad7255a411d490c612e15e1",
   "ENTRENAR_VIDEOS_SUPABASE.ipynb": "c91d9d81ce7d81c2e54835af713fa4d333debbe4f28bfb29b6d1df2dd216550d",
-  "INFORME_TECNICO_FASE7.md": "0711179468e65f9376ce087cb4a25a4dac49256afc479f7d0da07ac19e4c4409",
-  "README.md": "e64bea007d9a36766727f17354946d3a6ce9f028368d9184951024f139469bca",
+  "INFORME_TECNICO_FASE7.md": "020d5d0322b6f41355a2806b50c2b0786c00781bc8067158ac8a252c9aeb21dd",
+  "README.md": "22c90c0ff332d1ee415b0aa367d01c3171712e4463ed8771ee0d9f4dccc404e7",
   "SUPABASE_FASE7.md": "daa25a4a8962b52ebd855d9f7ec03b898038a072e45fcd441fe455e76ac3212d",
   "VIDEOS_NUBE_FASE7.md": "e83661364f5604b6401b263889c8fc2320c5070211cb31a933cfd5c1771c1d55",
   "backend/clasificar_pelea_fase3.py": "9cd0eb61b389e526204bfd600ec4d762c8aeab18dbc553ad0f704bf83d608821",
@@ -112,5 +112,12 @@
   "supabase/functions/training-access/index.ts": "cae904f79b8e628d6be7cb57da541b05f0221c263dd28288e155b85c7ababce9",
   "supabase/functions/training-access/package-lock.json": "0d719bf50481967a4bebde8304d6847e0cebc788a06ebbdb6a43b4ebdd1d92e3",
   "supabase/functions/training-access/package.json": "ce530ba195676bb9cddceece032f1b823877c147731c306799e7c75e19b062ab",
-  "supabase/training_schema.sql": "5378124ccef8b1d5b5e309eaa0cd3ec3a2b2a10845a631bc14af314f9615988a"
+  "supabase/training_schema.sql": "5378124ccef8b1d5b5e309eaa0cd3ec3a2b2a10845a631bc14af314f9615988a",
+  "backend/generar_figuras_cauca_colab.py": "68e42f95aff35fb6e5ec23e12f6f61873b4c76946eca0b8aa7af54cfc1757600",
+  "evidencias_fase7/cauca_colab_seleccion_validacion.json": "524036679123fd6031af0cc1b52f4219a5bced18d774488e56c998257fe19129",
+  "evidencias_fase7/cauca_colab_informe.json": "b4a24e7f921a652f6890fbd492f1e29b7f7b0ef9b9021815d1c3f4102a0aba29",
+  "evidencias_fase7/cauca_colab_predicciones.json": "fb4fd0c73d5d96ab5c8e7cbeae9839b3703a287200a6a829c6736870caf40678",
+  "figuras/24_cauca_colab_matriz.svg": "1d00529dcb280576589455c977074acbc5f54451d4c4299ddf09c642c6e42fb7",
+  "figuras/26_cauca_colab_cobertura.svg": "f307e8b691570858d334b24ae98aa2d4ca4ce96e6048f6e9f082f12c620acfd5",
+  "figuras/25_cauca_colab_actividad.svg": "b712dd1c8e4607fda19d8015b5ac33b7dcc4b6cbb15b7563436d23eafdcf4896"
 }

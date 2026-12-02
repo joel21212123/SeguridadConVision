@@ -767,3 +767,44 @@ Evidencias: [selección](evidencias_fase7/cauca_seleccion.json), [manifiesto](ev
 ### 20.1. Recuperación ante reinicio del entorno Colab
 
 El primer intento notificó `ModuleNotFoundError: No module named 'ultralytics'` antes de iniciar la extracción. Se corrigió la celda de continuación para instalar Ultralytics 8.4.225, scikit-learn y joblib con el mismo intérprete Python antes de lanzar el proceso. Los paquetes de datos y código verificados se mantienen; la nueva ejecución y sus métricas siguen pendientes. A partir de esta actualización, la rama de trabajo es `Joel/fase7-entrenamiento`.
+
+## 21. Resultados CAUCAFall V2 en Colab (02/12/2026)
+
+La instalación de Ultralytics tras el reinicio resolvió el error anterior. La ejecución terminó en GPU (dispositivo CUDA 0, PyTorch 2.14.1+cu130, Ultralytics 8.4.225, scikit-learn 1.6.1), en 75,31 s. Se recuperaron informe, selección en validación y predicciones originales de la carpeta privada `resultados_caidas_cauca/20261202_201939_206285`. Se recalcularon las métricas de las tres particiones a partir de las 100 predicciones individuales; coincidencia exacta.
+
+### 21.1 Selección de candidato
+
+| Candidato en val | Umbral | VP | VN | FP | FN | Recall | Especificidad | Exactitud equilibrada |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Regresión logística | 0,90 | 9 | 10 | 0 | 1 | 90 % | 100 % | 95 % |
+| Random forest | 0,625 | 10 | 9 | 1 | 0 | 100 % | 90 % | 95 % |
+
+Ambos alcanzaron la meta preestablecida de sensibilidad mínima 87,5 % en val y empataron en exactitud equilibrada. La regla fijada antes de analizar test eligió regresión logística por menor FP; el bosque aleatorio no se evaluó en test para escoger retrospectivamente un ganador. Umbral congelado 0,90.
+
+| Partición | N | VP | VN | FP | FN | Precisión | Recall | Especificidad | F1 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Train | 60 | 24 | 30 | 0 | 6 | 100 % | 80 % | 100 % | 88,89 % |
+| Val | 20 | 9 | 10 | 0 | 1 | 100 % | 90 % | 100 % | 94,74 % |
+| Test | 20 | 8 | 10 | 0 | 2 | 100 % | 80 % | 100 % | 88,89 % |
+
+![Figura 24. Matriz CAUCAFall en test](figuras/24_cauca_colab_matriz.svg)
+
+### 21.2 Error por actividad y cobertura
+
+Los dos participantes de test tuvieron 4/5 caídas detectadas. Las dos omisiones corresponden a caída hacia delante (S09 y S10), no a falta de cobertura mínima. Se detectaron 2/2 caídas hacia atrás, izquierda, derecha y desde sentado, respectivamente. Ninguna actividad normal activó alarma (10 clips). Dos ejemplos por actividad no permiten generalizar por tipo de caída.
+
+![Figura 25. Sensibilidad por tipo de caída](figuras/25_cauca_colab_actividad.svg)
+
+| Partición | Cobertura media caja | Cobertura media torso | Clips sin cobertura mínima |
+|---|---:|---:|---:|
+| Train | 94,17 % | 93,44 % | 0/60 |
+| Val | 91,41 % | 90,63 % | 0/20 |
+| Test | 93,28 % | 92,19 % | 0/20 |
+
+![Figura 26. Cobertura de señales](figuras/26_cauca_colab_cobertura.svg)
+
+El respaldo geométrico permitió producir 100/100 vectores válidos en este corpus. No cabe afirmar que sea una mejora controlada frente a GMDCSA (corpus y participantes distintos). Precisión de 100 % representa solo ocho alarmas verdaderas y diez negativos sin falsa alarma, no garantía operativa.
+
+**Decisión:** candidato experimental, cumple la meta de validación por clip, pero no supera 80 % de sensibilidad en prueba. Mantener pesos en Drive y no activar en Fase 8. Siguiente hito: evaluar en videos continuos con anotaciones temporales y nuevas personas/escenarios, incluyendo caídas hacia delante y actividades confundibles; medir omisiones, alarmas falsas por hora y latencia. No diagnostica infartos, lesiones o incidentes infantiles.
+
+Evidencias: [informe](evidencias_fase7/cauca_colab_informe.json), [selección](evidencias_fase7/cauca_colab_seleccion_validacion.json), [predicciones](evidencias_fase7/cauca_colab_predicciones.json).

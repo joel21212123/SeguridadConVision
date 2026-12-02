@@ -1,7 +1,7 @@
 # Fase 7 — Entrenamiento y evaluación de IA
 
 Esta carpeta contiene el trabajo autónomo de la Fase 7, en la rama
-`codex/fase7-entrenamiento`. El modelo actual del monitor permanece intacto.
+`Joel/fase7-entrenamiento`. El modelo actual del monitor permanece intacto.
 
 ## Colab: ejecutar el candidato de video
 

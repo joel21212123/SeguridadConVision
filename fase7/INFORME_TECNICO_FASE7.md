@@ -2,7 +2,7 @@
 ## Informe técnico — Fase 7: entrenamiento y evaluación de IA
 
 **Responsable:** Cristopher Saldaña  
-**Rama:** `codex/fase7-entrenamiento`  
+**Rama:** `Joel/fase7-entrenamiento`  
 **Última actualización:** 2 de diciembre de 2026 (hora de Perú)  
 **Estado:** en desarrollo; informe acumulativo, no entrega final.
 
@@ -763,3 +763,7 @@ Se comparan regresión logística (normalización solo train) y bosque aleatorio
 Pasaron seis pruebas unitarias de respaldo por caja, ausencia de pose, cobertura, selección/reasociación y contabilización de omisiones. Se verificó el ZIP con el mismo validador que usará Colab. El entrenamiento neuronal y métricas aún están pendientes; no se inventan resultados. No se activa en el monitor ni se estima latencia por evento.
 
 Evidencias: [selección](evidencias_fase7/cauca_seleccion.json), [manifiesto](evidencias_fase7/cauca_manifest.json), [resumen](evidencias_fase7/cauca_preparacion.json). [Continuación Colab](CONTINUAR_COLAB.md).
+
+### 20.1. Recuperación ante reinicio del entorno Colab
+
+El primer intento notificó `ModuleNotFoundError: No module named 'ultralytics'` antes de iniciar la extracción. Se corrigió la celda de continuación para instalar Ultralytics 8.4.225, scikit-learn y joblib con el mismo intérprete Python antes de lanzar el proceso. Los paquetes de datos y código verificados se mantienen; la nueva ejecución y sus métricas siguen pendientes. A partir de esta actualización, la rama de trabajo es `Joel/fase7-entrenamiento`.

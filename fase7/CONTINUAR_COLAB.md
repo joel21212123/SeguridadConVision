@@ -55,12 +55,16 @@ Se ejecutan 15 épocas en CPU o 20 en GPU. Si el entorno se reinició, instalar 
 
 ## Después de UCLM: caída visible V2
 
-No repetir UCLM; sus resultados están en sección 19 y se conservan como experimento no integrable. Ejecutar en una nueva celda del mismo cuaderno. Datos CAUCAFall con sujetos separados; resultados y caché privados. Si el entorno se reinició, instalar Ultralytics 8.4.225.
+No repetir UCLM; sus resultados están en sección 19 y se conservan como experimento no integrable. Ejecutar en una nueva celda del mismo cuaderno. Datos CAUCAFall con sujetos separados; resultados y caché privados. La celda instala Ultralytics 8.4.225 y las dependencias del clasificador con el mismo intérprete que ejecuta el entrenamiento; no es necesario repetir descargas de datos.
 
 ```python
 from google.colab import drive
 from pathlib import Path
 import hashlib, zipfile, subprocess, sys
+
+# Colab puede reiniciar el entorno y perder las dependencias instaladas.
+subprocess.run([sys.executable, "-m", "pip", "install", "-q",
+                "ultralytics==8.4.225", "scikit-learn", "joblib"], check=True)
 
 drive.mount("/content/drive")
 base = Path("/content/drive/MyDrive/SeguridadConVision_Entrenamiento/fase7")

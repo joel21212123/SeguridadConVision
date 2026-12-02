@@ -76,7 +76,7 @@ Verifican que la geometría, las entradas y los tiempos de espera funcionen inde
 
 ## Fase 7 — Entrenamiento y evaluación de IA (en desarrollo)
 
-El objetivo es aportar alertas de seguridad integral en viviendas y lugares de trabajo: asaltos, violencia asociada a robos, emergencias visibles y accidentes domésticos. Se buscan señales observables, no diagnósticos médicos ni determinaciones de delito. El trabajo se encuentra en [`fase7/`](fase7/README.md), en la rama `codex/fase7-entrenamiento`.
+El objetivo es aportar alertas de seguridad integral en viviendas y lugares de trabajo: asaltos, violencia asociada a robos, emergencias visibles y accidentes domésticos. Se buscan señales observables, no diagnósticos médicos ni determinaciones de delito. El trabajo se encuentra en [`fase7/`](fase7/README.md), en la rama `Joel/fase7-entrenamiento`.
 
 - **Detección:** YOLO26 es el modelo de detección de objetos del proyecto. Para reconocer peleas mediante secuencias de video, se preparó un candidato complementario R3D-18 preentrenado.
 - **Dataset:** 300 videos de peleas y escenas normales. Se separaron 212 para entrenamiento, 15 para validación y 42 para prueba; 31 quedan excluidos por su procedencia.

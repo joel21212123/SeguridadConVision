@@ -2,7 +2,7 @@
   ".gitignore": "3606e00e264f3472b17bb106d02aa19d1be39caaead3fa2748c82f9718c06f69",
   "ENTRENAR_VIDEOS_DRIVE.ipynb": "b146a26609c26a9c001b97fc273e869b3c0db8731ad7255a411d490c612e15e1",
   "VIDEOS_NUBE_FASE7.md": "e83661364f5604b6401b263889c8fc2320c5070211cb31a933cfd5c1771c1d55",
-  "README.md": "d7f9a708bc213857314a2961725a8f1fae2e5b279f782e76c7db89151ed7ef7f",
+  "README.md": "f7f904a3a64594c65f689cfc950f6b234f8f7d8b0f2e8140c6510ac732172f17",
   "ENTRENAR_COLAB.ipynb": "01a10d494b862804536d884e392a68be9948c43bdfa372f35c341972ac40acfa",
   "SUPABASE_FASE7.md": "daa25a4a8962b52ebd855d9f7ec03b898038a072e45fcd441fe455e76ac3212d",
   "requirements-colab.txt": "d42852e1bf18b827fbd3cf7118e1a408bf2664488d09b0687dfd7dc6852c28e2",
@@ -27,5 +27,16 @@
   "supabase/functions/training-access/index.ts": "cae904f79b8e628d6be7cb57da541b05f0221c263dd28288e155b85c7ababce9",
   "supabase/functions/training-access/deno.json": "80ca0517735626c88e402c7c9c1d4e28d2380ee05cf952b4b7bf60e832b139d3",
   "backend/tests/test_dataset_supabase.py": "009f28a3ea32a6077c36718127bdd5be14b3f6b9fe9722be83eb491d276869c2",
-  "backend/tests/test_preparar_videos_nube.py": "4fc10677ca135f1c0ecd6ba13a13fa46a04078805e378615e63797914e98a93d"
+  "backend/tests/test_preparar_videos_nube.py": "4fc10677ca135f1c0ecd6ba13a13fa46a04078805e378615e63797914e98a93d",
+  "INFORME_TECNICO_FASE7.md": "e6992d4bb91ae943571e1441c9bdfcca3b59574611073c7df432b5c1f896c586",
+  "backend/generar_figuras_informe.py": "7bbc547b39ef3cf02905e77a8bd4962841fa550a10ecf6281e37d86fcb721372",
+  "figuras/01_particiones_dataset.svg": "8bc36cea5c743c93388694cb31752aac614d1e605fea914e99e0ad27eb746eed",
+  "figuras/02_compresion.svg": "7af2ff2a4e368a57d5ce83aea71855252d7d6dc9a7768b123815400b9a9ee5ad",
+  "figuras/03_matriz_confusion_referencia.svg": "6b151dbc539266116f21a949c74a34a13a83164e8a6dde789f097a92e96dc59e",
+  "figuras/04_matriz_confusion_r3d.svg": "503bfad936c79a40f3160369315931d67122a803406007e740d62ada6d54490a",
+  "figuras/05_comparacion_modelos.svg": "f68c10e237ec7cc489e71aba5dd41771766a341db6d91244b3519c30d9b64b90",
+  "figuras/06_entrenamiento_r3d.svg": "16afcaf4ddea568977cd062b35128561838531d1523b5d4ff555723dfc132022",
+  "evidencias_fase7/colab_ejecucion_2026-12-02.json": "36c39205a3a46ec3f7fc40572ae07e53ac4169f3e36d3f4200f6db9a542946d9",
+  "evidencias_fase7/r3d18_resultado_2026-12-02.json": "54a8ed76d9c83924c47045c73f8b9dbf72e63e10fd5324a5fa2ee435e353048f",
+  "evidencias_fase7/r3d18_historial_2026-12-02.json": "f472cf4702f89fc17fdceef987ef8be997022cdcb8204f0601dedd9aa2359e63"
 }

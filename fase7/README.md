@@ -44,8 +44,11 @@ con cámaras y grabaciones externas.
 
 Se comprobó en este entorno la carga de pesos oficiales, la inferencia y una
 ejecución completa con seis clips y tres épocas. Esa prueba pequeña sólo valida
-el código; no mide precisión representativa. El entrenamiento completo en la
-sesión de Colab del usuario todavía debe ejecutarse.
+el código; no mide precisión representativa. Posteriormente se completó el
+entrenamiento en Colab CPU: 269 clips procesados, 36 épocas y mejor época 6.
+En test, R3D-18 alcanzó 75 % de precisión, 84 % de recall y 71,41 % de
+exactitud equilibrada, con 7 falsos positivos y 4 falsos negativos. El modelo
+sigue siendo experimental, pendiente de validación externa.
 
 Los resultados deben compararse con el modelo actual, especialmente falsas
 alarmas y omisiones. Antes de Fase 8 faltará medir también latencia y memoria
@@ -55,6 +58,9 @@ Modelo oficial: https://docs.pytorch.org/vision/stable/models/generated/torchvis
 Límites de Colab: https://research.google.com/colaboratory/faq.html
 
 ## Otros archivos
+
+- [Informe técnico acumulativo de la Fase 7](INFORME_TECNICO_FASE7.md): metodología, errores, correcciones, métricas, figuras vectoriales y siguientes pasos.
+- `figuras/`: gráficas SVG generadas a partir de las evidencias.
 
 - `SUPABASE_FASE7.md`: almacenamiento, accesos, descarga y revocación.
 - `VIDEOS_NUBE_FASE7.md`: preparación y compresión del primer lote.

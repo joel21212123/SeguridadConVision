@@ -81,11 +81,11 @@ El objetivo es mejorar la precisión de la detección y reducir las falsas alarm
 - **Detección:** YOLO26 es el modelo de detección de objetos del proyecto. Para reconocer peleas mediante secuencias de video, se preparó un candidato complementario R3D-18 preentrenado.
 - **Dataset:** 300 videos de peleas y escenas normales. Se separaron 212 para entrenamiento, 15 para validación y 42 para prueba; 31 quedan excluidos por su procedencia.
 - **Compresión y almacenamiento:** videos H.264 de 91,5 MB reducidos a 86 MB sin cambiar resolución ni FPS. Se almacenan en Supabase privado con etiquetas, procedencia, particiones y verificación SHA256.
-- **Entrenamiento en la nube:** Google Colab con GPU cuando esté disponible. Los datos se descargan desde Supabase y los rasgos, modelos e informes se guardan en Drive. El cuaderno ya está preparado.
-- **Validación:** descarga completa y caché verificadas, 10 pruebas aprobadas y una prueba de ejecución de R3D-18 con seis clips. El clasificador inicial de flujo óptico produjo demasiadas falsas alarmas y quedó descartado.
-- **Pendientes:** ejecutar el entrenamiento completo, evaluar precisión, recuperación, falsas alarmas y rendimiento en cámaras reales; ampliar los datos para armas, caídas y disparos. La integración se realizará en Fase 8 tras validar los candidatos.
+- **Entrenamiento en la nube:** Google Colab con GPU cuando esté disponible y CPU como alternativa. Los 269 clips utilizables se procesaron en una sesión CPU; se guardaron los pesos, historial e informe en Drive.
+- **Validación:** descarga completa y caché verificadas; 10 pruebas aprobadas. En el test histórico, R3D-18 obtuvo 75 % de precisión, 84 % de recall y 71,41 % de exactitud equilibrada. Redujo las falsas alarmas de 15 a 7, pero aún requiere validación externa. El clasificador inicial de flujo óptico quedó descartado.
+- **Pendientes:** ampliar los datos, evaluar con videos independientes y cámaras reales, mejorar falsas alarmas y omisiones; preparar datos de armas, caídas y disparos. La integración se realizará en Fase 8 tras validar los candidatos.
 
-**Archivos principales:** [Cuaderno de Colab](fase7/ENTRENAR_COLAB.ipynb) · [Configuración de Supabase](fase7/SUPABASE_FASE7.md) · [Preparación de videos](fase7/VIDEOS_NUBE_FASE7.md).
+**Archivos principales:** [Informe técnico de Fase 7](fase7/INFORME_TECNICO_FASE7.md) · [Cuaderno de Colab](fase7/ENTRENAR_COLAB.ipynb) · [Configuración de Supabase](fase7/SUPABASE_FASE7.md) · [Preparación de videos](fase7/VIDEOS_NUBE_FASE7.md).
 
 ## Próximas etapas
 

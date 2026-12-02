@@ -1,0 +1,345 @@
+# Seguridad con Visión
+## Informe técnico — Fase 7: entrenamiento y evaluación de IA
+
+**Responsable:** Cristopher Saldaña  
+**Rama:** `codex/fase7-entrenamiento`  
+**Última actualización:** 2 de diciembre de 2026 (hora de Perú)  
+**Estado:** en desarrollo; informe acumulativo, no entrega final.
+
+Este documento reúne las decisiones, implementaciones, pruebas, errores, correcciones y evidencias de la Fase 7. Los resultados todavía pendientes se indican expresamente. Se mantiene el modelo actual del monitor sin cambios hasta que exista un candidato evaluado para la Fase 8.
+
+## 1. Objetivo y alcance
+
+Mejorar la capacidad del sistema para reconocer objetos y posibles situaciones de riesgo en video, reduciendo falsas alarmas y omisiones mediante datos etiquetados y evaluación reproducible. Se busca aprovechar recursos gratuitos, limitar el tamaño de almacenamiento y evitar interferir con el trabajo de las demás fases del equipo.
+
+**YOLO26** es la familia de detección de objetos adoptada para el proyecto. La clasificación temporal de peleas se aborda como una tarea complementaria: reconocer un objeto en un cuadro aislado no basta para determinar si existe una agresión. Por eso se preparó un clasificador de secuencias R3D-18. No se ha entrenado YOLO26 con el lote de peleas; sus etiquetas son de clip completo, no cajas de objetos.
+
+El primer lote cubre **pelea/no pelea**. Los datos específicos y modelos de armas, posibles asaltos, caídas y sonidos de disparos se trabajarán y evaluarán por separado. La salida de la IA será un indicio para revisión, no una afirmación definitiva de delito.
+
+## 2. Arquitectura y herramientas
+
+```mermaid
+flowchart TD
+    A[Clips de fuente documentada] --> B[Compresión y control de calidad]
+    B --> C[Supabase Storage privado]
+    B --> D[Catálogo PostgreSQL]
+    C --> E[Google Colab: descarga y verificación]
+    D --> E
+    E --> F[Extracción temporal R3D-18]
+    F --> G[Entrenamiento y evaluación]
+    F --> H[Drive: caché de rasgos]
+    G --> I[Drive: pesos e informes]
+    I --> J[Validación previa a Fase 8]
+```
+
+| Herramienta | Función en la fase |
+|---|---|
+| Python | Preparación del dataset, descarga, entrenamiento, métricas y pruebas. |
+| FFmpeg / FFprobe | Codificación H.264, detección de propiedades y verificación de video/audio. |
+| OpenCV y NumPy | Decodificación de cuadros y transformación de datos. |
+| PyTorch 2.9.1 / Torchvision 0.24.1 | Pesos oficiales de R3D-18, extracción de rasgos y entrenamiento del clasificador. |
+| Supabase Storage / PostgreSQL | Archivos privados, catálogo, procedencia, particiones, hashes y accesos. |
+| Supabase Edge Functions | Autorización limitada y emisión de URLs firmadas de descarga. |
+| Google Colab | Ejecución en servidores de Google con GPU si disponible o CPU. |
+| Google Drive | Conservación de caché, resultados y pesos entre sesiones. |
+| GitHub | Versionado del código, documentación, manifiestos y evidencias en `fase7/`. |
+
+Supabase ofrece almacenamiento y base de datos; el cómputo de entrenamiento se realiza en Colab o una máquina local. No se contrató un plan de pago para este flujo. Las cuotas gratuitas de almacenamiento, transferencias y cómputo siguen aplicando.
+
+## 3. Adquisición y control del dataset
+
+Fuente inicial: [Surveillance Camera Fight Dataset](https://github.com/seymanurakti/fight-detection-surv-dataset), revisión `ff83b7c521e5ca4eb67a212cc42dbc54f39d6290`. Se descargaron 300 clips publicados por los autores, 150 de peleas y 150 de escenas sin pelea. Se conservan la licencia, las referencias originales y la documentación de procedencia. No se utilizan grabaciones personales del equipo como parte de este lote.
+
+El archivo de fuentes `videos.txt` presentó 30 clips sin fuente y un clip (`nofi022`) con dos fuentes contradictorias. Se conservaron los archivos para revisión, pero se excluyeron del entrenamiento y de la evaluación. No se imputaron fuentes desconocidas.
+
+| Partición | Clips | Finalidad |
+|---|---:|---|
+| Entrenamiento (train) | 212 | Ajustar los parámetros del candidato. |
+| Validación (val) | 15 | Seleccionar época y umbral. |
+| Prueba (test) | 42 | Evaluar el candidato con datos no usados para ajuste. |
+| Excluidos | 31 | Procedencia desconocida o contradictoria. |
+| **Total** | **300** | **269 utilizables para entrenamiento/evaluación.** |
+
+Las particiones se asignaron por grabación de origen, de modo que sus fragmentos no se distribuyan entre train, val y test. El test es histórico y fue consultado en experimentos previos; aún se necesita un conjunto externo independiente, revisión de duplicados visuales con URLs distintas y más ejemplos negativos difíciles. El grupo de validación contiene 11 positivos y cuatro negativos, lo que limita la estabilidad de la selección de umbral.
+
+La asignación se realiza calculando SHA256 de la URL fuente. Si el primer byte del hash es menor que 64, se conserva el grupo en test; para el resto, si el segundo byte es menor que 51 se asigna a val y, en caso contrario, a train. La etiqueta binaria se deriva de `fight/` (1) o `noFight/` (0). El manifiesto incluye rutas relativas, fuentes, etiquetas, propiedades audiovisuales, hashes originales y finales, tamaño y decisión de compresión.
+
+![Figura 1. Distribución del dataset por partición.](figuras/01_particiones_dataset.svg)
+
+*Figura 1. Distribución de los 300 clips, incluyendo los excluidos.*
+
+## 4. Optimización de almacenamiento sin degradación excesiva
+
+Se implementó [`backend/preparar_videos_nube.py`](backend/preparar_videos_nube.py) para generar copias H.264 sin reemplazar los originales. Se empleó CRF 20 y se estableció SSIM mínimo de 0,97. La conversión conserva resolución, número de cuadros, FPS y duración, y copia las pistas de audio sin recodificarlas cuando existen. Si el candidato comprimido no ahorra espacio o incumple el control de calidad, se conserva una copia del archivo original.
+
+### 4.1 Procedimiento de compresión y empaquetado
+
+1. Inspeccionar el video original con FFprobe (`-count_frames -show_streams -show_format -of json`) y validar una pista de video, FPS, cuadros, duración y características de audio.
+2. Decodificar completamente el archivo original con FFmpeg. Cualquier error impide completar el lote.
+3. Codificar a un archivo temporal separado con `libx264`, preset `medium`, CRF 20, formato de píxel `yuv420p`, dos hilos, FPS en modo `passthrough`, copia de audio y `faststart`.
+4. Repetir inspección y decodificación del candidato. Deben coincidir tamaño de imagen, FPS, cantidad de cuadros y audio; la diferencia de duración permitida es como máximo 0,05 s.
+5. Calcular SSIM con FFmpeg sobre el original y el candidato a igual resolución, sincronizando las marcas temporales. Si el candidato es mayor o SSIM es inferior a 0,97, copiar el original y registrar la causa.
+6. Calcular SHA256 de los archivos, generar `manifest.json`, preservar documentación de fuentes y licencia, comprobar que no hay fuga entre particiones y crear ZIP con `ZIP_STORED` (los MP4 ya están comprimidos).
+
+Ejemplo del comando de codificación que utiliza el script, sin modificar el original:
+
+```bash
+ffmpeg -v error -nostdin -n -i original.mp4 -map 0:v:0 -map '0:a?' -c:v libx264 -preset medium -crf 20 -threads 2 -pix_fmt yuv420p -fps_mode passthrough -c:a copy -movflags +faststart candidato.parcial.mp4
+```
+
+Para reproducir el lote completo, desde `fase7/` y con FFmpeg/FFprobe disponibles:
+
+```powershell
+python backend/preparar_videos_nube.py D:\Datos\peleas D:\Datos\peleas_h264 --crf 20 --ssim-min 0.97 --zip D:\Datos\peleas_h264_v1.zip
+```
+
+El directorio de salida debe ser nuevo y estar separado del original. El ZIP sólo se crea tras verificar el lote completo. Este método se inspira en la compresión de videos para almacenamiento y transmisión, pero no utiliza YouTube como alojamiento ni descarga sus videos mediante automatización.
+
+### 4.2 Resultados de compresión
+
+| Indicador | Resultado comprobado |
+|---|---:|
+| Clips verificados | 300 |
+| Tamaño original | 91.539.597 bytes (91,54 MB) |
+| Tamaño final de videos | 85.973.151 bytes (85,97 MB) |
+| Reducción | 5.566.446 bytes (6,08 %) |
+| Conversiones seleccionadas | 215 |
+| Originales conservados por menor tamaño | 85 |
+| SSIM mínimo observado en candidatos | 0,982593 |
+| ZIP con metadatos, licencia y manifiesto | 86.338.495 bytes |
+
+![Figura 2. Tamaño original y optimizado.](figuras/02_compresion.svg)
+
+*Figura 2. Comparación de almacenamiento con la misma resolución y FPS.*
+
+El ahorro fue moderado porque los archivos ya utilizaban compresión H.264. Se priorizó conservar los detalles visuales y temporales relevantes. En una muestra ordenada de 24 clips, 12 positivos y 12 negativos, el clasificador histórico mantuvo su decisión antes y después de comprimir (24/24). Esta comprobación no demuestra equivalencia en todos los clips ni en los futuros detectores de objetos pequeños.
+
+Se superaron seis pruebas automatizadas relacionadas con la compresión, decodificación, preservación de originales y audio, hashes y separación de fuentes. Evidencias: [resumen de compresión](evidencias_fase7/compresion_resumen.json), [comparación de 24 clips](evidencias_fase7/comparacion_clasificador_24_clips.json) y [procedimiento completo](VIDEOS_NUBE_FASE7.md).
+
+## 5. Almacenamiento seguro y descarga reproducible
+
+Se creó el proyecto gratuito de Supabase `SeguridadConVision-Entrenamiento`, con el bucket privado `training-private` y el dataset versionado `peleas-v1`. Para respetar el límite por archivo del plan gratuito, el ZIP fue dividido en tres partes binarias de hasta 32 MiB. Se almacenó también el manifiesto. La ocupación total verificada de los cuatro objetos fue 86.657.062 bytes.
+
+El catálogo PostgreSQL registra versión, etiquetas, fuente, partición, tamaño y SHA256, y distingue los resultados experimentales de los candidatos aceptables. Las tablas tienen RLS, sin acceso directo para usuarios anónimos o autenticados externos a la función. Los tokens aleatorios se limitan al dataset, operación y tiempo de validez; sólo el hash del token se almacena en la base de datos. Las URLs firmadas de descarga caducan a los diez minutos. La clave de servicio no se publica ni se incorpora al notebook o a GitHub; la autorización de subida inicial fue revocada.
+
+### 5.1 Esquema diseñado en PostgreSQL
+
+| Tabla | Contenido y función |
+|---|---|
+| `training_datasets` | Identificador de versión, nombre, fuente, revisión, hash del ZIP, resumen y estado (`staging`, `ready`, `retired`). |
+| `training_artifacts` | Ruta del objeto, tamaño, SHA256, tipo, índice de parte y fecha de verificación; clave foránea al dataset. |
+| `training_clips` | Un registro por clip: etiqueta 0/1, fuente, split, hash, tamaño y metadatos JSON. Clave primaria compuesta por dataset y ruta. |
+| `training_runs` | Experimentos, modelo, métricas JSON, fecha y estado (`experimental`, `rejected`, `candidate`). |
+| `training_access_grants` | Hash de la credencial, dataset autorizado, alcance `upload` o `read`, caducidad y estado activo. No contiene el secreto en claro. |
+
+La relación de las cuatro tablas dependientes con `training_datasets` se define mediante claves foráneas. Se agregaron índices de búsqueda por dataset y partición, y restricciones para etiquetas, estados, tamaños, SHA256 y fuentes desconocidas. El bucket acepta los tipos requeridos y limita los objetos a 50.000.000 bytes. La migración está en `supabase/training_schema.sql`.
+
+```mermaid
+sequenceDiagram
+    participant C as Colab
+    participant F as Función training-access
+    participant B as PostgreSQL
+    participant S as Storage privado
+    C->>F: Solicitud de descarga con token temporal
+    F->>B: Verificar hash, alcance y caducidad
+    B-->>F: Dataset ready y catálogo verificado
+    F->>S: Solicitar enlaces firmados
+    S-->>F: URLs temporales
+    F-->>C: Partes, tamaños y hashes
+    C->>S: Descargar partes en orden
+    S-->>C: Archivos privados
+    Note over C: Verificar y reconstruir ZIP
+```
+
+### 5.2 Carga inicial y consumo de almacenamiento
+
+El paquete se dividió en partes de 32 MiB: 33.554.432, 33.554.432 y 19.229.631 bytes, más el manifiesto de 318.567 bytes. La función `training-access` verifica el hash SHA256 de un token temporal y sólo autoriza una subida de objetos previamente registrados mientras el dataset está en `staging`. Después de subir, se comprobó catálogo, tamaños y existencia de objetos; se marcó el dataset como `ready` y se desactivó la autorización de subida. A continuación se probó la descarga completa y su integridad. El resultado es un lote versionado, de lectura privada.
+
+### 5.3 Descarga, integridad y almacenamiento temporal
+
+El cliente [`backend/dataset_supabase.py`](backend/dataset_supabase.py) reconstruye el ZIP tras comprobar las partes, valida el SHA256 del paquete, extrae de forma controlada y comprueba el manifiesto y los 300 hashes. Si los datos locales son íntegros, reutiliza la caché sin conexión; esto evita transferencias repetidas y duplicación innecesaria de archivos temporales.
+
+El cliente comprueba que la URL firmada sea HTTPS y pertenezca al proyecto, limita tamaño de cada objeto, verifica número y orden de las partes, impide rutas fuera del directorio de extracción y limita el tamaño descomprimido a 150 MiB. Descarga por bloques de 1 MiB, verifica bytes y SHA256 antes de aceptar cada parte y elimina archivos `.parcial`, las partes y el ZIP temporal cuando finaliza. Sólo se conserva el dataset verificado. La función y las versiones esperadas se documentan en `supabase/functions/training-access/` y `supabase/dataset_config.json`.
+
+Para reproducir la descarga en una PC, se genera un token local (no publicado), se autoriza su hash mediante el SQL que muestra el script y se ejecuta:
+
+```powershell
+python backend/crear_acceso_dataset.py --token-file .env.training-token
+# Ejecutar el SQL mostrado por el programa en el proyecto de entrenamiento.
+python backend/dataset_supabase.py --token-file .env.training-token
+```
+
+En Colab, el notebook usa el acceso temporal autorizado por el responsable y el dataset permanece en el disco temporal de la sesión. Los rasgos y los resultados se guardan en Drive. El modelo de referencia y, posteriormente, el resultado R3D-18 se registraron en `training_runs` para conservar la trazabilidad del ensayo.
+
+| Verificación | Resultado |
+|---|---|
+| Descarga completa y reconstrucción ZIP | Correcta |
+| Hash de los videos | 300/300 verificados |
+| Reutilización de caché sin red | Correcta |
+| Solicitud sin token válido | HTTP 401 |
+| Token de lectura intentando subir | HTTP 403 |
+| Token de subida revocado | HTTP 401 |
+| Pruebas automatizadas acumuladas de preparación y descarga | 10 aprobadas |
+| Asesor de seguridad Supabase, en la comprobación registrada | 0 críticos, 0 advertencias, 5 informativos (RLS sin política directa, intencionado) |
+
+El asesor y los códigos HTTP describen las comprobaciones realizadas, no una certificación de seguridad. Véase [configuración de Supabase](SUPABASE_FASE7.md), [esquema SQL](supabase/training_schema.sql) y [registro de verificación](evidencias_fase7/supabase_verificacion.json).
+
+## 6. Primer modelo de referencia: flujo óptico
+
+Se preparó y entrenó un modelo lineal sobre rasgos de movimiento para comprobar que el proceso completo de datos y métricas era reproducible. Se ajustó con 212 clips y se seleccionó el umbral 0,25 por F1 en los 15 clips de validación. El modelo no se incorporó al monitor.
+
+| Evaluación | VP | VN | FP | FN | Precisión | Recall | F1 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Train (212) | 114 | 17 | 81 | 0 | 58,46 % | 100 % | 73,79 % |
+| Val (15) | 11 | 0 | 4 | 0 | 73,33 % | 100 % | 84,62 % |
+| Test (42) | 25 | 2 | 15 | 0 | 62,50 % | 100 % | 76,92 % |
+
+**Interpretación:** en test detectó los 25 clips etiquetados como pelea, pero clasificó erróneamente 15 de 17 clips normales (88,24 % de falsos positivos entre los negativos). Su exactitud equilibrada fue 55,88 %. La recuperación elevada aislada no significa que el modelo sea útil para vigilancia. La función F1 escogió un umbral que favorecía detectar positivos; se rechazó el candidato por exceso de falsas alarmas.
+
+![Figura 3. Matriz de confusión de la referencia.](figuras/03_matriz_confusion_referencia.svg)
+
+*Figura 3. La referencia tiene 15 falsas alarmas de los 17 negativos evaluados.*
+
+Evidencia: [informe reproducible de la referencia](evidencias_fase7/referencia_entrenamiento_no_integrar.json).
+
+## 7. Nuevo candidato temporal R3D-18
+
+Se adoptó [`backend/entrenar_peleas_r3d.py`](backend/entrenar_peleas_r3d.py). R3D-18 realiza convoluciones tridimensionales sobre cuadros consecutivos para extraer características espaciales y temporales. Se inicia con pesos oficiales preentrenados Kinetics-400; el extractor permanece congelado y se entrena una cabeza binaria ligera de 512 rasgos para el problema pelea/no pelea. No se entrena desde cero ni se ajustan todos los parámetros de la red.
+
+| Parámetro | Configuración |
+|---|---|
+| Cuadros por clip | 16, muestreados uniformemente |
+| Transformación | Preprocesamiento oficial de los pesos de Torchvision; entrada de 171×128 y recorte central de 112×112 |
+| Rasgos por clip | 512 |
+| Semilla | 2026 |
+| Optimizador de la cabeza | AdamW, tasa 0,001, weight decay 0,01 |
+| Pérdida | BCEWithLogitsLoss ponderada por balance de clases de train |
+| Épocas máximas | 200 |
+| Parada temprana | 30 épocas sin mejora |
+| Selección | Exactitud equilibrada en validación, desempate penalizando falsos positivos; test separado |
+| Recuperación ante cortes | Caché de rasgos en Drive, guardada cada 10 clips y al finalizar |
+
+La normalización de rasgos se calcula sólo con train. La cabeza ligera trabaja en CPU incluso si la GPU está disponible para extraer rasgos. Se comprobó la carga de pesos del modelo, salida de inferencia `(1, 512)` y una ejecución completa de seis clips y tres épocas en CPU. Se trata de una **prueba de funcionamiento**, no de precisión representativa. Evidencia: [preparación del candidato](evidencias_fase7/colab_preparacion.json).
+
+## 8. Incidencias, correcciones y resultados durante la implementación
+
+| Incidencia o hallazgo | Causa observada / diagnóstico | Corrección y estado |
+|---|---|---|
+| Compresión con ahorro inferior al esperado | Los videos originales ya estaban en H.264. | Se seleccionó el archivo más pequeño compatible con SSIM; ahorro real 6,08 %, sin reducir resolución ni FPS. Resuelto para este lote. |
+| 31 clips sin procedencia fiable | 30 sin fuente y uno con asociación contradictoria. | Se conservaron, pero quedaron fuera de train, val y test. Resuelto para este lote; falta auditoría de duplicados visuales. |
+| El ZIP excedía el límite de tamaño por archivo de Supabase Free | Paquete de 86,34 MB frente al límite de 50 MB. | Se dividió en tres partes y se comprobó la reconstrucción y hashes. Resuelto. |
+| Riesgo de descargas repetidas y credenciales expuestas | Una descarga por época elevaría consumo; una clave de servicio en el notebook comprometería el almacenamiento. | Bucket privado, acceso temporal limitado, URLs firmadas y caché validada. Verificaciones HTTP y de integridad aprobadas. |
+| Exceso de falsas alarmas del clasificador de flujo óptico | 15/17 clips normales clasificados como pelea en test. | Se conservó como referencia experimental; se desaconsejó integrar y se preparó el candidato R3D-18. Corrección de modelo pendiente de evaluación. |
+| Colab mostraba «Conectando…» | Todavía no había un entorno de ejecución asignado; no había comenzado el entrenamiento. | Se esperó la conexión. Se logró montar Drive y ejecutar la primera celda. La disponibilidad de GPU gratuita depende de Colab. |
+| `RuntimeError: No hay GPU asignada. Selecciona GPU T4 y vuelve a ejecutar.` | La primera versión del notebook exigía CUDA, pero Colab había asignado CPU. | Se reanudó desde la celda 2 sin repetir la instalación. Se corrigió el notebook para detectar GPU y elegir instalación CPU/GPU; si CUDA no está disponible continúa en CPU. Probadas mediante simulación una sesión CPU nueva, GPU nueva y CPU con dependencias instaladas. El cuaderno del usuario continuó en CPU. |
+| Posible interrupción de la sesión gratuita | La máquina temporal de Colab puede desconectarse. | Se implementó caché de rasgos persistente para reanudar; su reutilización está implementada. No se considera confirmada la recuperación tras un corte real hasta probarla. |
+| Diferencia de versión de NumPy en Colab | El informe real registró NumPy 2.4.6 aunque el cuaderno solicita 2.3.5; no se ha confirmado la causa. | Se conserva la versión efectiva en la evidencia. En los siguientes ensayos se comprobarán las versiones importadas y, si hay diferencia, se reiniciará el entorno antes de repetir. No se alteran las métricas ya obtenidas. |
+
+## 9. Registro de avance del entrenamiento en Colab
+
+El 2 de diciembre de 2026 se inició el cuaderno del responsable en Google Colab. La salida guardada confirma el montaje de Drive, la autorización, descarga de las tres partes, reconstrucción y verificación del dataset. El entorno asignado es CPU. Se procesan 269 clips utilizables (incluye extracción de rasgos para train, val y test; únicamente train ajusta la cabeza).
+
+| Hora local (Perú) | Hito observado |
+|---|---|
+| 01:08 aprox. | Descarga íntegra confirmada, ejecución en CPU y 70/269 clips procesados (26,02 %). |
+| 01:11 | 150/269 clips procesados (55,76 %), según la salida persistida. Sin métricas finales guardadas aún. |
+| 01:16 | 269/269 clips procesados (100 %). Pesos de la cabeza, informe e historial confirmados en Drive; métricas de train, val y test completas. |
+
+La cifra representa el avance de extracción de características, no la exactitud del modelo ni el porcentaje total de la Fase 7. La evidencia sanitizada se encuentra en [registro de ejecución Colab](evidencias_fase7/colab_ejecucion_2026-12-02.json). No se adjuntan credenciales ni los datos privados del cuaderno.
+
+### 9.1 Resultados completos del candidato R3D-18
+
+Se verificaron los tres artefactos finales en Drive: `candidato_r3d_head.pt` (8.715 bytes), `informe.json` (8.998 bytes) e `historial.json` (12.274 bytes). Los informes de métricas e historial se incorporaron a GitHub; los pesos permanecen en Drive. El identificador del ensayo es `20261202_060546_156405` y sus métricas se registraron también en Supabase con estado `experimental`.
+
+| Característica | Resultado real |
+|---|---|
+| Dispositivo | CPU de Google Colab |
+| Duración medida del entrenamiento con extracción de rasgos | 665,36 s (11 min 5 s) |
+| Versiones efectivas | Torch 2.9.1+cu128; Torchvision 0.24.1+cu128; NumPy 2.4.6 |
+| Épocas ejecutadas | 36 (parada temprana) |
+| Época seleccionada en validación | 6 |
+| Umbral seleccionado | 0,425 |
+| Dataset / split | 269 clips: 212 train, 15 val, 42 test |
+
+| Evaluación | VP | VN | FP | FN | Precisión | Recall | Especificidad | Exactitud equilibrada | F1 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Train (212) | 97 | 56 | 42 | 17 | 69,78 % | 85,09 % | 57,14 % | 71,12 % | 76,68 % |
+| Val (15) | 10 | 4 | 0 | 1 | 100 % | 90,91 % | 100 % | 95,45 % | 95,24 % |
+| Test (42) | 21 | 10 | 7 | 4 | 75,00 % | 84,00 % | 58,82 % | 71,41 % | 79,25 % |
+
+![Figura 4. Matriz de confusión del candidato en test.](figuras/04_matriz_confusion_r3d.svg)
+
+*Figura 4. R3D-18 acierta en 21 peleas y 10 clips normales; todavía genera siete falsos positivos y cuatro falsos negativos.*
+
+### 9.2 Comparación y decisión técnica
+
+| Indicador en test (mismos 42 clips) | Flujo óptico | R3D-18 | Cambio |
+|---|---:|---:|---:|
+| Falsos positivos | 15 | 7 | −8 (−53,33 % relativo) |
+| Falsos negativos | 0 | 4 | +4 |
+| Precisión | 62,50 % | 75,00 % | +12,50 pp |
+| Recall | 100 % | 84,00 % | −16,00 pp |
+| Tasa de falsos positivos | 88,24 % | 41,18 % | −47,06 pp |
+| Exactitud equilibrada | 55,88 % | 71,41 % | +15,53 pp |
+| Exactitud general | 64,29 % | 73,81 % | +9,52 pp |
+| F1 | 76,92 % | 79,25 % | +2,33 pp |
+
+**Acierto:** el modelo reduce más de la mitad de las falsas alarmas de la referencia y mejora precisión y exactitud equilibrada. **Error pendiente:** todavía clasifica como pelea al 41,18 % de los clips normales y pierde cuatro de 25 peleas. El 100 % de precisión de validación proviene de un conjunto de sólo 15 clips, por lo que no representa una precisión garantizada en cámara real. Se conserva R3D-18 como candidato experimental, sin activar alertas operativas.
+
+![Figura 5. Comparación de métricas de ambos modelos.](figuras/05_comparacion_modelos.svg)
+
+*Figura 5. Comparación directa en el test histórico. Los resultados no demuestran generalización a otras cámaras.*
+
+![Figura 6. Curvas de entrenamiento y validación de R3D-18.](figuras/06_entrenamiento_r3d.svg)
+
+*Figura 6. La pérdida de train continúa descendiendo, pero la exactitud equilibrada de validación empeora después de su máximo. Se conservó la época 6; seguir entrenando no garantizó mejorar.*
+
+Evidencias: [informe completo](evidencias_fase7/r3d18_resultado_2026-12-02.json) y [historial por época](evidencias_fase7/r3d18_historial_2026-12-02.json). Las gráficas SVG son vectoriales, elaboradas a partir de estos JSON con [`backend/generar_figuras_informe.py`](backend/generar_figuras_informe.py), no capturas de pantalla. Se pueden regenerar con `python backend/generar_figuras_informe.py` (Matplotlib 3.10.8).
+
+## 10. Evaluación final y criterios de aceptación (pendientes)
+
+Para cada candidato se registrará la matriz de confusión y se calcularán:
+
+- Precisión = VP / (VP + FP): proporción de indicios positivos que se corresponden con la etiqueta correcta.
+- Recall = VP / (VP + FN): proporción de positivos reconocidos.
+- Tasa de falsos positivos = FP / (FP + VN): proporción de clips normales marcados erróneamente.
+- Exactitud equilibrada = (recall + especificidad) / 2; especificidad = VN / (VN + FP).
+- F1 = 2 × precisión × recall / (precisión + recall).
+
+Durante el cierre se compararán el candidato y la referencia sobre los mismos datos. También se necesitarán más grabaciones independientes y negativas difíciles (juegos, abrazos, movimientos rápidos, multitudes), así como pruebas con cámaras reales a distintas distancias, perspectivas y condiciones de luz. La evaluación por clip no sustituye medir falsas alarmas por hora, omisiones por evento, latencia, FPS, memoria y estabilidad en video continuo. Los umbrales de aceptación deben acordarse con el equipo antes de integrar; no se ajustarán contra los datos externos de prueba.
+
+| Entregable / comprobación | Estado |
+|---|---|
+| Datos y procedencia, compresión y almacenamiento | Completado para el primer lote de peleas |
+| Descarga verificada, seguridad de acceso y scripts | Completado para el primer lote |
+| Entrenamiento de referencia | Ejecutado, candidato rechazado |
+| Candidato R3D-18: prueba de código | Completada |
+| Candidato R3D-18: entrenamiento completo | Completado; 36 épocas en CPU |
+| Métricas del candidato R3D-18 y comparación | Completado en el test histórico |
+| Validación externa con cámaras y negativos difíciles | Pendiente |
+| Datasets/modelos de armas, asaltos, caídas y disparos | Pendiente |
+| Entrega de candidato validado y requisitos a Fase 8 | Pendiente |
+
+### 10.1 Siguientes pasos concretos
+
+1. Congelar este ensayo (pesos, umbral y versión del dataset). No ajustar parámetros a partir de los 42 clips históricos de test.
+2. Reunir un segundo lote de videos independientes, con positivos y suficientes negativos difíciles (personas jugando, corriendo, abrazándose, bailando o gesticulando; cámaras con cambios de luz, distancia y movimiento). Registrar procedencia y consentimiento cuando corresponda. Separar por fuente y revisar etiquetas y posibles duplicados.
+3. Usar un subconjunto externo que no participe en ajustes para medir el candidato actual. Con los fallos observados en datos de entrenamiento/validación nuevos, enriquecer el dataset y entrenar la siguiente versión en Colab. Comparar sobre test externo fijo, con métricas de ambos tipos de errores.
+4. Evaluar el candidato sobre video continuo y cámaras reales: falsas alarmas por hora, omisiones por evento, latencia, FPS y consumo. Acordar umbrales razonables con el equipo; si no se alcanzan, conservar el candidato como experimental.
+5. Preparar lotes especializados para detección de armas visibles mediante YOLO26 (anotaciones de cajas), caídas y posibles asaltos (secuencias y etiquetas temporales), y sonidos de disparos (audio con negativos cotidianos). Evaluarlos de manera separada antes de combinar sus señales.
+6. Entregar a Fase 8 las versiones aceptadas con pesos, parámetros, condiciones de uso, informes y una opción de volver al modelo anterior.
+
+## 11. Organización, reproducibilidad y evidencias
+
+La Fase 7 se mantiene en la carpeta `fase7/` y en su rama independiente. Los cambios no se fusionan con `main` ni con las ramas de colaboradores hasta coordinar la integración. No se versionan videos, pesos binarios, tokens ni archivos `.env`. El manifiesto SHA256 permite comprobar la integridad de los archivos versionados.
+
+- [Guía de ejecución en Colab](README.md) y [cuaderno](ENTRENAR_COLAB.ipynb).
+- [Preparación de videos](VIDEOS_NUBE_FASE7.md) y [configuración de almacenamiento](SUPABASE_FASE7.md).
+- [Carpeta de evidencias técnicas](evidencias_fase7/): métricas, comprobaciones y registros sanitizados.
+- [Manifiesto de integridad](MANIFIESTO_FASE7_SHA256.json).
+
+**Fuentes técnicas de referencia:** [YOLO26 de Ultralytics](https://docs.ultralytics.com/models/yolo26/), [R3D-18 de Torchvision](https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.video.r3d_18.html), [Supabase Storage](https://supabase.com/docs/guides/storage), [Google Colab FAQ](https://research.google.com/colaboratory/faq.html) y [FFmpeg](https://ffmpeg.org/documentation.html).
+
+## 12. Conclusión provisional
+
+La infraestructura de datos y el procedimiento de preparación y descarga están verificados. El primer clasificador no logró reducir las falsas alarmas y fue descartado para integración. El entrenamiento completo del candidato R3D-18 en Colab CPU concluyó y mejoró la exactitud equilibrada histórica del 55,88 % al 71,41 %, con ocho falsas alarmas menos, a costa de cuatro omisiones. El candidato no cumple aún una validación operativa. El cierre de la fase depende de ampliar y evaluar con datos independientes, comprobar cámaras y cubrir los demás tipos de riesgo del proyecto.

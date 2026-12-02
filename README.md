@@ -40,19 +40,19 @@ Abre esta carpeta en VS Code con **File > Open Folder**. Selecciona el intérpre
 
 ## 3. Segunda prueba: detección IA
 
-Instala Ultralytics:
+Instala o actualiza Ultralytics para utilizar YOLO26:
 
 ```powershell
-.\.venv\Scripts\python.exe -m pip install -r .\backend\requirements-ia.txt
-.\.venv\Scripts\python.exe .\backend\etapa_02_deteccion.py --source 0
+.\.venv\Scripts\python.exe -m pip install --upgrade -r .\backend\requirements-ia.txt
+.\.venv\Scripts\python.exe .\backend\etapa_02_deteccion.py --source 0 --model yolo26n.pt
 ```
 
-La primera ejecución necesita internet para bajar el modelo `yolo11n.pt`. Muestra rectángulos y etiquetas de objetos de un modelo preentrenado. Se recomienda probar primero con CPU; para NVIDIA + CUDA se optimizará PyTorch según el hardware real.
+La primera ejecución necesita internet para bajar el modelo `yolo26n.pt`. El argumento `--model` selecciona explícitamente YOLO26n. Muestra rectángulos y etiquetas de objetos de un modelo preentrenado. Se recomienda probar primero con CPU; para NVIDIA + CUDA se optimizará PyTorch según el hardware real.
 
 ## 4. Tercera prueba: alerta por entrada a zona
 
 ```powershell
-.\.venv\Scripts\python.exe .\backend\etapa_03_intrusos.py --source 0 --zone "0.55,0.15,1.0,1.0"
+.\.venv\Scripts\python.exe .\backend\etapa_03_intrusos.py --source 0 --zone "0.55,0.15,1.0,1.0" --model yolo26n.pt
 ```
 
 `--zone` define (izquierda, arriba, derecha, abajo) como proporciones del cuadro. En el ejemplo se vigila una gran región a la derecha. El criterio usa la **posición estimada de los pies** de una persona y requiere varias detecciones consecutivas, por lo que depende del encuadre y puede fallar si los pies no son visibles.
@@ -74,6 +74,19 @@ Comprueba que al cruzar esa zona:
 
 Verifican que la geometría, las entradas y los tiempos de espera funcionen independientemente del modelo de IA.
 
+## Fase 7 — Entrenamiento y evaluación de IA (en desarrollo)
+
+El objetivo es mejorar la precisión de la detección y reducir las falsas alarmas antes de la integración final en la Fase 8. El trabajo se encuentra en [`fase7/`](fase7/README.md), en la rama `codex/fase7-entrenamiento`.
+
+- **Detección:** YOLO26 es el modelo de detección de objetos del proyecto. Para reconocer peleas mediante secuencias de video, se preparó un candidato complementario R3D-18 preentrenado.
+- **Dataset:** 300 videos de peleas y escenas normales. Se separaron 212 para entrenamiento, 15 para validación y 42 para prueba; 31 quedan excluidos por su procedencia.
+- **Compresión y almacenamiento:** videos H.264 de 91,5 MB reducidos a 86 MB sin cambiar resolución ni FPS. Se almacenan en Supabase privado con etiquetas, procedencia, particiones y verificación SHA256.
+- **Entrenamiento en la nube:** Google Colab con GPU cuando esté disponible. Los datos se descargan desde Supabase y los rasgos, modelos e informes se guardan en Drive. El cuaderno ya está preparado.
+- **Validación:** descarga completa y caché verificadas, 10 pruebas aprobadas y una prueba de ejecución de R3D-18 con seis clips. El clasificador inicial de flujo óptico produjo demasiadas falsas alarmas y quedó descartado.
+- **Pendientes:** ejecutar el entrenamiento completo, evaluar precisión, recuperación, falsas alarmas y rendimiento en cámaras reales; ampliar los datos para armas, caídas y disparos. La integración se realizará en Fase 8 tras validar los candidatos.
+
+**Archivos principales:** [Cuaderno de Colab](fase7/ENTRENAR_COLAB.ipynb) · [Configuración de Supabase](fase7/SUPABASE_FASE7.md) · [Preparación de videos](fase7/VIDEOS_NUBE_FASE7.md).
+
 ## Próximas etapas
 
 - 04: ByteTrack/BoT-SORT, identificadores y trayectorias; métricas para eventos por individuo.
@@ -89,7 +102,7 @@ Usa únicamente cámaras y espacios donde tengas autorización. Mantén claves f
 ## Fuentes oficiales
 
 - OpenCV: https://docs.opencv.org/
-- YOLO11: https://docs.ultralytics.com/models/yolo11/
+- YOLO26: https://docs.ultralytics.com/models/yolo26/
 - FastAPI: https://fastapi.tiangolo.com/
 - Flutter: https://docs.flutter.dev/
 - Licencia Ultralytics: https://www.ultralytics.com/license

@@ -1,0 +1,9 @@
+{
+  "fecha_local": "2026-12-02",
+  "carpeta_ejecucion": "resultados_v2/20261202_064052_288301",
+  "origen": "Google Drive del responsable; informe, historial y predicciones originales",
+  "pesos_v2_sha256": "8ba6128c23fb795f89a8a8654057a025a63139c57b65a01d171d4ab5d9d4f250",
+  "predicciones_verificadas": 204,
+  "matrices_coinciden": true,
+  "estado": "experimental_no_integrar"
+}

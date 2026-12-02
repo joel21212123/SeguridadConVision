@@ -1,0 +1,2370 @@
+{
+  "historico": {
+    "v1": [
+      {
+        "archivo": "fight/fi015.mp4",
+        "grupo": "https://www.youtube.com/watch?v=FbnMdS3FAVI",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.48395439982414246,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi016.mp4",
+        "grupo": "https://www.youtube.com/watch?v=FbnMdS3FAVI",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.5608120560646057,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi017.mp4",
+        "grupo": "https://www.youtube.com/watch?v=FbnMdS3FAVI",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.562048077583313,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi043.mp4",
+        "grupo": "https://www.youtube.com/watch?v=hBxGTZQExtI",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.653710663318634,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi073.mp4",
+        "grupo": "https://www.youtube.com/watch?v=3uO1UUh5C-U",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.5734350681304932,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi074.mp4",
+        "grupo": "https://www.youtube.com/watch?v=3uO1UUh5C-U",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.5557666420936584,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi085.mp4",
+        "grupo": "https://www.youtube.com/watch?v=-9z5dwsPS-c",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.6254234313964844,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi086.mp4",
+        "grupo": "https://www.youtube.com/watch?v=-9z5dwsPS-c",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.574937105178833,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi087.mp4",
+        "grupo": "https://www.youtube.com/watch?v=-9z5dwsPS-c",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.5948364734649658,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi088.mp4",
+        "grupo": "https://www.youtube.com/watch?v=-9z5dwsPS-c",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.4769180119037628,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi105.mp4",
+        "grupo": "https://www.youtube.com/watch?v=jQeOqXpcKqg",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.28040897846221924,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi106.mp4",
+        "grupo": "https://www.youtube.com/watch?v=jQeOqXpcKqg",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.15925058722496033,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi107.mp4",
+        "grupo": "https://www.youtube.com/watch?v=jQeOqXpcKqg",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.44873493909835815,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi108.mp4",
+        "grupo": "https://www.youtube.com/watch?v=jQeOqXpcKqg",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.4003758728504181,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi124.mp4",
+        "grupo": "https://www.youtube.com/watch?v=uss1EmwHVYQ",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.5787457823753357,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi125.mp4",
+        "grupo": "https://www.youtube.com/watch?v=uss1EmwHVYQ",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.58202064037323,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi126.mp4",
+        "grupo": "https://www.youtube.com/watch?v=uss1EmwHVYQ",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.5933166742324829,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi127.mp4",
+        "grupo": "https://www.youtube.com/watch?v=uss1EmwHVYQ",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.6210306882858276,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi128.mp4",
+        "grupo": "https://www.youtube.com/watch?v=v4dhdnsxiX4",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.491658478975296,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi129.mp4",
+        "grupo": "https://www.youtube.com/watch?v=v4dhdnsxiX4",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.512952446937561,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi130.mp4",
+        "grupo": "https://www.youtube.com/watch?v=v4dhdnsxiX4",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.46365687251091003,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi131.mp4",
+        "grupo": "https://www.youtube.com/watch?v=Wq0BuA8GM84",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.33766523003578186,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi132.mp4",
+        "grupo": "https://www.youtube.com/watch?v=Wq0BuA8GM84",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.5798488259315491,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi140.mp4",
+        "grupo": "https://www.youtube.com/watch?v=yudUno5SgdY",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.4492783844470978,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi141.mp4",
+        "grupo": "https://www.youtube.com/watch?v=yudUno5SgdY",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.48176246881484985,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi007.mp4",
+        "grupo": "https://www.youtube.com/watch?v=-9z5dwsPS-c",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.24413225054740906,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi008.mp4",
+        "grupo": "https://www.youtube.com/watch?v=-9z5dwsPS-c",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.4718473553657532,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi016.mp4",
+        "grupo": "https://www.youtube.com/watch?v=FbnMdS3FAVI",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.34376266598701477,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi017.mp4",
+        "grupo": "https://www.youtube.com/watch?v=FbnMdS3FAVI",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.43995365500450134,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi026.mp4",
+        "grupo": "https://www.youtube.com/watch?v=jQeOqXpcKqg",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.33801043033599854,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi027.mp4",
+        "grupo": "https://www.youtube.com/watch?v=jQeOqXpcKqg",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.314765065908432,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi061.mp4",
+        "grupo": "https://www.youtube.com/watch?v=uss1EmwHVYQ",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.29874110221862793,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi092.mp4",
+        "grupo": "https://www.youtube.com/watch?v=uss1EmwHVYQ",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.5226789116859436,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi093.mp4",
+        "grupo": "https://www.youtube.com/watch?v=v4dhdnsxiX4",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.11735503375530243,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi094.mp4",
+        "grupo": "https://www.youtube.com/watch?v=v4dhdnsxiX4",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.45563626289367676,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi095.mp4",
+        "grupo": "https://www.youtube.com/watch?v=v4dhdnsxiX4",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.5874887704849243,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi099.mp4",
+        "grupo": "https://www.youtube.com/watch?v=Wq0BuA8GM84",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.18859799206256866,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi100.mp4",
+        "grupo": "https://www.youtube.com/watch?v=Wq0BuA8GM84",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.3049059808254242,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi101.mp4",
+        "grupo": "https://www.youtube.com/watch?v=Wq0BuA8GM84",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.26685869693756104,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi106.mp4",
+        "grupo": "https://www.youtube.com/watch?v=yudUno5SgdY",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.4268344044685364,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi107.mp4",
+        "grupo": "https://www.youtube.com/watch?v=yudUno5SgdY",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.567039966583252,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi147.mp4",
+        "grupo": "https://www.youtube.com/watch?v=3uO1UUh5C-U",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.3271292746067047,
+        "split": "test"
+      }
+    ],
+    "v2": [
+      {
+        "archivo": "fight/fi015.mp4",
+        "grupo": "https://www.youtube.com/watch?v=FbnMdS3FAVI",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.4676070809364319,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi016.mp4",
+        "grupo": "https://www.youtube.com/watch?v=FbnMdS3FAVI",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.6132446527481079,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi017.mp4",
+        "grupo": "https://www.youtube.com/watch?v=FbnMdS3FAVI",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.5041492581367493,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi043.mp4",
+        "grupo": "https://www.youtube.com/watch?v=hBxGTZQExtI",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.6446171402931213,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi073.mp4",
+        "grupo": "https://www.youtube.com/watch?v=3uO1UUh5C-U",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.7176281809806824,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi074.mp4",
+        "grupo": "https://www.youtube.com/watch?v=3uO1UUh5C-U",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.8014619946479797,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi085.mp4",
+        "grupo": "https://www.youtube.com/watch?v=-9z5dwsPS-c",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.33706939220428467,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi086.mp4",
+        "grupo": "https://www.youtube.com/watch?v=-9z5dwsPS-c",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.35786378383636475,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi087.mp4",
+        "grupo": "https://www.youtube.com/watch?v=-9z5dwsPS-c",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.34557032585144043,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi088.mp4",
+        "grupo": "https://www.youtube.com/watch?v=-9z5dwsPS-c",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.3392302095890045,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi105.mp4",
+        "grupo": "https://www.youtube.com/watch?v=jQeOqXpcKqg",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.40604275465011597,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi106.mp4",
+        "grupo": "https://www.youtube.com/watch?v=jQeOqXpcKqg",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.16820649802684784,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi107.mp4",
+        "grupo": "https://www.youtube.com/watch?v=jQeOqXpcKqg",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.4125189781188965,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi108.mp4",
+        "grupo": "https://www.youtube.com/watch?v=jQeOqXpcKqg",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.35961857438087463,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi124.mp4",
+        "grupo": "https://www.youtube.com/watch?v=uss1EmwHVYQ",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.595050573348999,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi125.mp4",
+        "grupo": "https://www.youtube.com/watch?v=uss1EmwHVYQ",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.43412187695503235,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi126.mp4",
+        "grupo": "https://www.youtube.com/watch?v=uss1EmwHVYQ",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.5188362002372742,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi127.mp4",
+        "grupo": "https://www.youtube.com/watch?v=uss1EmwHVYQ",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.595187783241272,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi128.mp4",
+        "grupo": "https://www.youtube.com/watch?v=v4dhdnsxiX4",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.7143251895904541,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi129.mp4",
+        "grupo": "https://www.youtube.com/watch?v=v4dhdnsxiX4",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.4798368811607361,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi130.mp4",
+        "grupo": "https://www.youtube.com/watch?v=v4dhdnsxiX4",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.37743616104125977,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi131.mp4",
+        "grupo": "https://www.youtube.com/watch?v=Wq0BuA8GM84",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.5960109233856201,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi132.mp4",
+        "grupo": "https://www.youtube.com/watch?v=Wq0BuA8GM84",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.6532567143440247,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi140.mp4",
+        "grupo": "https://www.youtube.com/watch?v=yudUno5SgdY",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.3152622878551483,
+        "split": "test"
+      },
+      {
+        "archivo": "fight/fi141.mp4",
+        "grupo": "https://www.youtube.com/watch?v=yudUno5SgdY",
+        "camara": null,
+        "acciones": [],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.36203357577323914,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi007.mp4",
+        "grupo": "https://www.youtube.com/watch?v=-9z5dwsPS-c",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.10377547889947891,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi008.mp4",
+        "grupo": "https://www.youtube.com/watch?v=-9z5dwsPS-c",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.31491443514823914,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi016.mp4",
+        "grupo": "https://www.youtube.com/watch?v=FbnMdS3FAVI",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.2749972641468048,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi017.mp4",
+        "grupo": "https://www.youtube.com/watch?v=FbnMdS3FAVI",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.3814311623573303,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi026.mp4",
+        "grupo": "https://www.youtube.com/watch?v=jQeOqXpcKqg",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.29252344369888306,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi027.mp4",
+        "grupo": "https://www.youtube.com/watch?v=jQeOqXpcKqg",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.4202449917793274,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi061.mp4",
+        "grupo": "https://www.youtube.com/watch?v=uss1EmwHVYQ",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.11779927462339401,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi092.mp4",
+        "grupo": "https://www.youtube.com/watch?v=uss1EmwHVYQ",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.18576297163963318,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi093.mp4",
+        "grupo": "https://www.youtube.com/watch?v=v4dhdnsxiX4",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.11208600550889969,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi094.mp4",
+        "grupo": "https://www.youtube.com/watch?v=v4dhdnsxiX4",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.5022001266479492,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi095.mp4",
+        "grupo": "https://www.youtube.com/watch?v=v4dhdnsxiX4",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.7197892069816589,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi099.mp4",
+        "grupo": "https://www.youtube.com/watch?v=Wq0BuA8GM84",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.31649869680404663,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi100.mp4",
+        "grupo": "https://www.youtube.com/watch?v=Wq0BuA8GM84",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.7265181541442871,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi101.mp4",
+        "grupo": "https://www.youtube.com/watch?v=Wq0BuA8GM84",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.10732734948396683,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi106.mp4",
+        "grupo": "https://www.youtube.com/watch?v=yudUno5SgdY",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.3700512647628784,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi107.mp4",
+        "grupo": "https://www.youtube.com/watch?v=yudUno5SgdY",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.4310673177242279,
+        "split": "test"
+      },
+      {
+        "archivo": "noFight/nofi147.mp4",
+        "grupo": "https://www.youtube.com/watch?v=3uO1UUh5C-U",
+        "camara": null,
+        "acciones": [],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.23917555809020996,
+        "split": "test"
+      }
+    ]
+  },
+  "airtlab": {
+    "v1": [
+      {
+        "archivo": "airtlab/violent/cam1/103.mp4",
+        "grupo": "airtlab/violent/103.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "slap"
+        ],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.2632947266101837,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/103.mp4",
+        "grupo": "airtlab/violent/103.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "slap"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.4620503783226013,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam1/53.mp4",
+        "grupo": "airtlab/violent/53.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "kick",
+          "push"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.5016770362854004,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/53.mp4",
+        "grupo": "airtlab/violent/53.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "kick",
+          "push"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.48718908429145813,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam1/115.mp4",
+        "grupo": "airtlab/violent/115.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "fight",
+          "push"
+        ],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.40661758184432983,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/115.mp4",
+        "grupo": "airtlab/violent/115.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "fight",
+          "push"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.5012961030006409,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam1/86.mp4",
+        "grupo": "airtlab/violent/86.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "fight",
+          "jump",
+          "kick",
+          "punch"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.5333890318870544,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/86.mp4",
+        "grupo": "airtlab/violent/86.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "fight",
+          "jump",
+          "kick",
+          "punch"
+        ],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.3950730264186859,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam1/45.mp4",
+        "grupo": "airtlab/violent/45.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "fight",
+          "punch",
+          "push"
+        ],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.41661134362220764,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/45.mp4",
+        "grupo": "airtlab/violent/45.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "fight",
+          "punch",
+          "push"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.4999881386756897,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam1/9.mp4",
+        "grupo": "airtlab/violent/9.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "fight",
+          "kick"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.5835925936698914,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/9.mp4",
+        "grupo": "airtlab/violent/9.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "fight",
+          "kick"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.5756509900093079,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam1/15.mp4",
+        "grupo": "airtlab/violent/15.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "fight"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.4645526707172394,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/15.mp4",
+        "grupo": "airtlab/violent/15.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "fight"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.5251418948173523,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam1/41.mp4",
+        "grupo": "airtlab/violent/41.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "slap"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.522274374961853,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/41.mp4",
+        "grupo": "airtlab/violent/41.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "slap"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.5060403943061829,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam1/2.mp4",
+        "grupo": "airtlab/violent/2.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "slap"
+        ],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.2171928435564041,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/2.mp4",
+        "grupo": "airtlab/violent/2.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "slap"
+        ],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.3743675649166107,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam1/113.mp4",
+        "grupo": "airtlab/violent/113.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "punch",
+          "push"
+        ],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.34118616580963135,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/113.mp4",
+        "grupo": "airtlab/violent/113.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "punch",
+          "push"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.6207848787307739,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam1/96.mp4",
+        "grupo": "airtlab/violent/96.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "push",
+          "slap"
+        ],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.31693509221076965,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/96.mp4",
+        "grupo": "airtlab/violent/96.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "push",
+          "slap"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.46101054549217224,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam1/80.mp4",
+        "grupo": "airtlab/violent/80.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "choke",
+          "slap"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.5778614282608032,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/80.mp4",
+        "grupo": "airtlab/violent/80.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "choke",
+          "slap"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.4811055362224579,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam1/8.mp4",
+        "grupo": "airtlab/violent/8.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "fight"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.5170278549194336,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/8.mp4",
+        "grupo": "airtlab/violent/8.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "fight"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.662952184677124,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam1/10.mp4",
+        "grupo": "airtlab/violent/10.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "fight"
+        ],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.41551855206489563,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/10.mp4",
+        "grupo": "airtlab/violent/10.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "fight"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.5517981052398682,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam1/109.mp4",
+        "grupo": "airtlab/violent/109.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "punch"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.4613684117794037,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/109.mp4",
+        "grupo": "airtlab/violent/109.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "punch"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.47048312425613403,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/47.mp4",
+        "grupo": "airtlab/non-violent/47.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "hug"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.19990749657154083,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/47.mp4",
+        "grupo": "airtlab/non-violent/47.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "hug"
+        ],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.5280231237411499,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/11.mp4",
+        "grupo": "airtlab/non-violent/11.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "highfive"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.220279723405838,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/11.mp4",
+        "grupo": "airtlab/non-violent/11.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "highfive"
+        ],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.46724259853363037,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/46.mp4",
+        "grupo": "airtlab/non-violent/46.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "greet"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.35508036613464355,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/46.mp4",
+        "grupo": "airtlab/non-violent/46.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "greet"
+        ],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.49698394536972046,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/29.mp4",
+        "grupo": "airtlab/non-violent/29.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "greet",
+          "hug"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.12505625188350677,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/29.mp4",
+        "grupo": "airtlab/non-violent/29.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "greet",
+          "hug"
+        ],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.503328800201416,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/40.mp4",
+        "grupo": "airtlab/non-violent/40.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "greet",
+          "highfive"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.3312232792377472,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/40.mp4",
+        "grupo": "airtlab/non-violent/40.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "greet",
+          "highfive"
+        ],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.5033910870552063,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/52.mp4",
+        "grupo": "airtlab/non-violent/52.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "greet"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.40664368867874146,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/52.mp4",
+        "grupo": "airtlab/non-violent/52.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "greet"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.3707200288772583,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/7.mp4",
+        "grupo": "airtlab/non-violent/7.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "greet"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.20385311543941498,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/7.mp4",
+        "grupo": "airtlab/non-violent/7.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "greet"
+        ],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.4354487359523773,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/14.mp4",
+        "grupo": "airtlab/non-violent/14.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "friendly punch"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.3751877248287201,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/14.mp4",
+        "grupo": "airtlab/non-violent/14.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "friendly punch"
+        ],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.6513606309890747,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/42.mp4",
+        "grupo": "airtlab/non-violent/42.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "greet"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.1279170662164688,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/42.mp4",
+        "grupo": "airtlab/non-violent/42.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "greet"
+        ],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.42565906047821045,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/18.mp4",
+        "grupo": "airtlab/non-violent/18.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "greet"
+        ],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.5489040613174438,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/18.mp4",
+        "grupo": "airtlab/non-violent/18.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "greet"
+        ],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.5683276653289795,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/27.mp4",
+        "grupo": "airtlab/non-violent/27.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "handgestures",
+          "highfive"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.37097978591918945,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/27.mp4",
+        "grupo": "airtlab/non-violent/27.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "handgestures",
+          "highfive"
+        ],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.43859487771987915,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/37.mp4",
+        "grupo": "airtlab/non-violent/37.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "hug",
+          "jump"
+        ],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.45524388551712036,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/37.mp4",
+        "grupo": "airtlab/non-violent/37.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "hug",
+          "jump"
+        ],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.4453178346157074,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/32.mp4",
+        "grupo": "airtlab/non-violent/32.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "greet",
+          "hug",
+          "jump"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.29288190603256226,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/32.mp4",
+        "grupo": "airtlab/non-violent/32.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "greet",
+          "hug",
+          "jump"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.3791043758392334,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/33.mp4",
+        "grupo": "airtlab/non-violent/33.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "greet",
+          "hug",
+          "jump"
+        ],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.4467727243900299,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/33.mp4",
+        "grupo": "airtlab/non-violent/33.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "greet",
+          "hug",
+          "jump"
+        ],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.548650860786438,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/28.mp4",
+        "grupo": "airtlab/non-violent/28.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "hug"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.16218136250972748,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/28.mp4",
+        "grupo": "airtlab/non-violent/28.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "hug"
+        ],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.5838927030563354,
+        "split": "test"
+      }
+    ],
+    "v2": [
+      {
+        "archivo": "airtlab/violent/cam1/103.mp4",
+        "grupo": "airtlab/violent/103.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "slap"
+        ],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.49587640166282654,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/103.mp4",
+        "grupo": "airtlab/violent/103.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "slap"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.519103467464447,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam1/53.mp4",
+        "grupo": "airtlab/violent/53.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "kick",
+          "push"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.5541302561759949,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/53.mp4",
+        "grupo": "airtlab/violent/53.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "kick",
+          "push"
+        ],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.3347862958908081,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam1/115.mp4",
+        "grupo": "airtlab/violent/115.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "fight",
+          "push"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.5243354439735413,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/115.mp4",
+        "grupo": "airtlab/violent/115.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "fight",
+          "push"
+        ],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.4295317828655243,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam1/86.mp4",
+        "grupo": "airtlab/violent/86.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "fight",
+          "jump",
+          "kick",
+          "punch"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.7150008082389832,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/86.mp4",
+        "grupo": "airtlab/violent/86.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "fight",
+          "jump",
+          "kick",
+          "punch"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.6963580250740051,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam1/45.mp4",
+        "grupo": "airtlab/violent/45.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "fight",
+          "punch",
+          "push"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.5510533452033997,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/45.mp4",
+        "grupo": "airtlab/violent/45.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "fight",
+          "punch",
+          "push"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.6617974042892456,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam1/9.mp4",
+        "grupo": "airtlab/violent/9.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "fight",
+          "kick"
+        ],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.4531794488430023,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/9.mp4",
+        "grupo": "airtlab/violent/9.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "fight",
+          "kick"
+        ],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.42846331000328064,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam1/15.mp4",
+        "grupo": "airtlab/violent/15.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "fight"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.556456983089447,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/15.mp4",
+        "grupo": "airtlab/violent/15.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "fight"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.6278606057167053,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam1/41.mp4",
+        "grupo": "airtlab/violent/41.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "slap"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.6546518802642822,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/41.mp4",
+        "grupo": "airtlab/violent/41.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "slap"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.6585664749145508,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam1/2.mp4",
+        "grupo": "airtlab/violent/2.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "slap"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.6062312126159668,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/2.mp4",
+        "grupo": "airtlab/violent/2.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "slap"
+        ],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.3092558979988098,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam1/113.mp4",
+        "grupo": "airtlab/violent/113.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "punch",
+          "push"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.629595935344696,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/113.mp4",
+        "grupo": "airtlab/violent/113.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "punch",
+          "push"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.6054945588111877,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam1/96.mp4",
+        "grupo": "airtlab/violent/96.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "push",
+          "slap"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.6017943620681763,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/96.mp4",
+        "grupo": "airtlab/violent/96.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "push",
+          "slap"
+        ],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.4198058843612671,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam1/80.mp4",
+        "grupo": "airtlab/violent/80.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "choke",
+          "slap"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.653812825679779,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/80.mp4",
+        "grupo": "airtlab/violent/80.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "choke",
+          "slap"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.6359521150588989,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam1/8.mp4",
+        "grupo": "airtlab/violent/8.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "fight"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.7578648328781128,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/8.mp4",
+        "grupo": "airtlab/violent/8.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "fight"
+        ],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.41401320695877075,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam1/10.mp4",
+        "grupo": "airtlab/violent/10.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "fight"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.7450812458992004,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/10.mp4",
+        "grupo": "airtlab/violent/10.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "fight"
+        ],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.29897886514663696,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam1/109.mp4",
+        "grupo": "airtlab/violent/109.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "punch"
+        ],
+        "real": 1,
+        "predicho": 0,
+        "puntaje": 0.4812416136264801,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/violent/cam2/109.mp4",
+        "grupo": "airtlab/violent/109.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "punch"
+        ],
+        "real": 1,
+        "predicho": 1,
+        "puntaje": 0.7651141881942749,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/47.mp4",
+        "grupo": "airtlab/non-violent/47.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "hug"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.32814711332321167,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/47.mp4",
+        "grupo": "airtlab/non-violent/47.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "hug"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.46962878108024597,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/11.mp4",
+        "grupo": "airtlab/non-violent/11.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "highfive"
+        ],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.6660428643226624,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/11.mp4",
+        "grupo": "airtlab/non-violent/11.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "highfive"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.4203837811946869,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/46.mp4",
+        "grupo": "airtlab/non-violent/46.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "greet"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.3659267723560333,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/46.mp4",
+        "grupo": "airtlab/non-violent/46.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "greet"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.4617447257041931,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/29.mp4",
+        "grupo": "airtlab/non-violent/29.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "greet",
+          "hug"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.26578912138938904,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/29.mp4",
+        "grupo": "airtlab/non-violent/29.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "greet",
+          "hug"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.4306110441684723,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/40.mp4",
+        "grupo": "airtlab/non-violent/40.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "greet",
+          "highfive"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.2922067642211914,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/40.mp4",
+        "grupo": "airtlab/non-violent/40.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "greet",
+          "highfive"
+        ],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.6107413172721863,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/52.mp4",
+        "grupo": "airtlab/non-violent/52.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "greet"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.39078274369239807,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/52.mp4",
+        "grupo": "airtlab/non-violent/52.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "greet"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.16064605116844177,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/7.mp4",
+        "grupo": "airtlab/non-violent/7.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "greet"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.42462158203125,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/7.mp4",
+        "grupo": "airtlab/non-violent/7.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "greet"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.38282668590545654,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/14.mp4",
+        "grupo": "airtlab/non-violent/14.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "friendly punch"
+        ],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.6068777441978455,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/14.mp4",
+        "grupo": "airtlab/non-violent/14.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "friendly punch"
+        ],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.6289002299308777,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/42.mp4",
+        "grupo": "airtlab/non-violent/42.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "greet"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.2575790286064148,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/42.mp4",
+        "grupo": "airtlab/non-violent/42.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "greet"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.37127894163131714,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/18.mp4",
+        "grupo": "airtlab/non-violent/18.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "greet"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.4400252103805542,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/18.mp4",
+        "grupo": "airtlab/non-violent/18.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "greet"
+        ],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.547432005405426,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/27.mp4",
+        "grupo": "airtlab/non-violent/27.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "handgestures",
+          "highfive"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.23971468210220337,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/27.mp4",
+        "grupo": "airtlab/non-violent/27.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "handgestures",
+          "highfive"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.485333114862442,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/37.mp4",
+        "grupo": "airtlab/non-violent/37.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "hug",
+          "jump"
+        ],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.5143263339996338,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/37.mp4",
+        "grupo": "airtlab/non-violent/37.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "hug",
+          "jump"
+        ],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.6337315440177917,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/32.mp4",
+        "grupo": "airtlab/non-violent/32.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "greet",
+          "hug",
+          "jump"
+        ],
+        "real": 0,
+        "predicho": 1,
+        "puntaje": 0.5955684781074524,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/32.mp4",
+        "grupo": "airtlab/non-violent/32.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "greet",
+          "hug",
+          "jump"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.38845017552375793,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/33.mp4",
+        "grupo": "airtlab/non-violent/33.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "greet",
+          "hug",
+          "jump"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.46808215975761414,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/33.mp4",
+        "grupo": "airtlab/non-violent/33.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "greet",
+          "hug",
+          "jump"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.37357446551322937,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam1/28.mp4",
+        "grupo": "airtlab/non-violent/28.mp4",
+        "camara": "cam1",
+        "acciones": [
+          "hug"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.39030659198760986,
+        "split": "test"
+      },
+      {
+        "archivo": "airtlab/non-violent/cam2/28.mp4",
+        "grupo": "airtlab/non-violent/28.mp4",
+        "camara": "cam2",
+        "acciones": [
+          "hug"
+        ],
+        "real": 0,
+        "predicho": 0,
+        "puntaje": 0.35741010308265686,
+        "split": "test"
+      }
+    ]
+  }
+}

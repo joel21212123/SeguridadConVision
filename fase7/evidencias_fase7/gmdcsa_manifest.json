@@ -1,0 +1,2863 @@
+{
+  "version": 1,
+  "dataset": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos",
+  "revision": "d3edb5d8d5c1d047270c11139396796469d08fbc",
+  "doi": "https://doi.org/10.5281/zenodo.12921216",
+  "licencia": "CC BY 4.0 (Zenodo v2.0); atribuir a Ekram Alam y colaboradores; adaptaciones: selección y compresión.",
+  "parametros": {
+    "split": "por participante; 1-2 train, 3 val, 4 test",
+    "resolucion": "máximo 640x480, relación de aspecto original",
+    "audio": "copia",
+    "ssim_min": 0.97,
+    "referencia_ssim": "original redimensionado a salida; no mide pérdida por reducción"
+  },
+  "resumen": {
+    "videos": 64,
+    "participantes": 4,
+    "particiones": {
+      "train": 32,
+      "val": 16,
+      "test": 16
+    },
+    "por_clase": {
+      "train": {
+        "0": 16,
+        "1": 16
+      },
+      "val": {
+        "0": 8,
+        "1": 8
+      },
+      "test": {
+        "0": 8,
+        "1": 8
+      }
+    },
+    "bytes_original": 445234126,
+    "bytes_final": 163988325,
+    "modos": {
+      "original": 14,
+      "h264_redimensionado": 50
+    },
+    "ssim_minimo": 0.970051,
+    "ahorro_porcentaje": 63.17
+  },
+  "videos": [
+    {
+      "archivo": "Subject_1/ADL/06.mp4",
+      "clase": 0,
+      "split": "train",
+      "grupo": "Subject 1",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 1/ADL/06.mp4",
+      "sha256_original": "71fb19f5127a0b073e5e1856a092721b04fbc1d651d1f92f1c2c040d7e30581c",
+      "sha256": "71fb19f5127a0b073e5e1856a092721b04fbc1d651d1f92f1c2c040d7e30581c",
+      "bytes_original": 12423009,
+      "bytes_final": 12423009,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "104000/3493",
+        "cuadros": 364,
+        "duracion_s": 12.225467,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 1280,
+        "height": 720,
+        "fps": "104000/3493",
+        "cuadros": 364,
+        "duracion_s": 12.225467,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "original",
+      "crf": null,
+      "ssim_candidato": 0.967856
+    },
+    {
+      "archivo": "Subject_1/ADL/15.mp4",
+      "clase": 0,
+      "split": "train",
+      "grupo": "Subject 1",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 1/ADL/15.mp4",
+      "sha256_original": "2cf0d421cfd8e34280bf02afc67a4f1d1abee3cd87a23f11e69ef393fedc6fdb",
+      "sha256": "2cf0d421cfd8e34280bf02afc67a4f1d1abee3cd87a23f11e69ef393fedc6fdb",
+      "bytes_original": 7233079,
+      "bytes_final": 7233079,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "6360000/215077",
+        "cuadros": 212,
+        "duracion_s": 7.1692,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 1280,
+        "height": 720,
+        "fps": "6360000/215077",
+        "cuadros": 212,
+        "duracion_s": 7.1692,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "original",
+      "crf": null,
+      "ssim_candidato": 0.965745
+    },
+    {
+      "archivo": "Subject_1/ADL/12.mp4",
+      "clase": 0,
+      "split": "train",
+      "grupo": "Subject 1",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 1/ADL/12.mp4",
+      "sha256_original": "ba4b775bbccd031d588f065dba1812a3befd46f6eccbf1a9f6a130a3c50a6a94",
+      "sha256": "ba4b775bbccd031d588f065dba1812a3befd46f6eccbf1a9f6a130a3c50a6a94",
+      "bytes_original": 7715103,
+      "bytes_final": 7715103,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "3270000/109943",
+        "cuadros": 218,
+        "duracion_s": 7.3295,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 1280,
+        "height": 720,
+        "fps": "3270000/109943",
+        "cuadros": 218,
+        "duracion_s": 7.3295,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "original",
+      "crf": null,
+      "ssim_candidato": 0.964364
+    },
+    {
+      "archivo": "Subject_1/ADL/08.mp4",
+      "clase": 0,
+      "split": "train",
+      "grupo": "Subject 1",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 1/ADL/08.mp4",
+      "sha256_original": "b8b4f8846e66c82c7bd5867fe24c6811fb2b31e0dc5a295ac2954b523e903bec",
+      "sha256": "b8b4f8846e66c82c7bd5867fe24c6811fb2b31e0dc5a295ac2954b523e903bec",
+      "bytes_original": 6306776,
+      "bytes_final": 6306776,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "30000/1009",
+        "cuadros": 187,
+        "duracion_s": 6.289433,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 1280,
+        "height": 720,
+        "fps": "30000/1009",
+        "cuadros": 187,
+        "duracion_s": 6.289433,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "original",
+      "crf": null,
+      "ssim_candidato": 0.958509
+    },
+    {
+      "archivo": "Subject_1/ADL/10.mp4",
+      "clase": 0,
+      "split": "train",
+      "grupo": "Subject 1",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 1/ADL/10.mp4",
+      "sha256_original": "16ac74ad3be67e66bb1ee23a86c55a9dcef3f51264a7b546a0dd8f5d2f985e4a",
+      "sha256": "16ac74ad3be67e66bb1ee23a86c55a9dcef3f51264a7b546a0dd8f5d2f985e4a",
+      "bytes_original": 3847178,
+      "bytes_final": 3847178,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "3450000/117637",
+        "cuadros": 115,
+        "duracion_s": 3.9212,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 1280,
+        "height": 720,
+        "fps": "3450000/117637",
+        "cuadros": 115,
+        "duracion_s": 3.9212,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "original",
+      "crf": null,
+      "ssim_candidato": 0.968794
+    },
+    {
+      "archivo": "Subject_1/ADL/16.mp4",
+      "clase": 0,
+      "split": "train",
+      "grupo": "Subject 1",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 1/ADL/16.mp4",
+      "sha256_original": "e4e8574c3f9da325757a17f123807ff2ffe31abca4bbbb146a67e5d5f82dad77",
+      "sha256": "f3e412d36bdcdcb995d15282ba835a81300bb647cae810abd1fc29ac7cdac857",
+      "bytes_original": 3582225,
+      "bytes_final": 774172,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "520000/17607",
+        "cuadros": 104,
+        "duracion_s": 3.521367,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "1560/53",
+        "cuadros": 104,
+        "duracion_s": 3.533333,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.970051
+    },
+    {
+      "archivo": "Subject_1/ADL/04.mp4",
+      "clase": 0,
+      "split": "train",
+      "grupo": "Subject 1",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 1/ADL/04.mp4",
+      "sha256_original": "c336f1f81cfa647a77ae351ef02fa4e1716639d60d599c7ddec98aac2e3b969a",
+      "sha256": "c336f1f81cfa647a77ae351ef02fa4e1716639d60d599c7ddec98aac2e3b969a",
+      "bytes_original": 5936086,
+      "bytes_final": 5936086,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "1700000/58093",
+        "cuadros": 170,
+        "duracion_s": 5.809267,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 1280,
+        "height": 720,
+        "fps": "1700000/58093",
+        "cuadros": 170,
+        "duracion_s": 5.809267,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "original",
+      "crf": null,
+      "ssim_candidato": 0.963084
+    },
+    {
+      "archivo": "Subject_1/ADL/05.mp4",
+      "clase": 0,
+      "split": "train",
+      "grupo": "Subject 1",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 1/ADL/05.mp4",
+      "sha256_original": "2b963e9a1be9d1b1c9ae9807f07d8c65b6760f24b0006c7d5538c0e5574e242a",
+      "sha256": "2b963e9a1be9d1b1c9ae9807f07d8c65b6760f24b0006c7d5538c0e5574e242a",
+      "bytes_original": 10369324,
+      "bytes_final": 10369324,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "196250/6591",
+        "cuadros": 314,
+        "duracion_s": 10.5456,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 1280,
+        "height": 720,
+        "fps": "196250/6591",
+        "cuadros": 314,
+        "duracion_s": 10.5456,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "original",
+      "crf": null,
+      "ssim_candidato": 0.967794
+    },
+    {
+      "archivo": "Subject_1/Fall/08.mp4",
+      "clase": 1,
+      "split": "train",
+      "grupo": "Subject 1",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 1/Fall/08.mp4",
+      "sha256_original": "db2f0ead5f8daf17df4b9fbad5ed30debeffd37ec451eb72ec004e1e8972fbb9",
+      "sha256": "db2f0ead5f8daf17df4b9fbad5ed30debeffd37ec451eb72ec004e1e8972fbb9",
+      "bytes_original": 4343049,
+      "bytes_final": 4343049,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "3870000/130603",
+        "cuadros": 129,
+        "duracion_s": 4.3534,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 1280,
+        "height": 720,
+        "fps": "3870000/130603",
+        "cuadros": 129,
+        "duracion_s": 4.3534,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "original",
+      "crf": null,
+      "ssim_candidato": 0.964257
+    },
+    {
+      "archivo": "Subject_1/Fall/07.mp4",
+      "clase": 1,
+      "split": "train",
+      "grupo": "Subject 1",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 1/Fall/07.mp4",
+      "sha256_original": "e584c98e13100befb24fa1854987d8adb50324e0f73dd6278661a8887b428b86",
+      "sha256": "0cfc510bc764a6d7294765eeaae8acbe7d0997fdb252c66dc68f1e10968a8835",
+      "bytes_original": 5078892,
+      "bytes_final": 1872950,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "306000/10307",
+        "cuadros": 153,
+        "duracion_s": 5.1535,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "918/31",
+        "cuadros": 153,
+        "duracion_s": 5.166667,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 17,
+      "ssim_candidato": 0.970587
+    },
+    {
+      "archivo": "Subject_1/Fall/06.mp4",
+      "clase": 1,
+      "split": "train",
+      "grupo": "Subject 1",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 1/Fall/06.mp4",
+      "sha256_original": "00f5e6f80632f9ba8cb054755c0a8d40afc66eca705ed14ad5f2c34a6822424f",
+      "sha256": "5da05507da943ccb2cbc00e8c8db1a0f75aae87aad48e2f8146f73d6859f0d71",
+      "bytes_original": 5830074,
+      "bytes_final": 2094622,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "5070000/170917",
+        "cuadros": 169,
+        "duracion_s": 5.6972,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "1690/57",
+        "cuadros": 169,
+        "duracion_s": 5.7,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 17,
+      "ssim_candidato": 0.971109
+    },
+    {
+      "archivo": "Subject_1/Fall/14.mp4",
+      "clase": 1,
+      "split": "train",
+      "grupo": "Subject 1",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 1/Fall/14.mp4",
+      "sha256_original": "ae112e7e05ca62ed4383f3a426c0616d29557a2df808a3020d0f0d7cd6185c75",
+      "sha256": "29e92aaea59be5f1c94041e5cd6db1d10630c0e0b2c1f1031842040ad665212f",
+      "bytes_original": 1887607,
+      "bytes_final": 1183798,
+      "original": {
+        "width": 640,
+        "height": 480,
+        "fps": "126750/4273",
+        "cuadros": 169,
+        "duracion_s": 5.6973,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 480,
+        "fps": "1690/57",
+        "cuadros": 169,
+        "duracion_s": 5.7,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.978197
+    },
+    {
+      "archivo": "Subject_1/Fall/16.mp4",
+      "clase": 1,
+      "split": "train",
+      "grupo": "Subject 1",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 1/Fall/16.mp4",
+      "sha256_original": "ba99029162ed00d1eeb4021320e70b116141a37f1f1150d13304a9d3d78d09a0",
+      "sha256": "ba99029162ed00d1eeb4021320e70b116141a37f1f1150d13304a9d3d78d09a0",
+      "bytes_original": 6016916,
+      "bytes_final": 6016916,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "1810000/60973",
+        "cuadros": 181,
+        "duracion_s": 6.0973,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 1280,
+        "height": 720,
+        "fps": "1810000/60973",
+        "cuadros": 181,
+        "duracion_s": 6.0973,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "original",
+      "crf": null,
+      "ssim_candidato": 0.965298
+    },
+    {
+      "archivo": "Subject_1/Fall/10.mp4",
+      "clase": 1,
+      "split": "train",
+      "grupo": "Subject 1",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 1/Fall/10.mp4",
+      "sha256_original": "93a5b6e7410bf6638890e3b48c5721955b12db56a31eb225ea0a8ae6f00e5f1b",
+      "sha256": "93a5b6e7410bf6638890e3b48c5721955b12db56a31eb225ea0a8ae6f00e5f1b",
+      "bytes_original": 4346206,
+      "bytes_final": 4346206,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "665000/22487",
+        "cuadros": 133,
+        "duracion_s": 4.497367,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 1280,
+        "height": 720,
+        "fps": "665000/22487",
+        "cuadros": 133,
+        "duracion_s": 4.497367,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "original",
+      "crf": null,
+      "ssim_candidato": 0.965743
+    },
+    {
+      "archivo": "Subject_1/Fall/13.mp4",
+      "clase": 1,
+      "split": "train",
+      "grupo": "Subject 1",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 1/Fall/13.mp4",
+      "sha256_original": "955a1e53161fc84b53604815fed71ea872cc18fba0473e4e184c85bf3fe59a67",
+      "sha256": "e2921ce7c06aa1856c6d130ba43f77e13e9f546c0459fa6368ca949c9d2cc9f1",
+      "bytes_original": 1389022,
+      "bytes_final": 908571,
+      "original": {
+        "width": 640,
+        "height": 480,
+        "fps": "96000/3241",
+        "cuadros": 128,
+        "duracion_s": 4.3213,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 480,
+        "fps": "384/13",
+        "cuadros": 128,
+        "duracion_s": 4.333333,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.980192
+    },
+    {
+      "archivo": "Subject_1/Fall/01.mp4",
+      "clase": 1,
+      "split": "train",
+      "grupo": "Subject 1",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 1/Fall/01.mp4",
+      "sha256_original": "9807eb2335544fc18df2438aa4b5a9df6cd01b3d92bc813339dd4fa29306ee6b",
+      "sha256": "9807eb2335544fc18df2438aa4b5a9df6cd01b3d92bc813339dd4fa29306ee6b",
+      "bytes_original": 6891695,
+      "bytes_final": 6891695,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "3045000/102983",
+        "cuadros": 203,
+        "duracion_s": 6.8655,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 1280,
+        "height": 720,
+        "fps": "3045000/102983",
+        "cuadros": 203,
+        "duracion_s": 6.8655,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "original",
+      "crf": null,
+      "ssim_candidato": 0.958929
+    },
+    {
+      "archivo": "Subject_2/ADL/16.mp4",
+      "clase": 0,
+      "split": "train",
+      "grupo": "Subject 2",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 2/ADL/16.mp4",
+      "sha256_original": "35a994e3139f1be2ec1dec4d835a404d1b1133d3a02dfb49d20f6d5dfe163305",
+      "sha256": "1b5a34850aed22df568970f3b8d402d1bd6f14e09134903200fd2c1042785669",
+      "bytes_original": 6180584,
+      "bytes_final": 1555582,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "1297500/86531",
+        "cuadros": 173,
+        "duracion_s": 11.537433,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "15000/1001",
+        "cuadros": 173,
+        "duracion_s": 11.544867,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.982396
+    },
+    {
+      "archivo": "Subject_2/ADL/22.mp4",
+      "clase": 0,
+      "split": "train",
+      "grupo": "Subject 2",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 2/ADL/22.mp4",
+      "sha256_original": "70441829855ae240af047aaee32614b29c4acea52bf18be9fbcded4800a12326",
+      "sha256": "56817cd2c98d7adacb987dc14689e001440417227b834b706e769b2f14011b22",
+      "bytes_original": 6399428,
+      "bytes_final": 1804467,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "1820000/121293",
+        "cuadros": 182,
+        "duracion_s": 12.1293,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "15000/1001",
+        "cuadros": 182,
+        "duracion_s": 12.145467,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.979089
+    },
+    {
+      "archivo": "Subject_2/ADL/05.mp4",
+      "clase": 0,
+      "split": "train",
+      "grupo": "Subject 2",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 2/ADL/05.mp4",
+      "sha256_original": "b0dc3773042a1ae0f9c131e25a9463be25e566be58813d06c425294e605f0be8",
+      "sha256": "bb5001707c48145a747f6380dd02ae452e921f0db19c3935e7852930f6768dbd",
+      "bytes_original": 11172187,
+      "bytes_final": 1878661,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "4845000/162263",
+        "cuadros": 323,
+        "duracion_s": 10.8175,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "1938/65",
+        "cuadros": 323,
+        "duracion_s": 10.833333,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.971888
+    },
+    {
+      "archivo": "Subject_2/ADL/04.mp4",
+      "clase": 0,
+      "split": "train",
+      "grupo": "Subject 2",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 2/ADL/04.mp4",
+      "sha256_original": "af4e5edb1e1d7240522e92863240b9b84a076afd071bab622c37ff86685be52a",
+      "sha256": "1335e988230c85e842ba2f12c9046f539154082fb9d4f08232990b0c2aa65fed",
+      "bytes_original": 8300595,
+      "bytes_final": 1327191,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "3510000/117623",
+        "cuadros": 234,
+        "duracion_s": 7.8415,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "1404/47",
+        "cuadros": 234,
+        "duracion_s": 7.833333,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.971943
+    },
+    {
+      "archivo": "Subject_2/ADL/06.mp4",
+      "clase": 0,
+      "split": "train",
+      "grupo": "Subject 2",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 2/ADL/06.mp4",
+      "sha256_original": "578943abf6c5a86aaf942c8d64946d8f1a87535e49a1574ac63a03e4853862f2",
+      "sha256": "80b126fadbe2d2f13f7efb7f2c2b7434135fb70ca920552f6d9474ebc9be088e",
+      "bytes_original": 11333632,
+      "bytes_final": 1816337,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "1605000/53767",
+        "cuadros": 321,
+        "duracion_s": 10.7534,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "4815/161",
+        "cuadros": 321,
+        "duracion_s": 10.733333,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.97313
+    },
+    {
+      "archivo": "Subject_2/ADL/07.mp4",
+      "clase": 0,
+      "split": "train",
+      "grupo": "Subject 2",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 2/ADL/07.mp4",
+      "sha256_original": "75d01033fa0e56d2ad6ee06a59b583d920b3167c8e7aabee6098ff550019a316",
+      "sha256": "577936179b317352eb1d874caa02a3009f49114cce0c9af3720fb13c2e2b6510",
+      "bytes_original": 13334845,
+      "bytes_final": 2087655,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "1940000/64967",
+        "cuadros": 388,
+        "duracion_s": 12.993367,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "388/13",
+        "cuadros": 388,
+        "duracion_s": 13.0,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.974045
+    },
+    {
+      "archivo": "Subject_2/ADL/17.mp4",
+      "clase": 0,
+      "split": "train",
+      "grupo": "Subject 2",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 2/ADL/17.mp4",
+      "sha256_original": "55defae6328e428c0ca7b246d09022cadb544660084db1e84a51d0eee7b3b6b3",
+      "sha256": "e4ffa928a8935af425690c59c2e0f4aeddbc27ee41f20c9c9b2b5f3844b56567",
+      "bytes_original": 6329895,
+      "bytes_final": 1636813,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "5250000/349967",
+        "cuadros": 175,
+        "duracion_s": 11.665533,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "15000/1001",
+        "cuadros": 175,
+        "duracion_s": 11.678333,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.979871
+    },
+    {
+      "archivo": "Subject_2/ADL/12.mp4",
+      "clase": 0,
+      "split": "train",
+      "grupo": "Subject 2",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 2/ADL/12.mp4",
+      "sha256_original": "24559694cceadbcf1bb34f217967c233e412b97e25f9dd9be3f733f4e16067df",
+      "sha256": "d93e499ad7a27670f548dbe598ccba717ada13b6830e869d4049bab9c0a9d7bf",
+      "bytes_original": 7791870,
+      "bytes_final": 1233077,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "3405000/114023",
+        "cuadros": 227,
+        "duracion_s": 7.601533,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "1135/38",
+        "cuadros": 227,
+        "duracion_s": 7.6,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.974421
+    },
+    {
+      "archivo": "Subject_2/Fall/13.mp4",
+      "clase": 1,
+      "split": "train",
+      "grupo": "Subject 2",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 2/Fall/13.mp4",
+      "sha256_original": "1d98ea500dd2d74e281d4e60f23d882d122dad868d7a8db5113b24c01c99ef7e",
+      "sha256": "9da7ae83d43263c4955c5d2ecd0727c93fee141b1769dd92276f1591613354f9",
+      "bytes_original": 1617503,
+      "bytes_final": 1513547,
+      "original": {
+        "width": 640,
+        "height": 480,
+        "fps": "16625/1112",
+        "cuadros": 133,
+        "duracion_s": 8.896,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 480,
+        "fps": "15000/1001",
+        "cuadros": 133,
+        "duracion_s": 8.875533,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.981441
+    },
+    {
+      "archivo": "Subject_2/Fall/22.mp4",
+      "clase": 1,
+      "split": "train",
+      "grupo": "Subject 2",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 2/Fall/22.mp4",
+      "sha256_original": "e59c664c3d2411413611626156367dd28d55e6b5e89e2b839ba248176fa39f40",
+      "sha256": "3282be3493f8b3c7c2a794b349d59deefdc385f6f7e024e6c8cb76af1aa59f53",
+      "bytes_original": 5412975,
+      "bytes_final": 492422,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "116250/3901",
+        "cuadros": 155,
+        "duracion_s": 5.2013,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "775/26",
+        "cuadros": 155,
+        "duracion_s": 5.2,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.983911
+    },
+    {
+      "archivo": "Subject_2/Fall/20.mp4",
+      "clase": 1,
+      "split": "train",
+      "grupo": "Subject 2",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 2/Fall/20.mp4",
+      "sha256_original": "2c50d5e3b8dc82baf8246bab4b86273fb93375ceea287f1d334a7bc56342fa36",
+      "sha256": "60cd7c721d36dc3e9889e02c5a36b10250eeecded4df6a4c478845ff02ea7de7",
+      "bytes_original": 11795414,
+      "bytes_final": 1039911,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "540000/18091",
+        "cuadros": 342,
+        "duracion_s": 11.4576,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "2565/86",
+        "cuadros": 342,
+        "duracion_s": 11.466667,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.984492
+    },
+    {
+      "archivo": "Subject_2/Fall/21.mp4",
+      "clase": 1,
+      "split": "train",
+      "grupo": "Subject 2",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 2/Fall/21.mp4",
+      "sha256_original": "e71633817f5f578b928496f6247262b431a1e68ac8bad423f03362f46071cb0b",
+      "sha256": "94188093e6ca7f00aa2d6f4c660ca127b834c0e72279859bf06a822cc4a9ded0",
+      "bytes_original": 9754803,
+      "bytes_final": 922577,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "2830000/94897",
+        "cuadros": 283,
+        "duracion_s": 9.4897,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "566/19",
+        "cuadros": 283,
+        "duracion_s": 9.5,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.985356
+    },
+    {
+      "archivo": "Subject_2/Fall/14.mp4",
+      "clase": 1,
+      "split": "train",
+      "grupo": "Subject 2",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 2/Fall/14.mp4",
+      "sha256_original": "8302abcc99e491cff4e413b6bd41a901d14a67cea47a453cf24f0a3345c9fda2",
+      "sha256": "08ed66d5960d30f3e4fda738016d27efaa9f75170a3c5fb242473f7288b8c1ff",
+      "bytes_original": 2174567,
+      "bytes_final": 1915474,
+      "original": {
+        "width": 640,
+        "height": 480,
+        "fps": "5040000/336043",
+        "cuadros": 168,
+        "duracion_s": 11.201433,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 480,
+        "fps": "15000/1001",
+        "cuadros": 168,
+        "duracion_s": 11.2112,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.985109
+    },
+    {
+      "archivo": "Subject_2/Fall/01.mp4",
+      "clase": 1,
+      "split": "train",
+      "grupo": "Subject 2",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 2/Fall/01.mp4",
+      "sha256_original": "0448c122dbfdffc423cc6e282cb54f60d801fc1c741de9aafca3f051db7c1abb",
+      "sha256": "e9042ab82c8c259bc8913145f3d45affb533f3155ec7d7876075f12310d85257",
+      "bytes_original": 6472725,
+      "bytes_final": 1078679,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "1900000/63681",
+        "cuadros": 190,
+        "duracion_s": 6.3681,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "5700/191",
+        "cuadros": 190,
+        "duracion_s": 6.366667,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.973171
+    },
+    {
+      "archivo": "Subject_2/Fall/02.mp4",
+      "clase": 1,
+      "split": "train",
+      "grupo": "Subject 2",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 2/Fall/02.mp4",
+      "sha256_original": "a8825d89c0955f6817c74438f4900b022988a43aca7b99ccab34c086fc14b429",
+      "sha256": "4f14ea5fc45afd9e68379b7fc0b17dff46426b0ff2fc4657d7e54c5e20459200",
+      "bytes_original": 8595129,
+      "bytes_final": 1409073,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "2520000/84479",
+        "cuadros": 252,
+        "duracion_s": 8.4479,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "3780/127",
+        "cuadros": 252,
+        "duracion_s": 8.433333,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.971426
+    },
+    {
+      "archivo": "Subject_2/Fall/06.mp4",
+      "clase": 1,
+      "split": "train",
+      "grupo": "Subject 2",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 2/Fall/06.mp4",
+      "sha256_original": "96d7b3948ba6ab7cf5cff2ee6623d277e8c7ed24cc4fa37b591cbc00aba264d5",
+      "sha256": "7d92c2d663aa7cb74e645b89a61a67b15f9564e020047062637f45a96de69369",
+      "bytes_original": 6640674,
+      "bytes_final": 1090003,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "2910000/97441",
+        "cuadros": 194,
+        "duracion_s": 6.496067,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "388/13",
+        "cuadros": 194,
+        "duracion_s": 6.5,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.970465
+    },
+    {
+      "archivo": "Subject_3/ADL/04.mp4",
+      "clase": 0,
+      "split": "val",
+      "grupo": "Subject 3",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 3/ADL/04.mp4",
+      "sha256_original": "6fa12e415b47769e2a27e99a0efcb57393bb01cc88c58da3ad752aeda0a09ed3",
+      "sha256": "669f62f98da99e7767f1f59628c69573073bab15204a8cf4f51bdf511815c2e2",
+      "bytes_original": 10300270,
+      "bytes_final": 1642288,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "600000/20099",
+        "cuadros": 300,
+        "duracion_s": 10.049467,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "9000/301",
+        "cuadros": 300,
+        "duracion_s": 10.033333,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.974332
+    },
+    {
+      "archivo": "Subject_3/ADL/01.mp4",
+      "clase": 0,
+      "split": "val",
+      "grupo": "Subject 3",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 3/ADL/01.mp4",
+      "sha256_original": "17c8df7c792a8b48707003971c9b2a44dd2a75a227b8060570600a263baf7c85",
+      "sha256": "bc1e712427abcb8edad3abecd4c2dd01fa2b5dfc4bcdc0ea47f497f5f733785b",
+      "bytes_original": 8915311,
+      "bytes_final": 1350294,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "522000/17507",
+        "cuadros": 261,
+        "duracion_s": 8.753467,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "7830/263",
+        "cuadros": 261,
+        "duracion_s": 8.766667,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.976926
+    },
+    {
+      "archivo": "Subject_3/ADL/22.mp4",
+      "clase": 0,
+      "split": "val",
+      "grupo": "Subject 3",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 3/ADL/22.mp4",
+      "sha256_original": "0b126b31148aacb973d074287bd6b31c9c5567a271f3321b2d37c39cf42b1dfd",
+      "sha256": "5921d01cd1a41d2421d10465cae76982ed6d7ff7b34f407ce405b327e6ccfd49",
+      "bytes_original": 9751145,
+      "bytes_final": 809970,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "176875/5931",
+        "cuadros": 283,
+        "duracion_s": 9.489533,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "4245/142",
+        "cuadros": 283,
+        "duracion_s": 9.466667,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.986055
+    },
+    {
+      "archivo": "Subject_3/ADL/21.mp4",
+      "clase": 0,
+      "split": "val",
+      "grupo": "Subject 3",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 3/ADL/21.mp4",
+      "sha256_original": "96bd5526e40377acaa56d54b8b6bd0be4b83cfc533605c58611d133fd867a6a9",
+      "sha256": "967a87a60a829d91c12ecda6fd90638575aac12fa866989dcf752e3287035003",
+      "bytes_original": 10543223,
+      "bytes_final": 890202,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "762500/25563",
+        "cuadros": 305,
+        "duracion_s": 10.225133,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "9150/307",
+        "cuadros": 305,
+        "duracion_s": 10.233333,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.986268
+    },
+    {
+      "archivo": "Subject_3/ADL/15.mp4",
+      "clase": 0,
+      "split": "val",
+      "grupo": "Subject 3",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 3/ADL/15.mp4",
+      "sha256_original": "b3fb82289131f8d363fb731f05576c9138c9425d2f18412cbd1dc758646506a5",
+      "sha256": "d19d3a57061833a08f254118a8b5002b3f151d2cda268f3fcf5ac4ec288165e3",
+      "bytes_original": 4160966,
+      "bytes_final": 1038285,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "3450000/229957",
+        "cuadros": 115,
+        "duracion_s": 7.665233,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "15000/1001",
+        "cuadros": 115,
+        "duracion_s": 7.674333,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.981972
+    },
+    {
+      "archivo": "Subject_3/ADL/03.mp4",
+      "clase": 0,
+      "split": "val",
+      "grupo": "Subject 3",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 3/ADL/03.mp4",
+      "sha256_original": "f587753621be201cf3a4f00521d99e7869471de47df3d73ec2270efb4bdd0d76",
+      "sha256": "f084b358ff30041b0c3c5da6c2836fa5012a119cae536266aea78529ba29f1ff",
+      "bytes_original": 10102214,
+      "bytes_final": 1600881,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "8880000/297653",
+        "cuadros": 296,
+        "duracion_s": 9.921733,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "4440/149",
+        "cuadros": 296,
+        "duracion_s": 9.933333,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.97504
+    },
+    {
+      "archivo": "Subject_3/ADL/08.mp4",
+      "clase": 0,
+      "split": "val",
+      "grupo": "Subject 3",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 3/ADL/08.mp4",
+      "sha256_original": "b383bb83a22b286cfc65fdd934137ee8b29e84aef7be0b540271d7c69d10fa8b",
+      "sha256": "3c632f0b13b441fa3186cc1fede6cf5213433ea087b7e99715fdb69145072d6c",
+      "bytes_original": 5172948,
+      "bytes_final": 806333,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "876000/29377",
+        "cuadros": 146,
+        "duracion_s": 4.896167,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "1460/49",
+        "cuadros": 146,
+        "duracion_s": 4.9,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.974692
+    },
+    {
+      "archivo": "Subject_3/ADL/12.mp4",
+      "clase": 0,
+      "split": "val",
+      "grupo": "Subject 3",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 3/ADL/12.mp4",
+      "sha256_original": "1ac3eb88b6993bb5bad420c69633e83dab3bf79604d03955b7d1343501ffc47c",
+      "sha256": "c146e8c0952af02e534dcbe25aaf8dc51e2d9a5c36a5ed1816b9268e102da764",
+      "bytes_original": 5814420,
+      "bytes_final": 1494738,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "24000/1601",
+        "cuadros": 160,
+        "duracion_s": 10.673333,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "15000/1001",
+        "cuadros": 160,
+        "duracion_s": 10.677333,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.981853
+    },
+    {
+      "archivo": "Subject_3/Fall/16.mp4",
+      "clase": 1,
+      "split": "val",
+      "grupo": "Subject 3",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 3/Fall/16.mp4",
+      "sha256_original": "28c03494de00d7aefc6baa5b976da66ef51962e6157f84e16caffc03279972fa",
+      "sha256": "96c068e17187d8eabdb616c4d3e58246de5f32afc50c9a331a966d2fcf086110",
+      "bytes_original": 3349906,
+      "bytes_final": 890709,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "910000/60803",
+        "cuadros": 91,
+        "duracion_s": 6.0803,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "15000/1001",
+        "cuadros": 91,
+        "duracion_s": 6.072733,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.980241
+    },
+    {
+      "archivo": "Subject_3/Fall/06.mp4",
+      "clase": 1,
+      "split": "val",
+      "grupo": "Subject 3",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 3/Fall/06.mp4",
+      "sha256_original": "c76b7b74f56b344c11a8cdae0e7f5e01e6ab89af048ba220c1a4687891d15f34",
+      "sha256": "925dc554fe859620ea4425c9e818754d1718366b7b500b725d81b84b49d26e7b",
+      "bytes_original": 5941313,
+      "bytes_final": 836114,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "4980000/166609",
+        "cuadros": 166,
+        "duracion_s": 5.5536,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "4980/167",
+        "cuadros": 166,
+        "duracion_s": 5.566667,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.973721
+    },
+    {
+      "archivo": "Subject_3/Fall/04.mp4",
+      "clase": 1,
+      "split": "val",
+      "grupo": "Subject 3",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 3/Fall/04.mp4",
+      "sha256_original": "a90c5a6f8c2c1bb899bf01f20615b896f67492e4267d2483cdbeacd71db62c92",
+      "sha256": "67708520df814ba42d13e56f5adaa012a4842501c0092455063ef30e847be107",
+      "bytes_original": 5697448,
+      "bytes_final": 893498,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "2445000/81863",
+        "cuadros": 163,
+        "duracion_s": 5.4575,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "2445/82",
+        "cuadros": 163,
+        "duracion_s": 5.466667,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.972811
+    },
+    {
+      "archivo": "Subject_3/Fall/13.mp4",
+      "clase": 1,
+      "split": "val",
+      "grupo": "Subject 3",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 3/Fall/13.mp4",
+      "sha256_original": "295489f450694ee828a8be2a4d441b4c1c44961c9548205edf67fa992701871b",
+      "sha256": "295489f450694ee828a8be2a4d441b4c1c44961c9548205edf67fa992701871b",
+      "bytes_original": 4490977,
+      "bytes_final": 4490977,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "3630000/121447",
+        "cuadros": 121,
+        "duracion_s": 4.048233,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 1280,
+        "height": 720,
+        "fps": "3630000/121447",
+        "cuadros": 121,
+        "duracion_s": 4.048233,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "original",
+      "crf": null,
+      "ssim_candidato": 0.978605
+    },
+    {
+      "archivo": "Subject_3/Fall/11.mp4",
+      "clase": 1,
+      "split": "val",
+      "grupo": "Subject 3",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 3/Fall/11.mp4",
+      "sha256_original": "d6651bf5f65931f583b48d6a3275c0d42b6d0f21a1db70e1c7ec4bdea24ac789",
+      "sha256": "386ac7b2bd8e2a77bb0a304f1773626a1f7d96ca006977b67edc93e652aeb12d",
+      "bytes_original": 9172835,
+      "bytes_final": 927068,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "534000/17891",
+        "cuadros": 267,
+        "duracion_s": 8.945433,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "4005/134",
+        "cuadros": 267,
+        "duracion_s": 8.933333,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.98194
+    },
+    {
+      "archivo": "Subject_3/Fall/03.mp4",
+      "clase": 1,
+      "split": "val",
+      "grupo": "Subject 3",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 3/Fall/03.mp4",
+      "sha256_original": "267abab9b0ca7f4ef8425e2bfb2272ffeae1165fc2e3523ca1a6e0a62046b912",
+      "sha256": "56107beed28d6ab3dc825deffcfa77af8503d5367b6ce571e02ff48e23d22034",
+      "bytes_original": 5753609,
+      "bytes_final": 892196,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "5010000/168049",
+        "cuadros": 167,
+        "duracion_s": 5.6016,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "835/28",
+        "cuadros": 167,
+        "duracion_s": 5.6,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.97228
+    },
+    {
+      "archivo": "Subject_3/Fall/10.mp4",
+      "clase": 1,
+      "split": "val",
+      "grupo": "Subject 3",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 3/Fall/10.mp4",
+      "sha256_original": "c757966a85eca4190186ed897c0cab13e6242abf6fe78af925d6eddb8cb5a6df",
+      "sha256": "cfbcb585b21cdd97e2cf2690b8267f8a60a295391bef2622c39fa5b72007c3ee",
+      "bytes_original": 4533133,
+      "bytes_final": 699930,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "3930000/131567",
+        "cuadros": 131,
+        "duracion_s": 4.3855,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "655/22",
+        "cuadros": 131,
+        "duracion_s": 4.4,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.975905
+    },
+    {
+      "archivo": "Subject_3/Fall/17.mp4",
+      "clase": 1,
+      "split": "val",
+      "grupo": "Subject 3",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 3/Fall/17.mp4",
+      "sha256_original": "de6400042b58e6bd23e5c18bc1d276b91230a806d573368b8f718649d27d4acf",
+      "sha256": "2ce2d88e4f540807af748aedb5b9021d7da19779f9a99533384f051f3f35c714",
+      "bytes_original": 4685086,
+      "bytes_final": 1198091,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "3840000/255401",
+        "cuadros": 128,
+        "duracion_s": 8.513333,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "15000/1001",
+        "cuadros": 128,
+        "duracion_s": 8.541867,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.978263
+    },
+    {
+      "archivo": "Subject_4/ADL/10.mp4",
+      "clase": 0,
+      "split": "test",
+      "grupo": "Subject 4",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 4/ADL/10.mp4",
+      "sha256_original": "9547a6408eeeca6da339b111cf6d3112129ef02105941d7f1c1051c12bb9f849",
+      "sha256": "498aa18dc5aa59ad456946bbd4556950f1ab885c01b5f4dc7aaa90b72316aa15",
+      "bytes_original": 13287314,
+      "bytes_final": 3642859,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "955000/32003",
+        "cuadros": 382,
+        "duracion_s": 12.8012,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "955/32",
+        "cuadros": 382,
+        "duracion_s": 12.8,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 17,
+      "ssim_candidato": 0.971297
+    },
+    {
+      "archivo": "Subject_4/ADL/19.mp4",
+      "clase": 0,
+      "split": "test",
+      "grupo": "Subject 4",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 4/ADL/19.mp4",
+      "sha256_original": "7b222f738d94bcf9ee3692baf89a9e44e4890d8a195e76a22719cc21504b50e3",
+      "sha256": "feef391eb6e1c9be98edbfb14c754c296b466eb08c47a3e74d48019b3bdb13ee",
+      "bytes_original": 3574963,
+      "bytes_final": 1794398,
+      "original": {
+        "width": 640,
+        "height": 480,
+        "fps": "222000/7429",
+        "cuadros": 296,
+        "duracion_s": 9.9053,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 480,
+        "fps": "2960/99",
+        "cuadros": 296,
+        "duracion_s": 9.9,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.976294
+    },
+    {
+      "archivo": "Subject_4/ADL/18.mp4",
+      "clase": 0,
+      "split": "test",
+      "grupo": "Subject 4",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 4/ADL/18.mp4",
+      "sha256_original": "d944e20496c582d59975b58128c390e4f2ac6a5891632305097b39521ee9b4a9",
+      "sha256": "a9d54ebc9b631aac0fdc246e6ae1139e68de8ed007b7db47be5226116e0e3256",
+      "bytes_original": 5094294,
+      "bytes_final": 2434673,
+      "original": {
+        "width": 640,
+        "height": 480,
+        "fps": "12630000/422923",
+        "cuadros": 421,
+        "duracion_s": 14.097433,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 480,
+        "fps": "4210/141",
+        "cuadros": 421,
+        "duracion_s": 14.1,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.979197
+    },
+    {
+      "archivo": "Subject_4/ADL/14.mp4",
+      "clase": 0,
+      "split": "test",
+      "grupo": "Subject 4",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 4/ADL/14.mp4",
+      "sha256_original": "e337e1248f012e5db82c5e92879add0fc5bb747b65ae31762b38cca6909f90d4",
+      "sha256": "9bdd5639e2d40627276417c4ea3c74f5c71c81d84f57d6b64ef766978d18cd62",
+      "bytes_original": 8425027,
+      "bytes_final": 1029793,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "744000/24917",
+        "cuadros": 248,
+        "duracion_s": 8.3056,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "2480/83",
+        "cuadros": 248,
+        "duracion_s": 8.3,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.976128
+    },
+    {
+      "archivo": "Subject_4/ADL/04.mp4",
+      "clase": 0,
+      "split": "test",
+      "grupo": "Subject 4",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 4/ADL/04.mp4",
+      "sha256_original": "321851a458c35adff4739b93987e8262a5f76b3fc1479dfe0303f8ed47825401",
+      "sha256": "0be0d610411143d81167b93b96218b4dcae769565888746189faa70ece8f0426",
+      "bytes_original": 13673909,
+      "bytes_final": 3817432,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "2910000/97571",
+        "cuadros": 388,
+        "duracion_s": 13.009467,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "388/13",
+        "cuadros": 388,
+        "duracion_s": 13.0,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 17,
+      "ssim_candidato": 0.972524
+    },
+    {
+      "archivo": "Subject_4/ADL/13.mp4",
+      "clase": 0,
+      "split": "test",
+      "grupo": "Subject 4",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 4/ADL/13.mp4",
+      "sha256_original": "67fdb5cc193595f74e371ce520a1ca40018258c8a9d1802653cef5101c37aa3b",
+      "sha256": "ec01022608e24df9aa6ef48a9991cbbfe542d0ee0aead2dff893d34e11f53a61",
+      "bytes_original": 5741194,
+      "bytes_final": 600003,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "2460000/82343",
+        "cuadros": 164,
+        "duracion_s": 5.489533,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "328/11",
+        "cuadros": 164,
+        "duracion_s": 5.5,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.979203
+    },
+    {
+      "archivo": "Subject_4/ADL/12.mp4",
+      "clase": 0,
+      "split": "test",
+      "grupo": "Subject 4",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 4/ADL/12.mp4",
+      "sha256_original": "7c30439dc4f507521e7f278ccba34ee45d205f723dfb8e9dde665f223efb1dc4",
+      "sha256": "3cc0eddb19593c6a2b444583484b0d62a5629bb4022c41dcc277413a7ba48f22",
+      "bytes_original": 8879979,
+      "bytes_final": 2575971,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "2570000/86093",
+        "cuadros": 257,
+        "duracion_s": 8.609267,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "1285/43",
+        "cuadros": 257,
+        "duracion_s": 8.6,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 17,
+      "ssim_candidato": 0.973289
+    },
+    {
+      "archivo": "Subject_4/ADL/01.mp4",
+      "clase": 0,
+      "split": "test",
+      "grupo": "Subject 4",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 4/ADL/01.mp4",
+      "sha256_original": "820bbbb1189ee2fe176b453e3dc26b730cd9a22fe6b0a18b42410732513b8e43",
+      "sha256": "829d489e2e787c4621c8f40d2933615eba5132e43599be55dbab7c16b886f0fc",
+      "bytes_original": 12882539,
+      "bytes_final": 3649793,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "1850000/62007",
+        "cuadros": 370,
+        "duracion_s": 12.4014,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "925/31",
+        "cuadros": 370,
+        "duracion_s": 12.4,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 17,
+      "ssim_candidato": 0.971708
+    },
+    {
+      "archivo": "Subject_4/Fall/10.mp4",
+      "clase": 1,
+      "split": "test",
+      "grupo": "Subject 4",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 4/Fall/10.mp4",
+      "sha256_original": "e00d0a0d827eb19a71a2de989af2b47fe7181dbe1c13f30ff32c71932b10e068",
+      "sha256": "5568363ea56af696ff8ffc846d0ad4b254d00fbb2c814742ff3ea0578171ee9d",
+      "bytes_original": 5303241,
+      "bytes_final": 715419,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "4530000/151727",
+        "cuadros": 151,
+        "duracion_s": 5.057567,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "2265/76",
+        "cuadros": 151,
+        "duracion_s": 5.066667,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.974266
+    },
+    {
+      "archivo": "Subject_4/Fall/16.mp4",
+      "clase": 1,
+      "split": "test",
+      "grupo": "Subject 4",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 4/Fall/16.mp4",
+      "sha256_original": "f2158b2acc02dd532c918e5d73cb60fc78b243babc4652f6cb41be9c2cb5b2f4",
+      "sha256": "668e57467433a687f196326bd7ab65c6cc9d3153ec06e4ad585e963d200b95bf",
+      "bytes_original": 7300320,
+      "bytes_final": 1152576,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "6360000/213169",
+        "cuadros": 212,
+        "duracion_s": 7.1056,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "2120/71",
+        "cuadros": 212,
+        "duracion_s": 7.1,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.970303
+    },
+    {
+      "archivo": "Subject_4/Fall/11.mp4",
+      "clase": 1,
+      "split": "test",
+      "grupo": "Subject 4",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 4/Fall/11.mp4",
+      "sha256_original": "3a5ac3e006b4b184f1c76fec5a8fe1e3db57c2de046c357546b3a76f0d167b15",
+      "sha256": "5febbe11fbedd75370b72dfefefa9ad3b73bdf677301473f2f25bdacb33597ae",
+      "bytes_original": 4788639,
+      "bytes_final": 639569,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "1020000/34211",
+        "cuadros": 136,
+        "duracion_s": 4.561467,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "4080/137",
+        "cuadros": 136,
+        "duracion_s": 4.566667,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.976112
+    },
+    {
+      "archivo": "Subject_4/Fall/13.mp4",
+      "clase": 1,
+      "split": "test",
+      "grupo": "Subject 4",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 4/Fall/13.mp4",
+      "sha256_original": "8a0be863f3d25149bf9fd795f603baaeb5e0c580180b7653e31b5cb4a25671cc",
+      "sha256": "2d5e9a0f4059142b580d12fb6c7bfe85fdad54bbc464606c413dd0fc032c2304",
+      "bytes_original": 5212102,
+      "bytes_final": 668507,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "4470000/149801",
+        "cuadros": 149,
+        "duracion_s": 4.9933,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "149/5",
+        "cuadros": 149,
+        "duracion_s": 5.0,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.978552
+    },
+    {
+      "archivo": "Subject_4/Fall/08.mp4",
+      "clase": 1,
+      "split": "test",
+      "grupo": "Subject 4",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 4/Fall/08.mp4",
+      "sha256_original": "2ac92f95aff7b35deac501250f17c0b406f1c707632f4080007791b26a6e4bc1",
+      "sha256": "2ac92f95aff7b35deac501250f17c0b406f1c707632f4080007791b26a6e4bc1",
+      "bytes_original": 6535767,
+      "bytes_final": 6535767,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "255000/8533",
+        "cuadros": 187,
+        "duracion_s": 6.2575,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 1280,
+        "height": 720,
+        "fps": "255000/8533",
+        "cuadros": 187,
+        "duracion_s": 6.2575,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "original",
+      "crf": null,
+      "ssim_candidato": 0.965421
+    },
+    {
+      "archivo": "Subject_4/Fall/12.mp4",
+      "clase": 1,
+      "split": "test",
+      "grupo": "Subject 4",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 4/Fall/12.mp4",
+      "sha256_original": "dbea18d773a46e9af2911787bc909d9eca24cebc9a45329563ed884ff68222b4",
+      "sha256": "1bc630236987afaa0f199d67b67f6d27b213ca44eabd6ce85094b9bc553e23f4",
+      "bytes_original": 4851884,
+      "bytes_final": 634877,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "103500/3469",
+        "cuadros": 138,
+        "duracion_s": 4.6253,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "4140/139",
+        "cuadros": 138,
+        "duracion_s": 4.633333,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.976209
+    },
+    {
+      "archivo": "Subject_4/Fall/05.mp4",
+      "clase": 1,
+      "split": "test",
+      "grupo": "Subject 4",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 4/Fall/05.mp4",
+      "sha256_original": "f9bb9dc48699ec993413554c0b55e9c7bb9acfc6372b69df305a4943a26e5965",
+      "sha256": "f9bb9dc48699ec993413554c0b55e9c7bb9acfc6372b69df305a4943a26e5965",
+      "bytes_original": 7685245,
+      "bytes_final": 7685245,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "6630000/222289",
+        "cuadros": 221,
+        "duracion_s": 7.4096,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 1280,
+        "height": 720,
+        "fps": "6630000/222289",
+        "cuadros": 221,
+        "duracion_s": 7.4096,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "original",
+      "crf": null,
+      "ssim_candidato": 0.968622
+    },
+    {
+      "archivo": "Subject_4/Fall/17.mp4",
+      "clase": 1,
+      "split": "test",
+      "grupo": "Subject 4",
+      "fuente": "https://github.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/blob/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject 4/Fall/17.mp4",
+      "sha256_original": "ee5a78873971ccedf0445625e1b4f13c6b3dcc12598063842b9f97d23fb9acc2",
+      "sha256": "0f37bafab05d6a4a85ca78a0e269f163f536315db0097b73c06f87cdc4cb6242",
+      "bytes_original": 7109838,
+      "bytes_final": 885866,
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "fps": "6210000/207883",
+        "cuadros": 207,
+        "duracion_s": 6.9294,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "final": {
+        "width": 640,
+        "height": 360,
+        "fps": "3105/104",
+        "cuadros": 207,
+        "duracion_s": 6.933333,
+        "codec": "h264",
+        "audio": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ]
+      },
+      "modo": "h264_redimensionado",
+      "crf": 20,
+      "ssim_candidato": 0.977933
+    }
+  ]
+}

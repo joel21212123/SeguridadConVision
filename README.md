@@ -76,17 +76,18 @@ Verifican que la geometría, las entradas y los tiempos de espera funcionen inde
 
 ## Fase 7 — Entrenamiento y evaluación de IA (en desarrollo)
 
-El objetivo es mejorar la precisión de la detección y reducir las falsas alarmas antes de la integración final en la Fase 8. El trabajo se encuentra en [`fase7/`](fase7/README.md), en la rama `codex/fase7-entrenamiento`.
+El objetivo es aportar alertas de seguridad integral en viviendas y lugares de trabajo: asaltos, violencia asociada a robos, emergencias visibles y accidentes domésticos. Se buscan señales observables, no diagnósticos médicos ni determinaciones de delito. El trabajo se encuentra en [`fase7/`](fase7/README.md), en la rama `codex/fase7-entrenamiento`.
 
 - **Detección:** YOLO26 es el modelo de detección de objetos del proyecto. Para reconocer peleas mediante secuencias de video, se preparó un candidato complementario R3D-18 preentrenado.
 - **Dataset:** 300 videos de peleas y escenas normales. Se separaron 212 para entrenamiento, 15 para validación y 42 para prueba; 31 quedan excluidos por su procedencia.
 - **Compresión y almacenamiento:** videos H.264 de 91,5 MB reducidos a 86 MB sin cambiar resolución ni FPS. Se almacenan en Supabase privado con etiquetas, procedencia, particiones y verificación SHA256.
 - **Entrenamiento en la nube:** Google Colab con GPU cuando esté disponible y CPU como alternativa. Los 269 clips utilizables se procesaron en una sesión CPU; se guardaron los pesos, historial e informe en Drive.
 - **Validación:** descarga completa y caché verificadas; 10 pruebas aprobadas. En el test histórico, R3D-18 obtuvo 75 % de precisión, 84 % de recall y 71,41 % de exactitud equilibrada. Redujo las falsas alarmas de 15 a 7, pero aún requiere validación externa. El clasificador inicial de flujo óptico quedó descartado.
-- **Segunda iteración:** se incorporaron 230 clips AIRTLab de 115 escenas, comprimidos de 720,33 a 126,99 MB y verificados en Supabase. En total son 499 clips elegibles. El cuaderno V2 compara los candidatos sobre dos conjuntos de prueba separados; 13 pruebas automatizadas pasaron. Falta ejecutar el entrenamiento completo V2.
-- **Pendientes:** evaluar V2 con videos nuevos y cámaras reales, mejorar falsas alarmas y omisiones; preparar datos de armas, caídas y disparos. La integración se realizará en Fase 8 tras validar los candidatos.
+- **Segunda iteración:** se incorporaron 230 clips AIRTLab de 115 escenas, comprimidos de 720,33 a 126,99 MB y verificados en Supabase. En total son 499 clips elegibles. El cuaderno V2 compara los candidatos sobre dos conjuntos de prueba separados; 13 pruebas automatizadas pasaron. V2 concluyó en CPU: redujo las falsas alarmas, pero el recall histórico cayó de 84 % a 44 %; se descarta para integración.
+- **Seguridad integral:** 64 clips GMDCSA24 de caídas y actividades normales (445,23 → 163,99 MB), 60 imágenes sintéticas de armas anotadas y 585 clips SESA de audio, en Drive privado. Se prepararon YOLO26n-pose para caída, YOLO26n para armas visibles y un piloto de audio medido (19/21 verdaderos positivos, 1/84 falsas alarmas en test). Las reglas de zonas de riesgo pasaron pruebas funcionales.
+- **Pendientes:** ejecutar los pilotos YOLO26, ampliar videos de asaltos anotados y riesgos domésticos, verificar continuos y cámaras reales; integrar sólo después de validar.
 
-**Archivos principales:** [Informe técnico de Fase 7](fase7/INFORME_TECNICO_FASE7.md) · [Colab V1](fase7/ENTRENAR_COLAB.ipynb) · [Colab V2](fase7/ENTRENAR_COLAB_V2.ipynb) · [Configuración de Supabase](fase7/SUPABASE_FASE7.md) · [Preparación de videos](fase7/VIDEOS_NUBE_FASE7.md).
+**Archivos principales:** [Informe técnico de Fase 7](fase7/INFORME_TECNICO_FASE7.md) · [Colab V1](fase7/ENTRENAR_COLAB.ipynb) · [Colab V2](fase7/ENTRENAR_COLAB_V2.ipynb) · [Continuar en el mismo Colab](fase7/CONTINUAR_COLAB.md) · [Configuración de Supabase](fase7/SUPABASE_FASE7.md) · [Preparación de videos](fase7/VIDEOS_NUBE_FASE7.md).
 
 ## Próximas etapas
 

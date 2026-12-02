@@ -14,7 +14,9 @@ Mejorar la capacidad del sistema para reconocer objetos y posibles situaciones d
 
 **YOLO26** es la familia de detección de objetos adoptada para el proyecto. La clasificación temporal de peleas se aborda como una tarea complementaria: reconocer un objeto en un cuadro aislado no basta para determinar si existe una agresión. Por eso se preparó un clasificador de secuencias R3D-18. No se ha entrenado YOLO26 con el lote de peleas; sus etiquetas son de clip completo, no cajas de objetos.
 
-El primer lote cubre **pelea/no pelea**. Los datos específicos y modelos de armas, posibles asaltos, caídas y sonidos de disparos se trabajarán y evaluarán por separado. La salida de la IA será un indicio para revisión, no una afirmación definitiva de delito.
+El alcance principal, aclarado por el responsable el 02/12/2026, comprende **asaltos y robos, hechos de violencia potencialmente letal asociados al robo, emergencias cardíacas y accidentes infantiles en el hogar**. Son objetivos de asistencia y alerta, no diagnósticos médicos ni determinaciones jurídicas. La matriz de requisitos y plan de datos se detalla en la sección 15.
+
+Los dos primeros lotes cubren solamente **agresión física/no agresión** y constituyen un subexperimento complementario del módulo de seguridad. No sirven para confirmar robos, homicidios, infartos ni accidentes infantiles. No se continuará optimizando ese subexperimento en detrimento de los objetivos principales. Los detectores de objetos, las secuencias de desplome/caída, zonas de peligro y audio se prepararán y evaluarán por separado.
 
 ## 2. Arquitectura y herramientas
 
@@ -346,8 +348,7 @@ La infraestructura de datos y el procedimiento de preparación y descarga están
 
 ## 13. Segunda iteración — Ampliación de datos y candidato R3D-18 V2 (02/12/2026)
 
-**Estado:** preparación, infraestructura, prueba funcional y cuaderno completos;
-entrenamiento completo V2 pendiente de ejecución en Colab. Se conserva el ensayo
+**Estado:** preparación, infraestructura, prueba funcional, cuaderno y entrenamiento V2 completo en Colab CPU; resultados en la sección 14. Se conserva el ensayo
 V1 sin sobrescribir archivos. El modelo YOLO26 del monitor sigue separado;
 la nueva cabeza aborda agresión física por secuencia, no detección de armas.
 
@@ -459,12 +460,197 @@ por corpus y tres épocas. Este ensayo sólo verifica ejecución de extremo a
 extremo; incluyó dos ejemplos test por corpus para comprobar los informes,
 sin usar esos resultados para modificar la selección o ajustar hiperparámetros.
 No aporta una estimación de rendimiento ni sustituye el ensayo completo.
-Los resultados V2 reales se guardarán en `resultados_v2/` de Drive: pesos
+Los resultados V2 reales se guardaron en `resultados_v2/` de Drive: pesos
 de la cabeza, informe, historial y predicciones test. La prueba histórica
 debe considerarse ya consultada; AIRTLab añade otro dominio, pero no constituye
 una validación independiente de actores o de cámaras de producción.
 
-**Siguiente hito:** ejecutar el notebook completo en Colab, documentar
-métricas V1/V2 e identificar falsos positivos y omisiones. No ajustar contra
-test. Después, evaluar sobre videos continuos y escenarios reales nuevos;
-sus resultados decidirán si el candidato puede avanzar a Fase 8.
+**Hito completado:** ejecución completa en Colab y documentación de V1/V2 (sección 14). Los tests de ambos corpus ya se consultaron: no son una nueva prueba final independiente. El siguiente hito es preparar los módulos prioritarios conforme a la sección 15.
+
+## 14. Resultados reales de la segunda iteración (02/12/2026)
+
+La V2 se completó en el mismo cuaderno operativo de Colab, usando CPU. Se
+validaron ambos datasets y los pesos V1; se reutilizaron los 269 rasgos
+históricos y se extrajeron los 230 restantes. Se ejecutaron 48 épocas,
+seleccionando la 18 con umbral 0,50, exactitud equilibrada macro de validación
+78,64 % y tasa macro de falsos positivos de validación 10 %. Tiempo medido
+por el entrenador: 698,99 s (11 min 39 s). La GPU no estaba disponible,
+pero no impidió terminar el ensayo. Versiones: PyTorch 2.9.1+cu128,
+Torchvision 0.24.1+cu128, NumPy 2.4.6; dispositivo efectivo CPU.
+
+| Prueba y candidato | VP | VN | FP | FN | Precisión | Recall | Exactitud equilibrada | F1 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Histórico V1 | 21 | 10 | 7 | 4 | 75,00 % | 84,00 % | 71,41 % | 79,25 % |
+| Histórico V2 | 11 | 14 | 3 | 14 | 78,57 % | 44,00 % | 63,18 % | 56,41 % |
+| AIRTLab V1 | 21 | 14 | 16 | 9 | 56,76 % | 70,00 % | 58,33 % | 62,69 % |
+| AIRTLab V2 | 20 | 22 | 8 | 10 | 71,43 % | 66,67 % | 70,00 % | 68,97 % |
+
+![Figura 9. Comparación de métricas por corpus y modelo.](figuras/09_r3d_v2_metricas.svg)
+
+![Figura 10. Evolución de errores de ambos modelos.](figuras/10_r3d_v2_errores.svg)
+
+![Figura 11. Historial de entrenamiento V2.](figuras/11_r3d_v2_historial.svg)
+
+La V2 reduce FP de 7 a 3 en histórico y de 16 a 8 en AIRTLab (23 a 11 en
+el conjunto de ambos conteos), pero aumenta FN de 4 a 14 y de 9 a 10,
+respectivamente (13 a 24 en total). La mejora de AIRTLab no compensa la
+pérdida de sensibilidad del histórico en una aplicación de seguridad.
+Los cuatro conteos se comprobaron agrupando las 204 predicciones registradas
+(102 clips evaluados por cada candidato); coinciden con el informe.
+
+La validación V2 histórica tenía sólo 11 positivos y cuatro negativos;
+su recall fue 54,55 % (6/11), frente a 80 % (16/20) en AIRTLab. La selección
+macro por exactitud equilibrada no impuso un mínimo de recall por dominio.
+Esto explica por qué un resultado macro alto puede coexistir con baja
+sensibilidad para un corpus. No permite identificar por sí solo la causa de
+cada error ni demuestra que cambiar el umbral vaya a solucionar el problema.
+El test histórico y AIRTLab ya fueron inspeccionados: no se utilizarán para
+ajustar nuevas versiones ni se presentarán como evaluación final independiente.
+
+**Decisión:** conservar V1 y V2 como experimentos, no sustituir el modelo
+operativo ni certificar ninguno. La detección de agresiones físicas es un
+componente auxiliar y no demuestra detección de asaltos, muerte, emergencias
+médicas o accidentes de menores. Se cierra esta ronda de experimentos para
+priorizar las tareas de la sección 15.
+
+Resultados originales conservados en Drive, carpeta
+`resultados_v2/20261202_064052_288301`. Los pesos V2 tienen SHA256
+`8ba6128c23fb795f89a8a8654057a025a63139c57b65a01d171d4ab5d9d4f250`.
+Se versionan únicamente evidencias textuales del ensayo, no pesos ni videos:
+[informe](evidencias_fase7/r3d18_v2_resultado_2026-12-02.json),
+[historial](evidencias_fase7/r3d18_v2_historial_2026-12-02.json) y
+[predicciones](evidencias_fase7/r3d18_v2_predicciones_2026-12-02.json).
+
+## 15. Alcance principal corregido y plan de evaluación
+
+La especificación del responsable prioriza asaltos, robos con violencia
+potencialmente letal, emergencias cardíacas y accidentes infantiles en casa.
+El sistema estima señales observables para producir avisos de revisión humana.
+No etiqueta personas como delincuentes ni determina intención, causa de
+muerte, diagnóstico médico o identidad. Los experimentos deben corresponder
+a señales medibles y a datos con autorización.
+
+| Objetivo del proyecto | Señales y etiquetas de entrenamiento | Enfoque propuesto | Estado |
+|---|---|---|---|
+| Asalto/robo | Arma visible, amenaza o interacción agresiva, contexto de posible robo; negativos cotidianos y objetos parecidos | YOLO26 para objetos anotados; secuencias temporales para acciones; revisión de evento | Pendiente; agresión física sólo explorada |
+| Robo con violencia letal | Arma, posible disparo (si existe audio), desplome o inmovilidad tras un evento; no etiquetar muerte o intención a partir de postura | Detección de objetos, audio opcional separado, señales temporales y correlación | Pendiente |
+| Emergencia cardíaca | Desplome, caída o inmovilidad anormal visible; negativos: dormir, descansar, estar sentado o recostarse | Visión temporal/pose con seguimiento de persona; alerta inespecífica de posible emergencia | Pendiente; no diagnóstico de infarto |
+| Accidentes infantiles en el hogar | Caída, acercamiento a zona configurada peligrosa, interacción con objetos de riesgo; cada peligro debe tener etiquetas verificables | YOLO26, seguimiento/pose, reglas temporales y zonas; evaluación de escenarios simulados seguros | Pendiente; no validado en menores |
+
+Un infarto y un paro cardíaco son condiciones diferentes; un infarto puede
+ocurrir con síntomas leves o sin síntomas apreciables. Una cámara no confirma
+ni descarta un infarto. El aviso de desplome/inmovilidad debe indicar posible
+emergencia y requerir verificación humana; no sustituye atención médica.
+Referencia: [American Heart Association, diferencias entre infarto y paro
+cardíaco](https://www.heart.org/en/health-topics/heart-attack/about-heart-attacks/heart-attack-or-sudden-cardiac-arrest-how-are-they-different).
+
+### 15.1. Adquisición de datos prioritaria
+
+| Fuente candidata | Aporte | Condiciones antes de ingestión |
+|---|---|---|
+| [UCF-Crime, Universidad de Florida Central](https://www.crcv.ucf.edu/projects/real-world/) | Videos de vigilancia para anomalías, con categorías Robbery, Burglary, Assault y Shooting | Confirmar condiciones de uso y almacenamiento; etiquetas de segmento/acción, selección por origen, negativos difíciles; limitar material sensible. |
+| [UR Fall Detection](https://fenix.ur.edu.pl/~mkepski/ds/uf.html) | Secuencias RGB de caídas y actividades cotidianas, para prototipo de desplome | Comprobar licencia, disponibilidad y particiones sin fuga; no es un dataset médico ni infantil. |
+| [UP-Fall Detection Dataset](https://doi.org/10.3390/s19091988) | Caídas simuladas y actividades cotidianas, 17 adultos jóvenes, varias modalidades | Seleccionar sólo RGB y subconjunto razonable; corpus completo demasiado grande para cuota gratuita. Separar por participante. |
+| Escenas domésticas simuladas y autorizadas | Pruebas de zonas de peligro, caídas simuladas o maniquíes y negativos seguros | No provocar accidentes reales; no recopilar grabaciones de menores sin autorización apropiada; no afirmar validez en niños a partir de adultos/maniquíes. |
+
+Las fuentes anteriores son candidatas investigadas, **no lotes ya descargados,
+redistribuidos o entrenados**. Se validará disponibilidad, permisos de uso y
+calidad de anotaciones antes de subir archivos. Se utilizarán identificadores
+de versiones independientes por tarea y se comprobará la cuota total de
+Supabase antes de incorporar material. Para armas u objetos pequeños no se
+aplicará la reducción a 360p de forma indiscriminada; se preservará detalle
+y se verificará la incidencia en detección. Para audio se conservará la pista
+y se evaluarán confusores.
+
+### 15.2. Orden de trabajo y entregables
+
+1. Preparar lote de asaltos/armas visibles y negativos, con anotación de cajas
+   para YOLO26 y segmentos de evento cuando existan. No usar una etiqueta de
+   pelea como sustituto de robo.
+2. Preparar lote de caídas/desplomes y actividades cotidianas; entrenar y
+   evaluar señales de posible emergencia. Incorporar escenarios domésticos
+   autorizados y seguros con zonas configurables.
+3. Preparar señales acústicas de posibles disparos cuando exista audio.
+4. Evaluar cada módulo por separado y luego en video continuo: por evento,
+   omisiones, falsas alarmas por hora, latencia, FPS, condiciones reales y
+   consumo de recursos. Registrar limitaciones, criterio de aceptación y
+   pruebas verdaderamente nuevas antes de integrar.
+5. Continuar en el mismo cuaderno de Colab con nuevas celdas que carguen
+   scripts versionados; guardar resultados y cachés en Drive y datos en
+   Supabase. Sin modificar las ramas de los otros colaboradores.
+
+La entrega final de Fase 7 reunirá la arquitectura, datos, condiciones
+de uso, experimentos, gráficas reproducibles, criterios de aceptación,
+limitaciones y recomendaciones a Fase 8. No se considerarán cubiertas las
+cuatro situaciones hasta obtener evidencia específica para cada una.
+
+## 16. Expansión a seguridad integral: primer lote de caídas y armas (02/12/2026)
+
+Se mantiene la Fase 7 en la rama independiente; el objetivo no es sólo identificar peleas. El nuevo trabajo se divide en señales complementarias: presencia de arma de fuego, acciones de riesgo, caída/desplome, permanencia en zonas configuradas y sonidos de posible disparo. La cobertura de un asalto completo, una emergencia médica real o un accidente de un menor requiere evidencia específica adicional; no se atribuye a estos primeros pilotos.
+
+### 16.1. Caídas y actividades cotidianas: GMDCSA24
+
+Fuente: [Alam et al., GMDCSA24 v2.0](https://doi.org/10.5281/zenodo.12921216), licencia CC BY 4.0; [artículo de datos](https://pmc.ncbi.nlm.nih.gov/articles/PMC11416611/). Revisión del repositorio oficial: `d3edb5d8d5c1d047270c11139396796469d08fbc`. Se seleccionaron ocho videos de cada clase (caída y actividad cotidiana) por cada uno de sus cuatro participantes mediante SHA256 del nombre de origen y semilla fija. Los 64 objetos fuente se verificaron por tamaño y Git SHA-1 de blob.
+
+| Partición | Participantes | Caída | Actividad normal | Total |
+|---|---|---:|---:|---:|
+| Entrenamiento | 1 y 2 | 16 | 16 | 32 |
+| Validación | 3 | 8 | 8 | 16 |
+| Prueba | 4 | 8 | 8 | 16 |
+
+Compresión por H.264 CRF 20 y, si es necesario, 17; escalado proporcional a máximo 640×480, sin amplificar. Se verifica totalidad de cuadros, duración (tolerancia de 0,1 s), diferencia de FPS inferior a 0,1, pistas de audio copiadas, decodificación y SSIM >= 0,97 contra la referencia redimensionada. Este SSIM no mide la información perdida al reducir resolución. Se mantiene el original si el candidato no supera los requisitos.
+
+| Indicador medido | Resultado |
+|---|---:|
+| Bytes originales | 445 234 126 |
+| Bytes finales de videos | 163 988 325 |
+| Ahorro | 63,17 % |
+| Videos optimizados | 50 |
+| Originales conservados | 14 |
+| SSIM mínimo de los optimizados | 0,970051 |
+
+![Figura 12. Compresión de GMDCSA24](figuras/12_gmdcsa_compresion.svg)
+
+El paquete íntegro mide 164 078 995 bytes. La primera carga falló con HTTP 413 (límite de transferencia de 100 MiB); se dividió en dos objetos de 85 000 000 y 79 078 995 bytes en Drive privado. Cada parte y el paquete reconstruido tienen SHA256 fijado. Se verificaron la reconstrucción local, extracción segura, manifiesto, hashes por clip y reutilización de caché. No se necesita otro proyecto Supabase ni exponer los datos; los 530 videos de agresión física anteriores permanecen en Supabase.
+
+### 16.2. Armas visibles: muestra sintética CCTV
+
+Fuente: [Simuletic, Hegardt, 2026](https://doi.org/10.5281/zenodo.23484059), CC BY-NC 4.0, restringida a uso académico/no comercial sin permiso adicional. El archivo original (23 251 881 bytes) coincide con el MD5 publicado. Consta de 60 imágenes sintéticas con cajas YOLO y COCO, no de delitos reales. Se preservaron todos los JPEG sin reducir detalle. Se remapearon las cuatro categorías de arma larga/corta a una sola clase, `arma_de_fuego_visible`; las cajas de personas no son objetivos de ese detector. Quedan 45 cajas de arma y 15 negativos difíciles (objetos de apariencia similar). Se preserva la prueba oficial de 12 imágenes, se subdivide el train oficial por clase en 36 train y 12 val. Se verifican cajas normalizadas, etiquetas e imágenes duplicadas exactas; no hay garantía de independencia del generador sintético.
+
+| Partición | Con arma | Sin arma | Total |
+|---|---:|---:|---:|
+| Entrenamiento | 28 | 8 | 36 |
+| Validación | 8 | 4 | 12 |
+| Prueba | 9 | 3 | 12 |
+
+![Figura 13. Particiones de ambos pilotos](figuras/13_integral_particiones.svg)
+
+Los datos de ambas tareas están en Drive privado, no en Git. Para la ampliación con videos reales anotados se identificó [Ruiz-Santaquiteria et al., dataset UCLM](https://doi.org/10.17632/bbzpxhd22j.2), con videos y cajas COCO. El archivo fuente de 2,25 GB no se incorporó en este paso; requiere selección y revisión de derechos (CC BY-NC 3.0) antes de subirlo o utilizarlo comercialmente.
+
+### 16.3. Metodología de los nuevos candidatos
+
+- **Caída:** YOLO26n-pose preentrenado como extractor de 24 fotogramas por clip. Se registra continuidad espacial de una persona, orientación del torso, razón de aspecto de caja, descenso del centro, amplitud y visibilidad. Se entrenará una regresión logística sobre 30 rasgos temporales; normalización sólo con train. El umbral se elige en val priorizando recall mínimo de 87,5 % como objetivo experimental, no garantía clínica. Clips sin pose suficiente se contabilizan como ausencia de alarma, con cobertura explícita. Los pesos y rasgos se guardarán en Drive.
+- **Arma:** ajuste fino de YOLO26n para cajas de arma de fuego visible. 15 épocas iniciales, tamaño de entrada 640, CPU o GPU. Se informará mAP50, mAP50-95 y matriz de alarmas por imagen a confianza prefijada 0,25. La métrica sobre 12 imágenes sintéticas no implica rendimiento operativo.
+- **Riesgos domésticos:** prototipo aislado de zona poligonal normalizada con permanencia, confianza y supresión de repetición mediante identificador efímero. No estima edad, identidad ni peligro intrínseco del lugar. Requiere configuración por cámara y pruebas autorizadas.
+
+Se aprobaron 11 pruebas unitarias nuevas sobre cálculo, omisiones, elección de umbral, geometría, persistencia y etiquetas inválidas. La preparación real de archivos y caché se probó por separado. El entorno local no tiene PyTorch/Ultralytics instalado; el entrenamiento neuronal completo aún debe ejecutarse en el Colab existente. No hay resultados inventados ni modelos nuevos habilitados en el monitor.
+
+Evidencias: [manifiesto GMDCSA](evidencias_fase7/gmdcsa_manifest.json), [manifiesto armas](evidencias_fase7/armas_sinteticas_manifest.json) y [resumen](evidencias_fase7/seguridad_integral_preparacion.json). En Supabase se registró R3D-18 V2 con estado `rejected` debido al recall histórico de 44 %. Los dos candidatos de agresión física quedan conservados para comparación.
+
+### 16.4. Audio de vigilancia: SESA (primer resultado medido)
+
+Fuente: [Tito Spadini, Sound Events for Surveillance Applications](https://doi.org/10.5281/zenodo.3519845), licencia declarada CC BY 4.0, sonidos obtenidos de Freesound. El archivo de 26 250 256 bytes coincide con MD5 publicado y se conserva intacto (sin recompresión con pérdida). No se dispone de atribuciones individualizadas ni identificadores de la grabación original; se conserva la atribución del dataset y los datos se destinan al piloto académico privado.
+
+Los 585 clips PCM mono de 16 kHz se procesaron correctamente, sin duplicados exactos de PCM. Se mantuvo el test original (105); se subdividió el train de 480 por clase (384 train, 96 val). Se extrajeron rasgos STFT en 24 bandas, percentiles temporales de energía, y cruces por cero; se ajustó una regresión logística con escalado a partir de train. El umbral 0,60 se escogió exclusivamente en val. El entrenamiento local efectivo en CPU tardó 3,19 s; reproducción disponible en la misma ejecución Colab.
+
+| Partición | VP | VN | FP | FN | Precisión | Recall | Exactitud equilibrada |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Train | 64 | 317 | 3 | 0 | 95,52 % | 100,00 % | 99,53 % |
+| Val | 14 | 79 | 1 | 2 | 93,33 % | 87,50 % | 93,13 % |
+| Test | 19 | 83 | 1 | 2 | 95,00 % | 90,48 % | 94,64 % |
+
+En test, 0/39 explosiones, 0/16 sirenas y 1/29 audios casuales activaron alarma. El F1 es 92,68 %. Estas cifras son por clip, no por hora; el corpus no separa por grabación original conocida. No se afirma sensibilidad en hogares o cámaras reales. La clasificación acústica indica sonido compatible con disparo, no prueba del evento. Se mantiene como candidato experimental y requiere evaluación nueva antes de una eventual integración.
+
+![Figura 14. Matriz de confusión del piloto acústico](figuras/14_audio_matriz.svg)
+
+[Informe medido](evidencias_fase7/sesa_resultado.json) y [predicciones](evidencias_fase7/sesa_predicciones.json). El mismo Colab puede ejecutar audio, caída y armas en orden, guardar cada resultado en carpeta nueva y conservar caché; no necesita repetir V1/V2.

@@ -23,7 +23,11 @@ Si la instalación de paquetes pide reiniciar la sesión, reiníciela y ejecute
 desde la primera celda. Si el acceso caducó, renueve el token de lectura según
 `SUPABASE_FASE7.md`. No publique el archivo de acceso.
 
-## Qué se entrena
+## Alcance de la fase
+
+El objetivo principal es apoyar alertas de **asaltos y robos, violencia letal asociada al robo, emergencias cardíacas y accidentes infantiles en casa**. La IA busca señales observables: armas, acciones agresivas, caídas/desplomes y proximidad a zonas de riesgo. No diagnostica infartos ni confirma muerte, delito o intención. Véase la [matriz de alcance y plan de datos, sección 15](INFORME_TECNICO_FASE7.md#15-alcance-principal-corregido-y-plan-de-evaluación). Los ensayos R3D-18 son únicamente un componente auxiliar de agresión física.
+
+## Qué se entrenó: subexperimento de agresión física
 
 Se prueba **R3D-18 preentrenado en Kinetics-400** como extractor congelado. Se
 entrena una cabeza clasificadora para pelea/no pelea; no se ajustan todas las
@@ -82,3 +86,20 @@ y 55 val. Se comparan los dos candidatos en las dos pruebas (42 histórica y
 quedan en Drive bajo `resultados_v2/`. El lote AIRTLab consta de escenas
 actuadas; no reemplaza la evaluación de cámaras reales. Véase la sección 13
 del informe para preparación, compresión, resultados de control y límites.
+
+## Resultado V2 y próximos pasos
+
+V2 concluyó en Colab CPU (48 épocas, mejor época 18). Disminuyeron las falsas
+alarmas, pero en la prueba histórica el recall cayó de 84 % a 44 %. Ambos
+candidatos quedan experimentales, sin activación. Se priorizarán los datos
+de asaltos/armas y caídas/desplomes, y escenarios domésticos seguros.
+Continuar en el mismo cuaderno operativo de Colab, sin sobrescribir pesos
+ni resultados. Ver secciones 14 y 15 del informe.
+
+## Siguiente ejecución: seguridad integral
+
+64 clips GMDCSA24 para caída/actividad cotidiana, separados por participante, y 60 imágenes sintéticas CCTV con cajas de armas visibles. Los datos y las herramientas se almacenan privadamente en Drive; el lote de agresión física sigue en Supabase. Compresión GMDCSA: 445,23 → 163,99 MB; 14 originales preservados. Véase [la sección 16 del informe](INFORME_TECNICO_FASE7.md#16-expansión-a-seguridad-integral-primer-lote-de-caídas-y-armas-02122026).
+
+El siguiente bloque de Colab entrena un candidato de caída basado en YOLO26n-pose y otro YOLO26n para armas visibles; CPU o GPU. Son pilotos, no una solución validada de asaltos, infartos, muertes o accidentes infantiles. Las reglas de zona son pruebas funcionales, no una certificación de seguridad.
+
+**Audio SESA:** 585 clips, lote de 26,25 MB; se completó un primer ensayo CPU de sonido compatible con disparo (19/21 positivos, 1/84 falsas alarmas en test). No se permite afirmar detección de eventos reales sin evaluación continua. Véase sección 16.4 y `CONTINUAR_COLAB.md`.

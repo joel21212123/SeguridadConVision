@@ -156,6 +156,55 @@ def airtlab(d):
     fig.text(.92,.855,f'−{a["ahorro_porcentaje"]:.2f} %'.replace('.',','),fontsize=13,fontweight='bold',color=VERDE,ha='right',va='top')
     guardar(fig,'08_airtlab_compresion','Fuente: airtlab_preparacion.json · tamaño de video, sin sobrecarga de paquete.')
 
+def resultados_v2(d,h):
+    fig,axs=plt.subplots(1,2,figsize=(10.5,5.5),sharey=True)
+    fig.text(.075,.93,'R3D-18: comparación de candidatos',fontsize=17,fontweight='bold',color=TINTA,va='top')
+    fig.text(.075,.855,'Prueba por corpus · porcentajes · ambos candidatos experimentales',fontsize=10,color=SECUNDARIO,va='top')
+    fig.subplots_adjust(left=.20,right=.95,bottom=.20,top=.68,wspace=.11)
+    keys=['precision','recall','balanced_accuracy','f1']
+    labels=['Precisión','Recall','Exactitud equilibrada','F1']
+    for ax,corpus,titulo in zip(axs,['historico','airtlab'],['Histórico · 42 clips','AIRTLab · 60 clips']):
+        for modelo,offset,color,lab in [('v1',-.18,GRIS,'R3D-18 V1'),('v2',.18,AZUL,'R3D-18 V2')]:
+            v=[100*d['metricas'][corpus][modelo]['test'][k] for k in keys]
+            ax.barh([j+offset for j in range(4)],v,height=.31,color=color,label=lab)
+            for j,x in enumerate(v):ax.text(x+1.3,j+offset,f'{x:.1f}'.replace('.',','),va='center',fontsize=8,color=TINTA)
+        ax.set_yticks(range(4),labels);ax.set_xlim(0,113);ax.set_xticks(range(0,101,25))
+        ax.set_title(titulo,fontsize=11,color=TINTA,fontweight='bold',pad=12);ax.set_xlabel('Porcentaje')
+        barras(ax)
+    axs[0].set_ylim(3.6,-.6)
+    handles,labels=axs[0].get_legend_handles_labels()
+    fig.legend(handles,labels,loc='upper center',bbox_to_anchor=(.57,.82),ncol=2,frameon=False,fontsize=9)
+    guardar(fig,'09_r3d_v2_metricas','Fuente: informe V2 de Colab · métricas descriptivas de test ya consultados.')
+    fig,axs=plt.subplots(1,2,figsize=(10,4.5),sharey=True)
+    fig.text(.075,.93,'Menos falsas alarmas, más omisiones',fontsize=17,fontweight='bold',color=TINTA,va='top')
+    fig.text(.075,.855,'Errores por corpus en los mismos clips',fontsize=10,color=SECUNDARIO,va='top')
+    fig.subplots_adjust(left=.12,right=.93,bottom=.23,top=.68,wspace=.25)
+    for ax,corpus,titulo in zip(axs,['historico','airtlab'],['Histórico','AIRTLab']):
+        for j,modelo in enumerate(['v1','v2']):
+            m=d['metricas'][corpus][modelo]['test']
+            for k,off,col,lab in [('FP',-.18,AZUL,'Falsas alarmas'),('FN',.18,ROJO,'Omisiones')]:
+                n=m[k];ax.bar(j+off,n,width=.32,color=col,label=lab if j==0 else None)
+                ax.text(j+off,n+.45,str(n),ha='center',fontsize=11,fontweight='bold',color=TINTA)
+        ax.set_title(titulo,fontsize=12,fontweight='bold',color=TINTA);ax.set_xticks([0,1],['V1','V2']);ax.set_ylim(0,19)
+        ax.spines[['top','right','left']].set_visible(False);ax.tick_params(length=0);ax.grid(axis='y',color='#E6EBEF');ax.set_axisbelow(True)
+    axs[0].set_ylabel('Clips clasificados incorrectamente')
+    a,b=axs[0].get_legend_handles_labels();fig.legend(a,b,loc='upper center',bbox_to_anchor=(.57,.82),ncol=2,frameon=False,fontsize=9)
+    guardar(fig,'10_r3d_v2_errores','Fuente: predicciones de test verificadas · ninguna versión aceptada para operación.')
+    fig,axs=plt.subplots(1,2,figsize=(10,4.6))
+    fig.text(.075,.93,'Entrenamiento R3D-18 V2',fontsize=17,fontweight='bold',color=TINTA,va='top')
+    fig.text(.075,.855,f'{len(h)} épocas · mejor época {d["epoch_elegida"]} · 55 clips de validación',fontsize=10,color=SECUNDARIO,va='top')
+    fig.subplots_adjust(left=.10,right=.94,bottom=.20,top=.70,wspace=.28)
+    x=[r['epoch'] for r in h]
+    axs[0].plot(x,[r['loss'] for r in h],color=AZUL,linewidth=2);axs[0].set_title('Pérdida de entrenamiento',fontsize=11,fontweight='bold',color=TINTA)
+    axs[1].plot(x,[100*r['val_balanced_macro'] for r in h],color=VERDE,linewidth=2,label='Exactitud equilibrada macro')
+    axs[1].plot(x,[100*r['val_fpr_macro'] for r in h],color=ROJO,linewidth=1.5,label='Falsos positivos macro')
+    axs[1].set_ylim(0,100);axs[1].set_title('Validación (%)',fontsize=11,fontweight='bold',color=TINTA)
+    axs[1].legend(loc='lower right',fontsize=8,frameon=False)
+    for ax in axs:
+        ax.axvline(d['epoch_elegida'],color=MORADO,linestyle='--',linewidth=1.2);ax.set_xlabel('Época');ax.grid(color='#E6EBEF')
+        ax.spines[['top','right']].set_visible(False);ax.tick_params(length=0)
+    guardar(fig,'11_r3d_v2_historial','Fuente: historial V2 de Colab · selección por validación, no por test.')
+
 def main():
     d=leer('compresion_resumen.json')
     ref=leer('referencia_entrenamiento_no_integrar.json')
@@ -170,6 +219,8 @@ def main():
         comparacion(ref,c);curva(leer('r3d18_historial_2026-12-02.json'),c)
     if (EVIDENCIAS/'airtlab_preparacion.json').exists():
         airtlab(leer('airtlab_preparacion.json'))
+    if (EVIDENCIAS/'r3d18_v2_resultado_2026-12-02.json').exists():
+        resultados_v2(leer('r3d18_v2_resultado_2026-12-02.json'),leer('r3d18_v2_historial_2026-12-02.json'))
 
 
 if __name__=='__main__':

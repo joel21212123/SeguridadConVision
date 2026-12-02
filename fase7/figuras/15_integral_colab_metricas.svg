@@ -231,26 +231,26 @@ L 563.04 77.76
    </g>
    <g id="legend_1">
     <g id="patch_13">
-     <path d="M 455.972188 96.018281 
-L 477.972188 96.018281 
-L 477.972188 88.318281 
-L 455.972188 88.318281 
+     <path d="M 221.778359 64.017144 
+L 243.778359 64.017144 
+L 243.778359 56.317144 
+L 221.778359 56.317144 
 z
 " style="fill: #286193"/>
     </g>
     <g id="text_17">
-     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="486.772188" y="96.018281" transform="rotate(-0 486.772188 96.018281)">Precisión</text>
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="252.578359" y="64.017144" transform="rotate(-0 252.578359 64.017144)">Precisión</text>
     </g>
     <g id="patch_14">
-     <path d="M 455.972188 112.164219 
-L 477.972188 112.164219 
-L 477.972188 104.464219 
-L 455.972188 104.464219 
+     <path d="M 323.653828 64.017144 
+L 345.653828 64.017144 
+L 345.653828 56.317144 
+L 323.653828 56.317144 
 z
 " style="fill: #167a70"/>
     </g>
     <g id="text_18">
-     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="486.772188" y="112.164219" transform="rotate(-0 486.772188 112.164219)">Sensibilidad</text>
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="354.453828" y="64.017144" transform="rotate(-0 354.453828 64.017144)">Sensibilidad</text>
     </g>
    </g>
   </g>

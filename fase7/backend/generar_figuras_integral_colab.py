@@ -19,7 +19,7 @@ def main():
     for j,values in enumerate([precision,recall]):
         for i,v in enumerate(values):
             ax.text(i+(-.18 if j==0 else .18),v*100+2,f'{v*100:.1f}%'.replace('.',','),ha='center',fontsize=9,color=TINTA)
-    ax.set_xticks(x,nombres);ax.set_ylim(0,116);ax.set_ylabel('Porcentaje (%)');ax.legend(loc='upper right',frameon=False)
+    ax.set_xticks(x,nombres);ax.set_ylim(0,116);ax.set_ylabel('Porcentaje (%)');ax.legend(loc='lower center',bbox_to_anchor=(.5,1.01),ncol=2,frameon=False)
     fig.subplots_adjust(left=.13,right=.92,bottom=.19,top=.73)
     guardar(fig,'15_integral_colab_metricas','Fuente: informes de Colab; métricas de clasificación por archivo; no comparables como rendimiento de cámaras reales.')
     fig,ax=base('Omisiones y falsas alarmas por módulo','Conteo de errores observados en test, no una tasa por hora')

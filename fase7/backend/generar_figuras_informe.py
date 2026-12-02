@@ -199,7 +199,7 @@ def resultados_v2(d,h):
     axs[1].plot(x,[100*r['val_balanced_macro'] for r in h],color=VERDE,linewidth=2,label='Exactitud equilibrada macro')
     axs[1].plot(x,[100*r['val_fpr_macro'] for r in h],color=ROJO,linewidth=1.5,label='Falsos positivos macro')
     axs[1].set_ylim(0,100);axs[1].set_title('Validación (%)',fontsize=11,fontweight='bold',color=TINTA)
-    axs[1].legend(loc='lower right',fontsize=8,frameon=False)
+    axs[1].legend(loc='center right',fontsize=8,frameon=False)
     for ax in axs:
         ax.axvline(d['epoch_elegida'],color=MORADO,linestyle='--',linewidth=1.2);ax.set_xlabel('Época');ax.grid(color='#E6EBEF')
         ax.spines[['top','right']].set_visible(False);ax.tick_params(length=0)

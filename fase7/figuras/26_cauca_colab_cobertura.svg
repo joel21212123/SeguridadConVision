@@ -231,26 +231,26 @@ L 575.28 77.76
    </g>
    <g id="legend_1">
     <g id="patch_13">
-     <path d="M 95.58 202.066406 
-L 117.58 202.066406 
-L 117.58 194.366406 
-L 95.58 194.366406 
+     <path d="M 263.838906 64.045944 
+L 285.838906 64.045944 
+L 285.838906 56.345944 
+L 263.838906 56.345944 
 z
 " style="fill: #286193"/>
     </g>
     <g id="text_17">
-     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="126.38" y="202.066406" transform="rotate(-0 126.38 202.066406)">Caja</text>
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="294.638906" y="64.045944" transform="rotate(-0 294.638906 64.045944)">Caja</text>
     </g>
     <g id="patch_14">
-     <path d="M 95.58 218.212344 
-L 117.58 218.212344 
-L 117.58 210.512344 
-L 95.58 210.512344 
+     <path d="M 340.857812 64.045944 
+L 362.857812 64.045944 
+L 362.857812 56.345944 
+L 340.857812 56.345944 
 z
 " style="fill: #7457a6"/>
     </g>
     <g id="text_18">
-     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="126.38" y="218.212344" transform="rotate(-0 126.38 218.212344)">Pose</text>
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="371.657812" y="64.045944" transform="rotate(-0 371.657812 64.045944)">Pose</text>
     </g>
    </g>
   </g>

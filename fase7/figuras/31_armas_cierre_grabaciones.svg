@@ -269,26 +269,26 @@ L 615.6 259.2
    </g>
    <g id="legend_1">
     <g id="patch_11">
-     <path d="M 244.135547 105.658594 
-L 262.135547 105.658594 
-L 262.135547 99.358594 
-L 244.135547 99.358594 
+     <path d="M 244.135547 79.063481 
+L 262.135547 79.063481 
+L 262.135547 72.763481 
+L 244.135547 72.763481 
 z
 " style="fill: #286193"/>
     </g>
     <g id="text_18">
-     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="269.335547" y="105.658594" transform="rotate(-0 269.335547 105.658594)">Una muestra</text>
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="269.335547" y="79.063481" transform="rotate(-0 269.335547 79.063481)">Una muestra</text>
     </g>
     <g id="patch_12">
-     <path d="M 345.441797 105.658594 
-L 363.441797 105.658594 
-L 363.441797 99.358594 
-L 345.441797 99.358594 
+     <path d="M 345.441797 79.063481 
+L 363.441797 79.063481 
+L 363.441797 72.763481 
+L 345.441797 72.763481 
 z
 " style="fill: #7457a6"/>
     </g>
     <g id="text_19">
-     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="370.641797" y="105.658594" transform="rotate(-0 370.641797 105.658594)">Dos consecutivas</text>
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="370.641797" y="79.063481" transform="rotate(-0 370.641797 79.063481)">Dos consecutivas</text>
     </g>
    </g>
   </g>

@@ -25,7 +25,7 @@ def main():
   v=[100*r['cobertura'][q][k] for q in s];pos=x+(-.18 if j==0 else .18)
   ax.bar(pos,v,.32,color=c,label=l)
   for p,n in zip(pos,v):ax.text(p,n+1.8,f'{n:.1f}%'.replace('.',','),ha='center',fontsize=9,color=TINTA)
- ax.set_xticks(x,names);ax.set_ylim(0,116);ax.set_ylabel('Cobertura promedio (%)');ax.legend(frameon=False)
+ ax.set_xticks(x,names);ax.set_ylim(0,116);ax.set_ylabel('Cobertura promedio (%)');ax.legend(loc='lower center',bbox_to_anchor=(.5,1.01),ncol=2,frameon=False)
  fig.subplots_adjust(left=.14,right=.94,bottom=.2,top=.73)
  guardar(fig,'26_cauca_colab_cobertura','Fuente: informe Colab; proporción de muestras con caja / pose válida, no exactitud de la alarma.')
 if __name__=='__main__':main()

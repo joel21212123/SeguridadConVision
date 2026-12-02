@@ -493,22 +493,22 @@ L 676.8 264.96
    </g>
    <g id="legend_1">
     <g id="line2d_50">
-     <path d="M 534.2925 241.55375 
-L 542.2925 241.55375 
-L 550.2925 241.55375 
+     <path d="M 534.2925 175.69625 
+L 542.2925 175.69625 
+L 550.2925 175.69625 
 " style="fill: none; stroke: #167a70; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_27">
-     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="556.6925" y="244.35375" transform="rotate(-0 556.6925 244.35375)">Exactitud equilibrada macro</text>
+     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="556.6925" y="178.49625" transform="rotate(-0 556.6925 178.49625)">Exactitud equilibrada macro</text>
     </g>
     <g id="line2d_51">
-     <path d="M 534.2925 253.29625 
-L 542.2925 253.29625 
-L 550.2925 253.29625 
+     <path d="M 534.2925 187.43875 
+L 542.2925 187.43875 
+L 550.2925 187.43875 
 " style="fill: none; stroke: #b44d48; stroke-width: 1.5; stroke-linecap: square"/>
     </g>
     <g id="text_28">
-     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="556.6925" y="256.09625" transform="rotate(-0 556.6925 256.09625)">Falsos positivos macro</text>
+     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="556.6925" y="190.23875" transform="rotate(-0 556.6925 190.23875)">Falsos positivos macro</text>
     </g>
    </g>
   </g>

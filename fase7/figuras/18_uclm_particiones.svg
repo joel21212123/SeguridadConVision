@@ -271,37 +271,37 @@ L 563.04 77.76
    </g>
    <g id="legend_1">
     <g id="patch_16">
-     <path d="M 461.683594 96.018281 
-L 483.683594 96.018281 
-L 483.683594 88.318281 
-L 461.683594 88.318281 
+     <path d="M 183.309922 64.045944 
+L 205.309922 64.045944 
+L 205.309922 56.345944 
+L 183.309922 56.345944 
 z
 " style="fill: #286193"/>
     </g>
     <g id="text_20">
-     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="492.483594" y="96.018281" transform="rotate(-0 492.483594 96.018281)">Pistola</text>
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="214.109922" y="64.045944" transform="rotate(-0 214.109922 64.045944)">Pistola</text>
     </g>
     <g id="patch_17">
-     <path d="M 461.683594 112.164219 
-L 483.683594 112.164219 
-L 483.683594 104.464219 
-L 461.683594 104.464219 
+     <path d="M 272.121172 64.045944 
+L 294.121172 64.045944 
+L 294.121172 56.345944 
+L 272.121172 56.345944 
 z
 " style="fill: #7457a6"/>
     </g>
     <g id="text_21">
-     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="492.483594" y="112.164219" transform="rotate(-0 492.483594 112.164219)">Arma larga</text>
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="302.921172" y="64.045944" transform="rotate(-0 302.921172 64.045944)">Arma larga</text>
     </g>
     <g id="patch_18">
-     <path d="M 461.683594 128.310156 
-L 483.683594 128.310156 
-L 483.683594 120.610156 
-L 461.683594 120.610156 
+     <path d="M 385.577578 64.045944 
+L 407.577578 64.045944 
+L 407.577578 56.345944 
+L 385.577578 56.345944 
 z
 " style="fill: #167a70"/>
     </g>
     <g id="text_22">
-     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="492.483594" y="128.310156" transform="rotate(-0 492.483594 128.310156)">Sin arma</text>
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="416.377578" y="64.045944" transform="rotate(-0 416.377578 64.045944)">Sin arma</text>
     </g>
    </g>
   </g>

@@ -12,6 +12,6 @@ def main():
    if n:ax.text(i,bottom[i]+n/2,str(n),ha='center',va='center',color='white',fontweight='bold')
   bottom+=v
  ax.set_xticks(x,['Train · V1','Val · V3','Test · V2/V4']);ax.set_ylabel('Cuadros');ax.set_ylim(0,150)
- ax.legend(loc='upper right',frameon=False);fig.subplots_adjust(left=.14,right=.92,bottom=.2,top=.73)
+ ax.legend(loc='lower center',bbox_to_anchor=(.5,1.01),ncol=3,frameon=False);fig.subplots_adjust(left=.14,right=.92,bottom=.2,top=.73)
  guardar(fig,'18_uclm_particiones','Fuente: manifiesto de cuadros. Validación sin pistolas; grabaciones en luz alta.')
 if __name__=='__main__':main()

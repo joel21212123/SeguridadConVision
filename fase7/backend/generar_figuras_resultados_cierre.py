@@ -7,7 +7,7 @@ def grouped(title,sub,labels,lists,names,colors,filename,foot,ylim=116,ylabel='P
         pos=x+(j-(len(lists)-1)/2)*w
         ax.bar(pos,v,w*.92,label=name,color=c)
         for p,n in zip(pos,v): ax.text(p,n+ylim*.018,f'{n:.1f}'.replace('.',',') if ylabel=='Porcentaje (%)' else str(n),ha='center',fontweight='bold',fontsize=9,color=TINTA)
-    ax.set_xticks(x,labels);ax.set_ylim(0,ylim);ax.set_ylabel(ylabel);ax.legend(frameon=False,loc='upper center',ncol=len(lists),fontsize=9)
+    ax.set_xticks(x,labels);ax.set_ylim(0,ylim);ax.set_ylabel(ylabel);ax.legend(frameon=False,loc='lower center',bbox_to_anchor=(.5,1.01),ncol=len(lists),fontsize=9)
     ax.spines[['top','right']].set_visible(False);ax.set_axisbelow(True);ax.grid(axis='y',alpha=.18)
     fig.subplots_adjust(left=.12,right=.95,bottom=.2,top=.72);guardar(fig,filename,foot)
 def main():

@@ -287,26 +287,26 @@ L 615.6 259.2
    </g>
    <g id="legend_1">
     <g id="patch_13">
-     <path d="M 260.720156 105.658594 
-L 278.720156 105.658594 
-L 278.720156 99.358594 
-L 260.720156 99.358594 
+     <path d="M 260.720156 79.063481 
+L 278.720156 79.063481 
+L 278.720156 72.763481 
+L 260.720156 72.763481 
 z
 " style="fill: #286193"/>
     </g>
     <g id="text_20">
-     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="285.920156" y="105.658594" transform="rotate(-0 285.920156 105.658594)">Clip completo</text>
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="285.920156" y="79.063481" transform="rotate(-0 285.920156 79.063481)">Clip completo</text>
     </g>
     <g id="patch_14">
-     <path d="M 365.788125 105.658594 
-L 383.788125 105.658594 
-L 383.788125 99.358594 
-L 365.788125 99.358594 
+     <path d="M 365.788125 79.063481 
+L 383.788125 79.063481 
+L 383.788125 72.763481 
+L 365.788125 72.763481 
 z
 " style="fill: #7457a6"/>
     </g>
     <g id="text_21">
-     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="390.988125" y="105.658594" transform="rotate(-0 390.988125 105.658594)">Ventanas</text>
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="390.988125" y="79.063481" transform="rotate(-0 390.988125 79.063481)">Ventanas</text>
     </g>
    </g>
   </g>

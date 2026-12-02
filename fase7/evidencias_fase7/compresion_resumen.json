@@ -1,0 +1,29 @@
+{
+  "videos": 300,
+  "bytes_original": 91539597,
+  "bytes_final": 85973151,
+  "modos": {
+    "original_mas_pequeno": 85,
+    "comprimido": 215
+  },
+  "particiones": {
+    "train": 212,
+    "test": 42,
+    "val": 15,
+    "excluido_sin_fuente": 31
+  },
+  "ahorro_porcentaje": 6.08,
+  "parametros": {
+    "crf": 20,
+    "ssim_min": 0.97,
+    "resolucion": "original",
+    "fps": "original",
+    "audio": "copia_sin_recodificar"
+  },
+  "revision": "ff83b7c521e5ca4eb67a212cc42dbc54f39d6290",
+  "ssim_minimo_candidatos": 0.982593,
+  "zip_sha256": "c33b8ce75d004f32bdc23fb479cebbf7cad14b89a2adbbe01b19311b472a3073",
+  "zip_bytes": 86338495,
+  "dataset_drive": "https://drive.google.com/file/d/1a0dTrfKSFQOSToOjMGxF7lAua11cTbIg/view?usp=drivesdk",
+  "pruebas_automatizadas": 6
+}

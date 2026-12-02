@@ -1,0 +1,146 @@
+[
+  {
+    "archivo": "fi001.mp4",
+    "puntaje_original": 0.8253743954198209,
+    "puntaje_comprimido": 0.8253743954198209,
+    "misma_decision": true
+  },
+  {
+    "archivo": "fi002.mp4",
+    "puntaje_original": 0.4125343988616529,
+    "puntaje_comprimido": 0.41287097860718164,
+    "misma_decision": true
+  },
+  {
+    "archivo": "fi003.mp4",
+    "puntaje_original": 0.9225266513051953,
+    "puntaje_comprimido": 0.9225266513051953,
+    "misma_decision": true
+  },
+  {
+    "archivo": "fi004.mp4",
+    "puntaje_original": 0.9636089589861622,
+    "puntaje_comprimido": 0.9636089589861622,
+    "misma_decision": true
+  },
+  {
+    "archivo": "fi005.mp4",
+    "puntaje_original": 0.6409842935842405,
+    "puntaje_comprimido": 0.6409842935842405,
+    "misma_decision": true
+  },
+  {
+    "archivo": "fi006.mp4",
+    "puntaje_original": 0.6444433786350625,
+    "puntaje_comprimido": 0.6429828902666226,
+    "misma_decision": true
+  },
+  {
+    "archivo": "fi007.mp4",
+    "puntaje_original": 0.5331151820467996,
+    "puntaje_comprimido": 0.5331151820467996,
+    "misma_decision": true
+  },
+  {
+    "archivo": "fi008.mp4",
+    "puntaje_original": 0.5151164826326936,
+    "puntaje_comprimido": 0.5151164826326936,
+    "misma_decision": true
+  },
+  {
+    "archivo": "fi009.mp4",
+    "puntaje_original": 0.6542755858139612,
+    "puntaje_comprimido": 0.6542755858139612,
+    "misma_decision": true
+  },
+  {
+    "archivo": "fi010.mp4",
+    "puntaje_original": 0.6896881268771393,
+    "puntaje_comprimido": 0.6896881268771393,
+    "misma_decision": true
+  },
+  {
+    "archivo": "fi011.mp4",
+    "puntaje_original": 0.5876730680455716,
+    "puntaje_comprimido": 0.5880270262113253,
+    "misma_decision": true
+  },
+  {
+    "archivo": "fi012.mp4",
+    "puntaje_original": 0.5787501446465737,
+    "puntaje_comprimido": 0.5787501446465737,
+    "misma_decision": true
+  },
+  {
+    "archivo": "nofi001.mp4",
+    "puntaje_original": 0.6235354162714896,
+    "puntaje_comprimido": 0.621091158275964,
+    "misma_decision": true
+  },
+  {
+    "archivo": "nofi002.mp4",
+    "puntaje_original": 0.31231289181306066,
+    "puntaje_comprimido": 0.31133419386410444,
+    "misma_decision": true
+  },
+  {
+    "archivo": "nofi003.mp4",
+    "puntaje_original": 0.57300313457039,
+    "puntaje_comprimido": 0.5754507291645459,
+    "misma_decision": true
+  },
+  {
+    "archivo": "nofi004.mp4",
+    "puntaje_original": 0.37330201568908705,
+    "puntaje_comprimido": 0.37972984297040824,
+    "misma_decision": true
+  },
+  {
+    "archivo": "nofi005.mp4",
+    "puntaje_original": 0.38139518812072676,
+    "puntaje_comprimido": 0.3741957657636563,
+    "misma_decision": true
+  },
+  {
+    "archivo": "nofi006.mp4",
+    "puntaje_original": 0.4452956927219277,
+    "puntaje_comprimido": 0.44724892992355836,
+    "misma_decision": true
+  },
+  {
+    "archivo": "nofi007.mp4",
+    "puntaje_original": 0.2147012527576822,
+    "puntaje_comprimido": 0.2143761385376623,
+    "misma_decision": true
+  },
+  {
+    "archivo": "nofi008.mp4",
+    "puntaje_original": 0.3698411846212708,
+    "puntaje_comprimido": 0.36555880238665456,
+    "misma_decision": true
+  },
+  {
+    "archivo": "nofi009.mp4",
+    "puntaje_original": 0.7429140234788256,
+    "puntaje_comprimido": 0.7429140234788256,
+    "misma_decision": true
+  },
+  {
+    "archivo": "nofi010.mp4",
+    "puntaje_original": 0.29226383497369834,
+    "puntaje_comprimido": 0.2917971557222958,
+    "misma_decision": true
+  },
+  {
+    "archivo": "nofi011.mp4",
+    "puntaje_original": 0.5147150069488068,
+    "puntaje_comprimido": 0.5190176137816475,
+    "misma_decision": true
+  },
+  {
+    "archivo": "nofi012.mp4",
+    "puntaje_original": 0.5806521116257922,
+    "puntaje_comprimido": 0.5814305857691443,
+    "misma_decision": true
+  }
+]

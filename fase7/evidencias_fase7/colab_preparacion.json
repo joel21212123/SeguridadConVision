@@ -1,0 +1,13 @@
+{
+  "pretrained": "R3D_18_Weights.KINETICS400_V1",
+  "torch": "2.9.1+cpu",
+  "torchvision": "0.24.1+cpu",
+  "inference_shape": [
+    1,
+    512
+  ],
+  "smoke_videos": 6,
+  "smoke_epochs": 3,
+  "full_colab_training_executed": false,
+  "limitations": "Prueba de ejecuci\u00f3n; no mide precisi\u00f3n representativa"
+}

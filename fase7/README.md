@@ -1,0 +1,62 @@
+# Fase 7 — Entrenamiento y evaluación de IA
+
+Esta carpeta contiene el trabajo autónomo de la Fase 7, en la rama
+`codex/fase7-entrenamiento`. El modelo actual del monitor permanece intacto.
+
+## Colab: ejecutar el candidato de video
+
+Abra **ENTRENAR_COLAB.ipynb** desde su copia en Drive o importe el archivo a Colab.
+
+1. Seleccione Entorno de ejecución → Cambiar tipo de entorno de ejecución → GPU
+   T4, si Colab la ofrece. No se garantiza disponibilidad gratuita de GPU.
+2. Ejecute todas las celdas y autorice a Colab a montar su Drive.
+3. El notebook lee el acceso temporal desde la carpeta privada
+   `SeguridadConVision_Entrenamiento/fase7`. El archivo de acceso está separado
+   del notebook y de GitHub; sólo permite leer el dataset y caduca en 24 horas.
+4. Los videos se descargan de Supabase y se verifican por SHA256. El modelo,
+   los rasgos reanudables y los informes se guardan en la subcarpeta `resultados`
+   y `cache` de esa carpeta de Drive.
+
+El notebook incluye el código necesario: no pide acceso al repositorio privado.
+Si la instalación de paquetes pide reiniciar la sesión, reiníciela y ejecute
+desde la primera celda. Si el acceso caducó, renueve el token de lectura según
+`SUPABASE_FASE7.md`. No publique el archivo de acceso.
+
+## Qué se entrena
+
+Se prueba **R3D-18 preentrenado en Kinetics-400** como extractor congelado. Se
+entrena una cabeza clasificadora para pelea/no pelea; no se ajustan todas las
+capas del extractor. Es un candidato distinto de la referencia de flujo óptico.
+Usa 16 cuadros por clip, transformación oficial y una caché de rasgos para
+reanudar después de una interrupción de Colab.
+
+La media y escala se ajustan sólo con train. La época y el umbral se seleccionan
+con validación usando exactitud equilibrada y penalización de falsos positivos;
+test no se utiliza para elegir parámetros. Ningún resultado activa el modelo
+en el monitor. La GPU sólo se usa para extraer rasgos; la cabeza pequeña se
+entrena en CPU sobre esos rasgos.
+
+Dataset inicial: 300 videos, 212 train, 15 validación y 42 test. Se conservan,
+pero excluyen, 31 clips con fuente ausente o ambigua. Los grupos se separan por
+fuente. El test histórico ya se consultó en el proyecto: falta una prueba nueva
+con cámaras y grabaciones externas.
+
+Se comprobó en este entorno la carga de pesos oficiales, la inferencia y una
+ejecución completa con seis clips y tres épocas. Esa prueba pequeña sólo valida
+el código; no mide precisión representativa. El entrenamiento completo en la
+sesión de Colab del usuario todavía debe ejecutarse.
+
+Los resultados deben compararse con el modelo actual, especialmente falsas
+alarmas y omisiones. Antes de Fase 8 faltará medir también latencia y memoria
+en las cámaras objetivo. Este lote no entrena armas, caídas ni audio de disparos.
+
+Modelo oficial: https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.video.r3d_18.html
+Límites de Colab: https://research.google.com/colaboratory/faq.html
+
+## Otros archivos
+
+- `SUPABASE_FASE7.md`: almacenamiento, accesos, descarga y revocación.
+- `VIDEOS_NUBE_FASE7.md`: preparación y compresión del primer lote.
+- `ENTRENAR_VIDEOS_SUPABASE.ipynb`: referencia histórica de flujo óptico.
+- `evidencias_fase7/`: resultados y comprobaciones de preparación.
+- `backend/`: descarga, compresión y entrenadores.

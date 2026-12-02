@@ -1,0 +1,71 @@
+{
+  "estado": "verificado",
+  "ejecucion_utc": "20261202_204841_363793",
+  "archivos": 215,
+  "muestras_armas_elegibles": 941,
+  "segundos_total_etapas": 238.03780580099965,
+  "audio_alarmas_por_categoria": {
+    "casual": 4,
+    "gunshot": 19,
+    "siren": 1
+  },
+  "cauca_alarmas_por_actividad": {
+    "Fall backwards": {
+      "total": 2,
+      "clip": 2,
+      "ventanas": 2
+    },
+    "Fall forward": {
+      "total": 2,
+      "clip": 0,
+      "ventanas": 1
+    },
+    "Fall left": {
+      "total": 2,
+      "clip": 2,
+      "ventanas": 2
+    },
+    "Fall right": {
+      "total": 2,
+      "clip": 2,
+      "ventanas": 2
+    },
+    "Fall sitting": {
+      "total": 2,
+      "clip": 2,
+      "ventanas": 2
+    },
+    "Hop": {
+      "total": 2,
+      "clip": 0,
+      "ventanas": 0
+    },
+    "Kneel": {
+      "total": 2,
+      "clip": 0,
+      "ventanas": 1
+    },
+    "Pick up object": {
+      "total": 2,
+      "clip": 0,
+      "ventanas": 1
+    },
+    "Sit down": {
+      "total": 2,
+      "clip": 0,
+      "ventanas": 0
+    },
+    "Walk": {
+      "total": 2,
+      "clip": 0,
+      "ventanas": 0
+    }
+  },
+  "sha256": {
+    "cierre_colab_informe.json": "97ebd4a04f7e2131fb6ee834b4c2e85ee4e37417c75a130a051a537a303dfbc3",
+    "cierre_colab_predicciones_armas.json": "26b328b6122dc6ab26a022f2bc19c12f8adccadb4304cb8adeb18245588477eb",
+    "cierre_colab_predicciones_audio.json": "43b59a6ddcdc9d623acb01b39ba328b410c04a636f3926b3ab8737aa0a09d9db",
+    "cierre_colab_predicciones_caidas.json": "c365fd2850fab02ff1fc0cb7d01c76d73306057b93abb8befe430b708fd8f040"
+  },
+  "alcance": "Recalculo de predicciones exportadas; no nueva inferencia independiente."
+}

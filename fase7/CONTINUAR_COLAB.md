@@ -122,3 +122,7 @@ if p.wait() != 0:
 ```
 
 Los resultados y predicciones se guardan en `resultados_cierre_fase7/<ejecución>/`. El informe se actualiza por etapa; la celda continúa si una etapa produce error y devuelve estado no exitoso al final. Si hay que repetir únicamente una etapa, agregar a `cmd` antes de ejecutarlo `["--etapas", "audio"]`, `["--etapas", "caidas"]` o `["--etapas", "armas"]`. No sobrescribe informes o pesos anteriores. En CPU puede tardar más.
+
+## Cierre registrado (02/12/2026)
+
+La celda anterior finalizó en GPU y se verificaron los cuatro archivos de la ejecución `20261202_204841_363793`. No hace falta repetirla. Consulte [el resultado final](INFORME_TECNICO_FASE7.md#23-resultados-finales-y-decisión-de-cierre-02122026) y el [contrato experimental](CONTRATO_INTEGRACION_FASE8.md). Para la siguiente fase, no activar candidatos experimentales en producción sin validación independiente.

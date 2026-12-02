@@ -4,9 +4,9 @@
 **Responsable:** Cristopher Saldaña  
 **Rama:** `Joel/fase7-entrenamiento`  
 **Última actualización:** 2 de diciembre de 2026 (hora de Perú)  
-**Estado:** en desarrollo; informe acumulativo, no entrega final.
+**Estado:** cierre técnico académico completado; candidatos experimentales no autorizados para producción.
 
-Este documento reúne las decisiones, implementaciones, pruebas, errores, correcciones y evidencias de la Fase 7. Los resultados todavía pendientes se indican expresamente. Se mantiene el modelo actual del monitor sin cambios hasta que exista un candidato evaluado para la Fase 8.
+Este documento reúne las decisiones, implementaciones, pruebas, errores, correcciones y evidencias de la Fase 7. Las secciones 1–22 conservan la secuencia histórica de trabajo; sus pendientes de ejecución quedan resueltos en la sección 23 cuando corresponde. Se mantiene el modelo actual sin cambios: la evaluación final no autoriza activar los candidatos en producción.
 
 ## 1. Objetivo y alcance
 
@@ -824,7 +824,7 @@ El umbral 0,60 y el artefacto original no cambian. Ventanas de 4 s con paso de 1
 
 ![Figura 27. Audio por ventana](figuras/27_audio_replay.svg)
 
-La repetición local usó scikit-learn 1.8 y generó advertencia de compatibilidad con el artefacto entrenado en 1.6.1. Por ello se reproduce en el entorno Colab con versión fijada. Los cinco episodios falsos se observaron en 660,50 s de clips negativos; su extrapolación aritmética (27,25 episodios/hora) no equivale a una medición sobre una hora continua. No hay etiqueta de instante exacto del evento. Se descarta activación automática. Evidencias: [métricas](evidencias_fase7/audio_replay_local.json), [predicciones](evidencias_fase7/audio_replay_local_predicciones.json).
+La repetición local usó scikit-learn 1.8 y generó advertencia de compatibilidad con el artefacto entrenado en 1.6.1. Por ello se reprodujo en Colab con versión fijada (véase sección 23). Los cinco episodios falsos se observaron en 660,50 s de clips negativos; su extrapolación aritmética (27,25 episodios/hora) no equivale a una medición sobre una hora continua. No hay etiqueta de instante exacto del evento. Se descarta activación automática. Evidencias: [métricas](evidencias_fase7/audio_replay_local.json), [predicciones](evidencias_fase7/audio_replay_local_predicciones.json).
 
 ### 22.2 Armas: grabaciones completas del test UCLM
 
@@ -832,13 +832,13 @@ Se recuperaron las 26 grabaciones del test ya consultado de UCLM, verificando la
 
 ![Figura 28. Compresión UCLM completa](figuras/28_uclm_continuo_compresion.svg)
 
-231 744 819 bytes originales → 180 782 457 bytes de video H.264 (21,99 % de ahorro; SSIM mínimo 0,991084). ZIP con manifiesto/anotaciones: 182 563 007 bytes, dividido en dos partes verificadas SHA256. Exposición negativa total: 89,06 s; positiva: 156,08 s. La evaluación fijada toma cinco muestras/s y umbral 0,05 ya existente, compara alarma de una muestra frente a una regla diagnóstica fija de dos muestras consecutivas. Reporta resultados por muestra, grabación, intervalos anotados, retraso respecto a visibilidad y episodios falsos; no considera cuadros sin anotación de un video positivo como negativos confirmados. La corta exposición negativa impide deducir una tasa real de vigilancia. Resultados de inferencia pendientes de Colab.
+231 744 819 bytes originales → 180 782 457 bytes de video H.264 (21,99 % de ahorro; SSIM mínimo 0,991084). ZIP con manifiesto/anotaciones: 182 563 007 bytes, dividido en dos partes verificadas SHA256. Exposición negativa total: 89,06 s; positiva: 156,08 s. La evaluación fijada toma cinco muestras/s y umbral 0,05 ya existente, compara alarma de una muestra frente a una regla diagnóstica fija de dos muestras consecutivas. Reporta resultados por muestra, grabación, intervalos anotados, retraso respecto a visibilidad y episodios falsos; no considera cuadros sin anotación de un video positivo como negativos confirmados. La corta exposición negativa impide deducir una tasa real de vigilancia. Resultados de inferencia en sección 23.
 
 Evidencias: [manifiesto](evidencias_fase7/uclm_continuo_manifest.json), [configuración y huellas](evidencias_fase7/uclm_continuo_config.json).
 
 ### 22.3 Caídas: repetición y transferencia
 
-Con el candidato de CAUCAFall V2 congelado a 0,90, se evalúan ventanas de 6 s, paso de 2 s, sobre los 20 clips test de CAUCAFall y 64 clips de GMDCSA ya consultados (corpus distinto no usado para ajustar este candidato). No son una nueva prueba ciega. Se comparan clip completo y ventanas; se registra cobertura y se conservan omisiones, incluida falta de cobertura. No hay etiquetado temporal exacto de caídas para calcular latencia. El servidor de UR Fall devolvió descargas incompletas durante los intentos; no se usaron datos parciales. Resultados pendientes de Colab.
+Con el candidato de CAUCAFall V2 congelado a 0,90, se evalúan ventanas de 6 s, paso de 2 s, sobre los 20 clips test de CAUCAFall y 64 clips de GMDCSA ya consultados (corpus distinto no usado para ajustar este candidato). No son una nueva prueba ciega. Se comparan clip completo y ventanas; se registra cobertura y se conservan omisiones, incluida falta de cobertura. No hay etiquetado temporal exacto de caídas para calcular latencia. El servidor de UR Fall devolvió descargas incompletas durante los intentos; no se usaron datos parciales. Resultados en sección 23.
 
 ### 22.4 Correlación y revisión humana
 
@@ -848,4 +848,50 @@ Pasaron 12 pruebas del correlador y 10 del evaluador de cierre. La ejecución de
 
 ### 22.5 Estado del cierre
 
-Los pesos experimentales anteriores se conservan. El paquete de evaluación y las dos partes UCLM están en Drive privado. Ejecutar la última celda de [CONTINUAR_COLAB.md](CONTINUAR_COLAB.md); los resultados se guardan por ejecución en `resultados_cierre_fase7/`. No se declara finalizada la evaluación hasta recibir ese informe. El cierre académico del prototipo no acredita un producto de seguridad: faltan nuevos corpus autorizados, anotaciones específicas de asaltos y accidentes domésticos, cámaras objetivo y exposición normal prolongada. Las señales visibles no diagnostican infarto ni prueban robo, muerte o lesión.
+Los pesos experimentales anteriores se conservan. El paquete de evaluación y las dos partes UCLM están en Drive privado. Ejecutar la última celda de [CONTINUAR_COLAB.md](CONTINUAR_COLAB.md); los resultados se guardan por ejecución en `resultados_cierre_fase7/`. El informe llegó y se verificó; véase la sección 23. El cierre académico del prototipo no acredita un producto de seguridad: faltan nuevos corpus autorizados, anotaciones específicas de asaltos y accidentes domésticos, cámaras objetivo y exposición normal prolongada. Las señales visibles no diagnostican infarto ni prueban robo, muerte o lesión.
+
+## 23. Resultados finales y decisión de cierre (02/12/2026)
+
+La última ejecución finalizó en GPU CUDA 0, con 105 clips de audio, 84 clips de caídas y 26 grabaciones de armas (215 archivos; todos procesados). Tiempo sumado de etapas: 238,04 s (audio 13,79; caídas 116,09; armas 108,15). El directorio privado de salida es `resultados_cierre_fase7/20261202_204841_363793/` (15:48:41 de Perú al inicio). Se recuperaron informe y tres exportaciones de predicciones, se resguardaron sus huellas SHA256 y se recalcularon las métricas, alarmas, cobertura e intervalos: coincidencia con el informe. No es una nueva inferencia independiente.
+
+### 23.1 Audio por ventanas
+
+Se reproducen exactamente los resultados locales: VP 19, FN 2, FP 5, VN 79; sensibilidad 90,48 %, precisión 79,17 %, especificidad 94,05 %, F1 84,44 %. Los cinco falsos positivos corresponden a cuatro clips casuales y una sirena (ninguna explosión). En la evaluación previa por clip, FP=1 y F1=92,68 %. Por ventanas se conserva sensibilidad pero empeora precisión. La exposición negativa fue de 660,50 s y cinco episodios falsos; extrapolación matemática de 27,25/h, no medición de una hora real. No activar automáticamente.
+
+### 23.2 Caídas: prueba temporal y transferencia
+
+| Corpus y método | VP | FP | VN | FN | Recall | Precisión | Especificidad | F1 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| CAUCAFall, clip | 8 | 0 | 10 | 2 | 80 % | 100 % | 100 % | 88,89 % |
+| CAUCAFall, ventanas | 9 | 2 | 8 | 1 | 90 % | 81,82 % | 80 % | 85,71 % |
+| GMDCSA, clip | 26 | 3 | 29 | 6 | 81,25 % | 89,66 % | 90,63 % | 85,25 % |
+| GMDCSA, ventanas | 26 | 5 | 27 | 6 | 81,25 % | 83,87 % | 84,38 % | 82,54 % |
+
+![Figura 29. Sensibilidad y especificidad de caída en dos corpus](figuras/29_caidas_cierre_metricas.svg)
+
+La repetición del clip CAUCAFall coincide con el ensayo original. Se recuperó una de las dos caídas hacia delante con ventanas; los dos FP restantes son arrodillarse y recoger un objeto. La exactitud equilibrada cae del 90 al 85 %. En GMDCSA, las ventanas no mejoran sensibilidad y añaden dos FP; dos ventanas sin cobertura, ningún clip completo sin cobertura. La transferencia es diagnóstica, ya se consultó ese corpus.
+
+![Figura 30. Actividades que provocan alarmas en CAUCAFall](figuras/30_caidas_cierre_actividad.svg)
+
+Hubo 3 episodios falsos en 118,95 s negativos CAUCAFall y 5 en 298,48 s GMDCSA; extrapolaciones de 90,79/h y 60,31/h, respectivamente, con clips breves (no tasas operativas). No se dispone de instante exacto de caída. Resultados experimentales.
+
+### 23.3 Armas: prueba sobre grabaciones completas
+
+| Método | VP | FP | VN | FN | Recall | Especificidad | F1 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Una muestra, por muestra | 370 | 172 | 276 | 123 | 75,05 % | 61,61 % | 71,50 % |
+| Dos consecutivas, por muestra | 323 | 130 | 318 | 170 | 65,52 % | 70,98 % | 68,29 % |
+| Una muestra, por grabación | 16 | 10 | 0 | 0 | 100 % | 0 % | 76,19 % |
+| Dos consecutivas, por grabación | 16 | 9 | 1 | 0 | 100 % | 10 % | 78,05 % |
+
+![Figura 31. Alarmas por grabación e intervalos](figuras/31_armas_cierre_grabaciones.svg)
+
+![Figura 32. Desempeño por muestra](figuras/32_armas_cierre_muestras.svg)
+
+Las 941 muestras elegibles comprenden 493 cuadros anotados con arma visible y 448 muestras de grabaciones negativas. Cuadros no anotados de grabaciones positivas no se consideran negativos. La coincidencia localizada es **temporal** con la visibilidad anotada; no demuestra superposición espacial de cajas (IoU). Las dos reglas alertan dentro de intervalos en todas las 16 grabaciones positivas, pero la primera también alerta en todas las 10 negativas y la persistencia en 9. La segunda reduce episodios falsos de 42 a 25 en apenas 89,06 s negativos y reduce intervalos visibles detectados de 24/24 a 21/24. El retraso mediano del primer muestreo con alarma en los intervalos detectados es 0,10/0,20 s, respectivamente; no equivale a latencia extremo a extremo. Umbral 0,05 congelado, sin recalibración en este test. No se acepta para integración real.
+
+### 23.4 Conclusión final de Fase 7
+
+Se cierra el trabajo académico de preparación, entrenamiento, diagnóstico y documentación. Se mantienen todos los pesos como candidatos experimentales; el monitor actual está intacto. El resultado evidencia que los ensayos por clip no bastan para una aplicación de seguridad: repetir ventanas aumenta falsos positivos y una tasa de detección alta con alarmas indiscriminadas no es un resultado aceptable. En Fase 8 puede probarse el contrato de revisión con datos simulados u observación controlada, no activar alertas reales ni fusionar automáticamente con main. Continúan pendientes de investigación los asaltos específicos, las emergencias médicas y los accidentes infantiles: no existe validación específica para tales eventos. Antes del despliegue se requieren corpus nuevos, autorización de datos, cámaras objetivo, actividad normal prolongada y criterios de aceptación fijados sin mirar test.
+
+**Evidencias de cierre:** [informe](evidencias_fase7/cierre_colab_informe.json), [audio](evidencias_fase7/cierre_colab_predicciones_audio.json), [caídas](evidencias_fase7/cierre_colab_predicciones_caidas.json), [armas](evidencias_fase7/cierre_colab_predicciones_armas.json), [verificación](evidencias_fase7/cierre_colab_verificacion.json). Reproducir el recálculo sin GPU: `python fase7/backend/verificar_resultados_cierre.py`.

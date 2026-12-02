@@ -23,9 +23,9 @@ Cada fila contiene `camera`, `t`, `tipo`, `mensaje`, `señales` y `estado=experi
 | Módulo | Artefacto privado / método | Estado para producción |
 |---|---|---|
 | Agresión | R3D-18 v1/v2 | Experimental: V2 pierde recall histórico. |
-| Arma | YOLO26n / UCLM, test 57,81 % recall por cuadro en muestra | Rechazado para integración real; 7/10 negativas con alarma por grabación muestreada. |
-| Audio | SESA regresión logística, umbral 0,60 | Experimental; prueba por ventanas aumenta FP, falta exposición real. |
-| Caída | CAUCAFall V2 YOLO26n-pose + regresión logística, umbral 0,90 | Experimental: 8/10 positivos, omite caídas hacia delante. |
+| Arma | YOLO26n / UCLM, test 57,81 % recall por cuadro en muestra | Rechazado para integración real; grabaciones completas: 10/10 negativas con alarma; 9/10 con persistencia. |
+| Audio | SESA regresión logística, umbral 0,60 | Experimental: 19/21 positivos, 5/84 negativos con alarma por ventanas, falta exposición real. |
+| Caída | CAUCAFall V2 YOLO26n-pose + regresión logística, umbral 0,90 | Experimental: por ventanas 9/10 positivos y 2/10 FP; GMDCSA 26/32 positivos y 5/32 FP. |
 | Zona | Polígonos manuales y permanencia | Pruebas funcionales; calibración por cámara y escenario pendiente. |
 | Asalto / violencia asociada a robo | correlación de señales, sin clasificador específico de robo | Solo revisión; requiere datos anotados de evento real o actuado, evaluación independiente y autorización. |
 | Emergencia médica | caída/desplome visible | No diagnostica infarto ni lesión. |
@@ -37,3 +37,7 @@ Cada fila contiene `camera`, `t`, `tipo`, `mensaje`, `señales` y `estado=experi
 - Guardar eventos, no grabaciones privadas innecesarias; control de acceso, retención, autorización y revisión humana.
 - Probar actividad normal prolongada (horas, nuevos lugares e iluminación), simulaciones seguras, falsos positivos y omisiones por evento; establecer criterios de aceptación antes de evaluar un corpus nuevo.
 - Mantener modo experimental por defecto y separar pruebas de producción. No fusionar automáticamente la rama con main.
+
+## Decisión de cierre de la Fase 7
+
+La evaluación de 215 archivos finalizó y fue verificada. El contrato sirve para una demostración experimental con revisión humana. No se integra automáticamente ningún candidato ni se implementa detección específica de asalto, diagnóstico médico o edad infantil. Ver [informe final](INFORME_TECNICO_FASE7.md#23-resultados-finales-y-decisión-de-cierre-02122026).

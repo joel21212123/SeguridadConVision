@@ -74,7 +74,7 @@ Comprueba que al cruzar esa zona:
 
 Verifican que la geometría, las entradas y los tiempos de espera funcionen independientemente del modelo de IA.
 
-## Fase 7 — Entrenamiento y evaluación de IA (en desarrollo)
+## Fase 7 — Entrenamiento y evaluación de IA (cierre académico)
 
 El objetivo es aportar alertas de seguridad integral en viviendas y lugares de trabajo: asaltos, violencia asociada a robos, emergencias visibles y accidentes domésticos. Se buscan señales observables, no diagnósticos médicos ni determinaciones de delito. El trabajo se encuentra en [`fase7/`](fase7/README.md), en la rama `Joel/fase7-entrenamiento`.
 
@@ -87,8 +87,8 @@ El objetivo es aportar alertas de seguridad integral en viviendas y lugares de t
 - **Seguridad integral:** 64 clips GMDCSA24 de caídas y actividades normales (445,23 → 163,99 MB), 60 imágenes sintéticas de armas anotadas y 585 clips SESA de audio, en Drive privado. Colab completó YOLO26n-pose para caída (6/8 positivos), YOLO26n para armas visibles (2/9 positivos) y audio (19/21 positivos; 1/84 falsas alarmas en test). Los tres son experimentales; el detector de armas sintético no se acepta para integración. Las reglas de zonas de riesgo pasaron pruebas funcionales.
 - **Nuevo candidato de armas:** 272 cuadros de 68 grabaciones actuadas UCLM, 168 cajas anotadas, sujetos separados; ZIP privado de 41,33 MB. YOLO26n entrenado: 37/64 positivos detectados por cuadro, 8/40 negativos con alarma. Por grabación muestreada, 15/16 positivas y 7/10 negativas con alarma; no integrar.
 - **Nuevo candidato de caídas:** CAUCAFall v5, 100 videos, 10 sujetos, 135,04→76,13 MB sin reducir resolución o FPS; YOLO26n-pose con trayectoria de caja de respaldo. Colab GPU completado: 8/10 caídas detectadas, 0/10 falsas alarmas en test, 100/100 clips con cobertura mínima. Experimental; dos caídas hacia delante omitidas.
-- **Evaluación de cierre:** pesos congelados; audio por ventanas (diagnóstico local: 19/21 detectados, 5 FP frente a 1 por clip), caída por ventanas y transferencia CAUCAFall–GMDCSA, y 26 videos UCLM completos (21,99 % de compresión; inferencia pendiente de Colab). 22 nuevas pruebas del evaluador y correlador aprobadas; 28 figuras acumuladas. Ver la última celda del cuaderno y el [contrato experimental de Fase 8](fase7/CONTRATO_INTEGRACION_FASE8.md).
-- **Pendientes:** completar la evaluación Colab, validar nuevos corpus y cámaras, ampliar datos autorizados de asaltos y riesgos domésticos; integrar sólo tras validación independiente. No se activa ningún candidato en el monitor.
+- **Evaluación de cierre verificada:** 215 archivos, 238,04 s GPU. Audio: 19/21 positivos y 5/84 FP. Caídas por ventanas: CAUCAFall 9/10 y 2/10 FP; GMDCSA 26/32 y 5/32 FP. Armas: 16/16 positivas con alarma temporal, 10/10 negativas con alarma (9/10 con persistencia). 32 figuras y métricas recalculadas a partir de predicciones. No se activa ningún candidato.
+- **Cierre académico:** completado el entrenamiento, diagnóstico y documentación; el [contrato experimental de Fase 8](fase7/CONTRATO_INTEGRACION_FASE8.md) requiere revisión humana. Pendiente de validación independiente con datos específicos de asaltos, accidentes domésticos y cámaras reales; no hay diagnóstico médico ni detector de delito.
 
 **Archivos principales:** [Informe técnico de Fase 7](fase7/INFORME_TECNICO_FASE7.md) · [Colab V1](fase7/ENTRENAR_COLAB.ipynb) · [Colab V2](fase7/ENTRENAR_COLAB_V2.ipynb) · [Continuar en el mismo Colab](fase7/CONTINUAR_COLAB.md) · [Configuración de Supabase](fase7/SUPABASE_FASE7.md) · [Preparación de videos](fase7/VIDEOS_NUBE_FASE7.md).
 

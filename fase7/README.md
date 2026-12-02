@@ -111,3 +111,5 @@ El 02/12/2026 finalizaron las tres etapas: audio (19/21 positivos, 1 FP), caída
 ## Siguiente candidato de armas con grabaciones anotadas
 
 Se prepararon 272 cuadros de 68 grabaciones académicas actuadas UCLM, separados por sujeto, con 168 cajas de armas y 104 negativos. El ZIP privado de Drive mide 41,33 MB. Nuevo piloto independiente de YOLO26n, sin resultados aún. Ver [sección 18](INFORME_TECNICO_FASE7.md#18-siguiente-candidato-de-armas-grabaciones-académicas-anotadas-uclm) y el bloque de continuación en Colab.
+
+**Resultado UCLM:** 15 épocas CPU; test por cuadro 37/64 positivos y 8/40 negativos con alarma; por grabación muestreada 15/16 positivas, pero 7/10 negativas con alarma. No cumple el requisito de validación. Véase sección 19 del informe; conservar el candidato sin integrar.

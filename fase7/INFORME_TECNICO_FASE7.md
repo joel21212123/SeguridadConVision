@@ -713,3 +713,27 @@ Limitaciones importantes: no hay pistolas de V3/V4 en el corpus; reservar V2 par
 Se preparó un entrenamiento independiente desde YOLO26n preentrenado, 15 épocas CPU o 20 GPU, tamaño de entrada 640, selección de pesos por validación y calibración de alarma exclusivamente en val (se maximiza especificidad sujeto a sensibilidad de 87,5 % si alcanzable). Se evaluarán mAP50 y mAP50-95 de cajas, matrices por cuadro y por grabación muestreada, y desglose por sujeto/categoría. El test sintético previo no se reutiliza para seleccionar parámetros. No existe todavía resultado medido de este candidato; se debe ejecutar en Colab. No se confunde presencia de arma con asalto ni se estima rendimiento en video continuo.
 
 Evidencias: [selección fija](evidencias_fase7/uclm_seleccion.json), [manifiesto](evidencias_fase7/uclm_manifest_armas.json), [resumen de preparación](evidencias_fase7/uclm_preparacion.json). Código de descarga por rangos, preparación y entrenamiento en backend. Se verificaron funciones de transformación de cajas, métricas, calibración y la integridad de los 272 archivos; los pesos nuevos aún no existen.
+
+## 19. Resultados del candidato UCLM (02/12/2026)
+
+El segundo piloto de armas terminó en Colab CPU (15 épocas, 1753,94 s, 29 min 14 s). Se recuperaron informes originales, calibración, predicciones y CSV de la carpeta privada `resultados_armas_reales/20261202_134124_307035`. Las métricas se recalcularon desde las predicciones y coincidieron exactamente. La calibración se hizo exclusivamente en val con umbral 0,05: el requisito de recall 87,5 % no se alcanzó (45,83 %).
+
+| Partición/unidad | N | VP | VN | FP | FN | Precisión | Recall | Especificidad | F1 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Val cuadros | 48 | 11 | 20 | 4 | 13 | 73,33 % | 45,83 % | 83,33 % | 56,41 % |
+| Test cuadros | 104 | 37 | 32 | 8 | 27 | 82,22 % | 57,81 % | 80,00 % | 67,89 % |
+| Test grabación muestreada | 26 | 15 | 3 | 7 | 1 | 68,18 % | 93,75 % | 30,00 % | 78,95 % |
+
+![Figura 19. Detecciones y errores UCLM](figuras/19_uclm_colab_errores.svg)
+
+La alarma agrupada por máximo de cuatro cuadros mejora sensibilidad, a costa de 7/10 grabaciones negativas con alarma; no mide video continuo. El test de cajas alcanzó mAP50 23,19 % y mAP50-95 7,73 %. No cabe interpretar el aumento de recall por cuadro (57,81 % frente a 22,22 % del piloto sintético) como una mejora controlada: difieren datos, sujetos, umbral y tamaños de prueba.
+
+Por categoría: 14/24 cuadros positivos de pistola, 23/40 de arma larga, 8/40 negativos activados. Por sujeto: V2 33/48 positivos (68,75 %); V4 4/16 (25 %). No es posible separar el efecto del participante de las diferencias de escena/categoría con estas muestras.
+
+![Figura 20. Sensibilidad por sujeto](figuras/20_uclm_colab_sujetos.svg)
+
+![Figura 21. Curva de validación de cajas UCLM](figuras/21_uclm_colab_validacion.svg)
+
+**Decisión:** candidato experimental no integrar; no satisface criterio de validación. Se preserva en Drive y no se reajusta con el test consultado. Se prioriza mejorar cobertura temporal de caídas con nuevos participantes y escenarios. Las métricas no prueban detección fiable de delitos, lesiones ni emergencias médicas.
+
+Evidencias: [informe](evidencias_fase7/uclm_colab_informe.json), [calibración](evidencias_fase7/uclm_colab_calibracion.json), [predicciones](evidencias_fase7/uclm_colab_predicciones.json), [CSV](evidencias_fase7/uclm_colab_results.csv).

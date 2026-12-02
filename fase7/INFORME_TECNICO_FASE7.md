@@ -808,3 +808,44 @@ El respaldo geométrico permitió producir 100/100 vectores válidos en este cor
 **Decisión:** candidato experimental, cumple la meta de validación por clip, pero no supera 80 % de sensibilidad en prueba. Mantener pesos en Drive y no activar en Fase 8. Siguiente hito: evaluar en videos continuos con anotaciones temporales y nuevas personas/escenarios, incluyendo caídas hacia delante y actividades confundibles; medir omisiones, alarmas falsas por hora y latencia. No diagnostica infartos, lesiones o incidentes infantiles.
 
 Evidencias: [informe](evidencias_fase7/cauca_colab_informe.json), [selección](evidencias_fase7/cauca_colab_seleccion_validacion.json), [predicciones](evidencias_fase7/cauca_colab_predicciones.json).
+
+## 22. Evaluación de cierre y preparación de Fase 8 (02/12/2026)
+
+Se congelan los candidatos existentes, sin reentrenar ni seleccionar umbrales sobre las pruebas consultadas. El objetivo es diagnosticar el cambio de comportamiento al pasar de clips/cuadros individuales a ventanas o grabaciones completas. No se trata de validación independiente ni de vigilancia operativa.
+
+### 22.1 Audio: repetición temporal de SESA
+
+El umbral 0,60 y el artefacto original no cambian. Ventanas de 4 s con paso de 1 s, disparo de alarma por clip si alguna ventana supera el umbral y agrupación de señales consecutivas. Comparación con los 105 clips test ya consultados:
+
+| Método | VP | FN | FP | VN | Recall | Precisión | F1 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Clip completo (Colab) | 19 | 2 | 1 | 83 | 90,48 % | 95 % | 92,68 % |
+| Ventanas (diagnóstico local) | 19 | 2 | 5 | 79 | 90,48 % | 79,17 % | 84,44 % |
+
+![Figura 27. Audio por ventana](figuras/27_audio_replay.svg)
+
+La repetición local usó scikit-learn 1.8 y generó advertencia de compatibilidad con el artefacto entrenado en 1.6.1. Por ello se reproduce en el entorno Colab con versión fijada. Los cinco episodios falsos se observaron en 660,50 s de clips negativos; su extrapolación aritmética (27,25 episodios/hora) no equivale a una medición sobre una hora continua. No hay etiqueta de instante exacto del evento. Se descarta activación automática. Evidencias: [métricas](evidencias_fase7/audio_replay_local.json), [predicciones](evidencias_fase7/audio_replay_local_predicciones.json).
+
+### 22.2 Armas: grabaciones completas del test UCLM
+
+Se recuperaron las 26 grabaciones del test ya consultado de UCLM, verificando las huellas originales frente al manifiesto anterior: 16 positivas, 10 negativas. Se conservan anotaciones por cuadro (24 intervalos consecutivos de visibilidad), resolución, FPS, duración y número de fotogramas. Los archivos siguen sujetos a CC BY-NC 3.0 y se guardan en Drive privado para el uso académico no comercial.
+
+![Figura 28. Compresión UCLM completa](figuras/28_uclm_continuo_compresion.svg)
+
+231 744 819 bytes originales → 180 782 457 bytes de video H.264 (21,99 % de ahorro; SSIM mínimo 0,991084). ZIP con manifiesto/anotaciones: 182 563 007 bytes, dividido en dos partes verificadas SHA256. Exposición negativa total: 89,06 s; positiva: 156,08 s. La evaluación fijada toma cinco muestras/s y umbral 0,05 ya existente, compara alarma de una muestra frente a una regla diagnóstica fija de dos muestras consecutivas. Reporta resultados por muestra, grabación, intervalos anotados, retraso respecto a visibilidad y episodios falsos; no considera cuadros sin anotación de un video positivo como negativos confirmados. La corta exposición negativa impide deducir una tasa real de vigilancia. Resultados de inferencia pendientes de Colab.
+
+Evidencias: [manifiesto](evidencias_fase7/uclm_continuo_manifest.json), [configuración y huellas](evidencias_fase7/uclm_continuo_config.json).
+
+### 22.3 Caídas: repetición y transferencia
+
+Con el candidato de CAUCAFall V2 congelado a 0,90, se evalúan ventanas de 6 s, paso de 2 s, sobre los 20 clips test de CAUCAFall y 64 clips de GMDCSA ya consultados (corpus distinto no usado para ajustar este candidato). No son una nueva prueba ciega. Se comparan clip completo y ventanas; se registra cobertura y se conservan omisiones, incluida falta de cobertura. No hay etiquetado temporal exacto de caídas para calcular latencia. El servidor de UR Fall devolvió descargas incompletas durante los intentos; no se usaron datos parciales. Resultados pendientes de Colab.
+
+### 22.4 Correlación y revisión humana
+
+Se implementó un correlador temporal de señales por cámara, con coincidencia en 5 s y supresión de repetición de 10 s. Arma visible, sonido compatible con disparo o agresión pueden originar una solicitud de revisión de posible incidente violento; caída + zona configurada puede originar revisión de posible caída en zona. No atribuye identidad, edad, delito, intención, diagnóstico ni lesión; ni fusiona scores de modelos como probabilidades. La ausencia de cobertura se reporta explícitamente. No se envían alertas reales ni se modifica el monitor actual.
+
+Pasaron 12 pruebas del correlador y 10 del evaluador de cierre. La ejecución del escenario sintético guardó 9 eventos de revisión; es una prueba funcional, no desempeño del detector. [Entrada sintética](evidencias_fase7/correlacion_escenario_sintetico.jsonl), [salida](evidencias_fase7/correlacion_eventos_sinteticos.jsonl), [contrato de Fase 8](CONTRATO_INTEGRACION_FASE8.md).
+
+### 22.5 Estado del cierre
+
+Los pesos experimentales anteriores se conservan. El paquete de evaluación y las dos partes UCLM están en Drive privado. Ejecutar la última celda de [CONTINUAR_COLAB.md](CONTINUAR_COLAB.md); los resultados se guardan por ejecución en `resultados_cierre_fase7/`. No se declara finalizada la evaluación hasta recibir ese informe. El cierre académico del prototipo no acredita un producto de seguridad: faltan nuevos corpus autorizados, anotaciones específicas de asaltos y accidentes domésticos, cámaras objetivo y exposición normal prolongada. Las señales visibles no diagnostican infarto ni prueban robo, muerte o lesión.

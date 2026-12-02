@@ -1,0 +1,8 @@
+{"camera":"hogar_simulado","kind":"zona_configurada","t":1,"model":"zona_geometrica_v1","score":null}
+{"camera":"trabajo_simulado","kind":"arma_visible","t":1,"model":"yolo26_uclm","score":0.3}
+{"camera":"hogar_simulado","kind":"caida_visible","t":3,"model":"cauca_v2","score":0.92}
+{"camera":"trabajo_simulado","kind":"sonido_compatible_disparo","t":3,"model":"sesa_v1","score":0.75}
+{"camera":"trabajo_simulado","kind":"arma_visible","t":4,"model":"yolo26_uclm","score":0.4}
+{"camera":"trabajo_simulado","kind":"agresion_visible","t":5,"model":"r3d18_experimento","score":0.7}
+{"camera":"hogar_simulado","kind":"cobertura_insuficiente","t":8,"model":"cauca_v2","score":null}
+{"camera":"hogar_simulado","kind":"caida_visible","t":13,"model":"cauca_v2","score":0.94}

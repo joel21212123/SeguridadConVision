@@ -89,3 +89,36 @@ if p.wait() != 0:
 ```
 
 Salida en resultados_caidas_cauca/. Si la sesión se interrumpe, la celda reutiliza rasgos ya guardados con la misma firma de entorno, versión y dispositivo; no sobrescribe resultados anteriores.
+
+## Evaluación final de candidatos congelados
+
+Tras completar CAUCAFall V2, no repetir entrenamientos. En el mismo cuaderno de Colab, con GPU si está disponible, ejecute una nueva celda. Verifica los paquetes y pesos existentes, evalúa audio por ventanas, caída por ventanas y transferencia a GMDCSA, y arma sobre las 26 grabaciones UCLM completas. Los tres diagnósticos reutilizan corpus consultados, no son pruebas ciegas. Se instala la versión de scikit-learn del entrenamiento para cargar los candidatos.
+
+```python
+from google.colab import drive
+from pathlib import Path
+import hashlib, zipfile, subprocess, sys
+
+subprocess.run([sys.executable, "-m", "pip", "install", "-q",
+                "ultralytics==8.4.225", "scikit-learn==1.6.1", "joblib"], check=True)
+drive.mount("/content/drive")
+
+base = Path("/content/drive/MyDrive/SeguridadConVision_Entrenamiento/fase7")
+paquete = base / "scv_cierre_fase7_v1.zip"
+assert hashlib.sha256(paquete.read_bytes()).hexdigest() == "f4285da3304781fe22e79a69e0d15ff23097459b8ef94c391217eabfb78cf1f3"
+codigo = Path("/content/scv_cierre_codigo_v1")
+codigo.mkdir(exist_ok=True)
+with zipfile.ZipFile(paquete) as z:
+    z.extractall(codigo)
+
+cmd = [sys.executable, "-u", str(codigo / "validar_cierre_fase7.py"),
+       str(base), str(codigo / "uclm_continuo_config.json")]
+p = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                     text=True, bufsize=1)
+for line in p.stdout:
+    print(line, end="", flush=True)
+if p.wait() != 0:
+    raise RuntimeError("Alguna etapa falló; revisar informe_cierre.json")
+```
+
+Los resultados y predicciones se guardan en `resultados_cierre_fase7/<ejecución>/`. El informe se actualiza por etapa; la celda continúa si una etapa produce error y devuelve estado no exitoso al final. Si hay que repetir únicamente una etapa, agregar a `cmd` antes de ejecutarlo `["--etapas", "audio"]`, `["--etapas", "caidas"]` o `["--etapas", "armas"]`. No sobrescribe informes o pesos anteriores. En CPU puede tardar más.

@@ -1,0 +1,1069 @@
+{
+  "dataset": "UCLM",
+  "doi": "https://doi.org/10.17632/bbzpxhd22j.2",
+  "licencia": "CC BY-NC 3.0; académico no comercial; adaptación: H264 sin cambio de resolución ni tiempo",
+  "resumen": {
+    "videos": 26,
+    "positivos": 16,
+    "negativos": 10,
+    "bytes_original": 231744819,
+    "bytes_final": 180782457,
+    "modos": {
+      "comprimido": 26
+    },
+    "ssim_minimo": 0.991084,
+    "segundos_negativos": 89.061498,
+    "segundos_positivos": 156.07754,
+    "ahorro_porcentaje": 21.99
+  },
+  "videos": [
+    {
+      "archivo": "videos/PAH3_C2_P5_V2_HB_2.mp4",
+      "clase": 1,
+      "split": "test",
+      "grupo": "V2",
+      "fuente": "Gun_Action_Recognition_Dataset/Handgun/PAH3_C2_P5_V2_HB_2/video.mp4",
+      "video": "PAH3_C2_P5_V2_HB_2",
+      "categoria": "Handgun",
+      "etiqueta": "labels/PAH3_C2_P5_V2_HB_2.json",
+      "sha256_etiqueta": "b6881a139e37fd651b74a99413ce05c4ec7b88b0e19ff81660763b1a5a12e858",
+      "intervalos_visibles_0based": [
+        [
+          50,
+          246
+        ]
+      ],
+      "modo": "comprimido",
+      "ssim_candidato": 0.991209,
+      "bytes_original": 9470708,
+      "bytes_final": 6906883,
+      "sha256_original": "e1ea25fbaf65e984d401cdf40bf08b131e88f9c98b55917e59ed0d69407c3921",
+      "sha256": "26dddb86f5ab46aee3500c59393d0c8723e0a24f9b52c168788c33f1e226eab3",
+      "original": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 270,
+        "duracion_s": 9.0,
+        "codec": "mpeg4",
+        "audio": []
+      },
+      "final": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 270,
+        "duracion_s": 9.0,
+        "codec": "h264",
+        "audio": []
+      }
+    },
+    {
+      "archivo": "videos/PAH2_C2_P3_V2_HB_2.mp4",
+      "clase": 1,
+      "split": "test",
+      "grupo": "V2",
+      "fuente": "Gun_Action_Recognition_Dataset/Handgun/PAH2_C2_P3_V2_HB_2/video.mp4",
+      "video": "PAH2_C2_P3_V2_HB_2",
+      "categoria": "Handgun",
+      "etiqueta": "labels/PAH2_C2_P3_V2_HB_2.json",
+      "sha256_etiqueta": "7cf04cc194419a40f500f38f7e528826b868491170b0b00eb962312fe7586dc9",
+      "intervalos_visibles_0based": [
+        [
+          68,
+          245
+        ]
+      ],
+      "modo": "comprimido",
+      "ssim_candidato": 0.993451,
+      "bytes_original": 10646827,
+      "bytes_final": 8828184,
+      "sha256_original": "ca26cafee3ae14e64d9ae108bd4d32a92d2fc5ef60f3a00ca30d4e5e36d221d2",
+      "sha256": "05f0cdebbd6fb65aa3079b8f97d4b1f63dd4353ecab87ff88ac8c6c8bc171ca9",
+      "original": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "748/25",
+        "cuadros": 300,
+        "duracion_s": 10.026738,
+        "codec": "mpeg4",
+        "audio": []
+      },
+      "final": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "748/25",
+        "cuadros": 300,
+        "duracion_s": 10.026738,
+        "codec": "h264",
+        "audio": []
+      }
+    },
+    {
+      "archivo": "videos/PAH1_C2_P5_V2_HB_4.mp4",
+      "clase": 1,
+      "split": "test",
+      "grupo": "V2",
+      "fuente": "Gun_Action_Recognition_Dataset/Handgun/PAH1_C2_P5_V2_HB_4/video.mp4",
+      "video": "PAH1_C2_P5_V2_HB_4",
+      "categoria": "Handgun",
+      "etiqueta": "labels/PAH1_C2_P5_V2_HB_4.json",
+      "sha256_etiqueta": "8f83b390ef75055b80027ee80bfe00867db3f7b5f8cbb46fc8b147ab53e61fb2",
+      "intervalos_visibles_0based": [
+        [
+          42,
+          125
+        ],
+        [
+          149,
+          228
+        ]
+      ],
+      "modo": "comprimido",
+      "ssim_candidato": 0.99164,
+      "bytes_original": 8977795,
+      "bytes_final": 6842596,
+      "sha256_original": "26a63c7987ac7585aa4b2821b405c654d451d7d8d2260f44a7084d6e3886a0c9",
+      "sha256": "a35893ad0cda1e8ec3810da37d0ae21a6f10f97d6fa9d56a1c9b89d482718408",
+      "original": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 270,
+        "duracion_s": 9.0,
+        "codec": "mpeg4",
+        "audio": []
+      },
+      "final": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 270,
+        "duracion_s": 9.0,
+        "codec": "h264",
+        "audio": []
+      }
+    },
+    {
+      "archivo": "videos/PCH1_C2_P3_V2_HB_3.mp4",
+      "clase": 1,
+      "split": "test",
+      "grupo": "V2",
+      "fuente": "Gun_Action_Recognition_Dataset/Handgun/PCH1_C2_P3_V2_HB_3/video.mp4",
+      "video": "PCH1_C2_P3_V2_HB_3",
+      "categoria": "Handgun",
+      "etiqueta": "labels/PCH1_C2_P3_V2_HB_3.json",
+      "sha256_etiqueta": "ad55c9476e45f3de2778703bc645f58773f9e2ec0a5f7cd3c8f7e392632b56ac",
+      "intervalos_visibles_0based": [
+        [
+          74,
+          92
+        ],
+        [
+          109,
+          127
+        ],
+        [
+          135,
+          140
+        ],
+        [
+          148,
+          160
+        ],
+        [
+          166,
+          179
+        ],
+        [
+          187,
+          195
+        ],
+        [
+          203,
+          220
+        ]
+      ],
+      "modo": "comprimido",
+      "ssim_candidato": 0.993866,
+      "bytes_original": 9133393,
+      "bytes_final": 7391775,
+      "sha256_original": "8b8f2ddc2d6b99284da3f3cff06d96077ffc940e55d792419b2b8a136151f9fb",
+      "sha256": "fb0a88335dc2a1ef28f7287778cd082a1d3a718ed11dfdd1d6026324677d5343",
+      "original": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 270,
+        "duracion_s": 9.0,
+        "codec": "mpeg4",
+        "audio": []
+      },
+      "final": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 270,
+        "duracion_s": 9.0,
+        "codec": "h264",
+        "audio": []
+      }
+    },
+    {
+      "archivo": "videos/PAH8_C2_P3_V2_HB_1.mp4",
+      "clase": 1,
+      "split": "test",
+      "grupo": "V2",
+      "fuente": "Gun_Action_Recognition_Dataset/Handgun/PAH8_C2_P3_V2_HB_1/video.mp4",
+      "video": "PAH8_C2_P3_V2_HB_1",
+      "categoria": "Handgun",
+      "etiqueta": "labels/PAH8_C2_P3_V2_HB_1.json",
+      "sha256_etiqueta": "442624e406761480754b7437da08970c98a45d23eb3e77cb6d0e941301a70fb8",
+      "intervalos_visibles_0based": [
+        [
+          54,
+          172
+        ],
+        [
+          202,
+          251
+        ]
+      ],
+      "modo": "comprimido",
+      "ssim_candidato": 0.993175,
+      "bytes_original": 11342164,
+      "bytes_final": 9132647,
+      "sha256_original": "a4d595c9a4af958cf41b68e48928a1ed08cf60835c7c92ec553417f8537cc96e",
+      "sha256": "e056041758de48451a8332638638b3f4e128905226cccfe4a1465fadabc996e1",
+      "original": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "748/25",
+        "cuadros": 300,
+        "duracion_s": 10.026738,
+        "codec": "mpeg4",
+        "audio": []
+      },
+      "final": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "748/25",
+        "cuadros": 300,
+        "duracion_s": 10.026738,
+        "codec": "h264",
+        "audio": []
+      }
+    },
+    {
+      "archivo": "videos/PAH7_C2_P3_V2_HB_1.mp4",
+      "clase": 1,
+      "split": "test",
+      "grupo": "V2",
+      "fuente": "Gun_Action_Recognition_Dataset/Handgun/PAH7_C2_P3_V2_HB_1/video.mp4",
+      "video": "PAH7_C2_P3_V2_HB_1",
+      "categoria": "Handgun",
+      "etiqueta": "labels/PAH7_C2_P3_V2_HB_1.json",
+      "sha256_etiqueta": "0dc30de1f441cd4f0f3b11a7b273c528ee4b6d24c23e81840049dbf31747f629",
+      "intervalos_visibles_0based": [
+        [
+          48,
+          231
+        ]
+      ],
+      "modo": "comprimido",
+      "ssim_candidato": 0.993264,
+      "bytes_original": 9926697,
+      "bytes_final": 8276472,
+      "sha256_original": "9ee45aed2d284cde1b7fe3beb2d0dc0db569178e8481335541450c0601727f3e",
+      "sha256": "1f6d1495681aa2dbd64955fd146a9e0d37c300efcdc6676430e93cceb30a8f0e",
+      "original": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "748/25",
+        "cuadros": 270,
+        "duracion_s": 9.024064,
+        "codec": "mpeg4",
+        "audio": []
+      },
+      "final": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "748/25",
+        "cuadros": 270,
+        "duracion_s": 9.024064,
+        "codec": "h264",
+        "audio": []
+      }
+    },
+    {
+      "archivo": "videos/PCW2_C2_P3_V2_HB_2.mp4",
+      "clase": 1,
+      "split": "test",
+      "grupo": "V2",
+      "fuente": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW2_C2_P3_V2_HB_2/video.mp4",
+      "video": "PCW2_C2_P3_V2_HB_2",
+      "categoria": "Machine_Gun",
+      "etiqueta": "labels/PCW2_C2_P3_V2_HB_2.json",
+      "sha256_etiqueta": "4b33e038d67b0289013f5bd300693862f2489c30d5e190d0c5de31da63eaef54",
+      "intervalos_visibles_0based": [
+        [
+          57,
+          222
+        ]
+      ],
+      "modo": "comprimido",
+      "ssim_candidato": 0.992332,
+      "bytes_original": 11178330,
+      "bytes_final": 9312766,
+      "sha256_original": "bf562054625f355e9e16e21e14cbbcc426bf9f775b83f6f1783405d8827091ac",
+      "sha256": "8cd30a962d14aff6cc6613a9e916fd6874b0e6322e41ca754eca8f561ac84549",
+      "original": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 270,
+        "duracion_s": 9.0,
+        "codec": "mpeg4",
+        "audio": []
+      },
+      "final": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 270,
+        "duracion_s": 9.0,
+        "codec": "h264",
+        "audio": []
+      }
+    },
+    {
+      "archivo": "videos/PAW8_C2_P3_V2_HB_1.mp4",
+      "clase": 1,
+      "split": "test",
+      "grupo": "V2",
+      "fuente": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C2_P3_V2_HB_1/video.mp4",
+      "video": "PAW8_C2_P3_V2_HB_1",
+      "categoria": "Machine_Gun",
+      "etiqueta": "labels/PAW8_C2_P3_V2_HB_1.json",
+      "sha256_etiqueta": "f346baf7104459779193c236e7dcc77479b637f5e812d5f4a9f22ff1e4d79365",
+      "intervalos_visibles_0based": [
+        [
+          83,
+          283
+        ]
+      ],
+      "modo": "comprimido",
+      "ssim_candidato": 0.993002,
+      "bytes_original": 12735256,
+      "bytes_final": 10450129,
+      "sha256_original": "e7e59953df85fbee931282f4571ff4c6a83431ae7d89cd53ff9c9edf85c5434b",
+      "sha256": "8b1ef159ef58e0fccff7aff7ba7011e6595b20d4b406963dc735dfd432cc2623",
+      "original": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 330,
+        "duracion_s": 11.0,
+        "codec": "mpeg4",
+        "audio": []
+      },
+      "final": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 330,
+        "duracion_s": 11.0,
+        "codec": "h264",
+        "audio": []
+      }
+    },
+    {
+      "archivo": "videos/PCW1_C2_P3_V2_HB_2.mp4",
+      "clase": 1,
+      "split": "test",
+      "grupo": "V2",
+      "fuente": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C2_P3_V2_HB_2/video.mp4",
+      "video": "PCW1_C2_P3_V2_HB_2",
+      "categoria": "Machine_Gun",
+      "etiqueta": "labels/PCW1_C2_P3_V2_HB_2.json",
+      "sha256_etiqueta": "1ed6d410ba153458e287f7ea87db60d19e538d34104f40c703429b690111af8c",
+      "intervalos_visibles_0based": [
+        [
+          65,
+          231
+        ]
+      ],
+      "modo": "comprimido",
+      "ssim_candidato": 0.992339,
+      "bytes_original": 10877853,
+      "bytes_final": 9097184,
+      "sha256_original": "38cfe8d95a3b320c4b12fd9e1b4ded5ce03814c057a46ee4638fd91cb20712f3",
+      "sha256": "3c4e1a2c40459124d6ea4f6abee543a009e86ece53ad8eec0a716b97748ac2bc",
+      "original": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 270,
+        "duracion_s": 9.0,
+        "codec": "mpeg4",
+        "audio": []
+      },
+      "final": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 270,
+        "duracion_s": 9.0,
+        "codec": "h264",
+        "audio": []
+      }
+    },
+    {
+      "archivo": "videos/PAW1_C2_P3_V2_HB_2.mp4",
+      "clase": 1,
+      "split": "test",
+      "grupo": "V2",
+      "fuente": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW1_C2_P3_V2_HB_2/video.mp4",
+      "video": "PAW1_C2_P3_V2_HB_2",
+      "categoria": "Machine_Gun",
+      "etiqueta": "labels/PAW1_C2_P3_V2_HB_2.json",
+      "sha256_etiqueta": "34866dfacfec7d37f119840a7e634f0ddcb47ef5987871d0de85525e748cbe13",
+      "intervalos_visibles_0based": [
+        [
+          55,
+          233
+        ]
+      ],
+      "modo": "comprimido",
+      "ssim_candidato": 0.993175,
+      "bytes_original": 10926272,
+      "bytes_final": 9003919,
+      "sha256_original": "17ed9a04ab3e2b7d37dbd5471363ca222bcd221a83fec555bfe6f7c9f01f6dd0",
+      "sha256": "dcfaaf66acdae9aae92de1ac0f9c15f59f435dae7db29017a0c705d78a5a348e",
+      "original": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 300,
+        "duracion_s": 10.0,
+        "codec": "mpeg4",
+        "audio": []
+      },
+      "final": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 300,
+        "duracion_s": 10.0,
+        "codec": "h264",
+        "audio": []
+      }
+    },
+    {
+      "archivo": "videos/PAW6_C2_P3_V2_HB_2.mp4",
+      "clase": 1,
+      "split": "test",
+      "grupo": "V2",
+      "fuente": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW6_C2_P3_V2_HB_2/video.mp4",
+      "video": "PAW6_C2_P3_V2_HB_2",
+      "categoria": "Machine_Gun",
+      "etiqueta": "labels/PAW6_C2_P3_V2_HB_2.json",
+      "sha256_etiqueta": "95ff6ec2a54d050bdd4d6bb0957c765fa8e4157b841297902cdaeab427c999c2",
+      "intervalos_visibles_0based": [
+        [
+          78,
+          259
+        ]
+      ],
+      "modo": "comprimido",
+      "ssim_candidato": 0.993243,
+      "bytes_original": 10930104,
+      "bytes_final": 9046656,
+      "sha256_original": "47c0fa30163669bd49c00242d3391029fb69baf174645cdde9aa0a31f1c58d90",
+      "sha256": "6d97cfffe90db056609b531b572ada797d3d94d86f46cfc9dd5738c7f18b2f07",
+      "original": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 300,
+        "duracion_s": 10.0,
+        "codec": "mpeg4",
+        "audio": []
+      },
+      "final": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 300,
+        "duracion_s": 10.0,
+        "codec": "h264",
+        "audio": []
+      }
+    },
+    {
+      "archivo": "videos/PCW7_C2_P3_V2_HB_2.mp4",
+      "clase": 1,
+      "split": "test",
+      "grupo": "V2",
+      "fuente": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW7_C2_P3_V2_HB_2/video.mp4",
+      "video": "PCW7_C2_P3_V2_HB_2",
+      "categoria": "Machine_Gun",
+      "etiqueta": "labels/PCW7_C2_P3_V2_HB_2.json",
+      "sha256_etiqueta": "4aeb329bc05411e90bcb979762a428b0ef03310a90617021ba4bc0c19b6d5adb",
+      "intervalos_visibles_0based": [
+        [
+          47,
+          218
+        ]
+      ],
+      "modo": "comprimido",
+      "ssim_candidato": 0.992842,
+      "bytes_original": 9125368,
+      "bytes_final": 7374156,
+      "sha256_original": "e95070e22340e140be0cddd90c1c2bc0e741901c46ae74372ecdab7e828706e6",
+      "sha256": "9d0b1c2ba99b1834ef8dde0974b9680722bc3cfa1187c151edabc8da71750e5e",
+      "original": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 240,
+        "duracion_s": 8.0,
+        "codec": "mpeg4",
+        "audio": []
+      },
+      "final": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 240,
+        "duracion_s": 8.0,
+        "codec": "h264",
+        "audio": []
+      }
+    },
+    {
+      "archivo": "videos/N8_C2_P3_V2_HB_1.mp4",
+      "clase": 0,
+      "split": "test",
+      "grupo": "V2",
+      "fuente": "Gun_Action_Recognition_Dataset/No_Gun/N8_C2_P3_V2_HB_1/video.mp4",
+      "video": "N8_C2_P3_V2_HB_1",
+      "categoria": "No_Gun",
+      "etiqueta": null,
+      "sha256_etiqueta": null,
+      "intervalos_visibles_0based": [],
+      "modo": "comprimido",
+      "ssim_candidato": 0.993945,
+      "bytes_original": 8691891,
+      "bytes_final": 7008630,
+      "sha256_original": "05df03e0ca85a0574a2908aa8cee3e7ae2ec8e8f9287656864b39e208a71de9f",
+      "sha256": "3d074ddc6dbd62a18186a3bb600325ab634e449a0f34d4e5203382635a225525",
+      "original": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 270,
+        "duracion_s": 9.0,
+        "codec": "mpeg4",
+        "audio": []
+      },
+      "final": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 270,
+        "duracion_s": 9.0,
+        "codec": "h264",
+        "audio": []
+      }
+    },
+    {
+      "archivo": "videos/N3_C2_P3_V2_HB_1.mp4",
+      "clase": 0,
+      "split": "test",
+      "grupo": "V2",
+      "fuente": "Gun_Action_Recognition_Dataset/No_Gun/N3_C2_P3_V2_HB_1/video.mp4",
+      "video": "N3_C2_P3_V2_HB_1",
+      "categoria": "No_Gun",
+      "etiqueta": null,
+      "sha256_etiqueta": null,
+      "intervalos_visibles_0based": [],
+      "modo": "comprimido",
+      "ssim_candidato": 0.995388,
+      "bytes_original": 4379006,
+      "bytes_final": 3555704,
+      "sha256_original": "a466e1f3de039f097b4f5d2d76c913eeb4408c1dc5ab42f4fbe4201ad68b3907",
+      "sha256": "b9818e9d48d33e4d9814e7d73f5374f68d2be9eb084d58066b203835860634e4",
+      "original": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "748/25",
+        "cuadros": 210,
+        "duracion_s": 7.018717,
+        "codec": "mpeg4",
+        "audio": []
+      },
+      "final": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "748/25",
+        "cuadros": 210,
+        "duracion_s": 7.018717,
+        "codec": "h264",
+        "audio": []
+      }
+    },
+    {
+      "archivo": "videos/N9_C2_P5_V2_HB_1.mp4",
+      "clase": 0,
+      "split": "test",
+      "grupo": "V2",
+      "fuente": "Gun_Action_Recognition_Dataset/No_Gun/N9_C2_P5_V2_HB_1/video.mp4",
+      "video": "N9_C2_P5_V2_HB_1",
+      "categoria": "No_Gun",
+      "etiqueta": null,
+      "sha256_etiqueta": null,
+      "intervalos_visibles_0based": [],
+      "modo": "comprimido",
+      "ssim_candidato": 0.991154,
+      "bytes_original": 12579603,
+      "bytes_final": 8643378,
+      "sha256_original": "c011b320598f6aa81baa3515e9c2eac128d83429bdb2322d3c91c4487c246bc3",
+      "sha256": "082074b7a3ba1e8a70c91f7662df9affd2a193ba55ce11bf9ddbea586eec859f",
+      "original": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 330,
+        "duracion_s": 11.0,
+        "codec": "mpeg4",
+        "audio": []
+      },
+      "final": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 330,
+        "duracion_s": 11.0,
+        "codec": "h264",
+        "audio": []
+      }
+    },
+    {
+      "archivo": "videos/N10_C2_P3_V2_HB_2.mp4",
+      "clase": 0,
+      "split": "test",
+      "grupo": "V2",
+      "fuente": "Gun_Action_Recognition_Dataset/No_Gun/N10_C2_P3_V2_HB_2/video.mp4",
+      "video": "N10_C2_P3_V2_HB_2",
+      "categoria": "No_Gun",
+      "etiqueta": null,
+      "sha256_etiqueta": null,
+      "intervalos_visibles_0based": [],
+      "modo": "comprimido",
+      "ssim_candidato": 0.995476,
+      "bytes_original": 4079070,
+      "bytes_final": 3373409,
+      "sha256_original": "aaa7d8e742ce75e0c9045360de91952504c85f778e353db9aa127e677d1d741d",
+      "sha256": "98f733a812aeb90c7b27c20df8b261e6182c51270580011f309ac2572087b82c",
+      "original": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "748/25",
+        "cuadros": 210,
+        "duracion_s": 7.018717,
+        "codec": "mpeg4",
+        "audio": []
+      },
+      "final": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "748/25",
+        "cuadros": 210,
+        "duracion_s": 7.018717,
+        "codec": "h264",
+        "audio": []
+      }
+    },
+    {
+      "archivo": "videos/N11_C2_P3_V2_HB_2.mp4",
+      "clase": 0,
+      "split": "test",
+      "grupo": "V2",
+      "fuente": "Gun_Action_Recognition_Dataset/No_Gun/N11_C2_P3_V2_HB_2/video.mp4",
+      "video": "N11_C2_P3_V2_HB_2",
+      "categoria": "No_Gun",
+      "etiqueta": null,
+      "sha256_etiqueta": null,
+      "intervalos_visibles_0based": [],
+      "modo": "comprimido",
+      "ssim_candidato": 0.995552,
+      "bytes_original": 5215845,
+      "bytes_final": 4369579,
+      "sha256_original": "a68c3f072b8f824a54c529d16d77590528e2507650cb75117f5f232f47e08d87",
+      "sha256": "6f4a2f536d6a1486dd46ceb16db976d8a5365af0e61cb9a69406564391538ce0",
+      "original": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "748/25",
+        "cuadros": 270,
+        "duracion_s": 9.024064,
+        "codec": "mpeg4",
+        "audio": []
+      },
+      "final": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "748/25",
+        "cuadros": 270,
+        "duracion_s": 9.024064,
+        "codec": "h264",
+        "audio": []
+      }
+    },
+    {
+      "archivo": "videos/N5_C2_P5_V2_HB_1.mp4",
+      "clase": 0,
+      "split": "test",
+      "grupo": "V2",
+      "fuente": "Gun_Action_Recognition_Dataset/No_Gun/N5_C2_P5_V2_HB_1/video.mp4",
+      "video": "N5_C2_P5_V2_HB_1",
+      "categoria": "No_Gun",
+      "etiqueta": null,
+      "sha256_etiqueta": null,
+      "intervalos_visibles_0based": [],
+      "modo": "comprimido",
+      "ssim_candidato": 0.991084,
+      "bytes_original": 9996998,
+      "bytes_final": 7236695,
+      "sha256_original": "83834843323c70cdd4524ff86f18889d63c57bc68138ee34c2acb8454eec13b1",
+      "sha256": "1290fcd97c18f2a39abaefca14c153917eb88fb8d6f8d3d8e1597a793e7726d0",
+      "original": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 270,
+        "duracion_s": 9.0,
+        "codec": "mpeg4",
+        "audio": []
+      },
+      "final": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 270,
+        "duracion_s": 9.0,
+        "codec": "h264",
+        "audio": []
+      }
+    },
+    {
+      "archivo": "videos/PAW6_C2_P5_V4_HB_1.mp4",
+      "clase": 1,
+      "split": "test",
+      "grupo": "V4",
+      "fuente": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW6_C2_P5_V4_HB_1/video.mp4",
+      "video": "PAW6_C2_P5_V4_HB_1",
+      "categoria": "Machine_Gun",
+      "etiqueta": "labels/PAW6_C2_P5_V4_HB_1.json",
+      "sha256_etiqueta": "c5d00b1dc461caa781c3aeb61529d9d69c38a84a67345edce9517b6bcc56f9ae",
+      "intervalos_visibles_0based": [
+        [
+          45,
+          322
+        ]
+      ],
+      "modo": "comprimido",
+      "ssim_candidato": 0.992954,
+      "bytes_original": 10327665,
+      "bytes_final": 7256685,
+      "sha256_original": "1b1d4720c843d498eeb03f29a777ca2ae8a9208a474955280d1052592cda04dd",
+      "sha256": "67d989b358548bf2684ddf1d8a42b7257aba43fff39a348a00966f722935aea0",
+      "original": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 390,
+        "duracion_s": 13.0,
+        "codec": "mpeg4",
+        "audio": []
+      },
+      "final": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 390,
+        "duracion_s": 13.0,
+        "codec": "h264",
+        "audio": []
+      }
+    },
+    {
+      "archivo": "videos/PCW8_C2_P5_V4_HB_1.mp4",
+      "clase": 1,
+      "split": "test",
+      "grupo": "V4",
+      "fuente": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C2_P5_V4_HB_1/video.mp4",
+      "video": "PCW8_C2_P5_V4_HB_1",
+      "categoria": "Machine_Gun",
+      "etiqueta": "labels/PCW8_C2_P5_V4_HB_1.json",
+      "sha256_etiqueta": "b933cefd45694569916233cec080367b2a27c08d2e6811cdce2241026bb6e734",
+      "intervalos_visibles_0based": [
+        [
+          52,
+          229
+        ]
+      ],
+      "modo": "comprimido",
+      "ssim_candidato": 0.993279,
+      "bytes_original": 6992052,
+      "bytes_final": 5133294,
+      "sha256_original": "574df7b664d9613b220ae646b44f2a56704ab9c7fe40828e2095fdde4b3b057c",
+      "sha256": "92825e9e0b9ef03277428ecfeeca315a289855f082cf4c525b81a351d0a1db38",
+      "original": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 270,
+        "duracion_s": 9.0,
+        "codec": "mpeg4",
+        "audio": []
+      },
+      "final": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 270,
+        "duracion_s": 9.0,
+        "codec": "h264",
+        "audio": []
+      }
+    },
+    {
+      "archivo": "videos/PCW4_C2_P5_V4_HB_2.mp4",
+      "clase": 1,
+      "split": "test",
+      "grupo": "V4",
+      "fuente": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW4_C2_P5_V4_HB_2/video.mp4",
+      "video": "PCW4_C2_P5_V4_HB_2",
+      "categoria": "Machine_Gun",
+      "etiqueta": "labels/PCW4_C2_P5_V4_HB_2.json",
+      "sha256_etiqueta": "d4b41848f63bec348ce047018bc3e7a0a4803b8cc176b97f4c4cf5c38cb320ab",
+      "intervalos_visibles_0based": [
+        [
+          53,
+          266
+        ]
+      ],
+      "modo": "comprimido",
+      "ssim_candidato": 0.993528,
+      "bytes_original": 7413901,
+      "bytes_final": 5637604,
+      "sha256_original": "525920b55b4eb52d1aae05dfd2300d120820f97f72d217719b973a31f35a26fa",
+      "sha256": "b2e567da297130ca48a8487e4b2c9bf967ca187a05cb4807571a4c067a69c1d7",
+      "original": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 300,
+        "duracion_s": 10.0,
+        "codec": "mpeg4",
+        "audio": []
+      },
+      "final": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 300,
+        "duracion_s": 10.0,
+        "codec": "h264",
+        "audio": []
+      }
+    },
+    {
+      "archivo": "videos/PAW4_C2_P5_V4_HB_2.mp4",
+      "clase": 1,
+      "split": "test",
+      "grupo": "V4",
+      "fuente": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW4_C2_P5_V4_HB_2/video.mp4",
+      "video": "PAW4_C2_P5_V4_HB_2",
+      "categoria": "Machine_Gun",
+      "etiqueta": "labels/PAW4_C2_P5_V4_HB_2.json",
+      "sha256_etiqueta": "2a18a8b91104b5a9cabfff147e86fdd9f12ebdb98f6e0aa0ebf95a97b65b01e6",
+      "intervalos_visibles_0based": [
+        [
+          78,
+          292
+        ]
+      ],
+      "modo": "comprimido",
+      "ssim_candidato": 0.993025,
+      "bytes_original": 8822254,
+      "bytes_final": 6533000,
+      "sha256_original": "df5cf58ffbdd4e6cdfa52221a94b6e65f3bc37d12d2f581ed42a8560e7dbaf5b",
+      "sha256": "40c1a77a2169c9e0477812f380d0d135ff964170ae515985a46ff1d9495cc802",
+      "original": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 330,
+        "duracion_s": 11.0,
+        "codec": "mpeg4",
+        "audio": []
+      },
+      "final": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 330,
+        "duracion_s": 11.0,
+        "codec": "h264",
+        "audio": []
+      }
+    },
+    {
+      "archivo": "videos/N5_C2_P5_V4_HB_2.mp4",
+      "clase": 0,
+      "split": "test",
+      "grupo": "V4",
+      "fuente": "Gun_Action_Recognition_Dataset/No_Gun/N5_C2_P5_V4_HB_2/video.mp4",
+      "video": "N5_C2_P5_V4_HB_2",
+      "categoria": "No_Gun",
+      "etiqueta": null,
+      "sha256_etiqueta": null,
+      "intervalos_visibles_0based": [],
+      "modo": "comprimido",
+      "ssim_candidato": 0.993582,
+      "bytes_original": 6800925,
+      "bytes_final": 5013457,
+      "sha256_original": "fda2bdc0f104f77899125eddb84004616d0c73988c7d35076a743c77a69ac536",
+      "sha256": "b85559ad15823294811b73b3447fad18fa15552a2e48318285f5af35f1a55820",
+      "original": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 270,
+        "duracion_s": 9.0,
+        "codec": "mpeg4",
+        "audio": []
+      },
+      "final": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 270,
+        "duracion_s": 9.0,
+        "codec": "h264",
+        "audio": []
+      }
+    },
+    {
+      "archivo": "videos/N8_C2_P5_V4_HB_1.mp4",
+      "clase": 0,
+      "split": "test",
+      "grupo": "V4",
+      "fuente": "Gun_Action_Recognition_Dataset/No_Gun/N8_C2_P5_V4_HB_1/video.mp4",
+      "video": "N8_C2_P5_V4_HB_1",
+      "categoria": "No_Gun",
+      "etiqueta": null,
+      "sha256_etiqueta": null,
+      "intervalos_visibles_0based": [],
+      "modo": "comprimido",
+      "ssim_candidato": 0.993509,
+      "bytes_original": 7675827,
+      "bytes_final": 5575457,
+      "sha256_original": "ea176d160100b7e8f935ac61cb1313a824dbada8c7d2b207f5fa180c5ce4d8e7",
+      "sha256": "880ac25b418b0f15d790b7f5c1f05f5bb7c74a2de454f1d1956a91b12e6e358b",
+      "original": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 300,
+        "duracion_s": 10.0,
+        "codec": "mpeg4",
+        "audio": []
+      },
+      "final": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 300,
+        "duracion_s": 10.0,
+        "codec": "h264",
+        "audio": []
+      }
+    },
+    {
+      "archivo": "videos/N7_C2_P5_V4_HB_1.mp4",
+      "clase": 0,
+      "split": "test",
+      "grupo": "V4",
+      "fuente": "Gun_Action_Recognition_Dataset/No_Gun/N7_C2_P5_V4_HB_1/video.mp4",
+      "video": "N7_C2_P5_V4_HB_1",
+      "categoria": "No_Gun",
+      "etiqueta": null,
+      "sha256_etiqueta": null,
+      "intervalos_visibles_0based": [],
+      "modo": "comprimido",
+      "ssim_candidato": 0.993872,
+      "bytes_original": 7311933,
+      "bytes_final": 5387158,
+      "sha256_original": "57bd9f3b669e694f7ad32b166ede85c33c84e87f7042cb009e5eb7fc0c175596",
+      "sha256": "27c2d0fdfc7baca0485fcd01cefb1e4ed16f7345bfd78f09c8b907c1698164e0",
+      "original": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 300,
+        "duracion_s": 10.0,
+        "codec": "mpeg4",
+        "audio": []
+      },
+      "final": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 300,
+        "duracion_s": 10.0,
+        "codec": "h264",
+        "audio": []
+      }
+    },
+    {
+      "archivo": "videos/N11_C2_P5_V4_HB_1.mp4",
+      "clase": 0,
+      "split": "test",
+      "grupo": "V4",
+      "fuente": "Gun_Action_Recognition_Dataset/No_Gun/N11_C2_P5_V4_HB_1/video.mp4",
+      "video": "N11_C2_P5_V4_HB_1",
+      "categoria": "No_Gun",
+      "etiqueta": null,
+      "sha256_etiqueta": null,
+      "intervalos_visibles_0based": [],
+      "modo": "comprimido",
+      "ssim_candidato": 0.993387,
+      "bytes_original": 6187082,
+      "bytes_final": 4395040,
+      "sha256_original": "cc02037499995fd2c7def1a54bf8f785b755ae36e1834f0adce0b76f6aef83d1",
+      "sha256": "dccd07f3a79a21ce30ee5effd98b68973184cd85d3a50fbe81e0e233321512cc",
+      "original": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 240,
+        "duracion_s": 8.0,
+        "codec": "mpeg4",
+        "audio": []
+      },
+      "final": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "cuadros": 240,
+        "duracion_s": 8.0,
+        "codec": "h264",
+        "audio": []
+      }
+    }
+  ]
+}

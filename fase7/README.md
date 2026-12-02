@@ -67,3 +67,18 @@ Límites de Colab: https://research.google.com/colaboratory/faq.html
 - `ENTRENAR_VIDEOS_SUPABASE.ipynb`: referencia histórica de flujo óptico.
 - `evidencias_fase7/`: resultados y comprobaciones de preparación.
 - `backend/`: descarga, compresión y entrenadores.
+
+## Segunda iteración: R3D-18 V2
+
+Ejecute [ENTRENAR_COLAB_V2.ipynb](ENTRENAR_COLAB_V2.ipynb) después del ensayo V1.
+Incorpora 230 clips AIRTLab de 115 escenas, con negativos difíciles; ambas
+cámaras de una escena permanecen en una única partición. Se descargan de
+Supabase mediante el acceso privado adicional `acceso_airtlab_24h.json`. Si
+los datos están en caché, no se necesita volver a descargarlos.
+
+Se conservan los pesos V1 y su caché; se ajusta otra cabeza con 342 clips train
+y 55 val. Se comparan los dos candidatos en las dos pruebas (42 histórica y
+60 AIRTLab) sin usar test para seleccionar época o umbral. Los resultados
+quedan en Drive bajo `resultados_v2/`. El lote AIRTLab consta de escenas
+actuadas; no reemplaza la evaluación de cámaras reales. Véase la sección 13
+del informe para preparación, compresión, resultados de control y límites.

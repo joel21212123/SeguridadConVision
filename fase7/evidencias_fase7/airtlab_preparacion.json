@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "dataset": "https://github.com/airtlab/A-Dataset-for-Automatic-Violence-Detection-in-Videos",
+  "revision": "1f7747e104301ccaa82ef5a2f6804b51ced1c398",
+  "licencia": "Liberado para investigación y educación; citar DOI 10.1016/j.dib.2020.106587",
+  "parametros": {
+    "resolucion": "640x360",
+    "fps": "original",
+    "audio": "copia",
+    "ssim_min": 0.97,
+    "referencia_ssim": "original reducido a 640x360; no mide pérdida de resolución respecto a Full HD",
+    "split": "por escena y clase, dos cámaras juntas; 15 test y 10 val por clase",
+    "semilla": "scv-v2-2026"
+  },
+  "resumen": {
+    "videos": 230,
+    "escenas": 115,
+    "bytes_original": 720328152,
+    "bytes_final": 126986270,
+    "particiones": {
+      "test": 60,
+      "val": 40,
+      "train": 130
+    },
+    "por_clase": {
+      "train": {
+        "0": 70,
+        "1": 60
+      },
+      "val": {
+        "0": 20,
+        "1": 20
+      },
+      "test": {
+        "0": 30,
+        "1": 30
+      }
+    },
+    "ssim_minimo": 0.982016,
+    "crf": {
+      "20": 230
+    },
+    "ahorro_porcentaje": 82.37
+  },
+  "paquete": {
+    "url": "https://zbgdisngsxkanuphmiud.supabase.co",
+    "dataset_id": "airtlab-v1",
+    "bucket": "training-private",
+    "parts": 4,
+    "archive_bytes": 127333081,
+    "archive_sha256": "154ccf5c272445b1ea20d6f1aa355a516537ac3e343866b8434bd62b099e10fb",
+    "manifest_sha256": "da1ca3bd9d0e53f2f94eaf212ba722a13326e252d46a3513e4fe5f9d8ef9fe18"
+  },
+  "supabase": {
+    "objetos": 5,
+    "bytes_lote": 127640010,
+    "bytes_totales_bucket": 214297072,
+    "estado": "ready",
+    "descarga_sha256_verificada": true,
+    "cache_verificada": true,
+    "anonimo_http": 401,
+    "token_upload_revocado_http": 401
+  },
+  "pruebas": {
+    "pytest_aprobadas": 13,
+    "smoke_clips": 12,
+    "smoke_epochs": 3,
+    "smoke_salida": [
+      "candidato_r3d_v2_head.pt",
+      "informe_v2.json",
+      "historial_v2.json",
+      "predicciones_test_v2.json"
+    ],
+    "nota": "Prueba funcional diminuta, no métricas representativas ni selección a partir de test."
+  }
+}

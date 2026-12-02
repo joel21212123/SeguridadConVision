@@ -1,0 +1,1219 @@
+[
+  {
+    "group": "airtlab/violent/103.mp4",
+    "filename": "103.mp4",
+    "tags": [
+      "slap"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/violent/53.mp4",
+    "filename": "53.mp4",
+    "tags": [
+      "kick",
+      "push"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/violent/115.mp4",
+    "filename": "115.mp4",
+    "tags": [
+      "fight",
+      "push"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/violent/86.mp4",
+    "filename": "86.mp4",
+    "tags": [
+      "fight",
+      "jump",
+      "kick",
+      "punch"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/violent/45.mp4",
+    "filename": "45.mp4",
+    "tags": [
+      "fight",
+      "punch",
+      "push"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/violent/9.mp4",
+    "filename": "9.mp4",
+    "tags": [
+      "fight",
+      "kick"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/violent/15.mp4",
+    "filename": "15.mp4",
+    "tags": [
+      "fight"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/violent/41.mp4",
+    "filename": "41.mp4",
+    "tags": [
+      "slap"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/violent/2.mp4",
+    "filename": "2.mp4",
+    "tags": [
+      "slap"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/violent/113.mp4",
+    "filename": "113.mp4",
+    "tags": [
+      "punch",
+      "push"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/violent/96.mp4",
+    "filename": "96.mp4",
+    "tags": [
+      "push",
+      "slap"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/violent/80.mp4",
+    "filename": "80.mp4",
+    "tags": [
+      "choke",
+      "slap"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/violent/8.mp4",
+    "filename": "8.mp4",
+    "tags": [
+      "fight"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/violent/10.mp4",
+    "filename": "10.mp4",
+    "tags": [
+      "fight"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/violent/109.mp4",
+    "filename": "109.mp4",
+    "tags": [
+      "punch"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/violent/83.mp4",
+    "filename": "83.mp4",
+    "tags": [
+      "choke",
+      "kick"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "val"
+  },
+  {
+    "group": "airtlab/violent/42.mp4",
+    "filename": "42.mp4",
+    "tags": [
+      "fight",
+      "kick",
+      "push"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "val"
+  },
+  {
+    "group": "airtlab/violent/58.mp4",
+    "filename": "58.mp4",
+    "tags": [
+      "kick"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "val"
+  },
+  {
+    "group": "airtlab/violent/3.mp4",
+    "filename": "3.mp4",
+    "tags": [
+      "kick",
+      "slap"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "val"
+  },
+  {
+    "group": "airtlab/violent/7.mp4",
+    "filename": "7.mp4",
+    "tags": [
+      "punch"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "val"
+  },
+  {
+    "group": "airtlab/violent/40.mp4",
+    "filename": "40.mp4",
+    "tags": [
+      "slap"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "val"
+  },
+  {
+    "group": "airtlab/violent/76.mp4",
+    "filename": "76.mp4",
+    "tags": [
+      "kick",
+      "punch"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "val"
+  },
+  {
+    "group": "airtlab/violent/106.mp4",
+    "filename": "106.mp4",
+    "tags": [
+      "choke",
+      "fight"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "val"
+  },
+  {
+    "group": "airtlab/violent/87.mp4",
+    "filename": "87.mp4",
+    "tags": [
+      "choke"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "val"
+  },
+  {
+    "group": "airtlab/violent/1.mp4",
+    "filename": "1.mp4",
+    "tags": [
+      "slap"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "val"
+  },
+  {
+    "group": "airtlab/violent/48.mp4",
+    "filename": "48.mp4",
+    "tags": [
+      "kick"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/violent/101.mp4",
+    "filename": "101.mp4",
+    "tags": [
+      "fight",
+      "punch",
+      "slap"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/violent/107.mp4",
+    "filename": "107.mp4",
+    "tags": [
+      "punch"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/violent/75.mp4",
+    "filename": "75.mp4",
+    "tags": [
+      "fight",
+      "punch",
+      "push"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/violent/12.mp4",
+    "filename": "12.mp4",
+    "tags": [
+      "push"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/violent/22.mp4",
+    "filename": "22.mp4",
+    "tags": [
+      "slap"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/violent/73.mp4",
+    "filename": "73.mp4",
+    "tags": [
+      "fight",
+      "push"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/violent/102.mp4",
+    "filename": "102.mp4",
+    "tags": [
+      "slap"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/violent/38.mp4",
+    "filename": "38.mp4",
+    "tags": [
+      "choke",
+      "fight",
+      "push",
+      "slap"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/violent/92.mp4",
+    "filename": "92.mp4",
+    "tags": [
+      "fight",
+      "punch"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/violent/97.mp4",
+    "filename": "97.mp4",
+    "tags": [
+      "fight",
+      "kick"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/violent/26.mp4",
+    "filename": "26.mp4",
+    "tags": [
+      "choke",
+      "fight"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/violent/39.mp4",
+    "filename": "39.mp4",
+    "tags": [
+      "slap"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/violent/89.mp4",
+    "filename": "89.mp4",
+    "tags": [
+      "choke",
+      "fight",
+      "push"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/violent/37.mp4",
+    "filename": "37.mp4",
+    "tags": [
+      "choke",
+      "fight"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/violent/85.mp4",
+    "filename": "85.mp4",
+    "tags": [
+      "punch"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/violent/112.mp4",
+    "filename": "112.mp4",
+    "tags": [
+      "fight",
+      "push"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/violent/11.mp4",
+    "filename": "11.mp4",
+    "tags": [
+      "fight"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/violent/47.mp4",
+    "filename": "47.mp4",
+    "tags": [
+      "fight",
+      "kick",
+      "punch"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/violent/50.mp4",
+    "filename": "50.mp4",
+    "tags": [
+      "fight",
+      "punch",
+      "slap"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/violent/77.mp4",
+    "filename": "77.mp4",
+    "tags": [
+      "punch"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/violent/13.mp4",
+    "filename": "13.mp4",
+    "tags": [
+      "fight"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/violent/79.mp4",
+    "filename": "79.mp4",
+    "tags": [
+      "kick"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/violent/81.mp4",
+    "filename": "81.mp4",
+    "tags": [
+      "choke",
+      "punch",
+      "slap"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/violent/99.mp4",
+    "filename": "99.mp4",
+    "tags": [
+      "kick"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/violent/46.mp4",
+    "filename": "46.mp4",
+    "tags": [
+      "punch"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/violent/43.mp4",
+    "filename": "43.mp4",
+    "tags": [
+      "fight",
+      "kick",
+      "punch",
+      "push"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/violent/74.mp4",
+    "filename": "74.mp4",
+    "tags": [
+      "slap"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/violent/65.mp4",
+    "filename": "65.mp4",
+    "tags": [
+      "kick"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/violent/98.mp4",
+    "filename": "98.mp4",
+    "tags": [
+      "choke",
+      "fight",
+      "punch",
+      "push"
+    ],
+    "label": 1,
+    "folder": "violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/47.mp4",
+    "filename": "47.mp4",
+    "tags": [
+      "hug"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/non-violent/11.mp4",
+    "filename": "11.mp4",
+    "tags": [
+      "highfive"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/non-violent/46.mp4",
+    "filename": "46.mp4",
+    "tags": [
+      "greet"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/non-violent/29.mp4",
+    "filename": "29.mp4",
+    "tags": [
+      "greet",
+      "hug"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/non-violent/40.mp4",
+    "filename": "40.mp4",
+    "tags": [
+      "greet",
+      "highfive"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/non-violent/52.mp4",
+    "filename": "52.mp4",
+    "tags": [
+      "greet"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/non-violent/7.mp4",
+    "filename": "7.mp4",
+    "tags": [
+      "greet"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/non-violent/14.mp4",
+    "filename": "14.mp4",
+    "tags": [
+      "friendly punch"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/non-violent/42.mp4",
+    "filename": "42.mp4",
+    "tags": [
+      "greet"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/non-violent/18.mp4",
+    "filename": "18.mp4",
+    "tags": [
+      "greet"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/non-violent/27.mp4",
+    "filename": "27.mp4",
+    "tags": [
+      "handgestures",
+      "highfive"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/non-violent/37.mp4",
+    "filename": "37.mp4",
+    "tags": [
+      "hug",
+      "jump"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/non-violent/32.mp4",
+    "filename": "32.mp4",
+    "tags": [
+      "greet",
+      "hug",
+      "jump"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/non-violent/33.mp4",
+    "filename": "33.mp4",
+    "tags": [
+      "greet",
+      "hug",
+      "jump"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/non-violent/28.mp4",
+    "filename": "28.mp4",
+    "tags": [
+      "hug"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "test"
+  },
+  {
+    "group": "airtlab/non-violent/26.mp4",
+    "filename": "26.mp4",
+    "tags": [
+      "handgestures"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "val"
+  },
+  {
+    "group": "airtlab/non-violent/19.mp4",
+    "filename": "19.mp4",
+    "tags": [
+      "greet"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "val"
+  },
+  {
+    "group": "airtlab/non-violent/16.mp4",
+    "filename": "16.mp4",
+    "tags": [
+      "jump"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "val"
+  },
+  {
+    "group": "airtlab/non-violent/12.mp4",
+    "filename": "12.mp4",
+    "tags": [
+      "greet",
+      "hug"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "val"
+  },
+  {
+    "group": "airtlab/non-violent/23.mp4",
+    "filename": "23.mp4",
+    "tags": [
+      "jump"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "val"
+  },
+  {
+    "group": "airtlab/non-violent/24.mp4",
+    "filename": "24.mp4",
+    "tags": [
+      "greet"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "val"
+  },
+  {
+    "group": "airtlab/non-violent/60.mp4",
+    "filename": "60.mp4",
+    "tags": [
+      "handgestures"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "val"
+  },
+  {
+    "group": "airtlab/non-violent/21.mp4",
+    "filename": "21.mp4",
+    "tags": [
+      "handgestures"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "val"
+  },
+  {
+    "group": "airtlab/non-violent/10.mp4",
+    "filename": "10.mp4",
+    "tags": [
+      "handgestures"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "val"
+  },
+  {
+    "group": "airtlab/non-violent/53.mp4",
+    "filename": "53.mp4",
+    "tags": [
+      "greet",
+      "walk"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "val"
+  },
+  {
+    "group": "airtlab/non-violent/54.mp4",
+    "filename": "54.mp4",
+    "tags": [
+      "greet"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/4.mp4",
+    "filename": "4.mp4",
+    "tags": [
+      "handgestures"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/34.mp4",
+    "filename": "34.mp4",
+    "tags": [
+      "greet"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/30.mp4",
+    "filename": "30.mp4",
+    "tags": [
+      "greet"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/25.mp4",
+    "filename": "25.mp4",
+    "tags": [
+      "greet",
+      "hug"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/17.mp4",
+    "filename": "17.mp4",
+    "tags": [
+      "handgestures"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/2.mp4",
+    "filename": "2.mp4",
+    "tags": [
+      "greet",
+      "highfive"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/45.mp4",
+    "filename": "45.mp4",
+    "tags": [
+      "greet"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/48.mp4",
+    "filename": "48.mp4",
+    "tags": [
+      "greet"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/44.mp4",
+    "filename": "44.mp4",
+    "tags": [
+      "hug"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/39.mp4",
+    "filename": "39.mp4",
+    "tags": [
+      "handgestures"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/43.mp4",
+    "filename": "43.mp4",
+    "tags": [
+      "greet"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/50.mp4",
+    "filename": "50.mp4",
+    "tags": [
+      "greet",
+      "handgestures"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/35.mp4",
+    "filename": "35.mp4",
+    "tags": [
+      "jump"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/31.mp4",
+    "filename": "31.mp4",
+    "tags": [
+      "greet"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/13.mp4",
+    "filename": "13.mp4",
+    "tags": [
+      "greet"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/38.mp4",
+    "filename": "38.mp4",
+    "tags": [
+      "hug"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/55.mp4",
+    "filename": "55.mp4",
+    "tags": [
+      "greet"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/9.mp4",
+    "filename": "9.mp4",
+    "tags": [
+      "greet"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/1.mp4",
+    "filename": "1.mp4",
+    "tags": [
+      "highfive",
+      "hug"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/56.mp4",
+    "filename": "56.mp4",
+    "tags": [
+      "handgestures"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/3.mp4",
+    "filename": "3.mp4",
+    "tags": [
+      "handgestures"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/20.mp4",
+    "filename": "20.mp4",
+    "tags": [
+      "handgestures"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/51.mp4",
+    "filename": "51.mp4",
+    "tags": [
+      "greet",
+      "walk"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/57.mp4",
+    "filename": "57.mp4",
+    "tags": [
+      "greet",
+      "handshake"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/8.mp4",
+    "filename": "8.mp4",
+    "tags": [
+      "greet"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/22.mp4",
+    "filename": "22.mp4",
+    "tags": [
+      "greet",
+      "handgestures"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/59.mp4",
+    "filename": "59.mp4",
+    "tags": [
+      "greet",
+      "handgestures"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/36.mp4",
+    "filename": "36.mp4",
+    "tags": [
+      "hug",
+      "jump"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/5.mp4",
+    "filename": "5.mp4",
+    "tags": [
+      "hug",
+      "jump"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/41.mp4",
+    "filename": "41.mp4",
+    "tags": [
+      "greet",
+      "highfive"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/58.mp4",
+    "filename": "58.mp4",
+    "tags": [
+      "greet",
+      "hug",
+      "jump"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/49.mp4",
+    "filename": "49.mp4",
+    "tags": [
+      "hug"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/15.mp4",
+    "filename": "15.mp4",
+    "tags": [
+      "handgestures"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  },
+  {
+    "group": "airtlab/non-violent/6.mp4",
+    "filename": "6.mp4",
+    "tags": [
+      "hug"
+    ],
+    "label": 0,
+    "folder": "non-violent",
+    "split": "train"
+  }
+]

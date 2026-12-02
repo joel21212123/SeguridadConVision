@@ -83,9 +83,10 @@ El objetivo es mejorar la precisión de la detección y reducir las falsas alarm
 - **Compresión y almacenamiento:** videos H.264 de 91,5 MB reducidos a 86 MB sin cambiar resolución ni FPS. Se almacenan en Supabase privado con etiquetas, procedencia, particiones y verificación SHA256.
 - **Entrenamiento en la nube:** Google Colab con GPU cuando esté disponible y CPU como alternativa. Los 269 clips utilizables se procesaron en una sesión CPU; se guardaron los pesos, historial e informe en Drive.
 - **Validación:** descarga completa y caché verificadas; 10 pruebas aprobadas. En el test histórico, R3D-18 obtuvo 75 % de precisión, 84 % de recall y 71,41 % de exactitud equilibrada. Redujo las falsas alarmas de 15 a 7, pero aún requiere validación externa. El clasificador inicial de flujo óptico quedó descartado.
-- **Pendientes:** ampliar los datos, evaluar con videos independientes y cámaras reales, mejorar falsas alarmas y omisiones; preparar datos de armas, caídas y disparos. La integración se realizará en Fase 8 tras validar los candidatos.
+- **Segunda iteración:** se incorporaron 230 clips AIRTLab de 115 escenas, comprimidos de 720,33 a 126,99 MB y verificados en Supabase. En total son 499 clips elegibles. El cuaderno V2 compara los candidatos sobre dos conjuntos de prueba separados; 13 pruebas automatizadas pasaron. Falta ejecutar el entrenamiento completo V2.
+- **Pendientes:** evaluar V2 con videos nuevos y cámaras reales, mejorar falsas alarmas y omisiones; preparar datos de armas, caídas y disparos. La integración se realizará en Fase 8 tras validar los candidatos.
 
-**Archivos principales:** [Informe técnico de Fase 7](fase7/INFORME_TECNICO_FASE7.md) · [Cuaderno de Colab](fase7/ENTRENAR_COLAB.ipynb) · [Configuración de Supabase](fase7/SUPABASE_FASE7.md) · [Preparación de videos](fase7/VIDEOS_NUBE_FASE7.md).
+**Archivos principales:** [Informe técnico de Fase 7](fase7/INFORME_TECNICO_FASE7.md) · [Colab V1](fase7/ENTRENAR_COLAB.ipynb) · [Colab V2](fase7/ENTRENAR_COLAB_V2.ipynb) · [Configuración de Supabase](fase7/SUPABASE_FASE7.md) · [Preparación de videos](fase7/VIDEOS_NUBE_FASE7.md).
 
 ## Próximas etapas
 

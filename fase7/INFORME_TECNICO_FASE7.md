@@ -343,3 +343,128 @@ La Fase 7 se mantiene en la carpeta `fase7/` y en su rama independiente. Los cam
 ## 12. Conclusión provisional
 
 La infraestructura de datos y el procedimiento de preparación y descarga están verificados. El primer clasificador no logró reducir las falsas alarmas y fue descartado para integración. El entrenamiento completo del candidato R3D-18 en Colab CPU concluyó y mejoró la exactitud equilibrada histórica del 55,88 % al 71,41 %, con ocho falsas alarmas menos, a costa de cuatro omisiones. El candidato no cumple aún una validación operativa. El cierre de la fase depende de ampliar y evaluar con datos independientes, comprobar cámaras y cubrir los demás tipos de riesgo del proyecto.
+
+## 13. Segunda iteración — Ampliación de datos y candidato R3D-18 V2 (02/12/2026)
+
+**Estado:** preparación, infraestructura, prueba funcional y cuaderno completos;
+entrenamiento completo V2 pendiente de ejecución en Colab. Se conserva el ensayo
+V1 sin sobrescribir archivos. El modelo YOLO26 del monitor sigue separado;
+la nueva cabeza aborda agresión física por secuencia, no detección de armas.
+
+### 13.1. Procedencia y estrategia de particionado
+
+Se incorporó el dataset académico [AIRTLab](https://github.com/airtlab/A-Dataset-for-Automatic-Violence-Detection-in-Videos),
+revisión `1f7747e104301ccaa82ef5a2f6804b51ced1c398`, publicado para investigación
+y educación. Referencia: Bianculli et al. (2020), *A dataset for automatic
+violence detection in videos*, Data in Brief, 33, 106587.
+[DOI 10.1016/j.dib.2020.106587](https://doi.org/10.1016/j.dib.2020.106587).
+De los 350 videos originales (175 escenas en dos cámaras), se seleccionaron
+230 (115 escenas): 55 escenas de agresión física y 60 no violentas.
+Se conservaron negativos difíciles (abrazos, gestos, juegos y movimientos
+similares a golpes), y se excluyeron agresiones etiquetadas con arma de fuego,
+arma blanca u objetos de golpeo. Las etiquetas positivas de AIRTLab representan
+agresión física simulada, no necesariamente una pelea recíproca.
+
+La asignación se realizó por escena, con orden determinista SHA256 y semilla
+`scv-v2-2026`; por clase, 15 escenas se destinaron a test, 10 a validación y
+las restantes a train. Las dos vistas de cada escena permanecen en una sola
+partición. No se ha demostrado independencia de actores entre particiones;
+las grabaciones son actuaciones en un mismo recinto. No equivalen a CCTV real.
+
+| Partición | Histórico elegible | AIRTLab normal | AIRTLab agresión | AIRTLab total | Total conjunto |
+|---|---:|---:|---:|---:|---:|
+| Train | 212 | 70 | 60 | 130 | 342 |
+| Val | 15 | 20 | 20 | 40 | 55 |
+| Test | 42 | 30 | 30 | 60 | 102 |
+| Total | 269 | 120 | 110 | 230 | 499 |
+
+![Figura 7. Particiones por corpus.](figuras/07_airtlab_particiones.svg)
+
+*Figura 7. Los dos conjuntos test se reportan por separado; las cámaras de una
+misma escena no cruzan particiones.*
+
+La selección exacta está en [airtlab_escenas.json](evidencias_fase7/airtlab_escenas.json);
+el catálogo completo con archivos, procedencia, parámetros y hashes SHA256 se
+conserva en el almacenamiento privado. El script de selección y compresión
+es [preparar_airtlab_v2.py](backend/preparar_airtlab_v2.py).
+
+### 13.2. Compresión adaptada y pruebas de calidad
+
+Dado que las fuentes AIRTLab son Full HD, se aplicó FFmpeg con reducción
+Lanczos a 640 × 360, H.264/libx264 CRF 20, preset fast, pixel format yuv420p,
+FPS passthrough y copia de audio si existe. Se mantuvieron número de cuadros,
+FPS y propiedades de audio, y se verificó una tolerancia de duración de 0,05 s,
+decodificación completa y SSIM mínimo 0,97 **frente a original reducido** a
+640 × 360. No se trata de una medida de pérdida de resolución respecto a
+Full HD. Los 230 clips aprobaron con CRF 20; SSIM mínimo 0,982016.
+
+| Medición | Valor |
+|---|---:|
+| Bytes originales de video | 720 328 152 |
+| Bytes de video reducidos | 126 986 270 |
+| Reducción | 82,37 % |
+| Paquete ZIP final (incluye manifiesto y fuentes) | 127 333 081 bytes |
+| Manifiesto separado | 306 929 bytes |
+
+![Figura 8. Compresión AIRTLab.](figuras/08_airtlab_compresion.svg)
+
+*Figura 8. Tamaño de video antes/después; no incluye la sobrecarga del paquete.*
+
+Se probaron además seis escenas de train (12 clips, dos vistas cada una) con
+los pesos V1 originales. Sólo nueve de 12 mantuvieron la decisión al umbral
+0,425; la desviación absoluta media del puntaje fue 0,02463. Un clip negativo y
+dos vistas positivas cambiaron de decisión cerca del umbral. **Error/limitación:**
+la similitud visual alta no demuestra equivalencia de inferencia y no permite
+garantizar conservación de detalles de armas. La V2 se ajusta y evalúa en la
+misma representación de video comprimida; la comparación V1/V2 usa entradas
+idénticas por corpus. No se extrapola el resultado de esta pequeña muestra
+no aleatoria a todo el lote o a cámara real. El control no empleó test.
+
+### 13.3. Supabase y control de acceso
+
+El dataset `airtlab-v1` se registró en la misma infraestructura existente,
+sin duplicar el esquema ni tocar la base de datos funcional del monitor.
+Se almacenaron cuatro partes de hasta 32 MiB y un manifiesto separado.
+Los cinco objetos suman 127 640 010 bytes; junto con el lote histórico,
+el bucket ocupa 214 297 072 bytes (214,30 MB decimales). El tamaño permanece
+por debajo del límite de 1 GB del plan gratuito, sin asumir que los recursos
+o límites del proveedor sean ilimitados o permanentes.
+
+Se comprobó tamaño de cada objeto, reconstrucción SHA256 del ZIP, extracción
+segura, integridad de los 230 clips, separación de escenas y reutilización
+de caché sin descargar. El lote se marcó `ready`. El acceso de subida se
+revocó; las solicitudes anónimas y con credencial revocada devolvieron HTTP 401.
+Colab recibe otro acceso temporal y limitado a lectura, guardado en Drive
+privado, separado del repositorio. No se incluyen credenciales ni videos en Git.
+
+Evidencias: [preparación y almacenamiento](evidencias_fase7/airtlab_preparacion.json),
+[control de compresión](evidencias_fase7/airtlab_comparacion_compresion.json),
+[configuración fijada](supabase/dataset_config_airtlab.json).
+
+### 13.4. Diseño del segundo ensayo
+
+El cuaderno [ENTRENAR_COLAB_V2.ipynb](ENTRENAR_COLAB_V2.ipynb) comprueba los
+pesos originales V1 por SHA256, recupera ambos lotes, reutiliza los rasgos
+compatibles y extrae los pendientes con R3D-18 congelado. Se normaliza usando
+sólo train y se ponderan por igual las cuatro combinaciones corpus/clase.
+La cabeza se entrena con BCE con logits y AdamW; selección de época y umbral
+por exactitud equilibrada macro entre los corpus de validación, priorizando
+menores falsos positivos en empates. Se utiliza parada temprana. Test no
+participa en selección ni normalización. Se reportan métricas por corpus,
+modelo y partición, con predicciones por clip en ambos test.
+
+Se verificó la compilación del cuaderno, 13 pruebas automatizadas aprobadas
+(incluidas tres nuevas), y un ensayo funcional en CPU con 12 clips, seis
+por corpus y tres épocas. Este ensayo sólo verifica ejecución de extremo a
+extremo; incluyó dos ejemplos test por corpus para comprobar los informes,
+sin usar esos resultados para modificar la selección o ajustar hiperparámetros.
+No aporta una estimación de rendimiento ni sustituye el ensayo completo.
+Los resultados V2 reales se guardarán en `resultados_v2/` de Drive: pesos
+de la cabeza, informe, historial y predicciones test. La prueba histórica
+debe considerarse ya consultada; AIRTLab añade otro dominio, pero no constituye
+una validación independiente de actores o de cámaras de producción.
+
+**Siguiente hito:** ejecutar el notebook completo en Colab, documentar
+métricas V1/V2 e identificar falsos positivos y omisiones. No ajustar contra
+test. Después, evaluar sobre videos continuos y escenarios reales nuevos;
+sus resultados decidirán si el candidato puede avanzar a Fase 8.

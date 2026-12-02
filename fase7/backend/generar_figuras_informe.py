@@ -130,6 +130,32 @@ def curva(historia,candidato):
     guardar(fig,'06_entrenamiento_r3d','Fuente: historial.json · línea discontinua: época seleccionada con validación; test no ajusta parámetros.')
 
 
+def airtlab(d):
+    a=d['resumen']
+    fig,ax=base('Particiones por corpus','499 clips elegibles · conjuntos de prueba separados')
+    fig.subplots_adjust(left=.24,right=.90,bottom=.22,top=.70)
+    labels=['Entrenamiento','Validación','Prueba']
+    viejo=[212,15,42];nuevo=[a['particiones'][k] for k in ('train','val','test')]
+    ax.barh(labels,viejo,height=.48,color=AZUL,label='Histórico')
+    ax.barh(labels,nuevo,left=viejo,height=.48,color=VERDE,label='AIRTLab')
+    for i,(x,y) in enumerate(zip(viejo,nuevo)):
+        ax.text(x/2,i,str(x),ha='center',va='center',color='white',fontsize=9)
+        ax.text(x+y/2,i,str(y),ha='center',va='center',color='white',fontsize=9)
+        ax.text(x+y+6,i,str(x+y),va='center',fontweight='bold',color=TINTA)
+    ax.set_xlim(0,385);ax.set_xlabel('Clips');barras(ax)
+    ax.legend(loc='lower left',bbox_to_anchor=(0,1.04),frameon=False,ncol=2,fontsize=9)
+    guardar(fig,'07_airtlab_particiones','Fuente: manifiestos de los dos corpus · AIRTLab agrupado por escena.')
+    fig,ax=base('Compresión del lote AIRTLab','230 clips · H.264 CRF 20 · 1080p → 360p')
+    fig.subplots_adjust(left=.23,right=.88,bottom=.22,top=.75)
+    vals=[a['bytes_original']/1e6,a['bytes_final']/1e6]
+    ax.barh(['Original','Optimizado'],vals,height=.42,color=[GRIS,AZUL])
+    for i,v in enumerate(vals):
+        ax.text(v+12,i,f'{v:.2f} MB'.replace('.',','),va='center',color=TINTA,fontweight='bold')
+    ax.set_xlim(0,875);ax.xaxis.set_major_locator(MultipleLocator(200))
+    ax.set_xlabel('Tamaño en MB (10⁶ bytes)');barras(ax)
+    fig.text(.92,.855,f'−{a["ahorro_porcentaje"]:.2f} %'.replace('.',','),fontsize=13,fontweight='bold',color=VERDE,ha='right',va='top')
+    guardar(fig,'08_airtlab_compresion','Fuente: airtlab_preparacion.json · tamaño de video, sin sobrecarga de paquete.')
+
 def main():
     d=leer('compresion_resumen.json')
     ref=leer('referencia_entrenamiento_no_integrar.json')
@@ -142,6 +168,8 @@ def main():
         matriz(c,'R3D-18: matriz de confusión','04_matriz_confusion_r3d',
                'Fuente: informe.json de Colab · porcentajes por clase real.','EXPERIMENTAL')
         comparacion(ref,c);curva(leer('r3d18_historial_2026-12-02.json'),c)
+    if (EVIDENCIAS/'airtlab_preparacion.json').exists():
+        airtlab(leer('airtlab_preparacion.json'))
 
 
 if __name__=='__main__':

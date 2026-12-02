@@ -38,7 +38,10 @@ def argumentos():
     p.add_argument('--foto-inicial',action='store_true',help='Guarda el primer cuadro procesado')
     p.add_argument('--captura-automatica',action='store_true',help='Guarda candidatos y muestras periodicas para revision; maximo 20')
     p.add_argument('--sin-seguimiento',action='store_true',help='Desactiva IDs y trayectorias; conserva la deteccion')
+    p.add_argument('--revision-riesgos',action='store_true',help='Guarda candidatos locales para revision humana')
     a=p.parse_args()
+    if a.revision_riesgos and a.sin_seguimiento:
+        p.error('La revision de riesgos requiere seguimiento')
     if not 1<=a.fps<=30 or not 0<a.conf<=1 or not math.isfinite(a.segundos) or a.segundos<0:
         p.error('FPS 1..30, confianza 0..1 y duracion finita no negativa')
     if not 1<=a.limite_video<=3600 or not 1<=a.espera_inicial<=300:
@@ -80,6 +83,11 @@ def main():
         perfil_especialista=str(args.perfil_especialista) if args.perfil_especialista else None,
         tipo_fuente='red' if '://' in origen else ('webcam' if origen.isdecimal() else 'archivo'),
         nota_fuente='La URL y sus credenciales no se registran en el informe.')
+    revision=None
+    if args.revision_riesgos:
+        from revision_riesgos_fase3 import RevisionRiesgos
+        revision=RevisionRiesgos()
+        evaluacion.config['revision_riesgos']='candidatos locales y marcas manuales'
     fuente=FuenteReciente(origen).iniciar()
     grabador=GrabadorTiempoReal(evaluacion.raiz/evaluacion.id/'videos',args.fps,args.limite_video)
     intencion_grabar=args.grabar
@@ -106,6 +114,8 @@ def main():
         if not args.sin_ventana:
             cv2.namedWindow(titulo,cv2.WINDOW_NORMAL)
         print('[CONTROLES] S foto | V iniciar/detener MP4 | F guardar error | A captura automatica | Q/ESC salir',flush=True)
+        if revision is not None:
+            print('[FASE 3] R: marcar un incidente para revision humana',flush=True)
         while not args.segundos or time.monotonic()-inicio<args.segundos:
             ciclo=time.perf_counter()
             frame,secuencia,recibido,estado=fuente.vista()
@@ -118,6 +128,13 @@ def main():
                 if seguimiento is not None:
                     objetos=seguimiento.actualizar(resultado,recibido)
                     dibujar_seguimiento(vista,objetos)
+                    if revision is not None:
+                        candidatos=revision.actualizar(objetos,recibido)
+                        if candidatos:
+                            ruta_evento=evaluacion.guardar_ejemplo(
+                                frame,vista,resultado,'indicio_para_revision',
+                                [dict(o,camara=args.nombre) for o in candidatos])
+                            print('[REVISION] Indicio pendiente de comprobacion:',ruta_evento.name,flush=True)
                     registro_seguimiento.write(json.dumps(dict(cuadro=contador_ia+1,
                         tiempo_s=round(time.monotonic()-inicio,3),objetos=objetos),ensure_ascii=False)+'\n')
                     if contador_ia%args.fps==0:
@@ -169,6 +186,8 @@ def main():
                 automaticas.reiniciar_comparacion()
                 if seguimiento is not None:
                     seguimiento.reiniciar()
+                if revision is not None:
+                    revision.reiniciar()
                 if grabador.activa:
                     segmentos.append(grabador.detener('fuente_interrumpida'))
             if estado=='fin_archivo' and secuencia==ultimo_seq:
@@ -199,10 +218,13 @@ def main():
                 intencion_grabar=not intencion_grabar
                 if not intencion_grabar and grabador.activa:
                     segmentos.append(grabador.detener('usuario',time.monotonic()))
-            if tecla in (ord('s'),ord('f')):
+            marca_manual=revision is not None and tecla==ord('r')
+            if tecla in (ord('s'),ord('f')) or marca_manual:
                 if ultimo_frame is not None and time.monotonic()-ultima_recepcion<3:
                     evaluacion.guardar_ejemplo(ultimo_frame,ultima_vista,ultimo_resultado,
-                        'error_observado' if tecla==ord('f') else 'foto_usuario')
+                        'incidente_marcado_por_operador' if marca_manual else
+                        ('error_observado' if tecla==ord('f') else 'foto_usuario'),
+                        [dict(camara=args.nombre)] if marca_manual else None)
                 else:
                     print('[FOTO] No hay imagen reciente',flush=True)
             time.sleep(max(0,1/args.fps-(time.perf_counter()-ciclo)))

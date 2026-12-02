@@ -10,6 +10,21 @@
     "sha256": "84c374c86effb0497525c50eea1ddb3e43b84497c3153a180944976590fc5943"
   },
   {
+    "archivo": "backend/analizar_audio_fase3.py",
+    "bytes": 2678,
+    "sha256": "64f18093cf0c25d3f64efbbfbdf362a11a141c53c02f78fe7d4d3a9bec1e2fe7"
+  },
+  {
+    "archivo": "backend/analizar_incidente_fase3.py",
+    "bytes": 1781,
+    "sha256": "7b23bc8e08033ad0fa3dd95726739a607446a1f1a97b197d8406dcc875d358ba"
+  },
+  {
+    "archivo": "backend/analizar_video_fase3.py",
+    "bytes": 2902,
+    "sha256": "8bfdce23b0bac27e6ddc80d96a86d68f7e7e2dc1fb565aca59ecff4b5201180d"
+  },
+  {
     "archivo": "backend/camara.py",
     "bytes": 1467,
     "sha256": "9410bdcbef3ab8b089dbdc1df6c28738e573006f123817e6c22dc2e60c9b56f7"
@@ -18,6 +33,11 @@
     "archivo": "backend/captura_sospechosas.py",
     "bytes": 2943,
     "sha256": "f0574d22370c044609974455fd1901c69e02674d860c6b7f3e7fea4dfbc46ab1"
+  },
+  {
+    "archivo": "backend/clasificar_pelea_fase3.py",
+    "bytes": 5310,
+    "sha256": "587f5a2aba59e2236ab81dbafcfc718e20502ef94854d45bbea077125f4312e6"
   },
   {
     "archivo": "backend/comparar_capturas.py",
@@ -171,13 +191,13 @@
   },
   {
     "archivo": "backend/monitor_fase2.py",
-    "bytes": 12394,
-    "sha256": "e96c2eabc30d9a355c890418f10f12de155cb342c87aab5cf970ba9490ad5ffd"
+    "bytes": 13785,
+    "sha256": "7a3112ae5f34a2b82a59d157c5fcbd839429f970173f446443253a1c642db49b"
   },
   {
     "archivo": "backend/probar_dino_archivos.py",
-    "bytes": 4779,
-    "sha256": "c3ca6354af770df406f7de407d85089a2c68ee6cefaf6b67f951c4a7ff4b001d"
+    "bytes": 5360,
+    "sha256": "2a9a24403a67aa9169689552145665780c97cd8e15db54794fc3c79525ab0b4c"
   },
   {
     "archivo": "backend/probar_yoloe.py",
@@ -213,6 +233,11 @@
     "archivo": "backend/revision_asistente_fase2.py",
     "bytes": 5081,
     "sha256": "505ff2031ba56682e10bf21911073973456cedde74d0d4626baf3ace706903f4"
+  },
+  {
+    "archivo": "backend/revision_riesgos_fase3.py",
+    "bytes": 1227,
+    "sha256": "6a3650c7bec2da5828a4174fe16af2aa350ef55d6352964ebce1a61f3a10f20a"
   },
   {
     "archivo": "backend/seguimiento_fase2.py",
@@ -400,9 +425,29 @@
     "sha256": "80060907b9cfc6a6db070f5c60d26a9ca64266a8251063159a84dfa2e326fa9c"
   },
   {
+    "archivo": "evidencias_fase3/fase3_audio_positivo_informe.json",
+    "bytes": 320,
+    "sha256": "f72400b3e6acc17fba897321c3a83ab58a79585b9ffa270b622d8d86e23161fa"
+  },
+  {
+    "archivo": "evidencias_fase3/fase3_audio_prueba.json",
+    "bytes": 478,
+    "sha256": "9edfc38f23f38eefd8314393bdc617b352c02b5197ada2ef5714208f2ab25b63"
+  },
+  {
+    "archivo": "evidencias_fase3/fase3_positivos_yoloe.json",
+    "bytes": 208,
+    "sha256": "1a477876cd370c2f2bf52b224ddfc453f098afc96797b17985b5f86b6ad9d53d"
+  },
+  {
     "archivo": "INFORME_FASE_2.md",
     "bytes": 20291,
     "sha256": "d6696e888508c51755935d45455ee65ff9cd930e7c54c8010dfcef2d91a8b5d0"
+  },
+  {
+    "archivo": "INFORME_FASE_3.md",
+    "bytes": 6597,
+    "sha256": "3b9a86355958400a1734d8e81e02d03ee242089b4697e83e35590558b310654f"
   },
   {
     "archivo": "INICIAR_CAMARA_REMOTA.cmd",
@@ -428,6 +473,11 @@
     "archivo": "mobile/README.md",
     "bytes": 344,
     "sha256": "ba54b19a3fb291dabfe78f3a51fc0b318f4d7e467939f573d1c3207bc3ebddfc"
+  },
+  {
+    "archivo": "modelos/peleas-fase3/informe.json",
+    "bytes": 1979,
+    "sha256": "ef3e7f0f57590e047bd7a02adff0ff5aefcb5d2b7a5cac948af12c04fc1167fb"
   },
   {
     "archivo": "modelos/precision_fase2/20261028_174527/weights/best.pt",
@@ -588,6 +638,11 @@
     "archivo": "PROBAR_CAMARA.cmd",
     "bytes": 356,
     "sha256": "b9a42ceaba63c94e1d2ce9eb732d0850d6865721adc7fd38d887ee1f972c9c00"
+  },
+  {
+    "archivo": "PROBAR_FASE3.cmd",
+    "bytes": 297,
+    "sha256": "5f3e86bd7547f2b731f050841891ef2652f8a9b67c46b397c9c638e2de1532bd"
   },
   {
     "archivo": "PROBAR_PRECISION_MEJORADA.cmd",

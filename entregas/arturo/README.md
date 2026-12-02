@@ -31,3 +31,16 @@ reproducir esta entrega. Los JSON pueden referenciar fotos y videos conservados
 solo en la laptop. No se incluyen .venv, cachés, credenciales ni fotos/videos
 personales. Los componentes de terceros conservan sus licencias originales.
 El manifiesto dentro de fase2 permite comprobar los hashes de sus archivos.
+
+## Fase 3
+
+La [Fase 3](fase2/INFORME_FASE_3.md) usa el mismo directorio para reutilizar la instalación, el monitor y los pesos de Fase 2. Incluye detección experimental de riesgos sobre archivos, pesos del clasificador de peleas, pruebas y resultados. El ZIP fechado de Fase 2 sigue siendo su entrega histórica.
+
+Para instalar los pesos externos, ejecuta desde la carpeta del proyecto, con el entorno de la demo ya configurado:
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r backend/requirements-dino.txt
+.\.venv\Scripts\python.exe -c "from huggingface_hub import snapshot_download as d; d('IDEA-Research/grounding-dino-tiny',revision='a2bb814dd30d776dcf7e30523b00659f4f141c71', local_dir='modelos/grounding-dino-tiny',allow_patterns=['*.json','*.txt','model.safetensors']); d('MIT/ast-finetuned-audioset-14-14-0.443',local_dir='modelos/ast-fase3',allow_patterns=['config.json','preprocessor_config.json','model.safetensors'])"
+```
+
+Los modelos externos se descargan desde sus autores. El análisis integrado requiere CUDA para Grounding DINO. La [demo de archivos](fase2/backend/analizar_incidente_fase3.py) produce indicios para revisión humana. El [informe](fase2/INFORME_FASE_3.md) detalla la validación pendiente para alertas en vivo.

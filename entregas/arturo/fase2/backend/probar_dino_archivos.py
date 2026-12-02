@@ -15,24 +15,33 @@ from dataset_objetos import RAIZ, guardar
 from grounding_dino_local import DetectorDino, MODELO_ID, REVISION, PROMPT, PROMPT_ARMAS
 
 
+PROMPTS_SEPARADOS = ('a handgun. a pistol. a firearm.', 'a knife. a kitchen knife. a blade.')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--umbral',type=float,default=.35)
-    parser.add_argument('--perfil',choices=['objetos','armas'],default='armas')
+    parser.add_argument('--perfil',choices=['objetos','armas','separado'],default='armas')
+    parser.add_argument('--imagen',type=Path,action='append',help='Imagen local para revisar. Se puede repetir.')
     args = parser.parse_args()
     prompt = PROMPT_ARMAS if args.perfil=='armas' else PROMPT
+    prompts = PROMPTS_SEPARADOS if args.perfil=='separado' else (prompt,)
     if not 0 < args.umbral <= 1:
         parser.error('Umbral debe estar entre 0 y 1')
-    publicas = RAIZ / 'prueba_armas_publicas'
-    fuentes = json.loads((publicas/'fuentes.json').read_text(encoding='utf-8'))
-    casos = [dict(id=f['id'],ruta=publicas/f['archivo'],esperada=f['esperada'],
-                  rol='positivo_publico_objeto',fuente=f) for f in fuentes]
-    for carpeta in [RAIZ/'evaluaciones/20261023_230525_026c92ba',
-                    RAIZ/'recoleccion/20261023_232519_c1dc0710/images']:
-        for p in sorted(carpeta.glob('*.jpg')):
-            if carpeta.name!='images' and not p.name.endswith('_original.jpg'):
-                continue
-            casos.append(dict(id=p.stem,ruta=p,esperada=None,rol='sin_arma_visible_revision_visual'))
+    if args.imagen:
+        casos = [dict(id=f'{i:03d}_{p.stem}',ruta=p.resolve(strict=True),esperada=None,
+                      rol='imagen_sin_anotacion') for i,p in enumerate(args.imagen,1)]
+    else:
+        publicas = RAIZ / 'prueba_armas_publicas'
+        fuentes = json.loads((publicas/'fuentes.json').read_text(encoding='utf-8'))
+        casos = [dict(id=f['id'],ruta=publicas/f['archivo'],esperada=f['esperada'],
+                      rol='positivo_publico_objeto',fuente=f) for f in fuentes]
+        for carpeta in [RAIZ/'evaluaciones/20261023_230525_026c92ba',
+                        RAIZ/'recoleccion/20261023_232519_c1dc0710/images']:
+            for p in sorted(carpeta.glob('*.jpg')):
+                if carpeta.name!='images' and not p.name.endswith('_original.jpg'):
+                    continue
+                casos.append(dict(id=p.stem,ruta=p,esperada=None,rol='sin_arma_visible_revision_visual'))
     salida = RAIZ/'grounding_dino'/datetime.now().strftime('%Y%m%d_%H%M%S')
     salida.mkdir(parents=True,exist_ok=False)
     print('[CARGA] Grounding DINO Tiny local; se prueban objetos, no eventos violentos.',flush=True)
@@ -40,7 +49,7 @@ def main():
     with Image.open(casos[0]['ruta']) as im:
         modelo.detectar(im.convert('RGB'),args.umbral,prompt)
     torch.cuda.reset_peak_memory_stats()
-    informe=dict(modelo=MODELO_ID,revision=REVISION,prompt=prompt,perfil=args.perfil,umbral=args.umbral,
+    informe=dict(modelo=MODELO_ID,revision=REVISION,prompts=prompts,perfil=args.perfil,umbral=args.umbral,
         GPU=torch.cuda.get_device_name(0),
         limitaciones=['Prueba pequena y seleccionada. No representa video de vigilancia.',
           'No mide violencia, disparos, intencion, funcionamiento real del arma ni precision certificada.',
@@ -52,7 +61,7 @@ def main():
         with Image.open(caso['ruta']) as original:
             imagen=original.convert('RGB')
             torch.cuda.synchronize();inicio=time.perf_counter()
-            detecciones=modelo.detectar(imagen,args.umbral,prompt)
+            detecciones=[d for consulta in prompts for d in modelo.detectar(imagen,args.umbral,consulta)]
             torch.cuda.synchronize();duracion=(time.perf_counter()-inicio)*1000
             tiempos.append(duracion)
             vista=cv2.cvtColor(np.array(imagen),cv2.COLOR_RGB2BGR)

@@ -1,0 +1,15 @@
+{
+  "archivo": "fase3_audio_positivo.wav",
+  "dispositivo": "cuda",
+  "umbral": 0.5,
+  "ventanas": [
+    {
+      "inicio_s": 0.0,
+      "fin_s": 1.0,
+      "puntuacion": 0.6014201641082764,
+      "posible_disparo": true,
+      "etiqueta_principal": "Gunshot, gunfire"
+    }
+  ],
+  "estado": "pendiente_revision_humana"
+}

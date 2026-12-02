@@ -8,7 +8,8 @@ Esta carpeta contiene el trabajo autónomo de la Fase 7, en la rama
 Abra **ENTRENAR_COLAB.ipynb** desde su copia en Drive o importe el archivo a Colab.
 
 1. Seleccione Entorno de ejecución → Cambiar tipo de entorno de ejecución → GPU
-   T4, si Colab la ofrece. No se garantiza disponibilidad gratuita de GPU.
+   T4, si Colab la ofrece. No se garantiza disponibilidad gratuita de GPU. Si no
+   está disponible, el cuaderno continúa usando CPU (más lento).
 2. Ejecute todas las celdas y autorice a Colab a montar su Drive.
 3. El notebook lee el acceso temporal desde la carpeta privada
    `SeguridadConVision_Entrenamiento/fase7`. El archivo de acceso está separado

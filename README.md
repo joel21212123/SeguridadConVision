@@ -77,7 +77,7 @@ En VS Code seleccionar `.venv\Scripts\python.exe` como intérprete. Si Python no
 
 ### 3. Fase 1: cámaras y grabación
 
-Desarrollada por [@joel21212123](https://github.com/joel21212123). El [informe técnico de Fase 1](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase1-camaras/fase1/INFORME_TECNICO_FASE1.md) reúne arquitectura, resultados históricos, incidencias, reproducción e [índice de las 119 figuras originales con ocho capturas seleccionadas](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase1-camaras/fase1/evidencias/INDICE.md). El Word original queda en custodia privada. EZVIZ fue integrada mediante el puente EZVIZ Studio/OBS y ZeroTier, **no por RTSP directo**; el receptor necesita que la fuente remota autorizada esté activa.
+Desarrollada por [@joel21212123](https://github.com/joel21212123). El [informe técnico de Fase 1](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase1-camaras/fase1/INFORME_TECNICO_FASE1.md) reúne arquitectura, resultados históricos, incidencias, reproducción e [índice de las 119 figuras originales con diez capturas seleccionadas](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase1-camaras/fase1/evidencias/INDICE.md). El Word original queda en custodia privada. EZVIZ fue integrada mediante el puente EZVIZ Studio/OBS y ZeroTier, **no por RTSP directo**; el receptor necesita que la fuente remota autorizada esté activa.
 
 ~~~powershell
 # Webcam principal

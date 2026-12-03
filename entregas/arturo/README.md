@@ -44,3 +44,7 @@ Para instalar los pesos externos, ejecuta desde la carpeta del proyecto, con el 
 ```
 
 Los modelos externos se descargan desde sus autores. El análisis integrado requiere CUDA para Grounding DINO. La [demo de archivos](fase2/backend/analizar_incidente_fase3.py) produce indicios para revisión humana. El [informe](fase2/INFORME_FASE_3.md) detalla la validación pendiente para alertas en vivo.
+
+## Informe técnico consolidado
+
+[PDF con gráficas](informe-tecnico/INFORME_TECNICO.pdf) · [Versión Markdown](informe-tecnico/INFORME_TECNICO.md)

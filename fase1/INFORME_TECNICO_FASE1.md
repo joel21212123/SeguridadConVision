@@ -1,7 +1,7 @@
 # Informe técnico — Fase 1: adquisición, transmisión y almacenamiento de video
 
 **Proyecto:** Seguridad con Visión (SCV)  
-**Código documental:** SCV-INF-F01 · **Versión:** 1.2 (edición para GitHub)  
+**Código documental:** SCV-INF-F01 · **Versión:** 1.3 (edición técnica para GitHub)  
 **Informe original:** 19 de octubre de 2026, versión 1.1, con 119 figuras.  
 **Responsable de la implementación y del informe original:** [@joel21212123](https://github.com/joel21212123), integrante del equipo.  
 **Actualización documental:** 2 de diciembre de 2026 (Perú).  
@@ -78,39 +78,139 @@ El servidor móvil crea una clave al arrancar y exige el encabezado `X-Camera-Ke
 
 ## 4. Implementación y evidencias
 
+> **Criterio de presentación.** Los comandos se muestran en bloques PowerShell; las salidas históricas se transcriben en bloques de terminal, y la estructura de archivos en formato de árbol. Las transcripciones abrevían rutas absolutas y omiten líneas repetidas o datos privados cuando corresponde. No son ejecuciones nuevas. Solo se muestran imágenes cuando aportan evidencia visual que no puede sustituirse por texto. Las capturas originales seleccionadas se conservan mediante enlaces.
+
 ### 4.1 Webcam local
 
-Se preparó Python y se instalaron las dependencias de captura. Inicialmente, la cámara mostraba una imagen verde; se revisaron la inicialización, el dispositivo y el backend de captura de OpenCV. Se corrigió también el error de guardado y se comprobaron los controles de la ventana.
+Se preparó Python y se instalaron las dependencias de captura. Durante la primera prueba, el visor de OpenCV mostraba una imagen verde pese a haber abierto la cámara. Se revisaron la inicialización, el dispositivo y el backend de captura. Tras corregir el problema de visualización y el guardado de fotografías, se verificaron los controles del visor.
 
-![Figura 008: incidencia de imagen verde](evidencias/008-webcam-imagen-verde.jpg)
+**Incidencia — imagen verde (figura 008)**
 
-*Figura 008. Incidencia original de visualización; no representa una captura correcta.*
+<img src="evidencias/008-webcam-imagen-verde.jpg" alt="Ventana de cámara con imagen verde de 640 por 480" width="480">
 
-![Figura 022: registro de cuatro fotografías JPEG y liberación de la cámara](evidencias/022-webcam-jpeg.jpg)
+La figura demuestra el fallo visual de la adquisición inicial, no un resultado satisfactorio.
 
-*Figura 022. Cuatro fotografías guardadas y cierre correcto según el registro del ensayo. La grabación MP4 de esta webcam no quedó demostrada en el informe original.*
+**Corrección — visualización operativa (figura 021)**
+
+<img src="evidencias/021-webcam-operativa-rostro-oculto.jpg" alt="Visor de webcam con imagen, resolución 640 por 480 y botones Guardar y Salir; rostro oculto" width="480">
+
+El visor muestra una imagen de la webcam y los controles Guardar y Salir. La captura se recortó a la ventana de la aplicación y se cubrió el rostro por privacidad; el resto de la prueba no se alteró.
+
+**Ejecución de referencia**
+
+~~~powershell
+.\.venv\Scripts\python.exe .\backend\etapa_01_camara.py --source 0
+~~~
+
+**Salida histórica — captura de fotografías y liberación de la cámara (figura 022)**
+
+~~~text
+=== SEGURIDAD CON VISION ===
+
+S = Guardar fotografia
+Q = Cerrar camara
+
+Tambien puedes usar los botones de la ventana.
+
+[OK] Fotografia guardada: backend/datos/capturas/foto_20261018_175716_539316.jpg
+[OK] Fotografia guardada: backend/datos/capturas/foto_20261018_175717_163965.jpg
+[OK] Fotografia guardada: backend/datos/capturas/foto_20261018_175728_058336.jpg
+[OK] Fotografia guardada: backend/datos/capturas/foto_20261018_175728_458784.jpg
+[OK] Cerrando camara...
+[OK] Camara liberada correctamente.
+~~~
+
+**Resultado:** visualización y cuatro fotografías JPEG registradas, con cierre correcto del dispositivo (P01). Se abreviaron las rutas de almacenamiento. La grabación MP4 desde esta webcam no quedó demostrada en el informe original (P10).
+
+Evidencias de respaldo: [figura 008](evidencias/008-webcam-imagen-verde.jpg) · [figura 021](evidencias/021-webcam-operativa-rostro-oculto.jpg) · [figura 022](evidencias/022-webcam-jpeg.jpg).
 
 ### 4.2 Teléfono Android y receptor Python
 
 Se creó la aplicación Flutter, se declararon permisos de cámara y red y se verificó el servidor desde Windows y el teléfono. El desarrollo avanzó del envío de imágenes al envío de fotogramas y grabación MP4, con cierre del archivo al detener la transmisión.
 
-Se corrigió una incidencia de compilación Gradle/Kotlin y la referencia de una prueba obsoleta del proyecto Flutter. La evidencia histórica registra análisis estático sin incidencias y una prueba Flutter aprobada; la prueba básica no reemplaza un ensayo de dispositivo físico.
+Se corrigió una incidencia de compilación Gradle/Kotlin y la referencia de una prueba obsoleta del proyecto Flutter.
 
-![Figura 064: análisis de Flutter sin problemas](evidencias/064-flutter-analyze.jpg)
+#### 4.2.1 Verificación del código Flutter
 
-![Figura 065: una prueba automatizada aprobada](evidencias/065-flutter-test.jpg)
+**Comandos**
 
-![Figura 073: cuatro grabaciones móviles guardadas, direcciones ocultas](evidencias/073-android-mp4-ip-oculta.jpg)
+~~~powershell
+cd .\movil
 
-*Figuras 064–065 y 073. Resultados del análisis estático, prueba automatizada y registros históricos del servidor: cuatro ciclos de grabación MP4 guardados y respuestas HTTP 200. Se ocultó únicamente la dirección de origen de la figura 073. El archivo MP4 no está incrustado en esta documentación.*
+dart format lib/main.dart test/widget_test.dart
+flutter analyze
+flutter test
+~~~
+
+**Salida histórica — formato y análisis estático (figura 064)**
+
+~~~text
+Formatted 2 files (1 changed) in 0.03 seconds.
+Analyzing movil...
+No issues found! (ran in 12.5s)
+~~~
+
+**Salida histórica — pruebas automatizadas (figura 065)**
+
+~~~text
+00:15 +1: All tests passed!
+~~~
+
+**Resultado:** análisis estático sin incidencias y una prueba aprobada. La prueba básica no reemplaza el ensayo en un dispositivo físico.
+
+#### 4.2.2 Recepción de video y grabación MP4
+
+**Evidencia visual — receptor Android (figura 070)**
+
+<img src="evidencias/070-android-video-rostro-oculto.jpg" alt="Visor de video Android con controles de foto, salida e indicador REC de 35 fotogramas; rostro oculto" width="520">
+
+La ventana del receptor muestra fotogramas del teléfono y el indicador original de grabación REC - 35 frames. Se recortó la imagen a la ventana de video y se cubrió el rostro; el contador es histórico, no una medición de FPS.
+
+**Salida histórica — ciclo de grabación (figura 073)**
+
+~~~text
+El video se guardara al detener desde Android.
+
+"GET /health HTTP/1.1" 200 -
+[VIDEO] Grabacion iniciada desde Android
+"POST /start HTTP/1.1" 200 -
+[VIDEO] Grabando: backend/datos/videos_celular/video_20261018_200622_350456.mp4
+[VIDEO] MP4 GUARDADO: backend/datos/videos_celular/video_20261018_200622_350456.mp4
+"POST /stop HTTP/1.1" 200 -
+~~~
+
+**Archivos registrados como guardados**
+
+~~~text
+backend/datos/videos_celular/
+├── video_20261018_200622_350456.mp4
+├── video_20261018_200641_384221.mp4
+├── video_20261018_200650_549361.mp4
+└── video_20261018_200728_557633.mp4
+~~~
+
+El árbol se elaboró a partir de las cuatro rutas MP4 registradas por el servidor, no de una ejecución del comando de listado. Se omitieron las IP, las fechas HTTP y los ciclos repetidos.
+
+**Resultado:** recepción de fotografías y video, cuatro ciclos de grabación registrados y respuestas HTTP 200 (P02–P03). Los archivos MP4 no están incrustados en esta documentación.
+
+Evidencias de respaldo: [figura 064](evidencias/064-flutter-analyze.jpg) · [figura 065](evidencias/065-flutter-test.jpg) · [figura 070](evidencias/070-android-video-rostro-oculto.jpg) · [figura 073](evidencias/073-android-mp4-ip-oculta.jpg).
 
 ### 4.3 Webcam USB remota
 
-En la PC colaboradora se ejecutó un emisor Python HTTP/MJPEG conectado a una webcam USB. Se utilizó ZeroTier y el puerto TCP 8770 para recibir su señal desde otra vivienda. Se diagnosticó un conflicto de reglas de Firewall de Windows que impedía el acceso remoto. Se consiguió conectividad y se probó captura/almacenamiento. La configuración permanente de firewall debe mantener solo la excepción mínima necesaria y no desactivar la protección general.
+En la PC colaboradora se ejecutó un emisor Python HTTP/MJPEG conectado a una webcam USB. Se utilizó ZeroTier y el puerto TCP 8770 para recibir su señal desde otra vivienda. Se diagnosticó un conflicto de reglas de Firewall de Windows que impedía el acceso remoto. Se consiguió conectividad y se probó captura y almacenamiento. La configuración permanente de firewall debe mantener solo la excepción mínima necesaria y no desactivar la protección general.
 
-![Figura 089: registro de fotografía y grabación USB remota](evidencias/089-usb-remota-archivos.jpg)
+**Salida histórica — recepción de fuente externa (figura 089)**
 
-*Figura 089. El receptor registra una foto y el inicio de grabación desde una fuente de red. La finalización MP4 se reporta en el informe original; esta captura por sí sola no certifica la reproducción del archivo.*
+~~~text
+[FUENTE] red | Nombre: webcam_amigo
+[INFO] Las credenciales y URL no se muestran.
+[FOTO] backend/datos/fuentes_externas/capturas/foto_20261018_221806_628692.jpg
+[VIDEO] Grabando: backend/datos/fuentes_externas/videos/video_20261018_221810_604354.mp4
+~~~
+
+**Resultado:** el receptor registra una fotografía y el inicio de grabación desde una fuente de red. La finalización MP4 se reporta en el informe original (P04–P05); la salida por sí sola no certifica la reproducción del archivo.
+
+Evidencia de respaldo: [figura 089](evidencias/089-usb-remota-archivos.jpg).
 
 ### 4.4 Cámara EZVIZ H8c Pro 2K remota
 
@@ -118,11 +218,55 @@ No se consiguió un flujo RTSP nativo utilizable durante los intentos: se observ
 
 Un emisor Python llevó ese flujo por la red privada hasta el receptor, utilizando el puerto 8771. Se comprobó conectividad TCP, visualización y producción de JPEG/MP4. Se necesita mantener activos los programas del puente; la sesión de navegador simultánea podía bloquear el emisor de prueba. No es una integración nativa ni autónoma con la cámara.
 
-![Figura 114: prueba TCP 8771 satisfactoria, datos de red ocultos](evidencias/114-ezviz-tcp-red-oculta.jpg)
+#### 4.4.1 Conectividad de la red privada
 
-![Figura 117: archivos locales de fuentes externas](evidencias/117-ezviz-archivos.jpg)
+**Comando de verificación** (introducir la dirección privada del emisor autorizado; no publicar la IP)
 
-*Figuras 114 y 117. Conectividad TCP satisfactoria por ZeroTier y vista de las carpetas de capturas/videos. La prueba TCP no sustituye una prueba de video; la visualización está respaldada por las figuras 118–119 del informe original privado. La figura 114 oculta direcciones e identificadores de red.*
+~~~powershell
+$emisor = Read-Host "IP privada del emisor EZVIZ"
+Test-NetConnection $emisor -Port 8771
+~~~
+
+**Salida histórica — conectividad TCP (figura 114)**
+
+~~~text
+ComputerName     : [oculto]
+RemoteAddress    : [oculto]
+RemotePort       : 8771
+InterfaceAlias   : ZeroTier One [oculto]
+SourceAddress    : [oculto]
+TcpTestSucceeded : True
+~~~
+
+El comando histórico utilizó la IP del emisor directamente; el ejemplo anterior evita fijarla en el código. La prueba TCP demuestra conectividad entre los equipos, no sustituye una prueba de recepción de video (P06–P07).
+
+#### 4.4.2 Almacenamiento de evidencias
+
+**Estructura observada en el Explorador de VS Code (figura 117)**
+
+~~~text
+SeguridadConVision/
+└── backend/
+    └── datos/
+        ├── capturas/
+        ├── capturas_celular/
+        ├── evidencias/
+        ├── fuentes_externas/
+        │   ├── capturas/
+        │   │   ├── foto_20261018_221806_628692.jpg
+        │   │   └── foto_20261018_235550_534408.jpg
+        │   └── videos/
+        │       ├── video_20261018_221810_604354...
+        │       ├── video_20261018_221942_547782...
+        │       └── video_20261018_235553_858936...
+        └── videos_celular/
+~~~
+
+Se transcribió únicamente la estructura de datos visible de la captura. Los nombres de algunos videos aparecen truncados en el Explorador; los puntos suspensivos representan la truncación original, no nombres completos inferidos.
+
+**Resultado:** se registraron archivos de captura y grabación (P08). La visualización remota está respaldada por las figuras 118–119 del informe original privado; no se publican escenas de viviendas, teléfonos u otras personas.
+
+Evidencias de respaldo: [figura 114](evidencias/114-ezviz-tcp-red-oculta.jpg) · [figura 117](evidencias/117-ezviz-archivos.jpg).
 
 ## 5. Matriz de pruebas históricas
 
@@ -246,4 +390,4 @@ Próximas validaciones de captura:
 
 La Fase 1 demostró viabilidad funcional de captura local y remota, transmisión móvil y almacenamiento de evidencias audiovisuales en el entorno de pruebas. La integración indirecta de EZVIZ resolvió una necesidad concreta sin presentar como resuelto el RTSP nativo. Esta base permite incorporar visión artificial con YOLO26 en las siguientes fases y un backend de gestión; no corresponde afirmar que toda la solución de vigilancia integrada ya esté validada.
 
-**Control documental:** la versión 1.2 es editable en Markdown. Se conserva el informe Word original de forma privada; las figuras seleccionadas son derivados de sus capturas y se explican en el índice. Se deben completar los datos de curso, docente, integrantes y firmas cuando el equipo confirme la portada definitiva.
+**Control documental:** la versión 1.3 es editable en Markdown. Se conserva el informe Word original de forma privada; las transcripciones de consola y estructuras de archivos están diferenciadas de las imágenes visuales. Las diez figuras seleccionadas se explican en el índice; dos presentan el rostro oculto y dos los datos de red ocultos. Se deben completar los datos de curso, docente, integrantes y firmas cuando el equipo confirme la portada definitiva.

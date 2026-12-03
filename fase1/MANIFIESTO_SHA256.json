@@ -1,6 +1,6 @@
 {
   "documento": "SCV-INF-F01",
-  "version": "1.2",
+  "version": "1.3",
   "fuente_original": {
     "nombre": "Informe_Fase_1_Seguridad_con_Vision_CON_EVIDENCIAS.docx",
     "fecha": "2026-10-19",
@@ -8,17 +8,17 @@
     "figuras_reportadas": 119,
     "publicada_en_git": false
   },
-  "nota": "Derivados documentales; figuras 073 y 114 con datos de red ocultos. No son una nueva prueba.",
+  "nota": "Derivados documentales y transcripciones de evidencias históricas. Figuras 073/114 con datos de red ocultos; 021/070 recortadas al visor y con rostro oculto. No son pruebas nuevas.",
   "archivos": [
-    {
-      "ruta": "INFORME_TECNICO_FASE1.md",
-      "sha256": "008cc5c59dc856c5835eab58a554cdd84827e19b3eb3dd5bbbb806e459d785df",
-      "bytes": 20447
-    },
     {
       "ruta": "evidencias/008-webcam-imagen-verde.jpg",
       "sha256": "ef1b37a78e91ff189f5756a037fb6b9988096d1c90af2d4ed45b5e26bbbb8a28",
       "bytes": 18683
+    },
+    {
+      "ruta": "evidencias/021-webcam-operativa-rostro-oculto.jpg",
+      "sha256": "c68fe62f149a42302cc3b88907acc8dfb38ebf6061110c0abb8ee3f9eefd2e52",
+      "bytes": 76626
     },
     {
       "ruta": "evidencias/022-webcam-jpeg.jpg",
@@ -34,6 +34,11 @@
       "ruta": "evidencias/065-flutter-test.jpg",
       "sha256": "48de61f2a751eddb978b7615ebc3e902d4ac26d4991adcdeb5925ad4b52b0477",
       "bytes": 12605
+    },
+    {
+      "ruta": "evidencias/070-android-video-rostro-oculto.jpg",
+      "sha256": "e707e635b0dc867bba4994413c06d46caebd7bcb4d833cadfe6027bcde154c3a",
+      "bytes": 60507
     },
     {
       "ruta": "evidencias/073-android-mp4-ip-oculta.jpg",
@@ -57,8 +62,18 @@
     },
     {
       "ruta": "evidencias/INDICE.md",
-      "sha256": "c6f010906ff344e96e0c00d0308b15a7c9f4425bc3cb7b4c0f54a428b6deb4ef",
-      "bytes": 3585
+      "sha256": "ba31b854171f1d87e2619c8ce5102b183ab7fcb9e39c1fb087d20d7269d97836",
+      "bytes": 4156
+    },
+    {
+      "ruta": "INFORME_TECNICO_FASE1.md",
+      "sha256": "45d55652eaad2b4f2e910cc4f33ca385f0b08dfb93c05dba5b4404e91464b01d",
+      "bytes": 26075
+    },
+    {
+      "ruta": "README.md",
+      "sha256": "054fc1610da63d4e282a560dfce0ef0db1f048f3c32acb4d1947b61fb6826e06",
+      "bytes": 2277
     }
   ]
 }

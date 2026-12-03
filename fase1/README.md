@@ -6,8 +6,8 @@ Se documentan las cuatro fuentes ensayadas: webcam local, teléfono Android, web
 
 ## Documentación
 
-- [Informe técnico de Fase 1 (versión 1.2)](INFORME_TECNICO_FASE1.md): objetivos, arquitectura, incidencias, pruebas, límites e instrucciones de reproducción.
-- [Índice de evidencias](evidencias/INDICE.md): 119 figuras inventariadas y ocho capturas seleccionadas con los datos de red sensibles ocultos.
+- [Informe técnico de Fase 1 (versión 1.3)](INFORME_TECNICO_FASE1.md): objetivos, arquitectura, incidencias, pruebas, límites e instrucciones de reproducción.
+- [Índice de evidencias](evidencias/INDICE.md): 119 figuras inventariadas y diez capturas seleccionadas; datos de red y rostro protegidos. Los comandos, registros y estructuras se presentan en bloques de código.
 - [Manifiesto SHA-256](MANIFIESTO_SHA256.json): integridad documental.
 - [README general del proyecto](https://github.com/joel21212123/SeguridadConVision/blob/main/README.md): mapa de fases y entregas del equipo.
 

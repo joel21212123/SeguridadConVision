@@ -2,16 +2,18 @@
 
 [Volver al informe](../INFORME_TECNICO_FASE1.md) · [Manifiesto SHA-256](../MANIFIESTO_SHA256.json)
 
-**Fuente:** `Informe_Fase_1_Seguridad_con_Vision_CON_EVIDENCIAS.docx`, SCV-INF-F01 v1.1 (19/10/2026), entregado por el responsable de Fase 1. Incluye 119 figuras de pruebas originales. Esta carpeta contiene ocho imágenes seleccionadas, no las 119; las demás se conservan en el documento original privado.
+**Fuente:** `Informe_Fase_1_Seguridad_con_Vision_CON_EVIDENCIAS.docx`, SCV-INF-F01 v1.1 (19/10/2026), entregado por el responsable de Fase 1. Incluye 119 figuras de pruebas originales. Esta carpeta contiene diez imágenes seleccionadas, no las 119; las demás se conservan en el documento original privado.
 
-Las imágenes de esta carpeta se exportaron del Word sin modificar los resultados. Las figuras 073 y 114 tienen rectángulos opacos para ocultar direcciones o identificadores de red. Se reexportaron a JPEG sin metadatos originales. No son capturas nuevas ni reconstrucciones de una prueba.
+Las imágenes de esta carpeta se exportaron del Word sin modificar los resultados. Las figuras 073 y 114 tienen rectángulos opacos para ocultar direcciones o identificadores de red. Las figuras 021 y 070 se recortaron a la ventana de la aplicación y se cubrió el rostro con un rectángulo opaco. Los registros de consola y la estructura de carpetas se presentan como transcripciones en el informe; las capturas quedan como fuentes de respaldo. Se reexportaron a JPEG sin metadatos originales. No son capturas nuevas ni reconstrucciones de una prueba.
 
 | Figura | Archivo de GitHub | Qué documenta | Límites |
 |---|---|---|---|
 | 008 | [Imagen verde](008-webcam-imagen-verde.jpg) | Incidencia inicial de webcam | No es una prueba satisfecha de visualización. |
+| 021 | [Webcam operativa](021-webcam-operativa-rostro-oculto.jpg) | Visor con imagen real y controles Guardar/Salir | Recorte de la ventana y rostro oculto. |
 | 022 | [Captura JPEG](022-webcam-jpeg.jpg) | Cuatro archivos JPEG y liberación de webcam | No incluye las fotos originales. |
 | 064 | [Flutter analyze](064-flutter-analyze.jpg) | Análisis estático sin incidencias | No prueba el uso de hardware. |
 | 065 | [Flutter test](065-flutter-test.jpg) | Una prueba automatizada aprobada | No garantiza todas las funciones de Android. |
+| 070 | [Video Android](070-android-video-rostro-oculto.jpg) | Visor de video e indicador de grabación | Recorte de la ventana y rostro oculto. |
 | 073 | [MP4 Android](073-android-mp4-ip-oculta.jpg) | Cuatro MP4 registrados como guardados, HTTP 200 | IP de origen oculta; no incluye los MP4. |
 | 089 | [Webcam USB remota](089-usb-remota-archivos.jpg) | Fotografía y grabación iniciada | No muestra cierre/reproducción del MP4. |
 | 114 | [EZVIZ TCP](114-ezviz-tcp-red-oculta.jpg) | Conexión al puerto 8771 por ZeroTier | Direcciones e ID de interfaz ocultos; no equivale a video. |

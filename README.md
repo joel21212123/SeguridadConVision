@@ -2,14 +2,37 @@
 
 # Seguridad con Visión — base ejecutable por etapas
 
-## Estado honesto
+## Estado de esta entrega
 
-- **Etapa 01 (implementada):** abre webcam, vídeo o cámara RTSP y permite guardar una fotografía.
-- **Etapa 02 (implementada):** detecta objetos con YOLO11n y muestra cajas en el vídeo.
-- **Etapa 03 (implementada):** detecta personas en una zona rectangular, crea alertas *locales*, guarda imagen y añade un evento JSONL.
-- **Etapas 04–08 (pendientes):** seguimiento por identidad, detección de riesgos complejos, API, base de datos, aplicación Flutter y despliegue.
+**Responsable: Flores Riofrio, Arturo Joseloy.** Esta rama reúne las entregas de Fases 2 y 3 y un avance de seguimiento **ByteTrack**. Se mantiene separada de `main` y de las ramas de los demás integrantes.
 
-El código de las tres primeras etapas está escrito y validado sintácticamente; sus reglas tienen pruebas unitarias. Para demostrar el resultado completo con webcam y YOLO hay que instalar dependencias y probarlo en **tu Windows, con tu cámara**. No se garantiza detectar todas las situaciones ni se considera un sistema certificado de seguridad.
+- **Fase 2:** detección de objetos y personas, combinación YOLOE11s PF + YOLO11n especialista, IDs temporales y registro local. La entrega histórica documenta 65 pruebas aprobadas y una sesión CUDA de 1.084 cuadros en 120,52 s (8,99 FPS), con fotografías y MP4 verificados.
+- **Fase 3:** análisis experimental de riesgos sobre archivos, revisión humana y marcas de eventos. La detección de armas, violencia y alertas en vivo requiere validación adicional.
+- **Modelo principal del proyecto: YOLO26.** Los resultados históricos publicados en esta rama corresponden a los modelos indicados arriba. No equivalen a una evaluación de YOLO26.
+- **Fases 4 y 5:** responsabilidad de Gabriel, con avances previos de detección y seguimiento; pendientes de consolidación y validación.
+- **Fases 6 y 7:** backend real y entrenamiento académico documentados en ramas Joel; preintegración 6–7 en su rama propia.
+
+## Entrega de Fases 2 y 3
+
+- [Guía de la entrega, modelos y ZIP](entregas/arturo/README.md)
+- [Informe de Fase 2 (PDF)](entregas/arturo/fase2/entrega_fase2/INFORME_FASE_2_ENTREGA.pdf)
+- [Informe de Fase 3](entregas/arturo/fase2/INFORME_FASE_3.md)
+- [Informe técnico consolidado](entregas/arturo/informe-tecnico/INFORME_TECNICO.md)
+
+Para reproducir esta entrega en Windows, usando PowerShell:
+
+~~~powershell
+New-Item -ItemType Directory -Force D:\Proyectos | Out-Null
+cd D:\Proyectos
+git clone --branch codex/arturo-fase2 --single-branch https://github.com/joel21212123/SeguridadConVision.git SeguridadConVision-Arturo
+cd .\SeguridadConVision-Arturo\entregas\arturo\fase2
+.\INSTALAR_DEMO.cmd
+.\PROBAR_SEGUIMIENTO.cmd
+~~~
+
+El instalador requiere Python 3.11 e Internet y permite CPU o CUDA; no se validó en una segunda PC. Para Fase 3 consultar su informe, los pesos externos y `PROBAR_FASE3.cmd` en la misma carpeta. Las cámaras remotas requieren autorización y una prueba nueva.
+
+> Los comandos de las siguientes secciones corresponden a la base inicial incluida en esta rama. Para la entrega ampliada de Arturo utilizar la guía anterior.
 
 ## 1. Preparar Python / VS Code (Windows 11)
 
@@ -46,15 +69,15 @@ Instala Ultralytics:
 
 ```powershell
 .\.venv\Scripts\python.exe -m pip install -r .\backend\requirements-ia.txt
-.\.venv\Scripts\python.exe .\backend\etapa_02_deteccion.py --source 0
+.\.venv\Scripts\python.exe .\backend\etapa_02_deteccion.py --source 0 --model yolo26n.pt
 ```
 
-La primera ejecución necesita internet para bajar el modelo `yolo11n.pt`. Muestra rectángulos y etiquetas de objetos de un modelo preentrenado. Se recomienda probar primero con CPU; para NVIDIA + CUDA se optimizará PyTorch según el hardware real.
+La primera ejecución necesita internet para descargar `yolo26n.pt` y una versión compatible de Ultralytics. Estos comandos seleccionan YOLO26 explícitamente; el código heredado aún tiene YOLO11n como valor predeterminado y los resultados históricos de Arturo no corresponden a YOLO26. Muestra rectángulos y etiquetas de objetos de un modelo preentrenado. Se recomienda probar primero con CPU; para NVIDIA + CUDA se optimizará PyTorch según el hardware real.
 
 ## 4. Tercera prueba: alerta por entrada a zona
 
 ```powershell
-.\.venv\Scripts\python.exe .\backend\etapa_03_intrusos.py --source 0 --zone "0.55,0.15,1.0,1.0"
+.\.venv\Scripts\python.exe .\backend\etapa_03_intrusos.py --source 0 --zone "0.55,0.15,1.0,1.0" --model yolo26n.pt
 ```
 
 `--zone` define (izquierda, arriba, derecha, abajo) como proporciones del cuadro. En el ejemplo se vigila una gran región a la derecha. El criterio usa la **posición estimada de los pies** de una persona y requiere varias detecciones consecutivas, por lo que depende del encuadre y puede fallar si los pies no son visibles.
@@ -76,13 +99,20 @@ Comprueba que al cruzar esa zona:
 
 Verifican que la geometría, las entradas y los tiempos de espera funcionen independientemente del modelo de IA.
 
-## Próximas etapas
+## Estado general y próximas entregas
 
-- 04: ByteTrack/BoT-SORT, identificadores y trayectorias; métricas para eventos por individuo.
-- 05: datasets anotados y validación temporal de caídas y situaciones de riesgo; detección acústica de disparos solo si hay audio y un modelo compatible.
-- 06: FastAPI, PostgreSQL/Supabase, roles, permisos, logs y carga segura de evidencias.
-- 07: Flutter Android, historial, conexión autenticada y notificaciones push.
-- 08: múltiples cámaras, reconexión RTSP, pruebas de estrés, privacidad, precisión, latencia y FPS.
+| Fase | Responsable | Estado |
+|---|---|---|
+| 1. Captura de cámaras | Cristopher Joel, con apoyo de Daniel en cámaras de seguridad | [Informe y pruebas históricas](https://github.com/joel21212123/SeguridadConVision/tree/Joel/fase1-camaras/fase1): cuatro fuentes, ocho casos funcionales validados. |
+| 2. Detección | Arturo | Entrega implementada en esta rama; validación adicional con fuentes remotas. |
+| 3. Alertas y riesgos | Arturo | Entrega experimental en esta rama; no certifica alertas en vivo. |
+| 4. Seguimiento | Gabriel | Por consolidar; avance ByteTrack en la entrega de Arturo. |
+| 5. Riesgos complejos | Gabriel | Por consolidar y validar; candidatos experimentales de Fase 7. |
+| 6. Backend y base de datos | Cristopher Joel | [Funcional, 7/7 verificaciones](https://github.com/joel21212123/SeguridadConVision/tree/Joel/fase6-backend/fase6). |
+| 7. Entrenamiento de IA | Cristopher Joel | [Cierre académico](https://github.com/joel21212123/SeguridadConVision/tree/Joel/fase7-entrenamiento/fase7); candidatos no habilitados para vigilancia real. |
+| 8. Integración | Equipo | [Preintegración Fases 6 y 7](https://github.com/joel21212123/SeguridadConVision/tree/Joel/integracion-fase6-fase7/fase8); integración global pendiente. |
+
+La aplicación móvil final, el enlace operativo entre monitor y backend, las pruebas de cámaras remotas y el despliegue seguro siguen pendientes. Consultar el [README principal](https://github.com/joel21212123/SeguridadConVision/blob/main/README.md) para las instrucciones generales y las ramas actuales.
 
 ## Privacidad y seguridad
 
@@ -91,7 +121,22 @@ Usa únicamente cámaras y espacios donde tengas autorización. Mantén claves f
 ## Fuentes oficiales
 
 - OpenCV: https://docs.opencv.org/
-- YOLO11: https://docs.ultralytics.com/models/yolo11/
+- YOLO26 (modelo principal): https://docs.ultralytics.com/models/yolo26/
+- YOLO11 (referencia histórica de esta entrega): https://docs.ultralytics.com/models/yolo11/
 - FastAPI: https://fastapi.tiangolo.com/
 - Flutter: https://docs.flutter.dev/
 - Licencia Ultralytics: https://www.ultralytics.com/license
+
+## Integrantes
+
+Equipo de investigación y desarrollo (Ingeniería de Sistemas, Piura, 2026). Nombres según la portada del trabajo de investigación formativa.
+
+| Integrante | Responsabilidad |
+|---|---|
+| Aponte Porras, Jordan Jose | Exposición y sustentación del proyecto ante el docente. |
+| Castro Palacios, Daniel Jair | Cámaras de seguridad: apoyo en fuentes de video, equipos de vigilancia y pruebas de integración. |
+| Cordova Rios, Gabriel de Jesus | Responsable de las Fases 4 (seguimiento) y 5 (análisis de riesgos complejos). |
+| Flores Riofrio, Arturo Joseloy | Responsable de las entregas de Fases 2 y 3, con avances de seguimiento en su rama. |
+| Saldaña Peralta, Cristopher Joel ([`@joel21212123`](https://github.com/joel21212123)) | Responsable de Fase 1 (captura e informe), Fase 6 (backend), Fase 7 (entrenamiento) y preintegración de Fases 6–7. |
+
+Las responsabilidades identifican las entregas asignadas al equipo. Los avances experimentales y las pruebas pendientes no se consideran módulos operativos definitivos.

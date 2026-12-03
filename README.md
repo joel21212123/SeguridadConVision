@@ -5,7 +5,8 @@
 - **Etapa 01 (implementada):** abre webcam, vídeo o cámara RTSP y permite guardar una fotografía.
 - **Etapa 02 (implementada):** detecta objetos con YOLO26n y muestra cajas en el vídeo.
 - **Etapa 03 (implementada):** detecta personas en una zona rectangular, crea alertas *locales*, guarda imagen y añade un evento JSONL.
-- **Etapas 04–08 (pendientes):** seguimiento por identidad, detección de riesgos complejos, API, base de datos, aplicación Flutter y despliegue.
+- **Etapa 06 (backend implementado, comprobación final en la Dell pendiente):** API FastAPI, Supabase Auth, PostgreSQL con roles y RLS, evidencias privadas y auditoría. Base real instalada; lectura y permisos verificados por SQL. Véase [fase6/README.md](fase6/README.md).
+- **Etapas 04, 05, 07 y 08:** seguimiento por identidad, riesgos complejos, aplicación Flutter y despliegue.
 
 El código de las tres primeras etapas está escrito y validado sintácticamente; sus reglas tienen pruebas unitarias. Para demostrar el resultado completo con webcam y YOLO hay que instalar dependencias y probarlo en **tu Windows, con tu cámara**. No se garantiza detectar todas las situaciones ni se considera un sistema certificado de seguridad.
 

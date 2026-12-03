@@ -1,0 +1,87 @@
+{
+  "estado": "ok",
+  "modo": "test",
+  "http_checks": 16,
+  "resultados": [
+    {
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/me",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/me",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/cameras",
+      "status": 201
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/cameras",
+      "status": 403
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/events",
+      "status": 201
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/events",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/events",
+      "status": 403
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/events/{uuid}",
+      "status": 404
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/events/{uuid}/evidences",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/events/{uuid}/evidences/{sha256}",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/events/{uuid}/evidences/{sha256}",
+      "status": 404
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/events/{uuid}/review",
+      "status": 200
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/events/{uuid}/review",
+      "status": 409
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/audit",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/audit",
+      "status": 403
+    }
+  ]
+}

@@ -36,3 +36,21 @@ eventos simulados con persistencia y revision humana.
 
 La reproduccion de ByteTrack, la deteccion operativa de
 riesgos y la integracion real con el backend siguen pendientes.
+
+## Validacion ampliada de Fase 5
+
+Se incorporaron seis pruebas adicionales sobre revision
+humana de eventos ficticios, duplicados, conflictos,
+independencia de registros y persistencia.
+
+Resultados acumulados:
+
+- Pruebas propias: 25/25.
+- Pruebas originales reproducidas: 17/17.
+- Total seleccionado: 42/42.
+- Pruebas fallidas: 0.
+- Integridad original: 149/149 archivos.
+
+El panel HTML fue actualizado con los nuevos resultados.
+El alcance permanece limitado a validaciones controladas
+y gestion de eventos simulados.

@@ -1,4 +1,4 @@
-﻿import json
+import json
 import re
 from pathlib import Path
 from html import escape
@@ -23,8 +23,28 @@ eventos = demo["eventos"]
 def fila(nombre, valor):
     return f"<tr><td>{escape(str(nombre))}</td><td>{escape(str(valor))}</td></tr>"
 
+
+def contar(nombre):
+    registro = (resultados / nombre).read_text(
+        encoding="utf-8-sig"
+    )
+    cantidad = len(re.findall(
+        r"\.\.\. ok\s*$", registro, re.M
+    ))
+    if not re.search(r"^OK\s*$", registro, re.M):
+        raise ValueError("Suite no aprobada: " + nombre)
+    return cantidad
+
+
 metricas = [
-    ("Pruebas aprobadas", pruebas_ok),
+    ("Pruebas propias", pruebas_ok + contar("pruebas_revision_simulada.txt")),
+    ("Pruebas originales", contar("pruebas_bytetrack.txt") + contar("pruebas_video_arturo.txt") + contar("pruebas_evidencias_arturo.txt")),
+    ("Total de pruebas", pruebas_ok + sum(contar(n) for n in (
+        "pruebas_revision_simulada.txt",
+        "pruebas_bytetrack.txt",
+        "pruebas_video_arturo.txt",
+        "pruebas_evidencias_arturo.txt"
+    ))),
     ("Archivos integr os".replace(" ", ""), integridad["correctos"]),
     ("Archivos faltantes", len(integridad["faltantes"])),
     ("Diferencias SHA-256", len(integridad["diferencias"]))
@@ -92,7 +112,7 @@ footer{padding:22px;color:#64748b;text-align:center}
 </section>
 <section>
 <h2>Alcance y limitaciones</h2>
-<p>No se ejecutaron detectores ni ByteTrack.
+<p>Se reprodujeron pruebas sinteticas de ByteTrack. No se ejecutaron detectores.
 La conexion con el backend real sigue pendiente.
 La integridad SHA-256 no certifica el rendimiento de los modelos.</p>
 </section>

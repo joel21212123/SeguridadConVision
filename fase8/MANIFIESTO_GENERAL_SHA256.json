@@ -8,18 +8,28 @@
     },
     {
       "ruta": "fase8/.gitignore",
-      "sha256": "18a9ab1f5cd58a3d104b165a57ce289085a1083767d6a50fb405ee9c7895a0d1",
-      "bytes": 45
+      "sha256": "1ad44a88256b5629d475480a7701de2d6dbdaa085f195dda19ee04c613b2369f",
+      "bytes": 59
     },
     {
       "ruta": "fase8/GUIA_CAMARAS_REALES.md",
-      "sha256": "deb5e45c2ec06c7c28e491ebf1dda2b23ecb3b63bf6dd4e28c9e19536f3c5259",
-      "bytes": 15132
+      "sha256": "c54bec93bda1d2ef619e4944b690ff538a8fd72556c060a4ae435c39f6f4f84d",
+      "bytes": 19126
     },
     {
       "ruta": "fase8/INFORME_FASE8_INTEGRACION_GENERAL.md",
-      "sha256": "cbf9f2ccdff585e3bf8138784069006ae17538c68713d16719d11b8c625c3c91",
-      "bytes": 5856
+      "sha256": "d3fce9f4402a1fc41d5b44daad3db61c1506cea55c3a81829bb515ed4cdc7e28",
+      "bytes": 7842
+    },
+    {
+      "ruta": "fase8/audio_vivo.py",
+      "sha256": "feb2cb83365243234dfe25b075583965da7c6778812841279b0f0ca1e1587bfa",
+      "bytes": 6794
+    },
+    {
+      "ruta": "fase8/clasificar_audio.py",
+      "sha256": "a63b30efdf5df0a599c6df41b9da7f8ef0af34a54d4fc5fef3f50cb13b8d3d32",
+      "bytes": 2835
     },
     {
       "ruta": "fase8/evaluar_clip_experimental.py",
@@ -33,8 +43,8 @@
     },
     {
       "ruta": "fase8/monitor_experimental.py",
-      "sha256": "3915f014a270f46b9d986e84f5f9b8d5c526f53a1cd7a5931e7b22b4f3696141",
-      "bytes": 32186
+      "sha256": "6f6ff45bc30ea57dfff88126c5727be7b470a4071393cd9a07369f887b7a574f",
+      "bytes": 40490
     },
     {
       "ruta": "fase8/monitor_integral.py",
@@ -67,6 +77,11 @@
       "bytes": 4919
     },
     {
+      "ruta": "fase8/pruebas_riesgo_audio.txt",
+      "sha256": "d795ae516a253d12a7b57a354d471221dad1483ef08db9f1c691f893b83af2d7",
+      "bytes": 7007
+    },
+    {
       "ruta": "fase8/puente_api.py",
       "sha256": "91f0bb0fe37e8594c8c4943030e94d0edc7b1bbcce4f64499c74026114e0a6e4",
       "bytes": 13701
@@ -87,6 +102,16 @@
       "bytes": 33
     },
     {
+      "ruta": "fase8/riesgo_armado.py",
+      "sha256": "46f87892110583fafa4bddaf3de71aeeb0a1f051a229dfd031f3a0127d142465",
+      "bytes": 2911
+    },
+    {
+      "ruta": "fase8/scripts/preparar_audio_general.ps1",
+      "sha256": "b659776f41e2771d0140bb1e92556cbb4668776faa0a99959c95385763b4cb72",
+      "bytes": 1433
+    },
+    {
       "ruta": "fase8/scripts/preparar_vision.ps1",
       "sha256": "dfa53f8aabfa09f2ab492c37e446341b4e2c3599771d760aab4c961d8fb88f2f",
       "bytes": 1388
@@ -105,6 +130,11 @@
       "ruta": "fase8/tests/test_rendimiento.py",
       "sha256": "95f40f3d6d15be841f36de10950a8b1e6b65229380839f4a76929c2b6bf233ac",
       "bytes": 3121
+    },
+    {
+      "ruta": "fase8/tests/test_riesgo_audio.py",
+      "sha256": "2ebd7f695345abfb5b734e96134740c4cbf0eb0ed47e6f74e93f9b460317a561",
+      "bytes": 6557
     },
     {
       "ruta": "fase8/visor.py",

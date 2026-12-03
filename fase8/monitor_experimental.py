@@ -21,6 +21,8 @@ from fase8.rendimiento import perfil, ofrecer_reciente, modo_imagen, etapa_sigui
 from fase8.zona_por_id import CrucePorID, zona_desde_texto
 from fase8.sesion_camara import Sesion, instante_recepcion, MAX_FOTO
 from uuid import UUID
+from fase8.riesgo_armado import PersistenciaArma, evaluar_riesgo
+from fase8.audio_vivo import VentanaAudio, bloques_red, enviar_bloque, clasificar_remoto
 R3D_REL="resultados/20261202_060546_156405/candidato_r3d_head.pt"
 
 
@@ -151,10 +153,20 @@ def main():
     p.add_argument("--guardar-foto",action="store_true",help="Guardar foto solo si hay cruce local autorizado")
     p.add_argument("--duracion",type=int,default=180)
     p.add_argument("--guardar-resultados",action="store_true",help="Guardar scores locales, no fotos/video")
-    p.add_argument("--microfono",type=int,help="Entrada de audio 16 kHz autorizada; independiente de cámara")
+    ag=p.add_mutually_exclusive_group()
+    ag.add_argument("--microfono",type=int,help="Entrada de audio 16 kHz autorizada; independiente de cámara")
+    ag.add_argument("--audio-camara",action="store_true",help="Pista de audio del flujo de red autorizado (FFmpeg)")
+    p.add_argument("--audio-general",action="store_true",help="YAMNet opcional: clases ambientales, voces y ruidos")
+    p.add_argument("--fps-armas",type=float,help="Límite de análisis de arma en vivo; 0.5 a 3 FPS")
     a=p.parse_args()
     if not 10<=a.duracion<=1800:p.error("Duración fuera de rango")
     if a.solo_objetos:a.etapas=[]
+    a.etapas=list(dict.fromkeys(a.etapas))
+    if a.audio_camara and not a.source_env:p.error("--audio-camara requiere --source-env")
+    if a.audio_general and not (a.audio_camara or a.microfono is not None):p.error("--audio-general requiere audio autorizado")
+    if a.fps_armas is not None and not .5<=a.fps_armas<=3:p.error("FPS de armas fuera de rango")
+    arma_vivo="armas" in a.etapas and not a.archivo
+    temporales=[e for e in a.etapas if not (arma_vivo and e=="armas")]
     try:perfil("ligero","cpu",a.imgsz,a.fps_objetos,a.fps_visor,a.intervalo_modelos,a.hilos)
     except ValueError:p.error("Parámetros de rendimiento fuera de rango")
     if a.camara and (not a.zona or a.archivo or a.sin_objetos):p.error("Registro requiere zona y cámara en vivo con objetos")
@@ -187,6 +199,7 @@ def main():
     device="cuda" if a.device=="auto" and torch.cuda.is_available() else "cpu"
     cfg=perfil(a.perfil,device,a.imgsz,a.fps_objetos,a.fps_visor,a.intervalo_modelos,a.hilos)
     a.imgsz,a.fps_objetos=cfg.imgsz,cfg.fps_objetos
+    fps_armas=a.fps_armas or {"ligero":1.,"equilibrado":2.,"potente":3.}[cfg.nombre]
     torch.set_num_threads(cfg.hilos)
     try:torch.set_num_interop_threads(1)
     except RuntimeError:pass
@@ -213,23 +226,30 @@ def main():
     source=FuenteSCV(origen);visor=Visor(cv2,"SCV - candidatos experimentales")
     tasks=Queue(maxsize=1);lock=threading.Lock();stop=threading.Event()
     status={"estado":"cargando pesos" if a.etapas else "candidatos desactivados","resultados":{},"n":0}
-    epoch=0;results_path=None
+    epoch=0;results_path=None;log_lock=threading.Lock()
+    estado_arma="cargando arma" if arma_vivo else "sin candidato de arma"
     if a.guardar_resultados:
         results_path=DATOS/("scores_exp_"+datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S_%f")+".jsonl")
         results_path.touch(exist_ok=False)
         print("Scores locales:",results_path,flush=True)
+    def guardar_resultado(datos,**meta):
+        if not results_path:return
+        with log_lock,results_path.open("a",encoding="utf8") as f:
+            f.write(json.dumps({"estado":"experimental_revision_humana","origen":"archivo" if a.archivo else "camara",
+                              "resultados":datos,"perfil":cfg.nombre,"fecha_procesado":datetime.now(timezone.utc).isoformat(),
+                              "enviado_api":False,**meta},ensure_ascii=False,allow_nan=False)+"\n")
     def worker():
         try:
-            models=Candidatos(base,set(a.etapas),device)
+            models=Candidatos(base,set(temporales),device)
             with lock:status["estado"]="esperando ventana de 6 segundos"
             print("CARGA DE CANDIDATOS FINALIZADA",flush=True)
             indice=0
             while not stop.is_set():
                 try:task=tasks.get(timeout=.2)
                 except Empty:continue
-                seq_epoch,ended,frames=task
+                seq_epoch,began,ended,frames=task
                 if not a.archivo and not ventana_reciente(epoch,seq_epoch,time.monotonic(),ended):continue
-                etapas=tuple(a.etapas)
+                etapas=tuple(temporales)
                 if not a.archivo:
                     if cfg.rotar_modelos:
                         etapas,indice=etapa_siguiente(etapas,indice)
@@ -246,71 +266,145 @@ def main():
                         item=data.get(etapa,{"score":None,"error":"Sin resultado","indicio":None})
                         elapsed=time.monotonic()-inicio_ia
                         with lock:
-                            status["resultados"][etapa]={"item":item,"final":ended,"epoch":seq_epoch,"segundos":elapsed}
+                            status["resultados"][etapa]={"item":item,"inicio":began,"final":ended,"epoch":seq_epoch,"segundos":elapsed}
                             status.update(estado="resultado experimental",n=status["n"]+1)
-                        if results_path:
-                            with results_path.open("a",encoding="utf8") as f:
-                                f.write(json.dumps({"estado":"experimental_revision_humana","origen":"archivo" if a.archivo else "camara",
-                                    "resultados":data,"perfil":cfg.nombre,"segundos_inferencia":elapsed,
-                                    "edad_ventana_s":max(0,time.monotonic()-ended),
-                                    "fecha_procesado":datetime.now(timezone.utc).isoformat(),"enviado_api":False},allow_nan=False)+"\n")
+                        guardar_resultado(data,segundos_inferencia=elapsed,edad_ventana_s=max(0,time.monotonic()-ended))
                         print("RESULTADO EXP (no alerta):",etapa,f"{elapsed:.2f}s",json.dumps(data,ensure_ascii=False),flush=True)
                     except Exception as exc:
                         with lock:
-                            status["resultados"][etapa]={"item":{"score":None,"error":type(exc).__name__},"final":ended,"epoch":seq_epoch,"segundos":0}
+                            status["resultados"][etapa]={"item":{"score":None,"error":type(exc).__name__},"inicio":began,"final":ended,"epoch":seq_epoch,"segundos":0}
                             status["estado"]="ERROR INFERENCIA "+type(exc).__name__
                         print("ERROR INFERENCIA",etapa,type(exc).__name__,flush=True)
         except Exception as exc:
-            with lock:status.update(estado="ERROR PESOS/DEPENDENCIAS "+type(exc).__name__,resultados={})
+            with lock:
+                status["estado"]="ERROR PESOS/DEPENDENCIAS "+type(exc).__name__
+                for etapa in temporales:status["resultados"].pop(etapa,None)
             print("ERROR CARGA",type(exc).__name__,"| comprobar ZIP y dependencias.",flush=True)
     obj_tasks=Queue(maxsize=1)
     obj_status={"estado":"desactivado" if a.sin_objetos else "cargando YOLO26", "imagen":None,
                 "epoch":-1,"seq":-1,"final":0.,"total":0,"ids":0,"cruces":0,"cruce_final":0.,"fps":0.}
     session=Sesion(DATOS/"sesiones",a.camara) if a.camara else None
     if session: print("Cruces pendientes en:",session.archivo,flush=True)
-    audio_status={"estado":"sin audio habilitado","score":None,"final":0.}
-    def audio_worker():
+    arm_tasks=Queue(maxsize=1)
+    def weapon_worker():
+        nonlocal estado_arma
+        persistencia=PersistenciaArma()
         try:
-            import sounddevice as sd, joblib
+            from ultralytics import YOLO
+            from validar_cierre_fase7 import MODEL_WEAPON,MODEL_WEAPON_HASH
+            model=YOLO(str(check_hash(base/MODEL_WEAPON,MODEL_WEAPON_HASH)))
+            with lock:estado_arma="arma activa"
+            print("CANDIDATO DE ARMA EN VIVO | no operativo",flush=True)
+            while not stop.is_set():
+                try:ep,received,frame=arm_tasks.get(timeout=.2)
+                except Empty:continue
+                if not ventana_reciente(epoch,ep,time.monotonic(),received):continue
+                try:
+                    t=time.monotonic()
+                    r=model.predict(frame.copy(),imgsz=640,device=device,conf=.001,verbose=False)[0]
+                    score=float(r.boxes.conf.max().item()) if r.boxes is not None and len(r.boxes) else 0.
+                    if not math.isfinite(score) or not 0<=score<=1:raise ValueError("Score invalido")
+                    if not ventana_reciente(epoch,ep,time.monotonic(),received,5.):continue
+                    positivo=score>=.05
+                    persistente,ini=persistencia.observar(ep,received,positivo)
+                    item={"score":score,"umbral":.05,"indicio":positivo,"persistente":persistente,
+                          "advertencia":"NO OPERATIVO; falsas alarmas conocidas"}
+                    with lock:
+                        status["resultados"]["armas"]={"item":item,"inicio":ini,"final":received,"epoch":ep,"segundos":time.monotonic()-t}
+                        status["n"]+=1
+                        estado_arma="arma activa"
+                    guardar_resultado({"armas":item},segundos_inferencia=time.monotonic()-t)
+                except Exception as exc:
+                    persistencia=PersistenciaArma()
+                    with lock:
+                        status["resultados"].pop("armas",None)
+                        estado_arma="ERROR ARMA "+type(exc).__name__
+        except Exception as exc:
+            with lock:estado_arma="ERROR PESO ARMA "+type(exc).__name__
+            print("ARMA NO DISPONIBLE",type(exc).__name__,flush=True)
+
+    audio_mode="camara" if a.audio_camara else ("mic" if a.microfono is not None else "ninguno")
+    audio_status={"estado":"sin audio habilitado","score":None,"inicio":0.,"final":0.,"epoch":-1,"modo":audio_mode}
+    general_status={"estado":"YAMNet desactivado","resultados":[],"final":0.,"epoch":-1}
+    audio_tasks=Queue(maxsize=1)
+    def estado_audio(t):
+        with lock:
+            audio_status.update(estado=t,score=None,epoch=-1)
+            general_status.update(resultados=[],epoch=-1)
+    def estado_general(t):
+        with lock:general_status.update(estado=t,resultados=[],epoch=-1)
+    def publicar_general(ep,ini,fin,rows):
+        if not ventana_reciente(epoch,ep,time.monotonic(),fin,5.):return
+        with lock:general_status.update(estado="YAMNet activo",resultados=rows,final=fin,epoch=ep)
+        guardar_resultado({"audio_general":rows},modelo="YAMNet",audio_origen=audio_mode)
+    def general_worker():
+        env=ROOT/"fase8"/".venv-audio"
+        python=env/("Scripts/python.exe" if sys.platform=="win32" else "bin/python")
+        modelo=DATOS/"modelos"/"yamnet.tflite"
+        if not python.is_file() or not modelo.is_file():
+            estado_general("Ejecutar preparar_audio_general.ps1");return
+        clasificar_remoto(python,ROOT/"fase8"/"clasificar_audio.py",modelo,audio_tasks,stop,publicar_general,estado_general)
+    def audio_worker():
+        # El clasificador general sigue disponible si falla el peso SESA.
+        from tempfile import TemporaryDirectory
+        q=Queue(maxsize=6);ventana=VentanaAudio();modelo_sesa=None
+        try:
+            import joblib
             from scipy.io import wavfile
-            from tempfile import TemporaryDirectory
             from entrenar_audio_sesa import extraer
             from validar_cierre_fase7 import MODEL_AUDIO,MODEL_AUDIO_HASH,score_model
-            data=joblib.load(check_hash(base/MODEL_AUDIO,MODEL_AUDIO_HASH))
-            if abs(data["umbral"]-.6)>1e-9:raise ValueError("Umbral de audio")
-            q=Queue(maxsize=6);blocks=deque(maxlen=4)
-            def cb(indata,frames,ti,st):
-                if st:
-                    try:q.put_nowait(None)
-                    except Full:pass
-                    return
-                try:q.put_nowait(bytes(indata))
-                except Full:
-                    # Descartar ventana interrumpida, no tratarla como audio continuo.
-                    try:
-                        while True:q.get_nowait()
-                    except Empty:pass
-                    try:q.put_nowait(None)
-                    except Full:pass
-            with TemporaryDirectory(dir=DATOS) as td, sd.RawInputStream(device=a.microfono,samplerate=16000,
-                    channels=1,dtype="int16",blocksize=16000,callback=cb):
-                temp=Path(td)/"ventana.wav"
-                with lock:audio_status["estado"]="mic autorizado activo"
-                while not stop.is_set():
-                    try:b=q.get(timeout=.2)
-                    except Empty:continue
-                    if b is None:
-                        blocks.clear();continue
-                    blocks.append(b)
-                    if len(blocks)!=4:continue
-                    samples=np.frombuffer(b"".join(blocks),dtype=np.int16)
-                    if len(samples)!=64000:blocks.clear();continue
-                    wavfile.write(temp,16000,samples)
-                    feat,_=extraer(temp);score=score_model(data["modelo"],feat)
-                    if not math.isfinite(score):raise ValueError("Audio score")
-                    with lock:audio_status.update(estado="mic autorizado",score=score,final=time.monotonic())
+            modelo_sesa=joblib.load(check_hash(base/MODEL_AUDIO,MODEL_AUDIO_HASH))
+            if abs(modelo_sesa["umbral"]-.6)>1e-9:raise ValueError("Umbral de audio")
         except Exception as exc:
-            with lock:audio_status.update(estado="ERROR AUDIO "+type(exc).__name__,score=None)
+            modelo_sesa=None
+            estado_audio("SESA no disponible: "+type(exc).__name__)
+            if not a.audio_general:return
+        def procesar(b,temp):
+            if b is None:
+                ventana.agregar(None,time.monotonic())
+                estado_audio("Audio discontinuo / esperando")
+                return
+            res=ventana.agregar(b,time.monotonic())
+            if ventana.discontinuidad:estado_audio("Audio discontinuo / esperando")
+            if res is None:return
+            ep,ini,fin,pcm=res
+            if a.audio_general:ofrecer_reciente(audio_tasks,res)
+            if modelo_sesa is None:return
+            try:
+                samples=np.frombuffer(pcm,dtype="<i2")
+                wavfile.write(temp,16000,samples)
+                feat,_=extraer(temp);score=score_model(modelo_sesa["modelo"],feat)
+                if score is None or not math.isfinite(score) or not 0<=score<=1:raise ValueError("Audio score")
+                if not ventana_reciente(epoch,ep,time.monotonic(),fin,5.):return
+                with lock:audio_status.update(estado="audio "+audio_mode+" activo",score=score,inicio=ini,final=fin,epoch=ep)
+                guardar_resultado({"audio":{"score":score,"umbral":.6,"indicio":score>=.6}},audio_origen=audio_mode)
+            except Exception as exc:
+                estado_audio("ERROR SESA "+type(exc).__name__)
+            finally:
+                # El extractor original requiere WAV temporal; eliminar después de cada ventana.
+                temp.unlink(missing_ok=True)
+        try:
+            with TemporaryDirectory(dir=DATOS) as td:
+                temp=Path(td)/"ventana.wav"
+                if a.audio_camara:
+                    red=bloques_red(origen,stop,lambda:epoch,estado_audio)
+                    try:
+                        for b in red:
+                            if stop.is_set():break
+                            procesar(b,temp)
+                    finally:red.close()
+                else:
+                    import sounddevice as sd
+                    def cb(indata,frames,ti,st):
+                        enviar_bloque(q,None if st else (epoch,time.monotonic(),bytes(indata)))
+                    with sd.RawInputStream(device=a.microfono,samplerate=16000,channels=1,dtype="int16",blocksize=16000,callback=cb):
+                        estado_audio("Mic autorizado activo")
+                        while not stop.is_set():
+                            try:b=q.get(timeout=.2)
+                            except Empty:continue
+                            procesar(b,temp)
+        except Exception as exc:
+            estado_audio("ERROR AUDIO "+type(exc).__name__)
             print("AUDIO NO DISPONIBLE",type(exc).__name__,flush=True)
 
     def object_worker():
@@ -370,17 +464,22 @@ def main():
             with lock:obj_status.update(estado="ERROR YOLO/SEGUIMIENTO "+type(exc).__name__,imagen=None)
             print("ERROR OBJETOS",type(exc).__name__,flush=True)
     threads=[]
-    if a.etapas:
+    if temporales:
         th=threading.Thread(target=worker,daemon=True);th.start();threads.append(th)
     if not a.sin_objetos:
         othread=threading.Thread(target=object_worker,daemon=True);othread.start();threads.append(othread)
-    if a.microfono is not None:
+    if arma_vivo:
+        wthread=threading.Thread(target=weapon_worker,daemon=True);wthread.start();threads.append(wthread)
+    if a.audio_general:
+        gthread=threading.Thread(target=general_worker,daemon=True);gthread.start();threads.append(gthread)
+    if audio_mode!="ninguno":
         athread=threading.Thread(target=audio_worker,daemon=True);athread.start();threads.append(athread)
     source.iniciar()
 
     print("F: pantalla completa | Q/Esc: salir | pruebas académicas; nunca despacha alertas",flush=True)
     samples=deque(maxlen=80);last_seq=-1;last_time=-1.;last_submission=0.;last_rec=0
     start=time.monotonic();frames_seen=0;ended_file=False;last_obj=0.;last_objseq=-1;last_file_frame=None;final_submitted=False
+    last_weapon=0.;last_weapon_seq=-1;ultimo_riesgo={};riesgo_epoch=-1
     dibujados=deque(maxlen=30);last_preview_seq=-1;canvas=np.empty((720,1280,3),np.uint8)
     try:
         while time.monotonic()-start<a.duracion:
@@ -395,7 +494,7 @@ def main():
                     samples.clear();dibujados.clear();epoch+=1;last_preview_seq=-1
                 last_rec=source.reconexiones
             if good:
-                if a.etapas and seq!=last_seq and received-last_time>=.065:
+                if temporales and seq!=last_seq and received-last_time>=.065:
                     if samples and received-samples[-1][1]>1.5:
                         samples.clear();epoch+=1
                     # Mantener memoria acotada; la inferencia de pose usa 640.
@@ -406,7 +505,10 @@ def main():
                     if now-last_submission>=(1. if tasks.full() else cfg.intervalo_modelos) and not ended_file:
                         window=ventana_uniforme(list(samples),32) or ventana_uniforme(list(samples),16)
                         if window:
-                            ofrecer_reciente(tasks,(epoch,received,window));last_submission=now
+                            ofrecer_reciente(tasks,(epoch,samples[0][1],received,window));last_submission=now
+                if arma_vivo and seq!=last_weapon_seq and now-last_weapon>=1/fps_armas:
+                    ofrecer_reciente(arm_tasks,(epoch,received,frame))
+                    last_weapon=now;last_weapon_seq=seq
                 if not a.sin_objetos and seq!=last_objseq and now-last_obj>=1/a.fps_objetos:
                     try:
                         fecha=instante_recepcion(received,time.monotonic(),datetime.now(timezone.utc))
@@ -418,16 +520,16 @@ def main():
                     dibujados.append(now);last_preview_seq=seq
             else:
                 view=np.zeros((480,640,3),np.uint8)
-            if a.etapas and ended_file and not final_submitted and len(samples)>=16:
+            if temporales and ended_file and not final_submitted and len(samples)>=16:
                 span=samples[-1][1]-samples[0][1]
                 if span>=1:
                     window=ventana_uniforme(list(samples),32,min(6.,span)) or ventana_uniforme(list(samples),16,min(6.,span))
                     if window:
-                        try:tasks.put_nowait((epoch,now,window));final_submitted=True
+                        try:tasks.put_nowait((epoch,samples[0][1],now,window));final_submitted=True
                         except Full:pass
             with lock:
                 current=dict(status);current["resultados"]=dict(status["resultados"])
-                objects=dict(obj_status);mic=dict(audio_status)
+                objects=dict(obj_status);mic=dict(audio_status);general=dict(general_status);arma_estado=estado_arma
             modo=modo_imagen(epoch,seq,objects,now) if good else "vivo"
             if modo=="exacto":view=objects["imagen"]
             # Un panel de estado integra cámara, seguimiento y candidatos temporales.
@@ -472,28 +574,52 @@ def main():
                 age=max(0,now-saved["final"]) if saved else 0.
                 if k not in a.etapas:line,detail,color="NO ACTIVADO","Candidato disponible por separado",neutral
                 elif item and item.get("error"):line,detail,color="ERROR DEL MODELO",item["error"],warn
-                elif item and age>15 and not ended_file:
+                elif item and age>(5 if k=="armas" and arma_vivo else 15) and not ended_file:
                     line,detail,color="ULTIMO RESULTADO VENCIDO",f"hace {age:.0f}s | esperando ventana nueva",warn
                 elif item and item.get("score") is not None:
                     line="INDICIO - REVISAR" if item["indicio"] else "SIN INDICIO EN VENTANA"
                     detail=f"Score {item['score']:.2f} | umbral {item['umbral']:.2f} | hace {age:.0f}s"
+                    if k=="armas" and arma_vivo and item.get("persistente"):
+                        detail=f"Persistente | score {item['score']:.2f} | no operativo"
                     color=red if item["indicio"] else neutral
                 elif item:line,detail,color="COBERTURA INSUFICIENTE","No equivale a ausencia de riesgo",warn
-                else:line,detail,color="SIN RESULTADO ACTUAL",current["estado"],warn
-                if k=="armas":detail += " | NO OPERATIVO"
+                else:line,detail,color="SIN RESULTADO ACTUAL",arma_estado if k=="armas" and arma_vivo else current["estado"],warn
+                if k=="armas" and "no operativo" not in detail.lower():detail += " | NO OPERATIVO"
                 card(168+i*86,name,line,detail,color)
             reciente=good and objects["epoch"]==epoch and now-objects["cruce_final"]<6 and objects["cruces"]>0
             card(426,"ZONA / INTRUSION", "CRUCE - REVISAR" if reciente else ("ZONA CONFIGURADA" if zona else "SIN ZONA CONFIGURADA"),
                  f"Cruces observados: {objects['cruces']} | no confirma robo",red if reciente else neutral)
-            if a.microfono is not None and mic["score"] is not None and now-mic["final"]<=5:
-                sound=mic["score"]>=.6
-                card(512,"SONIDO COMPATIBLE (EXP)","INDICIO - REVISAR" if sound else "SIN INDICIO EN VENTANA",
-                    f"Mic independiente | score {mic['score']:.2f} / .60",red if sound else neutral)
-            else:card(512,"AUDIO / DISPAROS","SIN AUDIO RECIENTE" if a.microfono is not None else "SIN AUDIO HABILITADO",
-                      mic["estado"] if a.microfono is not None else "Mic autorizado o analisis WAV separado",neutral)
-            cv2.putText(canvas,"ESTADO EXPERIMENTAL", (912,628),cv2.FONT_HERSHEY_SIMPLEX,.55,warn,1)
-            cv2.putText(canvas,"No envia alertas de IA ni emergencias.", (912,650),cv2.FONT_HERSHEY_SIMPLEX,.40,(230,230,230),1)
-            cv2.putText(canvas,"Revisar evidencia y contexto humano.", (912,670),cv2.FONT_HERSHEY_SIMPLEX,.40,(230,230,230),1)
+            s_sound=mic["score"] is not None and mic["epoch"]==epoch and 0<=now-mic["final"]<=5
+            gen_ok=bool(general["resultados"] and general["epoch"]==epoch and 0<=now-general["final"]<=5)
+            top=general["resultados"][0] if gen_ok else None
+            prioridad=next((r for r in general["resultados"] if r.get("revisar")),None) if gen_ok else None
+            if s_sound and mic["score"]>=.6:
+                card(512,"AUDIO / DISPAROS (EXP)","REVISAR POSIBLE DISPARO",
+                     f"{audio_mode} | SESA {mic['score']:.2f} | "+(top["etiqueta"] if top else "sin YAMNet"),red)
+            elif prioridad:
+                card(512,"SONIDO AMBIENTAL (YAMNET)",f"REVISAR: {prioridad['etiqueta']} {prioridad['score']:.2f}",
+                     "Candidato no calibrado | "+audio_mode,warn)
+            elif top:
+                card(512,"SONIDO AMBIENTAL (YAMNET)",f"{top['etiqueta']} {top['score']:.2f}",
+                     "Candidato, no confirmacion | "+audio_mode,neutral)
+            elif s_sound:
+                card(512,"AUDIO / DISPAROS (EXP)","SIN INDICIO EN VENTANA",
+                     f"SESA {mic['score']:.2f} / .60 | "+audio_mode,neutral)
+            else:
+                card(512,"AUDIO / DISPAROS","SIN AUDIO RECIENTE" if audio_mode!="ninguno" else "SIN AUDIO HABILITADO",
+                     mic["estado"] if audio_mode!="ninguno" else general["estado"],warn if audio_mode!="ninguno" else neutral)
+            riesgo=evaluar_riesgo(epoch,now,good and not a.archivo,current["resultados"],mic) if not a.archivo else {
+                "tipo":None,"linea":"SOLO EVALUACION DE CLIP","detalle":"Sin correlacion de riesgo en vivo","nivel":"neutro"}
+            card(598,"ASALTO / RIESGO ARMADO (EXP)",riesgo["linea"],riesgo["detalle"],
+                 red if riesgo["nivel"]=="alto" else warn if riesgo["nivel"]=="aviso" else neutral)
+            if riesgo_epoch!=epoch:ultimo_riesgo.clear();riesgo_epoch=epoch
+            tipo=riesgo["tipo"]
+            if tipo and now-ultimo_riesgo.get(tipo,-1000)>=10:
+                ultimo_riesgo[tipo]=now
+                print("REVISION HUMANA:",riesgo["linea"],"|",riesgo["detalle"],flush=True)
+                guardar_resultado({"riesgo_armado":riesgo},revision_humana=True)
+            cv2.putText(canvas,"EXP | No confirma delitos ni envia emergencias.",(912,701),
+                        cv2.FONT_HERSHEY_SIMPLEX,.36,(230,230,230),1)
             visor.mostrar(canvas)
             if not visor.tecla():break
             if state=="error":break

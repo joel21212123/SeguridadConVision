@@ -6,7 +6,7 @@ Sistema de videovigilancia asistida por inteligencia artificial para viviendas y
 
 **Actualización: 3 de diciembre de 2026 (Perú).** La rama oficial `main` reúne el código, informes, pruebas y entregas de todas las fases. Ya no es necesario cambiar de rama para acceder a ellas. Se conservan las ramas e historiales originales de trabajo.
 
-> **Estado de la entrega:** integración técnica preparada para pruebas con cámaras reales; 140 pruebas seleccionadas aprobadas (128 de la integración y 12 nuevas de rendimiento). El backend de Fase 6 ya fue validado de extremo a extremo (7/7) en Windows con Supabase real. La inferencia y el visor integrados aún deben comprobarse en el equipo con cámaras autorizadas. Los candidatos de IA son experimentales: sus indicios requieren revisión humana, no confirman delitos ni diagnósticos, ni activan emergencias automáticamente.
+> **Estado de la entrega:** integración técnica preparada para pruebas con cámaras reales; 161 pruebas seleccionadas aprobadas (128 de integración, 12 de rendimiento y 21 de riesgo armado/audio). El backend de Fase 6 ya fue validado de extremo a extremo (7/7) en Windows con Supabase real. La inferencia y el visor integrados aún deben comprobarse en el equipo con cámaras autorizadas. Los candidatos de IA son experimentales: sus indicios requieren revisión humana, no confirman delitos ni diagnósticos, ni activan emergencias automáticamente.
 
 - [Arranque rápido en Windows (Fase 8)](#arranque-rápido-en-windows-fase-8)
 - [Guía completa de cámaras reales, IA y API](fase8/GUIA_CAMARAS_REALES.md)
@@ -111,9 +111,9 @@ Con el ZIP extraído y el entorno preparado:
 
 En OBS/USB cambiar 0 por su índice. Para EZVIZ, sustituir `--source 0` por `--source-env SCV_CAMARA_URL` en el bloque anterior. Para un MP4 autorizado usar `--archivo "D:\Videos\prueba.mp4"`; no se puede importar como captura en vivo.
 
-El panel muestra el video, objetos de YOLO26, IDs ByteTrack, indicios experimentales de agresión/caída/objeto tipo arma, cruce de zona y audio. Cuando un candidato supera su umbral congelado, la tarjeta muestra **INDICIO - REVISAR** en rojo. Los indicios no permiten distinguir de forma validada un deporte de una agresión ni una postura de una lesión. Un cruce de zona configurada no confirma robo. Las salidas de IA son únicamente experimentales, no se envían a Supabase.
+El panel muestra el video, objetos de YOLO26, IDs ByteTrack, indicios experimentales de agresión/caída/objeto tipo arma, cruce de zona, audio y riesgo armado. Cuando un candidato supera su umbral congelado, la tarjeta muestra **INDICIO - REVISAR** en rojo. Los indicios no permiten distinguir de forma validada un deporte de una agresión ni una postura de una lesión. Un cruce de zona configurada no confirma robo. Las salidas de IA son únicamente experimentales, no se envían a Supabase.
 
-Los candidatos temporales en vivo necesitan una ventana de unos seis segundos con cuadros únicos. La caída exige 32; si hay menos cobertura se informa insuficiente y no se inventa resultado. Agresión necesita 16. La inferencia se realiza en trabajadores separados con colas limitadas; si se atrasa se descarta trabajo pendiente y se muestra un resultado vencido o sin resultado reciente. El uso simultáneo de modelos puede ser lento en CPU. Para una primera prueba en la Dell:
+Los candidatos de caída y agresión en vivo necesitan una ventana de unos seis segundos con cuadros únicos. La caída exige 32; si hay menos cobertura se informa insuficiente y no se inventa resultado. Agresión necesita 16. La inferencia se realiza en trabajadores separados con colas limitadas; si se atrasa se descarta trabajo pendiente y se muestra un resultado vencido o sin resultado reciente. El uso simultáneo de modelos puede ser lento en CPU. Para una primera prueba en la Dell:
 
 ~~~powershell
 & $py .\fase8\monitor_integral.py --source 0 --device cpu --etapas caidas agresion --sin-objetos --duracion 180
@@ -130,8 +130,8 @@ El visor conserva siempre el último fotograma recibido. La vista de IA aparece 
 | Perfil | Detector general | Visor (objetivo) | Candidatos temporales |
 |---|---:|---:|---|
 | `auto` | Según dispositivo | Según dispositivo | Ligero en CPU, equilibrado si PyTorch reconoce CUDA |
-| `ligero` | 320 px / hasta 1.5 FPS | 14 FPS | Rotación entre los modelos activos, nueva ventana de 6 s por turno; objetivo de envío 8 s |
-| `equilibrado` | 416 px / hasta 3 FPS | 20 FPS | Intenta todos los candidatos por ventana, con descarte de trabajo atrasado |
+| `ligero` | 320 px / hasta 1.5 FPS | 14 FPS | Rotación de caída/agresión, ventana de 6 s por turno; objetivo de envío 8 s |
+| `equilibrado` | 416 px / hasta 3 FPS | 20 FPS | Intenta caída y agresión por ventana, con descarte de trabajo atrasado |
 | `potente` | 640 px / hasta 5 FPS | 24 FPS | Mismo análisis temporal; mayor carga del detector general |
 
 Probar directamente con la **cámara en vivo**, no con grabaciones; para USB/OBS cambiar el índice 0 por el que corresponda:
@@ -151,7 +151,7 @@ try {
 }
 ~~~
 
-En un equipo con GPU compatible y CUDA funcional, cambiar a `--perfil equilibrado` para intentar todos los candidatos en cada ventana. Si aun así hay saturación, volver a ligero. La IA temporal conserva sus pesos, umbrales y tamaños de muestra; el perfil ligero reduce frecuencia y puede omitir eventos breves. **No es detección simultánea continua de todos los riesgos ni garantía de respuesta inmediata.** Si una ventana supera la antigüedad admisible, aparece como vencida, no como alerta actual. El modo equilibrado también omite trabajo obsoleto si no alcanza. No se inventan cuadros o resultados.
+En un equipo con GPU compatible y CUDA funcional, cambiar a `--perfil equilibrado` para intentar los candidatos de caída/agresión en cada ventana. Si aun así hay saturación, volver a ligero. La IA temporal conserva sus pesos, umbrales y tamaños de muestra; el perfil ligero reduce frecuencia y puede omitir eventos breves. **No es detección simultánea continua de todos los riesgos ni garantía de respuesta inmediata.** Si una ventana supera la antigüedad admisible, aparece como vencida, no como alerta actual. El modo equilibrado también omite trabajo obsoleto si no alcanza. No se inventan cuadros o resultados.
 
 Para diagnosticar solo la cámara y detector sin cargar los candidatos:
 
@@ -160,6 +160,46 @@ Para diagnosticar solo la cámara y detector sin cargar los candidatos:
 ~~~
 
 Si los FPS de video son bajos incluso sin candidatos, comprobar señal, ancho de banda y fuente. Usar subflujo de baja resolución autorizado si la cámara lo ofrece, sin exponer credenciales; la menor resolución puede ocultar objetos distantes. Para comparar, se permite `--imgsz 416 --fps-objetos 2 --fps-visor 18 --hilos 3`; no aumentar todo a la vez. Comprobar uso de CPU/GPU, FPS de video/IA y segundos de inferencia en consola. No es necesario volver a entrenar ni reinstalar para actualizar el código.
+
+### Posible asalto armado y sonidos ambientales (en vivo, experimental)
+
+El panel **ASALTO / RIESGO ARMADO** distingue posibles armas, sonidos compatibles con disparos y coincidencias con agresiones. El candidato de armas ahora analiza cuadros recientes en una cola independiente, sin esperar al ciclo de caídas y agresiones. El límite es 1/2/3 FPS según el perfil ligero/equilibrado/potente; cambiarlo con `--fps-armas 0.5` a `--fps-armas 3`. Conserva el modelo y umbral de Fase 7. Dos cuadros positivos distintos y próximos constituyen persistencia; no garantizan que se trate de un arma ni un asalto.
+
+- Un arma aislada muestra **REVISAR POSIBLE ARMA**, no robo confirmado.
+- Señales coincidentes y recientes de arma persistente/agresión o agresión/sonido compatible de cámara permiten **POSIBLE ASALTO - REVISAR**; arma persistente/sonido, **RIESGO ARMADO - REVISAR**.
+- Sonido compatible de la cámara sin evidencia visual: **REVISAR POSIBLE DISPARO**. No se infiere origen físico, identidad ni intención. Los candidatos entrenados conservan sus limitaciones; el de armas tuvo falsas alarmas en 10/10 negativos UCLM (9/10 con persistencia).
+- No se envían emergencias, notificaciones ni predicciones al backend. Si se activa `--guardar-resultados`, se guardan únicamente puntuaciones, categorías y avisos locales para revisión humana.
+
+**Pista de audio de una cámara IP/RTSP autorizada.** La captura OpenCV original no entrega sonido; ahora se puede solicitar la pista de audio del mismo flujo mediante FFmpeg. Confirmar que el flujo tenga audio y que el operador esté autorizado a escucharlo. Si FFmpeg no está en PATH, instalarlo (por ejemplo, Windows con WinGet: `winget install --id Gyan.FFmpeg --exact`), abrir una terminal nueva y comprobar `ffmpeg -version`. Para URLs con credenciales se suprime la salida de FFmpeg, pero el argumento puede ser visible a usuarios locales con acceso a inspección de procesos; usar un equipo confiable y permisos mínimos.
+
+**Audio ambiental general (opcional).** YAMNet/MediaPipe reconoce 521 categorías definidas de audio, entre ellas gritos, sonidos de disparos, roturas, alarmas, sirenas, animales, conversaciones, música y sonidos cotidianos. No reconoce literalmente todos los sonidos posibles. Se muestra la categoría candidata con puntuación y se priorizan algunas clases para revisión, sin usar estos scores no calibrados como prueba de un asalto. Se instala en un entorno separado en D:, sin sustituir OpenCV/PyTorch ni reentrenar:
+
+~~~powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\fase8\scripts\preparar_audio_general.ps1
+~~~
+
+El script descarga el [modelo oficial recomendado por Google AI Edge](https://developers.google.com/edge/mediapipe/solutions/audio/audio_classifier?tab=Python) y registra su SHA-256 local; no se publica el peso en Git.
+
+Con los cuatro pesos privados de Fase 7 extraídos, ejecutar desde la raíz:
+
+~~~powershell
+try {
+    $env:SCV_CAMARA_URL = Read-Host "URL privada del flujo autorizado"
+    & $py .\fase8\monitor_integral.py --source-env SCV_CAMARA_URL --audio-camara --audio-general --device auto --perfil equilibrado --etapas caidas agresion armas --duracion 1800 --guardar-resultados
+} finally {
+    Remove-Item Env:SCV_CAMARA_URL -ErrorAction SilentlyContinue
+}
+~~~
+
+Si el equipo tiene CPU limitada, cambiar a `--perfil ligero`. Se puede omitir `--audio-general` hasta instalar YAMNet; SESA y la pista de cámara siguen siendo utilizables. Si el flujo es MJPEG sin audio, no hay sonido que clasificar: usar un flujo autorizado con pista real de audio. Si es OBS Virtual Camera, usar el índice de video y un dispositivo de audio autorizado independiente:
+
+~~~powershell
+& $py -c "import sounddevice as s; print(s.query_devices())"
+# Sustituir el número por el dispositivo autorizado real:
+& $py .\fase8\monitor_integral.py --source 0 --microfono 1 --audio-general --device auto --perfil ligero --etapas caidas agresion armas --duracion 300
+~~~
+
+El micrófono independiente no se fusiona con las señales visuales para inferir asalto. Para el audio del flujo se usan ventanas PCM mono 16 kHz de 4 s; se descartan discontinuidades, atrasos y resultados vencidos. La recepción de red es aproximada, no un reloj sincronizado de captura. No se guardan grabaciones: el extractor SESA utiliza un WAV temporal que se elimina tras cada ventana y YAMNet recibe PCM por una tubería local. No se realiza reconocimiento de identidad ni transcripción. La predicción de categorías no confirma disparos reales; ensayar con clips controlados y verificar falsos positivos antes de cualquier uso operativo.
 
 **Guía de operación:** [cámara remota, audio opcional, validación de clips y envío autorizado a Fase 6](fase8/GUIA_CAMARAS_REALES.md). El ZIP de cuatro pesos entrenados se comparte de forma privada con el equipo; no está incorporado en GitHub y no se necesitan datasets para probar la inferencia.
 
@@ -174,7 +214,7 @@ Si los FPS de video son bajos incluso sin candidatos, comprobar señal, ancho de
 | 05 — Riesgos complejos | **Entrega preliminar de Gabriel** | SQLite de eventos simulados y revisión; 25 pruebas propias y 17 originales seleccionadas. Los candidatos de Fase 7 siguen experimentales. Falta aceptación operativa. |
 | 06 — Backend y base de datos | **Cierre funcional verificado (7/7)** | FastAPI, Supabase Auth, seis tablas, veinte políticas RLS, Storage privado, roles y auditoría. Verificado desde Windows. |
 | 07 — Entrenamiento de IA | **Cierre académico** | Colab CPU/GPU, candidatos, métricas, evidencias y 32 gráficas. No habilitados para vigilancia real. |
-| 08 — Integración general | **Código reunido, 140 pruebas seleccionadas aprobadas (128 de la integración y 12 nuevas de rendimiento)** | Visor integral, YOLO26, ByteTrack, zona, candidatos congelados y puente de revisión. Prueba física, rendimiento, app y validación operativa pendientes. |
+| 08 — Integración general | **Código reunido, 161 pruebas seleccionadas aprobadas (128 de integración, 12 de rendimiento y 21 de riesgo armado/audio)** | Visor integral, YOLO26, ByteTrack, zona, candidatos congelados y puente de revisión. Prueba física, rendimiento, app y validación operativa pendientes. |
 | App móvil Flutter | Captura Android parcial en `movil/` | Existe una app que transmite al receptor Python. El cliente completo con Auth, historial y notificaciones push aún no está conectado a Fase 6. `mobile/` es un marcador del plan anterior. |
 
 **Numeración:** la Fase 7 de los entregables actuales corresponde al entrenamiento. La etapa 07 del plan original del monitor correspondía a Flutter; se distinguen ambas actividades para no dar por terminada la app.
@@ -355,8 +395,8 @@ La evaluación final procesó 215 archivos en 238,04 s de GPU; el informe contie
 | Fase 6 (backend) | 58/58 |
 | Fase 7 (correlación) | 12/12 |
 | Fases 4–5 (Gabriel, simulaciones locales) | 25/25 |
-| Fase 8 (integración y rendimiento) | 45/45 |
-| **Total seleccionado** | **140/140** |
+| Fase 8 (integración, rendimiento y riesgo/audio) | 66/66 |
+| **Total seleccionado** | **161/161** |
 
 Los registros de pruebas se conservan en [fase8/](fase8/) junto al [informe de integración](fase8/INFORME_FASE8_INTEGRACION_GENERAL.md). No equivalen a una prueba física de cámaras ni a un 100 % de precisión. La comprobación histórica de la Fase 6 (7/7) es una prueba separada sobre Supabase real.
 

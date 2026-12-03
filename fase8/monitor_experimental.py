@@ -16,7 +16,8 @@ DATOS=ROOT/"fase8"/"datos"
 sys.path.insert(0,str(ROOT))
 from fase8.evaluar_clip_experimental import check_hash,R3D_V1_HASH
 from fase8.monitor_camaras import resolver_fuente
-from fase8.visor import Visor
+from fase8.visor import Visor, dimensiones
+from fase8.rendimiento import perfil, ofrecer_reciente, modo_imagen, etapa_siguiente, ventana_reciente
 from fase8.zona_por_id import CrucePorID, zona_desde_texto
 from fase8.sesion_camara import Sesion, instante_recepcion, MAX_FOTO
 from uuid import UUID
@@ -82,12 +83,14 @@ class Candidatos:
                 print("PESO NO DISPONIBLE:",etapa,type(exc).__name__,flush=True)
         self.etapas-=set(self.errores)
 
-    def evaluar(self,frames):
+    def evaluar(self,frames,etapas=None):
         cv,np,torch=self.cv,self.np,self.torch
-        result={k:{"score":None,"error":v,"indicio":None} for k,v in self.errores.items()}
-        if "caidas" in self.etapas and len(frames)<32:
+        seleccion=set(etapas) if etapas is not None else self.etapas|set(self.errores)
+        activas=self.etapas & seleccion
+        result={k:{"score":None,"error":v,"indicio":None} for k,v in self.errores.items() if k in seleccion}
+        if "caidas" in activas and len(frames)<32:
             result["caidas"]={"score":None,"umbral":.9,"cobertura":0,"indicio":None}
-        if "caidas" in self.etapas and len(frames)>=32:
+        if "caidas" in activas and len(frames)>=32:
             raw={}
             for offset in range(0,32,4):
                 batch=frames[offset:offset+4]
@@ -104,7 +107,7 @@ class Candidatos:
             score=self.score_model(self.fall["modelo"],feat)
             result["caidas"]={"score":score,"umbral":.9,"cobertura":cov,
                                "indicio":None if score is None else score>=.9}
-        if "agresion" in self.etapas:
+        if "agresion" in activas:
             idx=[round(i*(len(frames)-1)/15) for i in range(16)]
             video=torch.stack([torch.from_numpy(cv.resize(cv.cvtColor(frames[i],cv.COLOR_BGR2RGB),(171,128))).permute(2,0,1) for i in idx])
             with torch.inference_mode():
@@ -112,7 +115,7 @@ class Candidatos:
                 score=float(torch.sigmoid(self.head((feat-self.aggr["mean"])/self.aggr["scale"])).item())
             threshold=float(self.aggr["threshold"])
             result["agresion"]={"score":score,"umbral":threshold,"indicio":score>=threshold}
-        if "armas" in self.etapas:
+        if "armas" in activas:
             scores=[]
             for offset in range(0,len(frames),4):
                 for r in self.weapon.predict(frames[offset:offset+4],imgsz=640,device=self.device,conf=.001,verbose=False):
@@ -134,9 +137,15 @@ def main():
     p.add_argument("--base-pesos",type=Path,default=DATOS/"pesos")
     p.add_argument("--etapas",nargs="+",choices=["caidas","agresion","armas"],default=["caidas","agresion","armas"])
     p.add_argument("--device",choices=["cpu","auto"],default="auto")
-    p.add_argument("--sin-objetos",action="store_true",help="Aligerar CPU: candidatos temporales solamente")
-    p.add_argument("--imgsz",type=int,choices=[320,416,640],default=416)
-    p.add_argument("--fps-objetos",type=float,default=2.)
+    m=p.add_mutually_exclusive_group()
+    m.add_argument("--sin-objetos",action="store_true",help="Candidatos temporales solamente")
+    m.add_argument("--solo-objetos",action="store_true",help="Video fluido y YOLO26/IDs, sin candidatos temporales")
+    p.add_argument("--perfil",choices=["auto","ligero","equilibrado","potente"],default="auto")
+    p.add_argument("--imgsz",type=int,choices=[320,416,640],help="Resolución del detector general; no modifica los candidatos")
+    p.add_argument("--fps-objetos",type=float)
+    p.add_argument("--fps-visor",type=float)
+    p.add_argument("--intervalo-modelos",type=float)
+    p.add_argument("--hilos",type=int)
     p.add_argument("--zona",help="Rectángulo normalizado para cruces observados")
     p.add_argument("--camara",type=UUID,help="UUID autorizado Fase 6; requiere zona y cámara en vivo")
     p.add_argument("--guardar-foto",action="store_true",help="Guardar foto solo si hay cruce local autorizado")
@@ -144,7 +153,10 @@ def main():
     p.add_argument("--guardar-resultados",action="store_true",help="Guardar scores locales, no fotos/video")
     p.add_argument("--microfono",type=int,help="Entrada de audio 16 kHz autorizada; independiente de cámara")
     a=p.parse_args()
-    if not 10<=a.duracion<=1800 or not .5<=a.fps_objetos<=10:p.error("Duración o FPS fuera de rango")
+    if not 10<=a.duracion<=1800:p.error("Duración fuera de rango")
+    if a.solo_objetos:a.etapas=[]
+    try:perfil("ligero","cpu",a.imgsz,a.fps_objetos,a.fps_visor,a.intervalo_modelos,a.hilos)
+    except ValueError:p.error("Parámetros de rendimiento fuera de rango")
     if a.camara and (not a.zona or a.archivo or a.sin_objetos):p.error("Registro requiere zona y cámara en vivo con objetos")
     if a.guardar_foto and not a.camara:p.error("Para guardar foto requiere cámara registrada")
     try:zona=zona_desde_texto(a.zona) if a.zona else None
@@ -161,6 +173,9 @@ def main():
     os.environ["YOLO_CONFIG_DIR"]=str(DATOS/"ultralytics")
     os.environ.setdefault("TORCH_HOME",str(DATOS/"torch"))
     os.environ.setdefault("OPENCV_LOG_LEVEL","SILENT")
+    # Limitar pools nativos antes de importar NumPy/PyTorch.
+    os.environ.setdefault("OMP_NUM_THREADS",str(a.hilos or 2))
+    os.environ.setdefault("MKL_NUM_THREADS",str(a.hilos or 2))
     os.chdir(cache)
     sys.path.insert(0,str(ROOT/"fase7"/"backend"))
     sys.path.insert(0,str(ROOT/"entregas"/"arturo"/"fase2"/"backend"))
@@ -170,8 +185,23 @@ def main():
     except ImportError as exc:
         print("Faltan dependencias de visión experimental:",type(exc).__name__);return 1
     device="cuda" if a.device=="auto" and torch.cuda.is_available() else "cpu"
-    torch.set_num_threads(2)
+    cfg=perfil(a.perfil,device,a.imgsz,a.fps_objetos,a.fps_visor,a.intervalo_modelos,a.hilos)
+    a.imgsz,a.fps_objetos=cfg.imgsz,cfg.fps_objetos
+    torch.set_num_threads(cfg.hilos)
+    try:torch.set_num_interop_threads(1)
+    except RuntimeError:pass
+    cv2.setNumThreads(1)
+    print(f"PERFIL {cfg.nombre} | {device.upper()} | visor {cfg.fps_visor:g} FPS objetivo | objetos {cfg.fps_objetos:g} FPS max | candidatos {'rotativos' if cfg.rotar_modelos else 'secuenciales'}",flush=True)
     class FuenteSCV(FuenteReciente):
+        def vista(self):
+            # La captura reemplaza self.frame, nunca lo modifica en sitio.
+            # Solo los consumidores que modifican el cuadro hacen su propia copia.
+            with self.lock:
+                estado=self.estado
+                if self.frame is not None and time.monotonic()-self.recibido>3:
+                    estado="sin_video_reciente"
+                imagen=self.frame if estado in ("video","fin_archivo") else None
+                return imagen,self.secuencia,self.recibido,estado
         def _abrir(self):
             if not self.origen.isdecimal():return super()._abrir()
             cap=cv2.VideoCapture(int(self.origen),cv2.CAP_DSHOW if sys.platform=="win32" else cv2.CAP_ANY)
@@ -182,7 +212,7 @@ def main():
             return cap
     source=FuenteSCV(origen);visor=Visor(cv2,"SCV - candidatos experimentales")
     tasks=Queue(maxsize=1);lock=threading.Lock();stop=threading.Event()
-    status={"estado":"cargando pesos","resultados":{},"final":0.0,"epoch":-1,"n":0}
+    status={"estado":"cargando pesos" if a.etapas else "candidatos desactivados","resultados":{},"n":0}
     epoch=0;results_path=None
     if a.guardar_resultados:
         results_path=DATOS/("scores_exp_"+datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S_%f")+".jsonl")
@@ -192,30 +222,50 @@ def main():
         try:
             models=Candidatos(base,set(a.etapas),device)
             with lock:status["estado"]="esperando ventana de 6 segundos"
-            print("PESOS VERIFICADOS Y CARGADOS",flush=True)
+            print("CARGA DE CANDIDATOS FINALIZADA",flush=True)
+            indice=0
             while not stop.is_set():
                 try:task=tasks.get(timeout=.2)
                 except Empty:continue
                 seq_epoch,ended,frames=task
-                with lock:status["estado"]="analizando ventana"
-                try:
-                    data=models.evaluar(frames)
-                    with lock:
-                        status.update(estado="resultado experimental",resultados=data,final=ended,epoch=seq_epoch,n=status["n"]+1)
-                    if results_path:
-                        with results_path.open("a",encoding="utf8") as f:
-                            f.write(json.dumps({"estado":"experimental_revision_humana","origen":"archivo" if a.archivo else "camara",
-                                "resultados":data,"fecha_procesado":datetime.now(timezone.utc).isoformat(),"enviado_api":False},allow_nan=False)+"\n")
-                    print("RESULTADOS EXP (no alerta):",json.dumps(data,ensure_ascii=False),flush=True)
-                except Exception as exc:
-                    with lock:status.update(estado="ERROR INFERENCIA "+type(exc).__name__,resultados={},final=0.)
-                    print("ERROR INFERENCIA",type(exc).__name__,flush=True)
+                if not a.archivo and not ventana_reciente(epoch,seq_epoch,time.monotonic(),ended):continue
+                etapas=tuple(a.etapas)
+                if not a.archivo:
+                    if cfg.rotar_modelos:
+                        etapas,indice=etapa_siguiente(etapas,indice)
+                    elif etapas:
+                        etapas=etapas[indice:]+etapas[:indice]
+                        indice=(indice+1)%len(etapas)
+                for etapa in etapas:
+                    if stop.is_set() or seq_epoch!=epoch:break
+                    if not a.archivo and time.monotonic()-ended>15:break
+                    with lock:status["estado"]="analizando "+etapa
+                    inicio_ia=time.monotonic()
+                    try:
+                        data=models.evaluar(frames,(etapa,))
+                        item=data.get(etapa,{"score":None,"error":"Sin resultado","indicio":None})
+                        elapsed=time.monotonic()-inicio_ia
+                        with lock:
+                            status["resultados"][etapa]={"item":item,"final":ended,"epoch":seq_epoch,"segundos":elapsed}
+                            status.update(estado="resultado experimental",n=status["n"]+1)
+                        if results_path:
+                            with results_path.open("a",encoding="utf8") as f:
+                                f.write(json.dumps({"estado":"experimental_revision_humana","origen":"archivo" if a.archivo else "camara",
+                                    "resultados":data,"perfil":cfg.nombre,"segundos_inferencia":elapsed,
+                                    "edad_ventana_s":max(0,time.monotonic()-ended),
+                                    "fecha_procesado":datetime.now(timezone.utc).isoformat(),"enviado_api":False},allow_nan=False)+"\n")
+                        print("RESULTADO EXP (no alerta):",etapa,f"{elapsed:.2f}s",json.dumps(data,ensure_ascii=False),flush=True)
+                    except Exception as exc:
+                        with lock:
+                            status["resultados"][etapa]={"item":{"score":None,"error":type(exc).__name__},"final":ended,"epoch":seq_epoch,"segundos":0}
+                            status["estado"]="ERROR INFERENCIA "+type(exc).__name__
+                        print("ERROR INFERENCIA",etapa,type(exc).__name__,flush=True)
         except Exception as exc:
-            with lock:status.update(estado="ERROR PESOS/DEPENDENCIAS "+type(exc).__name__,resultados={},final=0.)
+            with lock:status.update(estado="ERROR PESOS/DEPENDENCIAS "+type(exc).__name__,resultados={})
             print("ERROR CARGA",type(exc).__name__,"| comprobar ZIP y dependencias.",flush=True)
     obj_tasks=Queue(maxsize=1)
     obj_status={"estado":"desactivado" if a.sin_objetos else "cargando YOLO26", "imagen":None,
-                "epoch":-1,"final":0.,"total":0,"ids":0,"cruces":0,"cruce_final":0.}
+                "epoch":-1,"seq":-1,"final":0.,"total":0,"ids":0,"cruces":0,"cruce_final":0.,"fps":0.}
     session=Sesion(DATOS/"sesiones",a.camara) if a.camara else None
     if session: print("Cruces pendientes en:",session.archivo,flush=True)
     audio_status={"estado":"sin audio habilitado","score":None,"final":0.}
@@ -270,18 +320,24 @@ def main():
             model=YOLO("yolo26n.pt")
             tracker=SeguimientoObjetos(fps=a.fps_objetos,retencion_s=3.)
             gate=CrucePorID(zona, gap_max=3.) if zona else None
-            previous_epoch=-1
+            previous_epoch=-1; detecciones=deque(maxlen=20)
             with lock:obj_status["estado"]="deteccion activa"
             print("YOLO26 Y SEGUIMIENTO CARGADOS",flush=True)
             while not stop.is_set():
                 try:ep,seq,received,fecha,frame=obj_tasks.get(timeout=.2)
                 except Empty:continue
                 try:
+                    if not a.archivo and not ventana_reciente(epoch,ep,time.monotonic(),received):continue
                     if ep!=previous_epoch:
+                        tracker.reiniciar();detecciones.clear()
+                        if gate:gate.reiniciar()
+                        with lock:obj_status["cruce_final"]=0.
+                        previous_epoch=ep
+                    r=model.predict(frame.copy(),imgsz=a.imgsz,conf=.30,device=device,verbose=False)[0]
+                    if not a.archivo and not ventana_reciente(epoch,ep,time.monotonic(),received):
                         tracker.reiniciar()
                         if gate:gate.reiniciar()
-                        previous_epoch=ep
-                    r=model.predict(frame,imgsz=a.imgsz,conf=.30,device=device,verbose=False)[0]
+                        continue
                     tracks=tracker.actualizar(r,received)
                     h,w=frame.shape[:2]
                     hits=gate.actualizar(tracks,received,w,h) if gate else []
@@ -290,7 +346,7 @@ def main():
                         x,y,x2,y2=zona
                         cv2.rectangle(annotated,(round(x*w),round(y*h)),(round(x2*w),round(y2*h)),(0,165,255),2)
                     # Nunca guardar si la fuente cambió durante la inferencia.
-                    if hits and ep==epoch and not stop.is_set():
+                    if hits and ventana_reciente(epoch,ep,time.monotonic(),received) and not stop.is_set():
                         foto=None
                         if session and a.guardar_foto:
                             ok,buf=cv2.imencode(".jpg",frame,[cv2.IMWRITE_JPEG_QUALITY,80])
@@ -298,10 +354,12 @@ def main():
                         for ident in hits:
                             if session:session.registrar(ident,seq,fecha,foto)
                         print("INDICIO: CRUCE DE ZONA | revision humana",flush=True)
+                    detecciones.append(time.monotonic())
+                    fps_ia=(len(detecciones)-1)/max(.001,detecciones[-1]-detecciones[0]) if len(detecciones)>1 else 0.
                     with lock:
-                        obj_status.update(estado="deteccion activa",imagen=annotated,epoch=ep,final=received,
-                                          total=len(r.boxes),ids=len(tracks))
-                        if hits and ep==epoch and not stop.is_set():
+                        obj_status.update(estado="deteccion activa",imagen=annotated,epoch=ep,seq=seq,final=received,
+                                          total=len(r.boxes),ids=len(tracks),fps=fps_ia)
+                        if hits and ventana_reciente(epoch,ep,time.monotonic(),received) and not stop.is_set():
                             obj_status["cruces"]+=len(hits);obj_status["cruce_final"]=received
                 except Exception as exc:
                     with lock:obj_status.update(estado="ERROR DETECCION "+type(exc).__name__,imagen=None,final=0.)
@@ -311,8 +369,9 @@ def main():
         except Exception as exc:
             with lock:obj_status.update(estado="ERROR YOLO/SEGUIMIENTO "+type(exc).__name__,imagen=None)
             print("ERROR OBJETOS",type(exc).__name__,flush=True)
-    th=threading.Thread(target=worker,daemon=True);th.start()
-    threads=[th]
+    threads=[]
+    if a.etapas:
+        th=threading.Thread(target=worker,daemon=True);th.start();threads.append(th)
     if not a.sin_objetos:
         othread=threading.Thread(target=object_worker,daemon=True);othread.start();threads.append(othread)
     if a.microfono is not None:
@@ -322,64 +381,80 @@ def main():
     print("F: pantalla completa | Q/Esc: salir | pruebas académicas; nunca despacha alertas",flush=True)
     samples=deque(maxlen=80);last_seq=-1;last_time=-1.;last_submission=0.;last_rec=0
     start=time.monotonic();frames_seen=0;ended_file=False;last_obj=0.;last_objseq=-1;last_file_frame=None;final_submitted=False
+    dibujados=deque(maxlen=30);last_preview_seq=-1;canvas=np.empty((720,1280,3),np.uint8)
     try:
         while time.monotonic()-start<a.duracion:
-            frame,seq,received,state=source.vista();now=time.monotonic()
+            frame,seq,received,state=source.vista();now=time.monotonic();tick=now
             if a.archivo and state=="fin_archivo" and frame is not None:
                 last_file_frame=frame.copy();ended_file=True
             if ended_file and frame is None and last_file_frame is not None:
                 frame=last_file_frame;state="fin_archivo";seq=last_seq;received=last_time
             good=state in ("video","fin_archivo") and frame is not None
             if not good or source.reconexiones!=last_rec:
-                if samples:
-                    samples.clear();epoch+=1
+                if samples or source.reconexiones!=last_rec or last_preview_seq!=-1:
+                    samples.clear();dibujados.clear();epoch+=1;last_preview_seq=-1
                 last_rec=source.reconexiones
             if good:
-                if seq!=last_seq and received-last_time>=.085:
+                if a.etapas and seq!=last_seq and received-last_time>=.065:
                     if samples and received-samples[-1][1]>1.5:
                         samples.clear();epoch+=1
                     # Mantener memoria acotada; la inferencia de pose usa 640.
                     h,w=frame.shape[:2];scale=min(1,640/max(h,w))
-                    small=cv2.resize(frame,(max(1,round(w*scale)),max(1,round(h*scale)))) if scale<1 else frame
+                    small=cv2.resize(frame,(max(1,round(w*scale)),max(1,round(h*scale))),interpolation=cv2.INTER_AREA) if scale<1 else frame.copy()
                     samples.append((seq,received,small));last_seq=seq;last_time=received;frames_seen+=1
                     while samples and received-samples[0][1]>6.5:samples.popleft()
-                    if now-last_submission>=6 and not ended_file:
+                    if now-last_submission>=(1. if tasks.full() else cfg.intervalo_modelos) and not ended_file:
                         window=ventana_uniforme(list(samples),32) or ventana_uniforme(list(samples),16)
                         if window:
-                            try:tasks.put_nowait((epoch,received,window));last_submission=now
-                            except Full:pass
+                            ofrecer_reciente(tasks,(epoch,received,window));last_submission=now
                 if not a.sin_objetos and seq!=last_objseq and now-last_obj>=1/a.fps_objetos:
                     try:
                         fecha=instante_recepcion(received,time.monotonic(),datetime.now(timezone.utc))
-                        obj_tasks.put_nowait((epoch,seq,received,fecha,frame))
+                        ofrecer_reciente(obj_tasks,(epoch,seq,received,fecha,frame))
                         last_obj=now;last_objseq=seq
                     except (ValueError,Full):pass
-                view=frame.copy()
+                view=frame
+                if seq!=last_preview_seq:
+                    dibujados.append(now);last_preview_seq=seq
             else:
                 view=np.zeros((480,640,3),np.uint8)
-            if ended_file and not final_submitted and len(samples)>=16:
+            if a.etapas and ended_file and not final_submitted and len(samples)>=16:
                 span=samples[-1][1]-samples[0][1]
                 if span>=1:
                     window=ventana_uniforme(list(samples),32,min(6.,span)) or ventana_uniforme(list(samples),16,min(6.,span))
                     if window:
                         try:tasks.put_nowait((epoch,now,window));final_submitted=True
                         except Full:pass
-            with lock:current=dict(status);objects=dict(obj_status);mic=dict(audio_status)
-            if good and objects["epoch"]==epoch and objects["imagen"] is not None and now-objects["final"]<=2.5:
-                view=objects["imagen"].copy()
-                cv2.putText(view,f"Objetos: {objects['total']}  IDs: {objects['ids']}",(12,30),
-                            cv2.FONT_HERSHEY_SIMPLEX,.7,(30,255,80),2)
+            with lock:
+                current=dict(status);current["resultados"]=dict(status["resultados"])
+                objects=dict(obj_status);mic=dict(audio_status)
+            modo=modo_imagen(epoch,seq,objects,now) if good else "vivo"
+            if modo=="exacto":view=objects["imagen"]
             # Un panel de estado integra cámara, seguimiento y candidatos temporales.
-            canvas=np.zeros((720,1280,3),np.uint8);canvas[:]=[31,25,20]
+            canvas[:]=[31,25,20]
             cv2.putText(canvas,"SEGURIDAD CON VISION | FASE 8 - PRUEBA", (24,35),cv2.FONT_HERSHEY_SIMPLEX,.82,(245,245,245),2)
             cv2.putText(canvas,"F pantalla completa | Q/Esc salir | Indicadores sujetos a revision", (24,62),cv2.FONT_HERSHEY_SIMPLEX,.48,(180,190,195),1)
-            from fase8.visor import dimensiones
             h,w=view.shape[:2];vw,vh,dx,dy=dimensiones(w,h,846,614)
             cv2.rectangle(canvas,(18,82),(882,712),(55,49,42),-1)
             canvas[90+dy:90+dy+vh,27+dx:27+dx+vw]=cv2.resize(view,(vw,vh))
+            if good:
+                while dibujados and now-dibujados[0]>3:dibujados.popleft()
+                fps_video=(len(dibujados)-1)/max(.001,dibujados[-1]-dibujados[0]) if len(dibujados)>1 else 0.
+                fps_reciente=objects["fps"] if objects["epoch"]==epoch and now-objects["final"]<=3 else 0.
+                cv2.putText(canvas,f"{'CLIP' if a.archivo else 'VIVO'} {fps_video:.1f} FPS | IA {fps_reciente:.1f} FPS | {cfg.nombre}",
+                            (35,108),cv2.FONT_HERSHEY_SIMPLEX,.55,(70,245,145),2)
+                if modo=="miniatura":
+                    # Cajas solo sobre su propio fotograma, nunca sobre otro instante.
+                    img=objects["imagen"];ih,iw=img.shape[:2]
+                    tw,th,_,_=dimensiones(iw,ih,268,174)
+                    x,y=35,690-th
+                    cv2.rectangle(canvas,(x-4,y-26),(x+tw+4,y+th+4),(35,31,24),-1)
+                    canvas[y:y+th,x:x+tw]=cv2.resize(img,(tw,th),interpolation=cv2.INTER_AREA)
+                    cv2.putText(canvas,f"Analizado hace {max(0,now-objects['final']):.1f}s",
+                                (x,y-8),cv2.FONT_HERSHEY_SIMPLEX,.46,(235,235,235),1)
             if not good:
                 cv2.putText(canvas,"SIN VIDEO RECIENTE",(45,135),cv2.FONT_HERSHEY_SIMPLEX,.85,(0,180,255),2)
-            valid_result=good and current["epoch"]==epoch and current["resultados"] and (ended_file or now-current["final"]<=15)
+            
             def card(y,title,line,detail,color):
                 cv2.rectangle(canvas,(900,y),(1263,y+79),(47,39,31),-1)
                 cv2.rectangle(canvas,(900,y),(906,y+79),color,-1)
@@ -387,17 +462,21 @@ def main():
                 cv2.putText(canvas,line[:39],(916,y+47),cv2.FONT_HERSHEY_SIMPLEX,.56,color,1)
                 cv2.putText(canvas,detail[:51],(916,y+67),cv2.FONT_HERSHEY_SIMPLEX,.37,(181,185,188),1)
             okcolor=(80,210,140);warn=(0,185,255);neutral=(162,169,177);red=(70,85,245)
-            card(82,"CAMARA / OBJETOS",("VIDEO | "+str(objects["total"])+" objetos / "+str(objects["ids"])+" IDs") if good and objects["epoch"]==epoch and objects["imagen"] is not None and now-objects["final"]<=2.5 else ("VIDEO | "+objects["estado"] if good else "SIN VIDEO"),
-                 "YOLO26 y ByteTrack; imagen reciente",okcolor if good else warn)
+            card(82,"CAMARA / OBJETOS",("VIDEO | "+str(objects["total"])+" objetos / "+str(objects["ids"])+" IDs") if good and objects["epoch"]==epoch and objects["imagen"] is not None and now-objects["final"]<=3 else ("VIDEO | "+objects["estado"] if good else "SIN VIDEO"),
+                 "YOLO26 / IDs sobre cuadro analizado",okcolor if good else warn)
             types=["agresion","caidas","armas"]
             for k,i in zip(types,range(3)):
                 name={"agresion":"PELEA / AGRESION (EXP)","caidas":"POSIBLE CAIDA (EXP)","armas":"OBJETO TIPO ARMA (EXP)"}[k]
-                item=current["resultados"].get(k) if valid_result else None
+                saved=current["resultados"].get(k) if good else None
+                item=saved["item"] if saved and saved["epoch"]==epoch else None
+                age=max(0,now-saved["final"]) if saved else 0.
                 if k not in a.etapas:line,detail,color="NO ACTIVADO","Candidato disponible por separado",neutral
                 elif item and item.get("error"):line,detail,color="ERROR DEL MODELO",item["error"],warn
+                elif item and age>15 and not ended_file:
+                    line,detail,color="ULTIMO RESULTADO VENCIDO",f"hace {age:.0f}s | esperando ventana nueva",warn
                 elif item and item.get("score") is not None:
                     line="INDICIO - REVISAR" if item["indicio"] else "SIN INDICIO EN VENTANA"
-                    detail=f"Score {item['score']:.2f} | umbral {item['umbral']:.2f} | hace {max(0,now-current['final']):.0f}s"
+                    detail=f"Score {item['score']:.2f} | umbral {item['umbral']:.2f} | hace {age:.0f}s"
                     color=red if item["indicio"] else neutral
                 elif item:line,detail,color="COBERTURA INSUFICIENTE","No equivale a ausencia de riesgo",warn
                 else:line,detail,color="SIN RESULTADO ACTUAL",current["estado"],warn
@@ -419,14 +498,14 @@ def main():
             if not visor.tecla():break
             if state=="error":break
             # Al terminar el archivo, esperar un resultado que ya esté en cálculo.
-            time.sleep(.04)
+            time.sleep(max(.001,1/cfg.fps_visor-(time.monotonic()-tick)))
     except KeyboardInterrupt:pass
     finally:
         stop.set();source.cerrar();cv2.destroyAllWindows()
         for thread in threads:thread.join(timeout=8)
-    with lock:total=status["n"]
-    print("FIN:",frames_seen,"cuadros muestreados,",total,"ventanas analizadas. Ningún envío.",flush=True)
-    return 0 if total else 1
+    with lock:total=status["n"];obj_total=obj_status["seq"]
+    print("FIN:",frames_seen,"cuadros muestreados,",total,"resultados de candidatos. Ningún envío.",flush=True)
+    return 0 if total or (a.solo_objetos and obj_total>=0) else 1
 
 
 if __name__=="__main__":

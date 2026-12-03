@@ -1,0 +1,52 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_api_real_con_repositorio_aislado (test_camaras_reales.BatchTests.test_api_real_con_repositorio_aislado) ... ok
+test_camara_equivocada (test_camaras_reales.BatchTests.test_camara_equivocada) ... ok
+test_duplicado_y_traversal (test_camaras_reales.BatchTests.test_duplicado_y_traversal) ... ok
+test_foto_hash_y_api_schema (test_camaras_reales.BatchTests.test_foto_hash_y_api_schema) ... ok
+test_foto_modificada (test_camaras_reales.BatchTests.test_foto_modificada) ... ok
+test_futuro_y_score_rechazados (test_camaras_reales.BatchTests.test_futuro_y_score_rechazados) ... ok
+test_metadata_sin_fotos (test_camaras_reales.BatchTests.test_metadata_sin_fotos) ... ok
+test_origen_simulado_rechazado (test_camaras_reales.BatchTests.test_origen_simulado_rechazado) ... ok
+test_tipo_experimental_rechazado (test_camaras_reales.BatchTests.test_tipo_experimental_rechazado) ... ok
+test_falta_tiempo_o_cuadros_no_predice (test_camaras_reales.VentanaTemporalTests.test_falta_tiempo_o_cuadros_no_predice) ... ok
+test_interrupcion_y_estado_obsoleto (test_camaras_reales.VentanaTemporalTests.test_interrupcion_y_estado_obsoleto) ... ok
+test_muestrea_cuadros_unicos (test_camaras_reales.VentanaTemporalTests.test_muestrea_cuadros_unicos) ... ok
+test_hash_pesos_no_carga_otros (test_camaras_reales.VisorYModelosTests.test_hash_pesos_no_carga_otros) ... ok
+test_letterbox_cuatro_tres_en_pantalla_ancha (test_camaras_reales.VisorYModelosTests.test_letterbox_cuatro_tres_en_pantalla_ancha) ... ok
+test_letterbox_rotacion (test_camaras_reales.VisorYModelosTests.test_letterbox_rotacion) ... ok
+test_ausencia_no_es_salida (test_camaras_reales.ZonaTests.test_ausencia_no_es_salida) ... ok
+test_caja_y_zona_invalidas (test_camaras_reales.ZonaTests.test_caja_y_zona_invalidas) ... ok
+test_cruce_nuevo_tras_salida (test_camaras_reales.ZonaTests.test_cruce_nuevo_tras_salida) ... ok
+test_cruce_y_no_duplicacion (test_camaras_reales.ZonaTests.test_cruce_y_no_duplicacion) ... ok
+test_dos_ids_independientes (test_camaras_reales.ZonaTests.test_dos_ids_independientes) ... ok
+test_fuentes_solo_vivas (test_camaras_reales.ZonaTests.test_fuentes_solo_vivas) ... ok
+test_id_distinto_no_hereda (test_camaras_reales.ZonaTests.test_id_distinto_no_hereda) ... ok
+test_inicia_dentro_no_cruce (test_camaras_reales.ZonaTests.test_inicia_dentro_no_cruce) ... ok
+test_reconexion_y_gap (test_camaras_reales.ZonaTests.test_reconexion_y_gap) ... ok
+test_reloj (test_camaras_reales.ZonaTests.test_reloj) ... ok
+test_absolute_time_required (test_prevalidar_eventos.BridgeTests.test_absolute_time_required) ... ok
+test_duplicate_uuid_rejected (test_prevalidar_eventos.BridgeTests.test_duplicate_uuid_rejected) ... ok
+test_fixture_matches_api (test_prevalidar_eventos.BridgeTests.test_fixture_matches_api) ... ok
+test_incompatible_signals (test_prevalidar_eventos.BridgeTests.test_incompatible_signals) ... ok
+test_no_dispatch (test_prevalidar_eventos.BridgeTests.test_no_dispatch) ... ok
+test_no_unknown_camera (test_prevalidar_eventos.BridgeTests.test_no_unknown_camera) ... ok
+test_real_api_contract_with_isolated_repo (test_prevalidar_eventos.BridgeTests.test_real_api_contract_with_isolated_repo) ... ok
+test_stable_ids_retry (test_prevalidar_eventos.BridgeTests.test_stable_ids_retry) ... ok
+test_auto_cpu_ligero (test_rendimiento.RendimientoTests.test_auto_cpu_ligero) ... ok
+test_auto_cuda_equilibrado (test_rendimiento.RendimientoTests.test_auto_cuda_equilibrado) ... ok
+test_cobertura_caidas_no_inventa_score (test_rendimiento.RendimientoTests.test_cobertura_caidas_no_inventa_score) ... ok
+test_cola_no_acumula_fotogramas (test_rendimiento.RendimientoTests.test_cola_no_acumula_fotogramas) ... ok
+test_configurable (test_rendimiento.RendimientoTests.test_configurable) ... ok
+test_error_modelo_es_independiente (test_rendimiento.RendimientoTests.test_error_modelo_es_independiente) ... ok
+test_fotograma_analizado_exacto (test_rendimiento.RendimientoTests.test_fotograma_analizado_exacto) ... ok
+test_no_valores_invalidos (test_rendimiento.RendimientoTests.test_no_valores_invalidos) ... ok
+test_rotacion_incluye_todos_los_candidatos (test_rendimiento.RendimientoTests.test_rotacion_incluye_todos_los_candidatos) ... ok
+test_rotacion_no_duplica_cuadros (test_rendimiento.RendimientoTests.test_rotacion_no_duplica_cuadros) ... ok
+test_ventana_atrasada_o_fuente_distinta (test_rendimiento.RendimientoTests.test_ventana_atrasada_o_fuente_distinta) ... ok
+test_video_nuevo_no_se_sustituye (test_rendimiento.RendimientoTests.test_video_nuevo_no_se_sustituye) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 0.145s
+
+OK

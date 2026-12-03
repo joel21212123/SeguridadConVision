@@ -6,7 +6,7 @@ Sistema de videovigilancia asistida por inteligencia artificial para viviendas y
 
 **Actualización: 3 de diciembre de 2026 (Perú).** La rama oficial `main` reúne el código, informes, pruebas y entregas de todas las fases. Ya no es necesario cambiar de rama para acceder a ellas. Se conservan las ramas e historiales originales de trabajo.
 
-> **Estado de la entrega:** integración técnica preparada para pruebas con cámaras reales; 128 pruebas seleccionadas aprobadas. El backend de Fase 6 ya fue validado de extremo a extremo (7/7) en Windows con Supabase real. La inferencia y el visor integrados aún deben comprobarse en el equipo con cámaras autorizadas. Los candidatos de IA son experimentales: sus indicios requieren revisión humana, no confirman delitos ni diagnósticos, ni activan emergencias automáticamente.
+> **Estado de la entrega:** integración técnica preparada para pruebas con cámaras reales; 140 pruebas seleccionadas aprobadas (128 de la integración y 12 nuevas de rendimiento). El backend de Fase 6 ya fue validado de extremo a extremo (7/7) en Windows con Supabase real. La inferencia y el visor integrados aún deben comprobarse en el equipo con cámaras autorizadas. Los candidatos de IA son experimentales: sus indicios requieren revisión humana, no confirman delitos ni diagnósticos, ni activan emergencias automáticamente.
 
 - [Arranque rápido en Windows (Fase 8)](#arranque-rápido-en-windows-fase-8)
 - [Guía completa de cámaras reales, IA y API](fase8/GUIA_CAMARAS_REALES.md)
@@ -83,17 +83,17 @@ No modificar ni renombrar los subdirectorios del ZIP. YOLO26n, YOLO26n-pose y R3
 Primero comprobar el video y la detección sin registrar eventos ni cargar los cuatro candidatos:
 
 ~~~powershell
-& $py .\fase8\monitor_camaras.py --source 0 --solo-ver --imgsz 416 --fps 5 --duracion 180
+& $py .\fase8\monitor_integral.py --source 0 --solo-objetos --perfil ligero --duracion 180
 ~~~
 
-Usar índice 1 o 2 si es USB/OBS Virtual Camera. **F** alterna pantalla completa y **Q/Esc** cierra. Si falla solo el tracker, probar temporalmente `--sin-seguimiento`; eso verifica únicamente detección. El visor ajusta el cuadro a la ventana conservando proporción, no deforma el video ni aumenta su resolución real. Para objetos/personas lejos, probar `--imgsz 640` y medir FPS; una fuente de baja resolución o un recorte incorrecto no se arregla aumentando el tamaño de la ventana.
+Usar índice 1 o 2 si es USB/OBS Virtual Camera. **F** alterna pantalla completa y **Q/Esc** cierra. Si falla solo el tracker, probar el script independiente `monitor_camaras.py --solo-ver --sin-seguimiento` con la fuente correspondiente; eso verifica únicamente detección. El visor ajusta el cuadro a la ventana conservando proporción, no deforma el video ni aumenta su resolución real. Para objetos/personas lejos, probar `--imgsz 640` y medir FPS; una fuente de baja resolución o un recorte incorrecto no se arregla aumentando el tamaño de la ventana.
 
 Para EZVIZ que ya llega vía emisor OBS/MJPEG o una URL RTSP autorizada:
 
 ~~~powershell
 try {
     $env:SCV_CAMARA_URL = Read-Host "URL privada del flujo autorizado"
-    & $py .\fase8\monitor_camaras.py --source-env SCV_CAMARA_URL --solo-ver --imgsz 640 --fps 5 --duracion 180
+    & $py .\fase8\monitor_integral.py --source-env SCV_CAMARA_URL --solo-objetos --perfil ligero --duracion 180
 } finally {
     Remove-Item Env:SCV_CAMARA_URL -ErrorAction SilentlyContinue
 }
@@ -113,7 +113,7 @@ En OBS/USB cambiar 0 por su índice. Para EZVIZ, sustituir `--source 0` por `--s
 
 El panel muestra el video, objetos de YOLO26, IDs ByteTrack, indicios experimentales de agresión/caída/objeto tipo arma, cruce de zona y audio. Cuando un candidato supera su umbral congelado, la tarjeta muestra **INDICIO - REVISAR** en rojo. Los indicios no permiten distinguir de forma validada un deporte de una agresión ni una postura de una lesión. Un cruce de zona configurada no confirma robo. Las salidas de IA son únicamente experimentales, no se envían a Supabase.
 
-Los candidatos temporales necesitan una ventana de unos seis segundos con cuadros únicos. La caída exige 32; si hay menos cobertura se informa insuficiente y no se inventa resultado. Agresión necesita 16. La inferencia se realiza en trabajadores separados con colas limitadas; si se atrasa se muestra sin resultado reciente. El uso simultáneo de modelos puede ser lento en CPU. Para una primera prueba en la Dell:
+Los candidatos temporales en vivo necesitan una ventana de unos seis segundos con cuadros únicos. La caída exige 32; si hay menos cobertura se informa insuficiente y no se inventa resultado. Agresión necesita 16. La inferencia se realiza en trabajadores separados con colas limitadas; si se atrasa se descarta trabajo pendiente y se muestra un resultado vencido o sin resultado reciente. El uso simultáneo de modelos puede ser lento en CPU. Para una primera prueba en la Dell:
 
 ~~~powershell
 & $py .\fase8\monitor_integral.py --source 0 --device cpu --etapas caidas agresion --sin-objetos --duracion 180
@@ -122,6 +122,44 @@ Los candidatos temporales necesitan una ventana de unos seis segundos con cuadro
 Luego activar objetos y armas si el equipo lo permite. La opción `--guardar-resultados` guarda scores locales, no imágenes. El visor actual no envía notificaciones push.
 
 
+
+### Rendimiento en vivo (Dell / equipo con GPU)
+
+El visor conserva siempre el último fotograma recibido. La vista de IA aparece en una miniatura del fotograma analizado con su antigüedad; nunca se dibujan cajas antiguas sobre personas de otro fotograma. El video y los FPS de inferencia se muestran por separado. Los límites son objetivos, no FPS medidos ni garantizados.
+
+| Perfil | Detector general | Visor (objetivo) | Candidatos temporales |
+|---|---:|---:|---|
+| `auto` | Según dispositivo | Según dispositivo | Ligero en CPU, equilibrado si PyTorch reconoce CUDA |
+| `ligero` | 320 px / hasta 1.5 FPS | 14 FPS | Rotación entre los modelos activos, nueva ventana de 6 s por turno; objetivo de envío 8 s |
+| `equilibrado` | 416 px / hasta 3 FPS | 20 FPS | Intenta todos los candidatos por ventana, con descarte de trabajo atrasado |
+| `potente` | 640 px / hasta 5 FPS | 24 FPS | Mismo análisis temporal; mayor carga del detector general |
+
+Probar directamente con la **cámara en vivo**, no con grabaciones; para USB/OBS cambiar el índice 0 por el que corresponda:
+
+~~~powershell
+& $py .\fase8\monitor_integral.py --source 0 --device auto --perfil ligero --etapas caidas agresion armas --duracion 300 --guardar-resultados
+~~~
+
+Para cámara IP/EZVIZ autorizada:
+
+~~~powershell
+try {
+    $env:SCV_CAMARA_URL = Read-Host "URL privada del flujo autorizado"
+    & $py .\fase8\monitor_integral.py --source-env SCV_CAMARA_URL --device auto --perfil ligero --etapas caidas agresion armas --duracion 300 --guardar-resultados
+} finally {
+    Remove-Item Env:SCV_CAMARA_URL -ErrorAction SilentlyContinue
+}
+~~~
+
+En un equipo con GPU compatible y CUDA funcional, cambiar a `--perfil equilibrado` para intentar todos los candidatos en cada ventana. Si aun así hay saturación, volver a ligero. La IA temporal conserva sus pesos, umbrales y tamaños de muestra; el perfil ligero reduce frecuencia y puede omitir eventos breves. **No es detección simultánea continua de todos los riesgos ni garantía de respuesta inmediata.** Si una ventana supera la antigüedad admisible, aparece como vencida, no como alerta actual. El modo equilibrado también omite trabajo obsoleto si no alcanza. No se inventan cuadros o resultados.
+
+Para diagnosticar solo la cámara y detector sin cargar los candidatos:
+
+~~~powershell
+& $py .\fase8\monitor_integral.py --source 0 --solo-objetos --perfil ligero --duracion 120
+~~~
+
+Si los FPS de video son bajos incluso sin candidatos, comprobar señal, ancho de banda y fuente. Usar subflujo de baja resolución autorizado si la cámara lo ofrece, sin exponer credenciales; la menor resolución puede ocultar objetos distantes. Para comparar, se permite `--imgsz 416 --fps-objetos 2 --fps-visor 18 --hilos 3`; no aumentar todo a la vez. Comprobar uso de CPU/GPU, FPS de video/IA y segundos de inferencia en consola. No es necesario volver a entrenar ni reinstalar para actualizar el código.
 
 **Guía de operación:** [cámara remota, audio opcional, validación de clips y envío autorizado a Fase 6](fase8/GUIA_CAMARAS_REALES.md). El ZIP de cuatro pesos entrenados se comparte de forma privada con el equipo; no está incorporado en GitHub y no se necesitan datasets para probar la inferencia.
 
@@ -136,7 +174,7 @@ Luego activar objetos y armas si el equipo lo permite. La opción `--guardar-res
 | 05 — Riesgos complejos | **Entrega preliminar de Gabriel** | SQLite de eventos simulados y revisión; 25 pruebas propias y 17 originales seleccionadas. Los candidatos de Fase 7 siguen experimentales. Falta aceptación operativa. |
 | 06 — Backend y base de datos | **Cierre funcional verificado (7/7)** | FastAPI, Supabase Auth, seis tablas, veinte políticas RLS, Storage privado, roles y auditoría. Verificado desde Windows. |
 | 07 — Entrenamiento de IA | **Cierre académico** | Colab CPU/GPU, candidatos, métricas, evidencias y 32 gráficas. No habilitados para vigilancia real. |
-| 08 — Integración general | **Código reunido, 128 pruebas seleccionadas aprobadas** | Visor integral, YOLO26, ByteTrack, zona, candidatos congelados y puente de revisión. Prueba física, rendimiento, app y validación operativa pendientes. |
+| 08 — Integración general | **Código reunido, 140 pruebas seleccionadas aprobadas (128 de la integración y 12 nuevas de rendimiento)** | Visor integral, YOLO26, ByteTrack, zona, candidatos congelados y puente de revisión. Prueba física, rendimiento, app y validación operativa pendientes. |
 | App móvil Flutter | Captura Android parcial en `movil/` | Existe una app que transmite al receptor Python. El cliente completo con Auth, historial y notificaciones push aún no está conectado a Fase 6. `mobile/` es un marcador del plan anterior. |
 
 **Numeración:** la Fase 7 de los entregables actuales corresponde al entrenamiento. La etapa 07 del plan original del monitor correspondía a Flutter; se distinguen ambas actividades para no dar por terminada la app.
@@ -317,8 +355,8 @@ La evaluación final procesó 215 archivos en 238,04 s de GPU; el informe contie
 | Fase 6 (backend) | 58/58 |
 | Fase 7 (correlación) | 12/12 |
 | Fases 4–5 (Gabriel, simulaciones locales) | 25/25 |
-| Fase 8 (integración) | 33/33 |
-| **Total seleccionado** | **128/128** |
+| Fase 8 (integración y rendimiento) | 45/45 |
+| **Total seleccionado** | **140/140** |
 
 Los registros de pruebas se conservan en [fase8/](fase8/) junto al [informe de integración](fase8/INFORME_FASE8_INTEGRACION_GENERAL.md). No equivalen a una prueba física de cámaras ni a un 100 % de precisión. La comprobación histórica de la Fase 6 (7/7) es una prueba separada sobre Supabase real.
 

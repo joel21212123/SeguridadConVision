@@ -13,13 +13,18 @@
     },
     {
       "ruta": "fase8/GUIA_CAMARAS_REALES.md",
-      "sha256": "83137a2485fee2cb5afd5f886ae4d7ba723214eb572804745209c7e20b424d05",
-      "bytes": 12077
+      "sha256": "deb5e45c2ec06c7c28e491ebf1dda2b23ecb3b63bf6dd4e28c9e19536f3c5259",
+      "bytes": 15132
     },
     {
       "ruta": "fase8/INFORME_FASE8_INTEGRACION_GENERAL.md",
-      "sha256": "7b6f08874fccce6f656389bc26dbb9c2b31b709ee95246b19a74241b187a0b62",
-      "bytes": 4590
+      "sha256": "cbf9f2ccdff585e3bf8138784069006ae17538c68713d16719d11b8c625c3c91",
+      "bytes": 5856
+    },
+    {
+      "ruta": "fase8/evaluar_clip_experimental.py",
+      "sha256": "26306317550f3615e3b30066c3b71164014aebe6d8c03e9a5fcd0e37d145a51d",
+      "bytes": 9036
     },
     {
       "ruta": "fase8/monitor_camaras.py",
@@ -28,58 +33,13 @@
     },
     {
       "ruta": "fase8/monitor_experimental.py",
-      "sha256": "8531dd485467c84889cb788d30332b242bbdcb0d2c11295e5a700c179ee0594c",
-      "bytes": 26439
+      "sha256": "3915f014a270f46b9d986e84f5f9b8d5c526f53a1cd7a5931e7b22b4f3696141",
+      "bytes": 32186
     },
     {
       "ruta": "fase8/monitor_integral.py",
       "sha256": "4b8a6f9354009d090c89379203579d728e6a6aaa58873bd0dd63a81569a0bdff",
       "bytes": 266
-    },
-    {
-      "ruta": "fase8/evaluar_clip_experimental.py",
-      "sha256": "26306317550f3615e3b30066c3b71164014aebe6d8c03e9a5fcd0e37d145a51d",
-      "bytes": 9036
-    },
-    {
-      "ruta": "fase8/puente_api.py",
-      "sha256": "91f0bb0fe37e8594c8c4943030e94d0edc7b1bbcce4f64499c74026114e0a6e4",
-      "bytes": 13701
-    },
-    {
-      "ruta": "fase8/sesion_camara.py",
-      "sha256": "4922b98960581f8547686164463e04f879641d5be3d821765c88bc4170b827f5",
-      "bytes": 2954
-    },
-    {
-      "ruta": "fase8/visor.py",
-      "sha256": "4454d2de7a38165edc48a86f3ac25338d2efa9a6a09d29d3d676f24bd9965be4",
-      "bytes": 2001
-    },
-    {
-      "ruta": "fase8/zona_por_id.py",
-      "sha256": "81b8d17391dd5fd208b2f867fe99ea3881391402e7cae98f7b4fbea136ed7161",
-      "bytes": 3303
-    },
-    {
-      "ruta": "fase8/requirements-vision.txt",
-      "sha256": "75d1275d3a3b3a85be87960bf22b1970935e8bbfd2f75c4a5354873ba8bc4fc1",
-      "bytes": 33
-    },
-    {
-      "ruta": "fase8/requirements-experimental.txt",
-      "sha256": "6b01d955364cd7abfc164a0cf100ca7c95cd82c07b6d5086eb7267aa6c5c80a9",
-      "bytes": 72
-    },
-    {
-      "ruta": "fase8/scripts/preparar_vision.ps1",
-      "sha256": "dfa53f8aabfa09f2ab492c37e446341b4e2c3599771d760aab4c961d8fb88f2f",
-      "bytes": 1388
-    },
-    {
-      "ruta": "fase8/tests/test_camaras_reales.py",
-      "sha256": "df490cd37ff4bb5df52cc81129d52125c0ae32d127e7b56c027e65265a6cc313",
-      "bytes": 10418
     },
     {
       "ruta": "fase8/pruebas_backend_general.txt",
@@ -100,6 +60,61 @@
       "ruta": "fase8/pruebas_integracion_general.txt",
       "sha256": "8d1d3c8077eceeedffc5917ce885f2af450481a7dbce68c2b1533489dfabcf8b",
       "bytes": 3645
+    },
+    {
+      "ruta": "fase8/pruebas_rendimiento.txt",
+      "sha256": "b4ffee20be0a9758146c252313d0824063b901023143a9dd20f962487e4e1830",
+      "bytes": 4919
+    },
+    {
+      "ruta": "fase8/puente_api.py",
+      "sha256": "91f0bb0fe37e8594c8c4943030e94d0edc7b1bbcce4f64499c74026114e0a6e4",
+      "bytes": 13701
+    },
+    {
+      "ruta": "fase8/rendimiento.py",
+      "sha256": "5b271ec548d35d4635ebc99b36fbf98b72831e27daec31fb0eb30bb15d227371",
+      "bytes": 2212
+    },
+    {
+      "ruta": "fase8/requirements-experimental.txt",
+      "sha256": "6b01d955364cd7abfc164a0cf100ca7c95cd82c07b6d5086eb7267aa6c5c80a9",
+      "bytes": 72
+    },
+    {
+      "ruta": "fase8/requirements-vision.txt",
+      "sha256": "75d1275d3a3b3a85be87960bf22b1970935e8bbfd2f75c4a5354873ba8bc4fc1",
+      "bytes": 33
+    },
+    {
+      "ruta": "fase8/scripts/preparar_vision.ps1",
+      "sha256": "dfa53f8aabfa09f2ab492c37e446341b4e2c3599771d760aab4c961d8fb88f2f",
+      "bytes": 1388
+    },
+    {
+      "ruta": "fase8/sesion_camara.py",
+      "sha256": "4922b98960581f8547686164463e04f879641d5be3d821765c88bc4170b827f5",
+      "bytes": 2954
+    },
+    {
+      "ruta": "fase8/tests/test_camaras_reales.py",
+      "sha256": "df490cd37ff4bb5df52cc81129d52125c0ae32d127e7b56c027e65265a6cc313",
+      "bytes": 10418
+    },
+    {
+      "ruta": "fase8/tests/test_rendimiento.py",
+      "sha256": "95f40f3d6d15be841f36de10950a8b1e6b65229380839f4a76929c2b6bf233ac",
+      "bytes": 3121
+    },
+    {
+      "ruta": "fase8/visor.py",
+      "sha256": "4454d2de7a38165edc48a86f3ac25338d2efa9a6a09d29d3d676f24bd9965be4",
+      "bytes": 2001
+    },
+    {
+      "ruta": "fase8/zona_por_id.py",
+      "sha256": "81b8d17391dd5fd208b2f867fe99ea3881391402e7cae98f7b4fbea136ed7161",
+      "bytes": 3303
     }
   ]
 }

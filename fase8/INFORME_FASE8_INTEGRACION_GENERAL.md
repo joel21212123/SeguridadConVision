@@ -38,3 +38,9 @@ La prueba de contrato invocó la aplicación real FastAPI con repositorio de pru
 5. Medir latencia, falsos positivos y negativos con datos nuevos, almacenamiento, estabilidad y rendimiento; los candidatos IA no se habilitan operativamente sin aceptación y coordinación del equipo.
 
 Consultar [guía de cámaras reales](GUIA_CAMARAS_REALES.md). La aplicación móvil completa, el despliegue y las notificaciones no están finalizados.
+
+## Actualización de rendimiento en vivo
+
+Se separó la presentación del cuadro más reciente del resultado de IA, que se muestra sobre su propio fotograma (miniatura si es otro instante) y con edad. Se limitan los hilos nativos y ambas colas conservan como máximo una tarea pendiente reciente. Los perfiles ligero, equilibrado y potente configuran resolución del detector general, FPS objetivo, intervalos y concurrencia. Ligero alterna candidatos por ventanas nuevas para CPU; equilibrado y potente intentan los tres por ventana, rotan la prioridad y no comienzan trabajo obsoleto. No cambian modelos congelados, umbrales ni requisitos de cobertura. Se puede omitir un evento breve; los modelos no quedan validados para uso operativo.
+
+Pruebas locales nuevas: **12/12** de configuración, cola reciente, fotograma exacto, descarte de datos obsoletos, rotación y cobertura. Se ejecutaron de nuevo **45/45** tests de Fase 8 (33 originales + 12). Total seleccionado acumulado: **140/140** incluyendo los otros grupos ya verificados. [Registro](pruebas_rendimiento.txt). No se midieron FPS físicos ni se ejecutó inferencia en este entorno sin OpenCV/PyTorch/cámara. Medir en el equipo real con los indicadores y consola antes de afirmar mejoras cuantitativas.

@@ -1,0 +1,10 @@
+test_http_mjpeg_y_reconexion_sin_acumular_cuadros (test_video_fase2.PruebasVideoFase2.test_http_mjpeg_y_reconexion_sin_acumular_cuadros) ... ok
+test_interrupcion_no_se_rellena_como_si_hubiera_video (test_video_fase2.PruebasVideoFase2.test_interrupcion_no_se_rellena_como_si_hubiera_video) ... ok
+test_limite_finaliza_video_y_estado (test_video_fase2.PruebasVideoFase2.test_limite_finaliza_video_y_estado) ... ok
+test_mp4_reabrible_con_tiempo_real_aunque_lleguen_pocos_cuadros (test_video_fase2.PruebasVideoFase2.test_mp4_reabrible_con_tiempo_real_aunque_lleguen_pocos_cuadros) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.741s
+
+OK
+[http @ 000001e3a5486840] Stream ends prematurely at 3915, should be 18446744073709551615

@@ -1,0 +1,69 @@
+{
+  "estado": "experimental_no_integrar",
+  "tarea": "caída visible (no diagnóstico clínico)",
+  "modelo": "YOLO26n-pose + regresión logística",
+  "umbral": 0.22499999999999998,
+  "minimo_recall_val_cumplido": false,
+  "metricas": {
+    "train": {
+      "TP": 15,
+      "FP": 0,
+      "TN": 16,
+      "FN": 1,
+      "precision": 1.0,
+      "recall": 0.9375,
+      "especificidad": 1.0,
+      "balanced_accuracy": 0.96875,
+      "f1": 0.967741935483871,
+      "sin_pose_suficiente": 2,
+      "n": 32
+    },
+    "val": {
+      "TP": 6,
+      "FP": 1,
+      "TN": 7,
+      "FN": 2,
+      "precision": 0.8571428571428571,
+      "recall": 0.75,
+      "especificidad": 0.875,
+      "balanced_accuracy": 0.8125,
+      "f1": 0.8,
+      "sin_pose_suficiente": 2,
+      "n": 16
+    },
+    "test": {
+      "TP": 6,
+      "FP": 1,
+      "TN": 7,
+      "FN": 2,
+      "precision": 0.8571428571428571,
+      "recall": 0.75,
+      "especificidad": 0.875,
+      "balanced_accuracy": 0.8125,
+      "f1": 0.8,
+      "sin_pose_suficiente": 1,
+      "n": 16
+    }
+  },
+  "particiones_sujeto": {
+    "Subject 1": "train",
+    "Subject 2": "train",
+    "Subject 3": "val",
+    "Subject 4": "test"
+  },
+  "sha256_manifest": "ef0b05154ecc637a0ff9f1ba37fc1fc0a9c426833605eea54ecdfa46b06ba044",
+  "sha256_pose": "eb3bb8268828aeaf515cec23a4bfafd793944a86fe9af94ba7823609c14522a9",
+  "versiones": {
+    "torch": "2.14.1+cpu",
+    "ultralytics": "8.4.225",
+    "sklearn": "1.6.1"
+  },
+  "dispositivo": "cpu",
+  "segundos": 304.747041975,
+  "limitaciones": [
+    "Cuatro adultos; un sujeto de prueba y uno de validación.",
+    "Sin pose suficiente se contabiliza como no alarma, también se informa cobertura.",
+    "No identifica infarto, muerte ni accidentes infantiles.",
+    "Clips completos; no mide detección continua, tiempo de alarma ni generalización clínica."
+  ]
+}

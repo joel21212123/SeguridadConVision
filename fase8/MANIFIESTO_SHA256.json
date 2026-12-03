@@ -1,0 +1,6 @@
+{
+  "README.md": "87f16eda444c9831ee99fc719647fbc1955d670c25186e6d6d6a9417b1853f09",
+  "evidencias_integracion.json": "b1137cbc1a172fb47a51c2152e7186f7632205871ee49e705c91a07e95e5fae2",
+  "prevalidar_eventos.py": "9ab8994b390c94b4cb84a8e90b35d350ea5f10d9feedaae523329bdfde95c50a",
+  "tests/test_prevalidar_eventos.py": "b1fbd68d6bf114f8c8efc8f4c2b9796ef94c87239482984ae9011276eff37967"
+}

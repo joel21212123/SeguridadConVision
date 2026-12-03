@@ -1,0 +1,9 @@
+{
+  "url": "https://zbgdisngsxkanuphmiud.supabase.co",
+  "dataset_id": "airtlab-v1",
+  "bucket": "training-private",
+  "parts": 4,
+  "archive_bytes": 127333081,
+  "archive_sha256": "154ccf5c272445b1ea20d6f1aa355a516537ac3e343866b8434bd62b099e10fb",
+  "manifest_sha256": "da1ca3bd9d0e53f2f94eaf212ba722a13326e252d46a3513e4fe5f9d8ef9fe18"
+}

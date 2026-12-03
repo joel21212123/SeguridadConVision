@@ -1,0 +1,217 @@
+{
+  "id": "20261130_185142_a5928d86",
+  "fecha": "2026-11-30T18:51:42.134742-05:00",
+  "configuracion": {
+    "modelo": "yoloe-11s-seg-pf.pt",
+    "fps_objetivo": 10,
+    "segundos_solicitados": 40.0,
+    "confianza": 0.4,
+    "registro_seguimiento": "20261130_185142_a5928d86\\seguimiento.jsonl",
+    "nombre_fuente": "replay_controlado_seguimiento",
+    "perfil_especialista": "modelos\\precision_fase2\\perfil_evaluado.json",
+    "tipo_fuente": "archivo",
+    "nota_fuente": "La URL y sus credenciales no se registran en el informe.",
+    "captura_automatica_inicial": false,
+    "muestreo_periodico_s": 60,
+    "limite_capturas_automaticas": 20,
+    "seguimiento": {
+      "algoritmo": "ByteTrack por clase",
+      "ids_emitidos": 36,
+      "cuadros_con_ids": 251,
+      "reinicios_por_corte": 1,
+      "retencion_s": 1.5,
+      "trayectoria_max_puntos": 30,
+      "limite": "IDs temporales; no identidad real, ReID ni continuidad entre camaras. Puede cambiar IDs en cruces u oclusiones."
+    },
+    "segmentos_mp4": [],
+    "reconexiones": 0,
+    "capturas_automaticas": 0,
+    "cuadros_recibidos": 300,
+    "buffer_maximo_cuadros": 1,
+    "latencia_local_ms_mediana": 94.0,
+    "nota_latencia": "Desde recepcion local hasta resultado; no incluye tiempo previo en telefono/red."
+  },
+  "motivo_fin": "fin_archivo",
+  "error": null,
+  "fotogramas": 251,
+  "duracion_segundos": 30.15,
+  "fps_promedio": 8.32,
+  "dispositivo": "cuda:0",
+  "resolucion": [
+    640,
+    480
+  ],
+  "ram_proceso_pico_muestreada_MB": 1523.9,
+  "ram_disponible_sistema_min_muestreada_MB": 1636.8671875,
+  "ejemplos_revision": [],
+  "muestras": [
+    {
+      "segundo": 3.44,
+      "fps_promedio": 0.29,
+      "ram_proceso_MB": 1520.5,
+      "ram_disponible_sistema_MB": 1718.5
+    },
+    {
+      "segundo": 4.58,
+      "fps_promedio": 2.62,
+      "ram_proceso_MB": 1523.9,
+      "ram_disponible_sistema_MB": 1785.6
+    },
+    {
+      "segundo": 5.59,
+      "fps_promedio": 3.22,
+      "ram_proceso_MB": 1523.9,
+      "ram_disponible_sistema_MB": 1787.3
+    },
+    {
+      "segundo": 6.59,
+      "fps_promedio": 3.94,
+      "ram_proceso_MB": 1523.9,
+      "ram_disponible_sistema_MB": 1785.7
+    },
+    {
+      "segundo": 7.6,
+      "fps_promedio": 4.74,
+      "ram_proceso_MB": 1523.9,
+      "ram_disponible_sistema_MB": 1797.5
+    },
+    {
+      "segundo": 8.61,
+      "fps_promedio": 5.34,
+      "ram_proceso_MB": 1523.9,
+      "ram_disponible_sistema_MB": 1914.1
+    },
+    {
+      "segundo": 9.61,
+      "fps_promedio": 5.83,
+      "ram_proceso_MB": 1523.9,
+      "ram_disponible_sistema_MB": 1885.9
+    },
+    {
+      "segundo": 10.62,
+      "fps_promedio": 6.21,
+      "ram_proceso_MB": 1523.9,
+      "ram_disponible_sistema_MB": 1667.8
+    },
+    {
+      "segundo": 11.72,
+      "fps_promedio": 6.57,
+      "ram_proceso_MB": 1523.3,
+      "ram_disponible_sistema_MB": 1781.3
+    },
+    {
+      "segundo": 12.74,
+      "fps_promedio": 6.83,
+      "ram_proceso_MB": 1523.3,
+      "ram_disponible_sistema_MB": 1697.1
+    },
+    {
+      "segundo": 13.75,
+      "fps_promedio": 7.06,
+      "ram_proceso_MB": 1523.3,
+      "ram_disponible_sistema_MB": 1820.6
+    },
+    {
+      "segundo": 14.75,
+      "fps_promedio": 7.26,
+      "ram_proceso_MB": 1523.3,
+      "ram_disponible_sistema_MB": 1779.4
+    },
+    {
+      "segundo": 15.75,
+      "fps_promedio": 7.43,
+      "ram_proceso_MB": 1523.4,
+      "ram_disponible_sistema_MB": 1826.1
+    },
+    {
+      "segundo": 16.75,
+      "fps_promedio": 7.58,
+      "ram_proceso_MB": 1523.4,
+      "ram_disponible_sistema_MB": 1833.6
+    },
+    {
+      "segundo": 17.77,
+      "fps_promedio": 7.71,
+      "ram_proceso_MB": 1523.4,
+      "ram_disponible_sistema_MB": 1836.3
+    },
+    {
+      "segundo": 18.77,
+      "fps_promedio": 7.83,
+      "ram_proceso_MB": 1523.4,
+      "ram_disponible_sistema_MB": 1810.8
+    },
+    {
+      "segundo": 19.87,
+      "fps_promedio": 7.95,
+      "ram_proceso_MB": 1523.4,
+      "ram_disponible_sistema_MB": 1819.7
+    },
+    {
+      "segundo": 20.88,
+      "fps_promedio": 8.05,
+      "ram_proceso_MB": 1523.5,
+      "ram_disponible_sistema_MB": 1810.8
+    },
+    {
+      "segundo": 21.88,
+      "fps_promedio": 8.13,
+      "ram_proceso_MB": 1523.5,
+      "ram_disponible_sistema_MB": 1800.1
+    },
+    {
+      "segundo": 22.89,
+      "fps_promedio": 8.21,
+      "ram_proceso_MB": 1520.1,
+      "ram_disponible_sistema_MB": 1797.3
+    },
+    {
+      "segundo": 23.99,
+      "fps_promedio": 8.29,
+      "ram_proceso_MB": 1519.8,
+      "ram_disponible_sistema_MB": 1805.8
+    },
+    {
+      "segundo": 25.11,
+      "fps_promedio": 8.24,
+      "ram_proceso_MB": 1519.8,
+      "ram_disponible_sistema_MB": 1795.0
+    },
+    {
+      "segundo": 26.3,
+      "fps_promedio": 8.17,
+      "ram_proceso_MB": 1519.8,
+      "ram_disponible_sistema_MB": 1733.9
+    },
+    {
+      "segundo": 27.41,
+      "fps_promedio": 8.21,
+      "ram_proceso_MB": 1520.1,
+      "ram_disponible_sistema_MB": 1746.7
+    },
+    {
+      "segundo": 28.41,
+      "fps_promedio": 8.24,
+      "ram_proceso_MB": 1520.1,
+      "ram_disponible_sistema_MB": 1660.0
+    },
+    {
+      "segundo": 29.42,
+      "fps_promedio": 8.29,
+      "ram_proceso_MB": 1520.0,
+      "ram_disponible_sistema_MB": 1636.9
+    }
+  ],
+  "precision_evaluada": false,
+  "notas": [
+    "FPS incluye lectura, inferencia, dibujo y espera del limitador.",
+    "Latencia: lectura, inferencia, dibujo y presentacion, sin espera del limitador; excluye tres cuadros iniciales.",
+    "Percentiles: ultimos 10000 cuadros; muestras RAM: ultimos 3600 segundos.",
+    "Memoria PyTorch no incluye todo el contexto CUDA. Sin etiquetas humanas no se mide precision."
+  ],
+  "latencia_ms_mediana": 51.13,
+  "latencia_ms_p95": 58.32,
+  "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "VRAM_PyTorch_pico_asignada_MB": 202.7,
+  "VRAM_PyTorch_reservada_MB": 302.0
+}

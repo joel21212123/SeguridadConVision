@@ -1,0 +1,79 @@
+{
+  "documento": "SCV-INF-F01",
+  "version": "1.3",
+  "fuente_original": {
+    "nombre": "Informe_Fase_1_Seguridad_con_Vision_CON_EVIDENCIAS.docx",
+    "fecha": "2026-10-19",
+    "sha256": "8a04c4d842ce6ff5f4faf94f1c59202138acc08c550f561fc0641b9d9a59c7d9",
+    "figuras_reportadas": 119,
+    "publicada_en_git": false
+  },
+  "nota": "Derivados documentales y transcripciones de evidencias históricas. Figuras 073/114 con datos de red ocultos; 021/070 recortadas al visor y con rostro oculto. No son pruebas nuevas.",
+  "archivos": [
+    {
+      "ruta": "evidencias/008-webcam-imagen-verde.jpg",
+      "sha256": "ef1b37a78e91ff189f5756a037fb6b9988096d1c90af2d4ed45b5e26bbbb8a28",
+      "bytes": 18683
+    },
+    {
+      "ruta": "evidencias/021-webcam-operativa-rostro-oculto.jpg",
+      "sha256": "c68fe62f149a42302cc3b88907acc8dfb38ebf6061110c0abb8ee3f9eefd2e52",
+      "bytes": 76626
+    },
+    {
+      "ruta": "evidencias/022-webcam-jpeg.jpg",
+      "sha256": "e14335849b6fd7e756a143c26773a3d00e437501b44f079603f439913d2555b8",
+      "bytes": 63982
+    },
+    {
+      "ruta": "evidencias/064-flutter-analyze.jpg",
+      "sha256": "1926698deb08d40a8e2bca5278eb7b2770b62c8d51e414610f8b77156efdba43",
+      "bytes": 30771
+    },
+    {
+      "ruta": "evidencias/065-flutter-test.jpg",
+      "sha256": "48de61f2a751eddb978b7615ebc3e902d4ac26d4991adcdeb5925ad4b52b0477",
+      "bytes": 12605
+    },
+    {
+      "ruta": "evidencias/070-android-video-rostro-oculto.jpg",
+      "sha256": "e707e635b0dc867bba4994413c06d46caebd7bcb4d833cadfe6027bcde154c3a",
+      "bytes": 60507
+    },
+    {
+      "ruta": "evidencias/073-android-mp4-ip-oculta.jpg",
+      "sha256": "2a6af365917fd970fcd6cf71c42fd835e98f51390244aa7f3cf422954e8c9cb5",
+      "bytes": 174859
+    },
+    {
+      "ruta": "evidencias/089-usb-remota-archivos.jpg",
+      "sha256": "64fe10fb2ae15e354a44a157bf0c0d8b5d97b7ebae4e1f1fc23a45c32bb4d5f0",
+      "bytes": 32169
+    },
+    {
+      "ruta": "evidencias/114-ezviz-tcp-red-oculta.jpg",
+      "sha256": "024ca10ed19d77f8589e84fc0014ecbbfe4f34b40faf1986388085ae61a48a6b",
+      "bytes": 25548
+    },
+    {
+      "ruta": "evidencias/117-ezviz-archivos.jpg",
+      "sha256": "58361595a7ac4b0dc0f865589f62f40da1ef6bdfd6ca24cd0e64e36543b7320d",
+      "bytes": 60126
+    },
+    {
+      "ruta": "evidencias/INDICE.md",
+      "sha256": "ba31b854171f1d87e2619c8ce5102b183ab7fcb9e39c1fb087d20d7269d97836",
+      "bytes": 4156
+    },
+    {
+      "ruta": "INFORME_TECNICO_FASE1.md",
+      "sha256": "45d55652eaad2b4f2e910cc4f33ca385f0b08dfb93c05dba5b4404e91464b01d",
+      "bytes": 26075
+    },
+    {
+      "ruta": "README.md",
+      "sha256": "054fc1610da63d4e282a560dfce0ef0db1f048f3c32acb4d1947b61fb6826e06",
+      "bytes": 2277
+    }
+  ]
+}

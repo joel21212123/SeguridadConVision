@@ -1,0 +1,9 @@
+{
+  "url": "https://zbgdisngsxkanuphmiud.supabase.co",
+  "dataset_id": "peleas-v1",
+  "bucket": "training-private",
+  "parts": 3,
+  "archive_bytes": 86338495,
+  "archive_sha256": "c33b8ce75d004f32bdc23fb479cebbf7cad14b89a2adbbe01b19311b472a3073",
+  "manifest_sha256": "aca548d092c8b63df24d3e8ded1658ea987ba7983dd1837a44f766ded43c627c"
+}

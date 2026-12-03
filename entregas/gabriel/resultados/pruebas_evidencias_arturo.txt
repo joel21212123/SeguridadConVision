@@ -1,0 +1,9 @@
+test_evidencias_completas (test_verificar_sesion.PruebasVerificarSesion.test_evidencias_completas) ... ok
+test_foto_ausente_no_se_da_por_guardada (test_verificar_sesion.PruebasVerificarSesion.test_foto_ausente_no_se_da_por_guardada) ... ok
+test_inferencia_fallida_no_se_valida_por_tener_archivos (test_verificar_sesion.PruebasVerificarSesion.test_inferencia_fallida_no_se_valida_por_tener_archivos) ... ok
+test_video_truncado_no_pasa_por_primer_cuadro_legible (test_verificar_sesion.PruebasVerificarSesion.test_video_truncado_no_pasa_por_primer_cuadro_legible) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.085s
+
+OK

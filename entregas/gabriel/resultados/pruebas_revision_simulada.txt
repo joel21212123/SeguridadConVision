@@ -1,0 +1,11 @@
+test_f5020_justificacion_obligatoria (test_revision_simulada.RevisionSimuladaTests.test_f5020_justificacion_obligatoria) ... ok
+test_f5021_estado_no_admitido (test_revision_simulada.RevisionSimuladaTests.test_f5021_estado_no_admitido) ... ok
+test_f5022_duplicado_despues_revision (test_revision_simulada.RevisionSimuladaTests.test_f5022_duplicado_despues_revision) ... ok
+test_f5023_conflicto_despues_revision (test_revision_simulada.RevisionSimuladaTests.test_f5023_conflicto_despues_revision) ... ok
+test_f5024_independencia_eventos (test_revision_simulada.RevisionSimuladaTests.test_f5024_independencia_eventos) ... ok
+test_f5025_revision_persistente (test_revision_simulada.RevisionSimuladaTests.test_f5025_revision_persistente) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.106s
+
+OK

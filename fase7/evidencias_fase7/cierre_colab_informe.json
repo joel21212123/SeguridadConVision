@@ -1,0 +1,206 @@
+{
+  "estado": "experimental_revision_humana",
+  "dispositivo": "0",
+  "etapas": {
+    "audio": {
+      "estado": "diagnostico_test_consultado",
+      "umbral": 0.6,
+      "ventana_s": 4,
+      "paso_s": 1,
+      "metricas": {
+        "TP": 19,
+        "FP": 5,
+        "TN": 79,
+        "FN": 2,
+        "precision": 0.7916666666666666,
+        "recall": 0.9047619047619048,
+        "especificidad": 0.9404761904761905,
+        "balanced_accuracy": 0.9226190476190477,
+        "f1": 0.8444444444444444
+      },
+      "falsas_alarmas": {
+        "episodios": 5,
+        "exposicion_negativa_s": 660.500625,
+        "extrapolacion_episodios_hora": 27.252055968909946
+      },
+      "limitacion": "Clips presegmentados; reinicio entre archivos, evento exacto no anotado y exposición negativa limitada.",
+      "segundos": 13.791754570999728
+    },
+    "caidas": {
+      "estado": "diagnostico_no_independiente",
+      "umbral": 0.9,
+      "ventana_s": 6,
+      "paso_s": 2,
+      "corpus": {
+        "cauca_test_consultado": {
+          "clip": {
+            "TP": 8,
+            "FP": 0,
+            "TN": 10,
+            "FN": 2,
+            "precision": 1.0,
+            "recall": 0.8,
+            "especificidad": 1.0,
+            "balanced_accuracy": 0.9,
+            "f1": 0.8888888888888888
+          },
+          "ventanas_alguna": {
+            "TP": 9,
+            "FP": 2,
+            "TN": 8,
+            "FN": 1,
+            "precision": 0.8181818181818182,
+            "recall": 0.9,
+            "especificidad": 0.8,
+            "balanced_accuracy": 0.8500000000000001,
+            "f1": 0.8571428571428571
+          },
+          "sin_cobertura_clip": 0,
+          "ventanas_sin_cobertura": 0,
+          "falsas_alarmas": {
+            "episodios": 3,
+            "exposicion_negativa_s": 118.95,
+            "extrapolacion_episodios_hora": 90.79445145018916
+          },
+          "n": 20
+        },
+        "gmdcsa_transferencia_consultada": {
+          "clip": {
+            "TP": 26,
+            "FP": 3,
+            "TN": 29,
+            "FN": 6,
+            "precision": 0.896551724137931,
+            "recall": 0.8125,
+            "especificidad": 0.90625,
+            "balanced_accuracy": 0.859375,
+            "f1": 0.8524590163934426
+          },
+          "ventanas_alguna": {
+            "TP": 26,
+            "FP": 5,
+            "TN": 27,
+            "FN": 6,
+            "precision": 0.8387096774193549,
+            "recall": 0.8125,
+            "especificidad": 0.84375,
+            "balanced_accuracy": 0.828125,
+            "f1": 0.8253968253968254
+          },
+          "sin_cobertura_clip": 0,
+          "ventanas_sin_cobertura": 2,
+          "falsas_alarmas": {
+            "episodios": 5,
+            "exposicion_negativa_s": 298.476665,
+            "extrapolacion_episodios_hora": 60.30622192860537
+          },
+          "n": 64
+        }
+      },
+      "limitacion": "Etiquetas por clip, no instante exacto de caída; corpus consultados, tasa extrapolada de clips negativos breves.",
+      "segundos": 116.09472066099988
+    },
+    "armas": {
+      "estado": "diagnostico_test_consultado",
+      "umbral": 0.05,
+      "muestras_hz": 5,
+      "persistencia_muestras": 2,
+      "resultados": {
+        "alarma": {
+          "muestras": {
+            "TP": 370,
+            "FP": 172,
+            "TN": 276,
+            "FN": 123,
+            "precision": 0.6826568265682657,
+            "recall": 0.7505070993914807,
+            "especificidad": 0.6160714285714286,
+            "balanced_accuracy": 0.6832892639814547,
+            "f1": 0.714975845410628
+          },
+          "grabacion_localizada": {
+            "TP": 16,
+            "FP": 10,
+            "TN": 0,
+            "FN": 0,
+            "precision": 0.6153846153846154,
+            "recall": 1.0,
+            "especificidad": 0.0,
+            "balanced_accuracy": 0.5,
+            "f1": 0.7619047619047619
+          },
+          "grabacion_alguna": {
+            "TP": 16,
+            "FP": 10,
+            "TN": 0,
+            "FN": 0,
+            "precision": 0.6153846153846154,
+            "recall": 1.0,
+            "especificidad": 0.0,
+            "balanced_accuracy": 0.5,
+            "f1": 0.7619047619047619
+          },
+          "falsas_alarmas": {
+            "episodios": 42,
+            "exposicion_negativa_s": 89.061498,
+            "extrapolacion_episodios_hora": 1697.7033105820879
+          },
+          "intervalos": {
+            "total": 24,
+            "sin_muestras": 0,
+            "detectados": 24,
+            "retraso_mediano_s": 0.1
+          }
+        },
+        "persistente": {
+          "muestras": {
+            "TP": 323,
+            "FP": 130,
+            "TN": 318,
+            "FN": 170,
+            "precision": 0.7130242825607064,
+            "recall": 0.6551724137931034,
+            "especificidad": 0.7098214285714286,
+            "balanced_accuracy": 0.682496921182266,
+            "f1": 0.6828752642706131
+          },
+          "grabacion_localizada": {
+            "TP": 16,
+            "FP": 9,
+            "TN": 1,
+            "FN": 0,
+            "precision": 0.64,
+            "recall": 1.0,
+            "especificidad": 0.1,
+            "balanced_accuracy": 0.55,
+            "f1": 0.7804878048780488
+          },
+          "grabacion_alguna": {
+            "TP": 16,
+            "FP": 9,
+            "TN": 1,
+            "FN": 0,
+            "precision": 0.64,
+            "recall": 1.0,
+            "especificidad": 0.1,
+            "balanced_accuracy": 0.55,
+            "f1": 0.7804878048780488
+          },
+          "falsas_alarmas": {
+            "episodios": 25,
+            "exposicion_negativa_s": 89.061498,
+            "extrapolacion_episodios_hora": 1010.5376848702904
+          },
+          "intervalos": {
+            "total": 24,
+            "sin_muestras": 0,
+            "detectados": 21,
+            "retraso_mediano_s": 0.2
+          }
+        }
+      },
+      "limitacion": "Mismos 26 videos test que el piloto de cuatro cuadros; anotación temporal por caja. No delito, ni latencia operativa.",
+      "segundos": 108.15133056900004
+    }
+  }
+}

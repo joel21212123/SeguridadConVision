@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="455" height="124" preserveAspectRatio="xMinYMin meet" viewBox="0 0 455 124" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="455" height="124"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-124)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="0" y="112" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(7%,19%,29%); stroke:none;" transform="translate(0,224) scale(1,-1)">Rendimiento efectivo por sesión</text>
+			<text x="0" y="90" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,180) scale(1,-1)">Android Wi-Fi · 25/10</text>
+			<path d="M 153,86 L 153,103 Z" style="stroke: rgb(47%,54%,59%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="154" y="88" width="217.15999999999997" height="12" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,42%,50%); fill-rule: evenodd;"/>
+			<text x="377.15999999999997" y="90" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,180) scale(1,-1)">8.9 FPS</text>
+			<text x="0" y="68" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,136) scale(1,-1)">Webcam general · 26/10</text>
+			<path d="M 153,64 L 153,81 Z" style="stroke: rgb(47%,54%,59%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="154" y="66" width="240.82799999999997" height="12" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(21%,37%,62%); fill-rule: evenodd;"/>
+			<text x="400.828" y="68" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,136) scale(1,-1)">9.87 FPS</text>
+			<text x="0" y="46" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,92) scale(1,-1)">Webcam con IDs · 30/11</text>
+			<path d="M 153,42 L 153,59 Z" style="stroke: rgb(47%,54%,59%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="154" y="44" width="219.356" height="12" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,42%,50%); fill-rule: evenodd;"/>
+			<text x="379.356" y="46" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,92) scale(1,-1)">8.99 FPS</text>
+			<text x="0" y="24" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,48) scale(1,-1)">Webcam revisión · 01/12</text>
+			<path d="M 153,20 L 153,37 Z" style="stroke: rgb(47%,54%,59%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="154" y="22" width="170.79999999999995" height="12" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(21%,37%,62%); fill-rule: evenodd;"/>
+			<text x="330.79999999999995" y="24" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,48) scale(1,-1)">7 FPS</text>
+		</g>
+	</g>
+</svg>

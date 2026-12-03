@@ -1,0 +1,90 @@
+{
+  "estado": "experimental_no_integrar",
+  "fuente": "https://doi.org/10.5281/zenodo.3519845",
+  "modelo": "STFT bandas logarítmicas + regresión logística",
+  "umbral": 0.6,
+  "particiones": {
+    "train": {
+      "casual": 112,
+      "explosion": 136,
+      "gunshot": 64,
+      "siren": 72
+    },
+    "val": {
+      "casual": 28,
+      "explosion": 34,
+      "gunshot": 16,
+      "siren": 18
+    },
+    "test": {
+      "casual": 29,
+      "explosion": 39,
+      "gunshot": 21,
+      "siren": 16
+    }
+  },
+  "metricas": {
+    "train": {
+      "VP": 64,
+      "FN": 0,
+      "FP": 3,
+      "VN": 317,
+      "recall": 1.0,
+      "precision": 0.9552238805970149,
+      "especificidad": 0.990625,
+      "balanced_accuracy": 0.9953125,
+      "f1": 0.9770992366412213
+    },
+    "val": {
+      "VP": 14,
+      "FN": 2,
+      "FP": 1,
+      "VN": 79,
+      "recall": 0.875,
+      "precision": 0.9333333333333333,
+      "especificidad": 0.9875,
+      "balanced_accuracy": 0.93125,
+      "f1": 0.9032258064516129
+    },
+    "test": {
+      "VP": 19,
+      "FN": 2,
+      "FP": 1,
+      "VN": 83,
+      "recall": 0.9047619047619048,
+      "precision": 0.95,
+      "especificidad": 0.9880952380952381,
+      "balanced_accuracy": 0.9464285714285714,
+      "f1": 0.926829268292683
+    }
+  },
+  "test_por_categoria": {
+    "casual": {
+      "n": 29,
+      "alarmas": 1
+    },
+    "explosion": {
+      "n": 39,
+      "alarmas": 0
+    },
+    "gunshot": {
+      "n": 21,
+      "alarmas": 19
+    },
+    "siren": {
+      "n": 16,
+      "alarmas": 0
+    }
+  },
+  "versiones": {
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "sklearn": "1.6.1"
+  },
+  "segundos": 10.974036882000007,
+  "limitaciones": [
+    "Clips presegmentados; sin latencia ni falsas alarmas por hora de audio continuo.",
+    "No se dispone de identificadores de grabación original Freesound; se descartan duplicados PCM exactos, no se garantiza independencia por origen.",
+    "Un sonido compatible no prueba un disparo ni su causa; debe verificarse."
+  ]
+}

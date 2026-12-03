@@ -1,38 +1,138 @@
 # Seguridad con Visión (SCV)
 
-Sistema de videovigilancia asistida por inteligencia artificial para viviendas y lugares de trabajo. Combina captura de cámaras locales y remotas autorizadas, detección de objetos con **YOLO26**, evaluación de indicios de riesgo, revisión humana y almacenamiento seguro de evidencias.
+**Fase 8 · Integración general de las fases 1–8 · Ingeniería de Sistemas, Piura**
 
-**Estado actualizado: 3 de diciembre de 2026 (Perú).** Existe una base ejecutable en `main`, entregas en ramas separadas, un backend real validado en Windows y entrenamiento de IA evaluado académicamente. La conexión operativa de todos los módulos, la validación en cámaras reales y el despliegue público todavía requieren trabajo.
+Sistema de videovigilancia asistida por inteligencia artificial para viviendas y lugares de trabajo. Reúne captura de cámaras locales y remotas autorizadas, detección de objetos con **YOLO26**, seguimiento, reglas de zona, candidatos entrenados de análisis de riesgos, revisión humana y almacenamiento seguro de evidencias.
 
-> Las señales de IA requieren revisión humana. El proyecto no diagnostica enfermedades, confirma delitos ni despacha emergencias automáticamente.
+**Actualización: 3 de diciembre de 2026 (Perú).** La rama oficial `main` reúne el código, informes, pruebas y entregas de todas las fases. Ya no es necesario cambiar de rama para acceder a ellas. Se conservan las ramas e historiales originales de trabajo.
 
+> **Estado de la entrega:** integración técnica preparada para pruebas con cámaras reales; 128 pruebas seleccionadas aprobadas. El backend de Fase 6 ya fue validado de extremo a extremo (7/7) en Windows con Supabase real. La inferencia y el visor integrados aún deben comprobarse en el equipo con cámaras autorizadas. Los candidatos de IA son experimentales: sus indicios requieren revisión humana, no confirman delitos ni diagnósticos, ni activan emergencias automáticamente.
+
+- [Arranque rápido en Windows (Fase 8)](#arranque-rápido-en-windows-fase-8)
+- [Guía completa de cámaras reales, IA y API](fase8/GUIA_CAMARAS_REALES.md)
 - [Estado de las fases](#estado-de-las-fases)
-- [Ramas y entregas](#ramas-y-entregas)
-- [Informe técnico de Fase 1 y evidencias](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase1-camaras/fase1/INFORME_TECNICO_FASE1.md)
-- [Instalación y ejecución](#instalación-y-ejecución-en-windows)
-- [Entrega de Arturo](#entrega-de-detección-y-seguimiento-arturo)
-- [Fase 6: backend](#fase-6--backend-real-y-supabase)
-- [Fase 7: entrenamiento](#fase-7--entrenamiento-y-evaluación)
-- [Fase 8: integración](#fase-8--preintegración)
+- [Estructura y documentación](#estructura-y-documentación)
+- [Ejecución por componentes](#ejecución-por-componentes)
+- [Fase 6 — Backend y Supabase](#fase-6--backend-real-y-supabase)
+- [Fase 7 — Entrenamiento](#fase-7--entrenamiento-y-evaluación)
+- [Pruebas y tareas pendientes](#pruebas-y-tareas-pendientes)
 - [Acceso del equipo](#acceso-del-equipo)
 - [Integrantes](#integrantes)
 
-## Fase 8 — Prueba prioritaria de la integración general
+## Arquitectura integrada
 
-**Rama vigente para pruebas de cámara:** `Joel/fase8-integracion-general`. El visor integral permite probar video, YOLO26, IDs temporales, cruce de zona y candidatos de IA que muestran indicios para revisión. **No envía automáticamente predicciones ni emergencias.** Los pesos privados fueron recuperados y verificados por SHA-256 en un ZIP separado. No volver a entrenar para empezar las pruebas.
+```mermaid
+flowchart LR
+    A["Cámara autorizada"] --> B["Captura y visor"]
+    B --> C["YOLO26 + ByteTrack"]
+    C --> D["Cruce de zona por ID"]
+    B --> E["Candidatos IA experimentales"]
+    E --> F["Indicio local: revisar"]
+    D --> G["Prevalidación y autorización"]
+    G --> H["FastAPI · Fase 6"]
+    H --> I["Supabase Auth, PostgreSQL y Storage privado"]
+    I --> J["Revisión y auditoría"]
+```
 
-- [Guía de arranque en Windows (D:), cámara USB/OBS/EZVIZ, modelos y API](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase8-integracion-general/fase8/GUIA_CAMARAS_REALES.md)
-- [Informe técnico y evidencias de 128 pruebas seleccionadas](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase8-integracion-general/fase8/INFORME_FASE8_INTEGRACION_GENERAL.md)
-- La prueba visual, los pesos base y las dependencias se comprueban en el equipo del usuario; no se ha certificado rendimiento operativo.
+Las predicciones experimentales permanecen locales. Solo los cruces de zona observados, prevalidados y autorizados pueden enviarse mediante el puente de Fase 8.
+
+## Arranque rápido en Windows (Fase 8)
+
+En PowerShell, clonar la rama principal `main`, que reúne todas las fases. Para ahorrar tiempo y descarga, usar una copia dispersa: los ZIP históricos, gráficas y demás archivos permanecen en GitHub.
+
+~~~powershell
+New-Item -ItemType Directory -Force D:\Proyectos | Out-Null
+cd D:\Proyectos
+git clone --depth 1 --filter=blob:none --sparse --branch main --single-branch https://github.com/joel21212123/SeguridadConVision.git SeguridadConVision-Fase8
+cd .\SeguridadConVision-Fase8
+git sparse-checkout set --no-cone '/backend/' '/fase6/' '/fase8/' '/fase7/backend/' '/fase7/evidencias_fase7/correlacion_eventos_sinteticos.jsonl' '/entregas/arturo/fase2/backend/video_fase2.py' '/entregas/arturo/fase2/backend/seguimiento_fase2.py' '/entregas/gabriel/'
+~~~
+
+Si ya existe un clon de `main`, entrar en su carpeta y ejecutar `git pull --ff-only`. Si se clonó anteriormente otra rama con `--single-branch`, conservar ese clon y usar una carpeta nueva (por ejemplo `SeguridadConVision-Main`) para `main`. Adaptar las rutas siguientes al nombre elegido. Las ramas originales y sus historiales se conservan; no es necesario fusionarlas de nuevo.
+
+### Dependencias
+
+Si ya hay Python con PyTorch, OpenCV y Ultralytics en el equipo de pruebas, se recomienda usar ese intérprete (verificar que sea compatible con YOLO26 y ByteTrack). No reinstalar CUDA si ya funciona. Si no hay entorno, crear el entorno de visión CPU en D:
+
+~~~powershell
+# Mantener las cachés de instalación y modelos en el disco D:.
+$env:PIP_CACHE_DIR = "$PWD\fase8\datos\pip-cache"
+$env:TORCH_HOME = "$PWD\fase8\datos\torch"
+$env:YOLO_CONFIG_DIR = "$PWD\fase8\datos\ultralytics"
+powershell -NoProfile -ExecutionPolicy Bypass -File .\fase8\scripts\preparar_vision.ps1
+$py = (Resolve-Path .\fase8\.venv-vision\Scripts\python.exe).Path
+& $py -m pip install -r .\fase8\requirements-experimental.txt
+~~~
+
+En cada nueva terminal, volver a configurar las tres variables de caché anteriores y asignar `$py` al ejecutable correspondiente. En un equipo con un entorno de visión ya instalado, asignar `$py` a su ejecutable Python existente; instalar solo las dependencias que falten. La versión de Ultralytics usada en el entrenamiento fue 8.4.225 y la de scikit-learn 1.6.1. El entorno experimental carga PyTorch, torchvision, joblib, scipy y, opcionalmente, sounddevice para el micrófono. El script de preparación instala PyTorch CPU; el visor integral selecciona GPU si se utiliza un entorno CUDA funcional y `--device auto`.
+
+### Pesos congelados
+
+El archivo privado **SCV_Fase8_Pesos_Experimentales.zip** contiene únicamente los cuatro pesos de Fase 7 verificados por SHA-256. No está en GitHub. Descargarlo y extraerlo en la carpeta de datos:
+
+~~~powershell
+New-Item -ItemType Directory -Force .\fase8\datos\pesos | Out-Null
+$zip = Read-Host "Ruta completa del ZIP de pesos descargado"
+Expand-Archive -LiteralPath $zip -DestinationPath .\fase8\datos\pesos
+~~~
+
+No modificar ni renombrar los subdirectorios del ZIP. YOLO26n, YOLO26n-pose y R3D-18 Kinetics400 V1 son pesos base oficiales que se descargan la primera vez (R3D-18 aproximadamente 127 MB). Los candidatos de caída, arma, audio y la cabeza de agresión se cargan desde el ZIP; no se repite entrenamiento. Las descargas de pesos base y la instalación requieren Internet. Se verifican hashes de los pesos entrenados antes de cargarlos. No subir datos a Git.
+
+### Probar la cámara y el visor
+
+Primero comprobar el video y la detección sin registrar eventos ni cargar los cuatro candidatos:
+
+~~~powershell
+& $py .\fase8\monitor_camaras.py --source 0 --solo-ver --imgsz 416 --fps 5 --duracion 180
+~~~
+
+Usar índice 1 o 2 si es USB/OBS Virtual Camera. **F** alterna pantalla completa y **Q/Esc** cierra. Si falla solo el tracker, probar temporalmente `--sin-seguimiento`; eso verifica únicamente detección. El visor ajusta el cuadro a la ventana conservando proporción, no deforma el video ni aumenta su resolución real. Para objetos/personas lejos, probar `--imgsz 640` y medir FPS; una fuente de baja resolución o un recorte incorrecto no se arregla aumentando el tamaño de la ventana.
+
+Para EZVIZ que ya llega vía emisor OBS/MJPEG o una URL RTSP autorizada:
+
+~~~powershell
+try {
+    $env:SCV_CAMARA_URL = Read-Host "URL privada del flujo autorizado"
+    & $py .\fase8\monitor_camaras.py --source-env SCV_CAMARA_URL --solo-ver --imgsz 640 --fps 5 --duracion 180
+} finally {
+    Remove-Item Env:SCV_CAMARA_URL -ErrorAction SilentlyContinue
+}
+~~~
+
+No publicar IP, URL ni clave; utilizar ZeroTier/LAN autorizada. El monitor no crea el emisor. Si se usa OBS, compartir únicamente la vista de cámara elegida; retirar navegadores, Discord y superposiciones ajenas al video. Si la cámara no entrega video, el visor muestra el fallo y no afirma ausencia de riesgo.
+
+### Visor integral: detección y modelos entrenados
+
+Con el ZIP extraído y el entorno preparado:
+
+~~~powershell
+& $py .\fase8\monitor_integral.py --source 0 --device auto --etapas caidas agresion armas --zona "0.55,0.15,1.0,1.0" --duracion 300 --guardar-resultados
+~~~
+
+En OBS/USB cambiar 0 por su índice. Para EZVIZ, sustituir `--source 0` por `--source-env SCV_CAMARA_URL` en el bloque anterior. Para un MP4 autorizado usar `--archivo "D:\Videos\prueba.mp4"`; no se puede importar como captura en vivo.
+
+El panel muestra el video, objetos de YOLO26, IDs ByteTrack, indicios experimentales de agresión/caída/objeto tipo arma, cruce de zona y audio. Cuando un candidato supera su umbral congelado, la tarjeta muestra **INDICIO - REVISAR** en rojo. Los indicios no permiten distinguir de forma validada un deporte de una agresión ni una postura de una lesión. Un cruce de zona configurada no confirma robo. Las salidas de IA son únicamente experimentales, no se envían a Supabase.
+
+Los candidatos temporales necesitan una ventana de unos seis segundos con cuadros únicos. La caída exige 32; si hay menos cobertura se informa insuficiente y no se inventa resultado. Agresión necesita 16. La inferencia se realiza en trabajadores separados con colas limitadas; si se atrasa se muestra sin resultado reciente. El uso simultáneo de modelos puede ser lento en CPU. Para una primera prueba en la Dell:
+
+~~~powershell
+& $py .\fase8\monitor_integral.py --source 0 --device cpu --etapas caidas agresion --sin-objetos --duracion 180
+~~~
+
+Luego activar objetos y armas si el equipo lo permite. La opción `--guardar-resultados` guarda scores locales, no imágenes. El visor actual no envía notificaciones push.
+
+
+
+**Guía de operación:** [cámara remota, audio opcional, validación de clips y envío autorizado a Fase 6](fase8/GUIA_CAMARAS_REALES.md). El ZIP de cuatro pesos entrenados se comparte de forma privada con el equipo; no está incorporado en GitHub y no se necesitan datasets para probar la inferencia.
 
 ## Estado de las fases
 
 | Fase / componente | Estado | Trabajo disponible y límites |
 |---|---|---|
-| 01 — Captura | **Cierre funcional histórico**; código base en `main`, informe en `Joel/fase1-camaras` | Cuatro fuentes probadas: webcam local, Android, USB remota y EZVIZ mediante OBS/ZeroTier. Ocho casos validados; rendimiento y evidencia de MP4 local pendientes. [Informe y evidencias](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase1-camaras/fase1/INFORME_TECNICO_FASE1.md). |
+| 01 — Captura | **Cierre funcional histórico**; código e informe en `main` | Cuatro fuentes probadas: webcam local, Android, USB remota y EZVIZ mediante OBS/ZeroTier. Ocho casos validados; rendimiento y evidencia de MP4 local pendientes. [Informe y evidencias](fase1/INFORME_TECNICO_FASE1.md). |
 | 02 — Detección | **YOLO26** como modelo principal; entrega ampliada | Ejecución de la base con YOLO26n. La entrega histórica de Arturo incluye detección combinada y ByteTrack; 65 pruebas aprobadas, con errores de clasificación aún pendientes. |
-| 03 — Alertas locales / riesgos | Base en `main`; ampliación experimental | Zona rectangular, foto y evento JSONL; revisión de riesgos, marcas manuales y análisis de archivos en entrega de Arturo. No hay detección operativa de armas/violencia certificada. |
-| 04 — Seguimiento | **Entrega preliminar de Gabriel** | Auditoría de IDs ficticios y pruebas seleccionadas de ByteTrack de Arturo. La rama integral reutiliza el tracker y prepara cruce por ID; prueba visual real pendiente. |
+| 03 — Alertas locales / riesgos | Base y ampliación experimental en `main` | Zona rectangular, foto y evento JSONL; revisión de riesgos, marcas manuales y análisis de archivos en entrega de Arturo. No hay detección operativa de armas/violencia certificada. |
+| 04 — Seguimiento | **Entrega preliminar de Gabriel** | Auditoría de IDs ficticios y pruebas seleccionadas de ByteTrack de Arturo. El monitor integral reutiliza el tracker y prepara cruce por ID; prueba visual real pendiente. |
 | 05 — Riesgos complejos | **Entrega preliminar de Gabriel** | SQLite de eventos simulados y revisión; 25 pruebas propias y 17 originales seleccionadas. Los candidatos de Fase 7 siguen experimentales. Falta aceptación operativa. |
 | 06 — Backend y base de datos | **Cierre funcional verificado (7/7)** | FastAPI, Supabase Auth, seis tablas, veinte políticas RLS, Storage privado, roles y auditoría. Verificado desde Windows. |
 | 07 — Entrenamiento de IA | **Cierre académico** | Colab CPU/GPU, candidatos, métricas, evidencias y 32 gráficas. No habilitados para vigilancia real. |
@@ -41,53 +141,36 @@ Sistema de videovigilancia asistida por inteligencia artificial para viviendas y
 
 **Numeración:** la Fase 7 de los entregables actuales corresponde al entrenamiento. La etapa 07 del plan original del monitor correspondía a Flutter; se distinguen ambas actividades para no dar por terminada la app.
 
-## Ramas y entregas
 
-El README visible al entrar al repositorio está en `main`. Los archivos de las entregas no fusionadas se consultan cambiando a su rama o siguiendo estos enlaces.
 
-| Rama | Contenido y documentación | Estado |
-|---|---|---|
-| [main](https://github.com/joel21212123/SeguridadConVision/tree/main) | `backend/`, `movil/`, `mobile/` | Base principal e índice de entregas |
-| [Joel/fase1-camaras](https://github.com/joel21212123/SeguridadConVision/tree/Joel/fase1-camaras) | `fase1/`: [guía e informe técnico](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase1-camaras/fase1/README.md), evidencias y código base de captura | Fase 1, entrega documental y funcional |
-| [codex/arturo-fase2](https://github.com/joel21212123/SeguridadConVision/tree/codex/arturo-fase2) | [Entrega de Arturo, fases 2 y 3](https://github.com/joel21212123/SeguridadConVision/blob/codex/arturo-fase2/entregas/arturo/README.md), código, modelos y ZIP | Entrega separada |
-| [codex/gabriel-fase4-fase5](https://github.com/joel21212123/SeguridadConVision/tree/codex/gabriel-fase4-fase5) | [Entrega preliminar de Gabriel](https://github.com/joel21212123/SeguridadConVision/tree/codex/gabriel-fase4-fase5/entregas/gabriel), pruebas y revisión simulada | Fases 4 y 5: aporte offline, 42/42 seleccionadas reportadas |
-| [Joel/fase6-backend](https://github.com/joel21212123/SeguridadConVision/tree/Joel/fase6-backend) | `fase6/`: [guía, API y pruebas](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase6-backend/fase6/README.md) | Backend funcional |
-| [Joel/fase7-entrenamiento](https://github.com/joel21212123/SeguridadConVision/tree/Joel/fase7-entrenamiento) | `fase7/`: [cuadernos y guía](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase7-entrenamiento/fase7/README.md) | Cierre académico |
-| [Joel/integracion-fase6-fase7](https://github.com/joel21212123/SeguridadConVision/tree/Joel/integracion-fase6-fase7) | `fase6/` + `fase7/` + `fase8/`: [preintegración](https://github.com/joel21212123/SeguridadConVision/blob/Joel/integracion-fase6-fase7/fase8/README.md) | Rama conjunta de trabajo |
-| [Joel/fase8-integracion-general](https://github.com/joel21212123/SeguridadConVision/tree/Joel/fase8-integracion-general) | Unión fases 1–7, [guía de pruebas con cámaras reales](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase8-integracion-general/fase8/GUIA_CAMARAS_REALES.md) | Rama nueva para pruebas físicas, no producción |
-| `codex/fase7-entrenamiento` | Rama histórica anterior a la rama Joel | Conservada; utilizar la rama Joel vigente |
+## Estructura y documentación
 
-Las ramas conservan sus entregas e historiales. La rama histórica integra 6–7; la rama general reúne además Fase 1, Arturo y Gabriel y añade las herramientas de prueba. Ninguna se ha fusionado con `main`.
+| Ruta | Contenido |
+|---|---|
+| [backend/](backend/) | Captura, detección YOLO26, zona y receptor Android originales. |
+| [fase1/](fase1/) | [Guía](fase1/README.md), [informe técnico](fase1/INFORME_TECNICO_FASE1.md) y [evidencias](fase1/evidencias/INDICE.md). |
+| [entregas/arturo/](entregas/arturo/) | Fases 2–3: código, seguimiento, modelos históricos, informes y ZIP de entrega. |
+| [entregas/gabriel/](entregas/gabriel/) | Fases 4–5: auditoría de seguimiento, revisión y simulaciones offline. |
+| [fase6/](fase6/) | [API y ejecución](fase6/README.md), [Supabase](fase6/SUPABASE.md), [informe técnico](fase6/INFORME_TECNICO_FASE6.md) y evidencias. |
+| [fase7/](fase7/) | [Entrenamiento](fase7/README.md), [informe de resultados](fase7/INFORME_TECNICO_FASE7.md), Colab y gráficas. |
+| [fase8/](fase8/) | Monitor integral, adaptador API, [guía final de ejecución](fase8/GUIA_CAMARAS_REALES.md), [informe técnico de integración](fase8/INFORME_FASE8_INTEGRACION_GENERAL.md) y [manifiesto SHA-256](fase8/MANIFIESTO_GENERAL_SHA256.json). |
+| [movil/](movil/) y [mobile/](mobile/) | App Flutter de captura Android y marcador histórico de planificación. |
 
-## Instalación y ejecución en Windows
+Las ramas de trabajo `Joel/fase1-camaras`, `codex/arturo-fase2`, `codex/gabriel-fase4-fase5`, `Joel/fase6-backend`, `Joel/fase7-entrenamiento`, `Joel/integracion-fase6-fase7` y `Joel/fase8-integracion-general` permanecen como referencia histórica. El clon recomendado ahora es **main**. También se conserva la antigua rama `codex/fase7-entrenamiento`.
 
-### 1. Requisitos
+## Ejecución por componentes
 
-- Git y acceso al repositorio privado.
-- Python **3.11 de 64 bits**, PowerShell y, opcionalmente, VS Code.
-- Internet para instalar paquetes, descargar pesos y usar Supabase.
-- Webcam o fuente autorizada para captura; GPU opcional para IA. Fase 6 no requiere GPU, Torch ni YOLO.
-- Flutter y Android SDK solamente para probar la aplicación móvil.
-
-Se usa `D:\Proyectos` como destino; adaptar la unidad si no existe D:. Si ya se clonó una rama, entrar en su carpeta y usar `git pull --ff-only` en vez de volver a clonarla. Crear un entorno virtual por clon, no copiarlo entre carpetas.
-
-### 2. Clonar y preparar la base de main
+Estos pasos son opcionales para reproducir las entregas originales de manera independiente, no son necesarios si solo se probará el visor integral. Para acceder a todos los informes, ZIP y Flutter, usar un clon completo de `main` (sin las opciones de clon disperso). Para preparar el Python de la base:
 
 ~~~powershell
-New-Item -ItemType Directory -Force D:\Proyectos | Out-Null
-cd D:\Proyectos
-git clone --branch main --single-branch https://github.com/joel21212123/SeguridadConVision.git SeguridadConVision-Base
-cd .\SeguridadConVision-Base
+cd D:\Proyectos\SeguridadConVision-Fase8
 py -3.11 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install --upgrade pip
 .\.venv\Scripts\python.exe -m pip install -r .\backend\requirements.txt
 ~~~
 
-En VS Code seleccionar `.venv\Scripts\python.exe` como intérprete. Si Python no se encuentra, comprobar `py -0p` e instalar la versión apropiada.
+### Fase 1: cámaras y grabación
 
-### 3. Fase 1: cámaras y grabación
-
-Desarrollada por [@joel21212123](https://github.com/joel21212123). El [informe técnico de Fase 1](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase1-camaras/fase1/INFORME_TECNICO_FASE1.md) reúne arquitectura, resultados históricos, incidencias, reproducción e [índice de las 119 figuras originales con diez capturas seleccionadas](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase1-camaras/fase1/evidencias/INDICE.md). El Word original queda en custodia privada. EZVIZ fue integrada mediante el puente EZVIZ Studio/OBS y ZeroTier, **no por RTSP directo**; el receptor necesita que la fuente remota autorizada esté activa.
+Desarrollada por [@joel21212123](https://github.com/joel21212123). El [informe técnico de Fase 1](fase1/INFORME_TECNICO_FASE1.md) reúne arquitectura, resultados históricos, incidencias, reproducción e [índice de las 119 figuras originales con diez capturas seleccionadas](fase1/evidencias/INDICE.md). El Word original queda en custodia privada. EZVIZ fue integrada mediante el puente EZVIZ Studio/OBS y ZeroTier, **no por RTSP directo**; el receptor necesita que la fuente remota autorizada esté activa.
 
 ~~~powershell
 # Webcam principal
@@ -100,7 +183,7 @@ Desarrollada por [@joel21212123](https://github.com/joel21212123). El [informe t
 
 Webcam: **S** guarda una foto, **Q** o Esc cierra; hay botones en pantalla. Las capturas quedan en `backend/datos/capturas/`. Las fuentes externas tienen carpetas en `backend/datos/fuentes_externas/`; consultar las opciones del script con `--help`. Para una fuente de red autorizada, configurar su URL localmente en una variable y usar `--source-env`. No guardar URLs con contraseñas en Git. Comprobar permisos, IP, códec, credenciales y que otra aplicación no esté usando la cámara.
 
-### 4. Captura desde Android (opcional)
+### Captura desde Android (opcional)
 
 En la base `main`, iniciar el receptor Python y mantenerlo abierto:
 
@@ -113,7 +196,7 @@ El servidor muestra una clave temporal y escucha en el puerto **8765**. Utilizar
 Con Flutter compatible con el Dart SDK indicado en `movil/pubspec.yaml`, conectar un dispositivo Android autorizado y, en otra terminal:
 
 ~~~powershell
-cd D:\Proyectos\SeguridadConVision-Base\movil
+cd D:\Proyectos\SeguridadConVision-Fase8\movil
 flutter doctor
 flutter pub get
 flutter devices
@@ -122,10 +205,10 @@ flutter run
 
 Elegir el dispositivo cuando se solicite. En la app indicar la IP privada actual de la computadora y la clave temporal del receptor; no asumir que la IP predeterminada es correcta. Permitir cámara, iniciar transmisión y detener para finalizar el MP4. Los equipos necesitan conectividad autorizada. No compartir la clave ni grabaciones. El código de captura existe, pero no se afirma una nueva compilación ni prueba de teléfono.
 
-### 5. Fases 2 y 3: detección y zona local
+### Fases 2 y 3: detección y zona local
 
 ~~~powershell
-cd D:\Proyectos\SeguridadConVision-Base
+cd D:\Proyectos\SeguridadConVision-Fase8
 .\.venv\Scripts\python.exe -m pip install --upgrade -r .\backend\requirements-ia.txt
 
 .\.venv\Scripts\python.exe .\backend\etapa_02_deteccion.py --source 0 --model yolo26n.pt
@@ -142,30 +225,30 @@ Pruebas de la base:
 .\.venv\Scripts\python.exe -m unittest discover -s .\backend\tests -v
 ~~~
 
+
 ## Entrega de detección y seguimiento (Arturo)
 
-Disponible en `codex/arturo-fase2`, directorio `entregas/arturo/fase2/`. Fase 3 reutiliza el mismo monitor, entorno y pesos. Los resultados históricos de esta entrega corresponden a YOLOE11s PF + YOLO11n especialista; no se presentan como métricas de YOLO26. Su migración y evaluación con YOLO26 requiere coordinación y una nueva prueba.
+Conservada en `main`, directorio `entregas/arturo/fase2/`. Fase 3 reutiliza el mismo monitor, entorno y pesos. Los resultados históricos de esta entrega corresponden a YOLOE11s PF + YOLO11n especialista; no se presentan como métricas de YOLO26. Su migración y evaluación con YOLO26 requiere coordinación y una nueva prueba.
 
-Para instalar en otra PC Windows:
+Para reproducir la entrega histórica, utilizar un clon completo (no el clon disperso de arranque rápido), en Windows:
 
 ~~~powershell
-cd D:\Proyectos
-git clone --branch codex/arturo-fase2 --single-branch https://github.com/joel21212123/SeguridadConVision.git SeguridadConVision-Arturo
-cd .\SeguridadConVision-Arturo\entregas\arturo\fase2
+cd D:\Proyectos\SeguridadConVision-Fase8\entregas\arturo\fase2
 .\INSTALAR_DEMO.cmd
 .\PROBAR_SEGUIMIENTO.cmd
 ~~~
 
-El instalador permite elegir CPU o CUDA; requiere Python 3.11 e Internet. Su instalación en otra PC no fue validada en la entrega. También se puede descargar el [ZIP histórico de Fase 2](https://github.com/joel21212123/SeguridadConVision/blob/codex/arturo-fase2/entregas/arturo/SeguridadConVision_FASE2_2026-11-30.zip) y leer `LEEME_ENTREGA.txt`. Para los cambios posteriores de Fase 3 utilizar la rama, no asumir que están en ese ZIP.
+El instalador permite elegir CPU o CUDA; requiere Python 3.11 e Internet. Su instalación en otra PC no fue validada en la entrega. También se puede descargar el [ZIP histórico de Fase 2](entregas/arturo/SeguridadConVision_FASE2_2026-11-30.zip) y leer `LEEME_ENTREGA.txt`. Para los cambios posteriores de Fase 3 utilizar los archivos actuales en `main`, no asumir que están en ese ZIP.
 
 Para revisión local de riesgos, ejecutar `.\PROBAR_FASE3.cmd` en esa carpeta. Las marcas manuales y predicciones son indicios sujetos a revisión. El análisis integrado de archivos y audio opcional necesita los pesos externos descritos en la guía; Grounding DINO requiere CUDA en ese flujo.
 
 **Evidencia de entrega:** 65 pruebas aprobadas, sesión CUDA de 1.084 cuadros en 120,52 s (8,99 FPS), fotos y MP4 comprobados en la laptop de Arturo. No equivale a precisión general. Las pruebas de armas muestran errores; las cámaras USB/EZVIZ remotas mediante ZeroTier siguen pendientes de autorización y prueba.
 
-- [Guía, código, modelos y ZIP de Arturo](https://github.com/joel21212123/SeguridadConVision/blob/codex/arturo-fase2/entregas/arturo/README.md)
-- [Informe Fase 2 (PDF)](https://github.com/joel21212123/SeguridadConVision/blob/codex/arturo-fase2/entregas/arturo/fase2/entrega_fase2/INFORME_FASE_2_ENTREGA.pdf)
-- [Informe Fase 3](https://github.com/joel21212123/SeguridadConVision/blob/codex/arturo-fase2/entregas/arturo/fase2/INFORME_FASE_3.md)
-- [Conexión remota autorizada](https://github.com/joel21212123/SeguridadConVision/blob/codex/arturo-fase2/entregas/arturo/fase2/CONEXION_REMOTA_FASE_2.md)
+- [Guía, código, modelos y ZIP de Arturo](entregas/arturo/README.md)
+- [Informe Fase 2 (PDF)](entregas/arturo/fase2/entrega_fase2/INFORME_FASE_2_ENTREGA.pdf)
+- [Informe Fase 3](entregas/arturo/fase2/INFORME_FASE_3.md)
+- [Conexión remota autorizada](entregas/arturo/fase2/CONEXION_REMOTA_FASE_2.md)
+
 
 ## Fase 6 — Backend real y Supabase
 
@@ -174,9 +257,7 @@ Para revisión local de riesgos, ejecutar `.\PROBAR_FASE3.cmd` en esa carpeta. L
 Para probar el backend de forma independiente:
 
 ~~~powershell
-cd D:\Proyectos
-git clone --branch Joel/fase6-backend --single-branch https://github.com/joel21212123/SeguridadConVision.git SeguridadConVision-Fase6
-cd .\SeguridadConVision-Fase6\fase6
+cd D:\Proyectos\SeguridadConVision-Fase8\fase6
 powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\iniciar.ps1
 ~~~
 
@@ -185,7 +266,7 @@ El script crea `fase6/.venv` y arranca Uvicorn en **http://127.0.0.1:8086/docs**
 En otra terminal:
 
 ~~~powershell
-cd D:\Proyectos\SeguridadConVision-Fase6\fase6
+cd D:\Proyectos\SeguridadConVision-Fase8\fase6
 .\.venv\Scripts\python.exe scripts\verificar_conexion.py
 ~~~
 
@@ -193,21 +274,22 @@ Ingresar la cuenta individual. La prueba de lectura requiere rol admin para audi
 
 **Prueba integral 02/12/2026:** `scripts/verificar_flujo_real.py` aprobó **7/7** en la Dell: cámara técnica, evento, idempotencia, imagen privada con SHA256, bloqueo sin token, revisión versionada y auditoría. SQL corroboró un evento único descartado v2, un PNG de 3.567 bytes y cuatro acciones de auditoría. Sin detección de cámara ni alerta operativa. Solo repetir este verificador en una sede administrada y con autorización explícita (`CONFIRMAR`); crea o reutiliza registros técnicos en la base real.
 
-- [Guía de API y ejecución](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase6-backend/fase6/README.md)
-- [Instalación y seguridad Supabase](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase6-backend/fase6/SUPABASE.md)
-- [Informe técnico de cierre Fase 6](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase6-backend/fase6/INFORME_TECNICO_FASE6.md)
-- [Evidencia de flujo 7/7](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase6-backend/fase6/evidencias/flujo_windows_real.json)
+- [Guía de API y ejecución](fase6/README.md)
+- [Instalación y seguridad Supabase](fase6/SUPABASE.md)
+- [Informe técnico de cierre Fase 6](fase6/INFORME_TECNICO_FASE6.md)
+- [Evidencia de flujo 7/7](fase6/evidencias/flujo_windows_real.json)
+
 
 ## Fase 7 — Entrenamiento y evaluación
 
-Rama `Joel/fase7-entrenamiento`, código en `fase7/`. Se entrenaron y evaluaron candidatos para agresión física, objetos compatibles con armas, caída/desplome, sonido compatible con disparo y reglas de zona. Los modelos son experimentales: no diagnostican infartos, no confirman robo u homicidio ni infieren edad infantil.
+Código, cuadernos, evidencias y documentación de origen en `fase7/`. Se entrenaron y evaluaron candidatos para agresión física, objetos compatibles con armas, caída/desplome, sonido compatible con disparo y reglas de zona. Los modelos son experimentales: no diagnostican infartos, no confirman robo u homicidio ni infieren edad infantil.
 
 ### Ejecutar en Colab
 
 1. Obtener acceso autorizado a los datasets privados de entrenamiento (Supabase/Drive), separado de los usuarios de la app.
-2. Descargar o importar [ENTRENAR_COLAB.ipynb](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase7-entrenamiento/fase7/ENTRENAR_COLAB.ipynb) en Google Colab y usar [V2](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase7-entrenamiento/fase7/ENTRENAR_COLAB_V2.ipynb) después de V1.
-3. Seleccionar GPU T4 si está disponible o CPU como alternativa; montar Drive y ejecutar en orden las instrucciones de [continuación en Colab](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase7-entrenamiento/fase7/CONTINUAR_COLAB.md). El acceso de lectura temporal caduca; renovar siguiendo la [guía Supabase Fase 7](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase7-entrenamiento/fase7/SUPABASE_FASE7.md).
-4. Verificar SHA256; conservar cachés, pesos e informes privados. No es necesario reentrenar para ejecutar Fase 6.
+2. Descargar o importar [ENTRENAR_COLAB.ipynb](fase7/ENTRENAR_COLAB.ipynb) en Google Colab y usar [V2](fase7/ENTRENAR_COLAB_V2.ipynb) después de V1.
+3. Seleccionar GPU T4 si está disponible o CPU como alternativa; montar Drive y ejecutar en orden las instrucciones de [continuación en Colab](fase7/CONTINUAR_COLAB.md). El acceso de lectura temporal caduca; renovar siguiendo la [guía Supabase Fase 7](fase7/SUPABASE_FASE7.md).
+4. Verificar SHA256; conservar cachés, pesos e informes privados. No es necesario reentrenar para ejecutar la Fase 6 ni probar los candidatos congelados de Fase 8.
 
 ### Resultados documentados
 
@@ -221,44 +303,36 @@ Rama `Joel/fase7-entrenamiento`, código en `fase7/`. Se entrenaron y evaluaron 
 
 La evaluación final procesó 215 archivos en 238,04 s de GPU; el informe contiene **32 gráficas**. Datasets y pesos permanecen en Supabase/Drive privados, separados de eventos operacionales. Las métricas por clip, cuadro o ventana no acreditan vigilancia real.
 
-- [Guía completa Fase 7](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase7-entrenamiento/fase7/README.md)
-- [Informe técnico, métricas y gráficas](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase7-entrenamiento/fase7/INFORME_TECNICO_FASE7.md)
-- [Preparación y compresión de videos](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase7-entrenamiento/fase7/VIDEOS_NUBE_FASE7.md)
-- [Contrato experimental Fase 8](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase7-entrenamiento/fase7/CONTRATO_INTEGRACION_FASE8.md)
+- [Guía completa Fase 7](fase7/README.md)
+- [Informe técnico, métricas y gráficas](fase7/INFORME_TECNICO_FASE7.md)
+- [Preparación y compresión de videos](fase7/VIDEOS_NUBE_FASE7.md)
+- [Contrato experimental Fase 8](fase7/CONTRATO_INTEGRACION_FASE8.md)
 
-## Fase 8 — Preintegración
 
-La rama `Joel/integracion-fase6-fase7` conserva los historiales y archivos de las dos fases. Es la recomendada para revisar ambas conjuntamente; **no activa los modelos**.
 
-~~~powershell
-cd D:\Proyectos
-git clone --branch Joel/integracion-fase6-fase7 --single-branch https://github.com/joel21212123/SeguridadConVision.git SeguridadConVision-Integrado
-cd .\SeguridadConVision-Integrado\fase6
-powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\iniciar.ps1
-~~~
+## Pruebas y tareas pendientes
 
-Con el entorno de Fase 6 preparado, en otra terminal:
+| Grupo de integración | Pruebas aprobadas |
+|---|---:|
+| Fase 6 (backend) | 58/58 |
+| Fase 7 (correlación) | 12/12 |
+| Fases 4–5 (Gabriel, simulaciones locales) | 25/25 |
+| Fase 8 (integración) | 33/33 |
+| **Total seleccionado** | **128/128** |
 
-~~~powershell
-cd D:\Proyectos\SeguridadConVision-Integrado
-cd fase6
-.\.venv\Scripts\python.exe -m unittest discover -s tests -v
-cd ..
-.\fase6\.venv\Scripts\python.exe -m unittest discover -s fase8/tests -v
-$env:PYTHONPATH = "$PWD\fase7\backend"
-.\fase6\.venv\Scripts\python.exe -m unittest discover -s fase7/backend/tests -p test_correlacion_riesgos.py -v
-Remove-Item Env:PYTHONPATH
-~~~
+Los registros de pruebas se conservan en [fase8/](fase8/) junto al [informe de integración](fase8/INFORME_FASE8_INTEGRACION_GENERAL.md). No equivalen a una prueba física de cámaras ni a un 100 % de precisión. La comprobación histórica de la Fase 6 (7/7) es una prueba separada sobre Supabase real.
 
-**78 pruebas seleccionadas aprobadas:** 58 backend, 12 correlador y 8 adaptador. El adaptador `fase8/prevalidar_eventos.py` prepara JSONL local compatible con la API, exige hora de captura con zona horaria y UUID de cámara, mantiene IDs estables y **no transmite predicciones a Supabase**. Son pruebas de contrato aisladas, no evaluación operativa de cámaras.
-
-[Guía de Fase 8 y bloqueos](https://github.com/joel21212123/SeguridadConVision/blob/Joel/integracion-fase6-fase7/fase8/README.md) · [Plan de integración de entregas](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase6-backend/fase6/PLAN_INTEGRACION.md).
+1. Probar cámaras autorizadas, ventana ampliable, seguimiento, reconexión y FPS en Windows.
+2. Evaluar cada candidato con clips autorizados nuevos, incluidas escenas normales. Medir falsos positivos, omisiones y latencia.
+3. Comprobar cruces de zona, prevalidación, envío autorizado de evidencia y revisión humana.
+4. Completar el cliente móvil autenticado, historial y notificaciones; validar seguridad multiusuario y retención.
+5. Evaluar despliegue, múltiples cámaras, HTTPS, estabilidad y rendimiento antes de uso operativo.
 
 ## Acceso del equipo
 
 1. El propietario concede acceso al repositorio privado; cada integrante utiliza su cuenta GitHub.
 2. El responsable crea o invita cuentas individuales de Supabase Auth para quienes utilicen la API y asigna una membresía a su sede.
-3. Cada integrante clona su rama y ejecuta el servicio local. Los permisos se verifican en la base remota, sin dar a todos acceso al panel administrador.
+3. Cada integrante clona `main` y ejecuta el servicio local. Los permisos se verifican en la base remota, sin dar a todos acceso al panel administrador.
 
 | Rol | Permisos en su sede |
 |---|---|
@@ -268,19 +342,13 @@ Remove-Item Env:PYTHONPATH
 
 Preferir permisos mínimos. La clave publicable ya está configurada en el cliente; **no colocar contraseñas, JWT, claves secretas, service_role, URLs RTSP con credenciales ni accesos privados de entrenamiento en Git**. Las cuentas de GitHub, del panel Supabase y de la aplicación son distintas.
 
-## Lo que falta para la versión integrada
-
-- Revisar la entrega de Arturo y coordinar las demás ramas antes de unirlas; probar dispositivos USB/IP/EZVIZ y reconexión autorizada.
-- Evaluar los candidatos de IA en datos nuevos e independientes; medir falsas alarmas por hora, omisiones, latencia, FPS, RAM y VRAM, y definir criterios antes de habilitarlos.
-- Conectar monitor, backend y app móvil: Auth, historial, revisión humana y notificaciones. Aún no se completó el flujo operativo.
-- Verificar roles multiusuario por HTTP, retención de evidencias, respaldo, HTTPS, protección de contraseñas, límites y rendimiento. El cierre de Fase 6 no autoriza producción pública.
-- Consolidar informes y evidencias de las entregas; revisar el resultado conjuntamente antes de fusionar código con `main`.
 
 ## Privacidad y seguridad
 
 Usar exclusivamente cámaras, datos y espacios autorizados. Guardar evidencias necesarias, proteger accesos, considerar consentimiento, avisos y retención limitada. No exponer servicios de prueba directamente a Internet. Mantener credenciales fuera de Git y respetar las licencias de datasets y modelos. Cualquier indicador de evento requiere revisión humana y validación operativa.
 
 Documentación oficial: [OpenCV](https://docs.opencv.org/) · [YOLO26](https://docs.ultralytics.com/models/yolo26/) · [FastAPI](https://fastapi.tiangolo.com/) · [Flutter](https://docs.flutter.dev/) · [Supabase](https://supabase.com/docs) · [Licencia Ultralytics](https://www.ultralytics.com/license).
+
 
 ## Integrantes
 
@@ -292,6 +360,6 @@ Equipo de investigación y desarrollo (Ingeniería de Sistemas, Piura, 2026). No
 | Castro Palacios, Daniel Jair | Cámaras de seguridad: apoyo en fuentes de video, equipos de vigilancia y pruebas de integración. |
 | Cordova Rios, Gabriel de Jesus | Responsable de las Fases 4 (seguimiento) y 5 (análisis de riesgos complejos). |
 | Flores Riofrio, Arturo Joseloy | Responsable de las entregas de Fases 2 y 3, con avances de seguimiento en su rama. |
-| Saldaña Peralta, Cristopher Joel ([`@joel21212123`](https://github.com/joel21212123)) | Responsable de Fase 1 (captura e informe), Fase 6 (backend), Fase 7 (entrenamiento) y preintegración de Fases 6–7. |
+| Saldaña Peralta, Cristopher Joel ([`@joel21212123`](https://github.com/joel21212123)) | Responsable de Fase 1 (captura e informe), Fase 6 (backend), Fase 7 (entrenamiento) y Fase 8 (integración general de las fases 1–8). |
 
 Las responsabilidades identifican las entregas asignadas al equipo. Los avances experimentales y las pruebas pendientes no se consideran módulos operativos definitivos.

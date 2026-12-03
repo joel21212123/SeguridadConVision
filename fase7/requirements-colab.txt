@@ -1,0 +1,4 @@
+torch==2.9.1
+torchvision==0.24.1
+opencv-python-headless==5.1.0.95
+numpy==2.3.5

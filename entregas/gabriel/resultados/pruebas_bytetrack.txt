@@ -1,0 +1,14 @@
+test_ausencia_prolongada_expira_id (test_seguimiento_fase2.PruebasSeguimiento.test_ausencia_prolongada_expira_id) ... ok
+test_clase_distinta_no_hereda_id_de_persona (test_seguimiento_fase2.PruebasSeguimiento.test_clase_distinta_no_hereda_id_de_persona) ... ok
+test_conserva_cajas_y_confianza_originales (test_seguimiento_fase2.PruebasSeguimiento.test_conserva_cajas_y_confianza_originales) ... ok
+test_corte_de_fuente_no_reutiliza_ids (test_seguimiento_fase2.PruebasSeguimiento.test_corte_de_fuente_no_reutiliza_ids) ... ok
+test_ids_no_dependen_del_orden_de_deteccion (test_seguimiento_fase2.PruebasSeguimiento.test_ids_no_dependen_del_orden_de_deteccion) ... ok
+test_movimiento_continuo_mantiene_id_y_trayectoria_acotada (test_seguimiento_fase2.PruebasSeguimiento.test_movimiento_continuo_mantiene_id_y_trayectoria_acotada) ... ok
+test_ocultamiento_corto_puede_recuperar_id (test_seguimiento_fase2.PruebasSeguimiento.test_ocultamiento_corto_puede_recuperar_id) ... ok
+test_salto_temporal_no_conserva_identidad (test_seguimiento_fase2.PruebasSeguimiento.test_salto_temporal_no_conserva_identidad) ... ok
+test_sin_deteccion_no_inventa_objetos_visibles (test_seguimiento_fase2.PruebasSeguimiento.test_sin_deteccion_no_inventa_objetos_visibles) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.022s
+
+OK

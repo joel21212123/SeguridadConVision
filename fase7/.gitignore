@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+.pytest_cache/
+backend/datos/
+modelos/
+resultados/
+*.pt
+*.npz
+*.mp4
+*.zip
+node_modules/

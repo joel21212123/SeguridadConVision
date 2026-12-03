@@ -1,0 +1,246 @@
+{
+  "estado": "ok",
+  "python": "3.12.16",
+  "dependencias": {
+    "fastapi": "0.141.1",
+    "pydantic": "2.13.4",
+    "httpx": "0.28.1",
+    "uvicorn": "0.52.1",
+    "Pillow": "13.0.0"
+  },
+  "grupos": {
+    "api": 34,
+    "supabase_mock": 19,
+    "importador": 3
+  },
+  "total": 56,
+  "fallos": 0,
+  "pruebas": [
+    {
+      "nombre": "test_audit (test_api.APITests.test_audit)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_camera_admin_only (test_api.APITests.test_camera_admin_only)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_camera_no_secrets (test_api.APITests.test_camera_no_secrets)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_camera_site_isolation (test_api.APITests.test_camera_site_isolation)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_concurrent_idempotency (test_api.APITests.test_concurrent_idempotency)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_conflicting_replay (test_api.APITests.test_conflicting_replay)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_create_event_normalized (test_api.APITests.test_create_event_normalized)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_duplicate_camera (test_api.APITests.test_duplicate_camera)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_event_cross_site_denied (test_api.APITests.test_event_cross_site_denied)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_event_viewer_denied (test_api.APITests.test_event_viewer_denied)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_evidence_cross_site (test_api.APITests.test_evidence_cross_site)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_evidence_decompression_limit (test_api.APITests.test_evidence_decompression_limit)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_evidence_empty_and_size (test_api.APITests.test_evidence_empty_and_size)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_evidence_invalid_format (test_api.APITests.test_evidence_invalid_format)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_evidence_limit (test_api.APITests.test_evidence_limit)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_evidence_roundtrip (test_api.APITests.test_evidence_roundtrip)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_evidence_tamper_detected (test_api.APITests.test_evidence_tamper_detected)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_evidence_viewer_denied (test_api.APITests.test_evidence_viewer_denied)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_filter_and_limit (test_api.APITests.test_filter_and_limit)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_health_no_auth (test_api.APITests.test_health_no_auth)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_idempotent (test_api.APITests.test_idempotent)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_identity_roles (test_api.APITests.test_identity_roles)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_invalid_kind (test_api.APITests.test_invalid_kind)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_invalid_score (test_api.APITests.test_invalid_score)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_invalid_token (test_api.APITests.test_invalid_token)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_login_validation_redacts_secret (test_api.APITests.test_login_validation_redacts_secret)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_missing_credentials (test_api.APITests.test_missing_credentials)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_naive_date (test_api.APITests.test_naive_date)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_no_fake_status_or_actor (test_api.APITests.test_no_fake_status_or_actor)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_persistence_and_tokens_hash_only (test_api.APITests.test_persistence_and_tokens_hash_only)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_read_cross_site (test_api.APITests.test_read_cross_site)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_refresh_validation_redacts_secret (test_api.APITests.test_refresh_validation_redacts_secret)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_review_cannot_reopen (test_api.APITests.test_review_cannot_reopen)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_review_role_and_conflict (test_api.APITests.test_review_role_and_conflict)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_evidence_path (test_import_monitor.ImportTests.test_evidence_path)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_legacy_event (test_import_monitor.ImportTests.test_legacy_event)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_unsupported_type (test_import_monitor.ImportTests.test_unsupported_type)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_anonymous_rejected (test_supabase_adapter.SupabaseAdapterTests.test_anonymous_rejected)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_audit_admin_only (test_supabase_adapter.SupabaseAdapterTests.test_audit_admin_only)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_auth_fail (test_supabase_adapter.SupabaseAdapterTests.test_auth_fail)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_create_event_derived_site (test_supabase_adapter.SupabaseAdapterTests.test_create_event_derived_site)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_evidence_corruption (test_supabase_adapter.SupabaseAdapterTests.test_evidence_corruption)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_evidence_roundtrip (test_supabase_adapter.SupabaseAdapterTests.test_evidence_roundtrip)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_forwards_token_and_role (test_supabase_adapter.SupabaseAdapterTests.test_forwards_token_and_role)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_invalid_key (test_supabase_adapter.SupabaseAdapterTests.test_invalid_key)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_invalid_url (test_supabase_adapter.SupabaseAdapterTests.test_invalid_url)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_login_forwards_password_only_to_auth (test_supabase_adapter.SupabaseAdapterTests.test_login_forwards_password_only_to_auth)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_login_invalid_credentials (test_supabase_adapter.SupabaseAdapterTests.test_login_invalid_credentials)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_logout (test_supabase_adapter.SupabaseAdapterTests.test_logout)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_operator_cannot_create_camera (test_supabase_adapter.SupabaseAdapterTests.test_operator_cannot_create_camera)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_refresh (test_supabase_adapter.SupabaseAdapterTests.test_refresh)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_reject_wrong_site (test_supabase_adapter.SupabaseAdapterTests.test_reject_wrong_site)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_retry_conflict (test_supabase_adapter.SupabaseAdapterTests.test_retry_conflict)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_retry_idempotent (test_supabase_adapter.SupabaseAdapterTests.test_retry_idempotent)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_review_optimistic (test_supabase_adapter.SupabaseAdapterTests.test_review_optimistic)",
+      "estado": "ok"
+    },
+    {
+      "nombre": "test_timeout_closed (test_supabase_adapter.SupabaseAdapterTests.test_timeout_closed)",
+      "estado": "ok"
+    }
+  ],
+  "supabase_real": "verificado_por_sql; transporte_http_pendiente",
+  "aviso": "TestClient de Starlette desaconseja transporte httpx; sin fallos"
+}

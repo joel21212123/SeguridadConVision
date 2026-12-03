@@ -1,0 +1,31 @@
+{
+  "estado": "arranque_windows_confirmado_por_salida_del_responsable",
+  "fecha_local": "2026-12-02",
+  "sistema": "Windows PowerShell 5.1",
+  "rama": "Joel/fase6-backend",
+  "commit_codigo": "6b61035a1cff4a5693034eb43542ae56b0366195",
+  "ruta": "D:\\Proyectos\\SeguridadConVision-Fase6\\fase6",
+  "python": "CPython 3.11 x64 (ruedas cp311 win_amd64)",
+  "instalacion": "Successfully installed",
+  "versiones": {
+    "fastapi": "0.141.1",
+    "pydantic": "2.13.4",
+    "httpx": "0.28.1",
+    "uvicorn": "0.52.1",
+    "Pillow": "13.0.0",
+    "starlette": "1.10.0",
+    "anyio": "4.16.0"
+  },
+  "servidor": {
+    "url": "http://127.0.0.1:8086",
+    "resultado": "Application startup complete",
+    "alcance": "loopback; proceso de Windows activo"
+  },
+  "aviso": "pip ofrece actualización; no impide arranque",
+  "pendiente": [
+    "login real Supabase",
+    "lecturas autorizadas",
+    "registro de cámara/evento e intercambio de evidencia autorizado"
+  ],
+  "fuente": "Salida de PowerShell compartida por el responsable; extracto sin credenciales"
+}

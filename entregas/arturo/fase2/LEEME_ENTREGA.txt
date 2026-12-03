@@ -1,0 +1,25 @@
+SEGURIDAD CON VISION - ENTREGA LOCAL DE FASE 2 - 30/11/2026
+
+1. Leer entrega_fase2/INFORME_FASE_2_ENTREGA.pdf (7 paginas).
+2. En la laptop original, usar la carpeta de trabajo con su entorno .venv.
+3. Para otra PC: extraer todo el ZIP y ejecutar INSTALAR_DEMO.cmd.
+   Requiere Python 3.11 e Internet. Elegir CPU o CUDA segun el equipo.
+   El instalador no fue validado en una segunda PC.
+4. Ejecutar PROBAR_SEGUIMIENTO.cmd o PROBAR_PRECISION_MEJORADA.cmd.
+   Q: salir; S: foto; V: MP4; F: posible error; A: captura automatica.
+
+Incluye codigo, modelos usados, informe PDF y fuente editable Markdown,
+resultados de pruebas y reportes JSON. No incluye .venv, datasets completos,
+fotos ni videos personales. Los reportes mencionan evidencias originales que
+permanecen en la laptop y no pueden reabrirse desde esta copia reducida.
+
+Deteccion combinada YOLOE11s PF + especialista YOLO11n para celular/audifonos.
+Seguimiento ByteTrack con IDs temporales; no identifica personas ni une camaras.
+Todavia hay errores de clasificacion y omisiones: consultar el informe.
+Pendiente externo: autorizar ZeroTier y validar las camaras USB/EZVIZ previstas.
+Armas y violencia no se validan en esta entrega.
+
+Los lanzadores de experimentos historicos pueden requerir pesos adicionales.
+Los pesos incluidos corresponden a la demo principal. Los componentes de
+terceros conservan sus licencias; Ultralytics utiliza AGPL-3.0 o licencia
+comercial segun el caso: https://www.ultralytics.com/license

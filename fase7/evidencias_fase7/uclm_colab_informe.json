@@ -1,0 +1,107 @@
+{
+  "estado": "experimental_no_integrar",
+  "modelo": "YOLO26n",
+  "fuente": "10.17632/bbzpxhd22j.2",
+  "version": "8.4.225",
+  "dispositivo": "cpu",
+  "epocas": 15,
+  "pesos_base_sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+  "pesos_best_sha256": "cc40dc69b6c9363ddfda6f74fe9403ac3867f910fd42cd6e727931b1ce0f9b61",
+  "manifest_sha256": "550445c6c045f7a0074e9d72d96725fed4a43b5cdfbf3097debdda87c7ca07fb",
+  "segundos": 1753.9438094659995,
+  "umbral": 0.05,
+  "validacion": {
+    "VP": 11,
+    "VN": 20,
+    "FP": 4,
+    "FN": 13,
+    "precision": 0.7333333333333333,
+    "recall": 0.4583333333333333,
+    "especificidad": 0.8333333333333334,
+    "f1": 0.5641025641025641
+  },
+  "minimo_recall_val_cumplido": false,
+  "test_cuadros": {
+    "VP": 37,
+    "VN": 32,
+    "FP": 8,
+    "FN": 27,
+    "precision": 0.8222222222222222,
+    "recall": 0.578125,
+    "especificidad": 0.8,
+    "f1": 0.6788990825688074
+  },
+  "test_grabaciones_muestreadas": {
+    "VP": 15,
+    "VN": 3,
+    "FP": 7,
+    "FN": 1,
+    "precision": 0.6818181818181818,
+    "recall": 0.9375,
+    "especificidad": 0.3,
+    "f1": 0.7894736842105263
+  },
+  "test_por_categoria": {
+    "Handgun": {
+      "VP": 14,
+      "VN": 0,
+      "FP": 0,
+      "FN": 10,
+      "precision": 1.0,
+      "recall": 0.5833333333333334,
+      "especificidad": 0.0,
+      "f1": 0.7368421052631579
+    },
+    "Machine_Gun": {
+      "VP": 23,
+      "VN": 0,
+      "FP": 0,
+      "FN": 17,
+      "precision": 1.0,
+      "recall": 0.575,
+      "especificidad": 0.0,
+      "f1": 0.7301587301587301
+    },
+    "No_Gun": {
+      "VP": 0,
+      "VN": 32,
+      "FP": 8,
+      "FN": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "especificidad": 0.8,
+      "f1": 0.0
+    }
+  },
+  "test_por_sujeto": {
+    "V2": {
+      "VP": 33,
+      "VN": 19,
+      "FP": 5,
+      "FN": 15,
+      "precision": 0.868421052631579,
+      "recall": 0.6875,
+      "especificidad": 0.7916666666666666,
+      "f1": 0.7674418604651163
+    },
+    "V4": {
+      "VP": 4,
+      "VN": 13,
+      "FP": 3,
+      "FN": 12,
+      "precision": 0.5714285714285714,
+      "recall": 0.25,
+      "especificidad": 0.8125,
+      "f1": 0.34782608695652173
+    }
+  },
+  "mAP50": 0.23187900563635316,
+  "mAP50_95": 0.07733151616511383,
+  "limitaciones": [
+    "Grabaciones actuadas; no son delitos reales.",
+    "Solo V1 en train, V3 en val y V2/V4 en test; val no contiene pistolas porque el corpus no dispone de pistolas de V3/V4.",
+    "Todos los clips elegidos tienen etiqueta de luz alta; no representa CCTV nocturno.",
+    "Cuatro cuadros seleccionados por grabación, no video continuo; no estima falsas alarmas/hora.",
+    "Licencia CC BY-NC 3.0: investigación no comercial."
+  ]
+}

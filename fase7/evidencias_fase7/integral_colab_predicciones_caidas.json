@@ -1,0 +1,514 @@
+[
+  {
+    "archivo": "Subject_1/ADL/06.mp4",
+    "split": "train",
+    "clase": 0,
+    "score": 0.020995465935055982,
+    "pred": 0,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_1/ADL/15.mp4",
+    "split": "train",
+    "clase": 0,
+    "score": 0.06003964770555674,
+    "pred": 0,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_1/ADL/12.mp4",
+    "split": "train",
+    "clase": 0,
+    "score": 0.008196620125348818,
+    "pred": 0,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_1/ADL/08.mp4",
+    "split": "train",
+    "clase": 0,
+    "score": 0.001455245337406115,
+    "pred": 0,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_1/ADL/10.mp4",
+    "split": "train",
+    "clase": 0,
+    "score": 0.0006564482651312581,
+    "pred": 0,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_1/ADL/16.mp4",
+    "split": "train",
+    "clase": 0,
+    "score": 0.05208876466575706,
+    "pred": 0,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_1/ADL/04.mp4",
+    "split": "train",
+    "clase": 0,
+    "score": 0.02453454181167004,
+    "pred": 0,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_1/ADL/05.mp4",
+    "split": "train",
+    "clase": 0,
+    "score": 0.0072112149257766815,
+    "pred": 0,
+    "cobertura": 0.8333333333333334
+  },
+  {
+    "archivo": "Subject_1/Fall/08.mp4",
+    "split": "train",
+    "clase": 1,
+    "score": 0.9928732954760742,
+    "pred": 1,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_1/Fall/07.mp4",
+    "split": "train",
+    "clase": 1,
+    "score": 0.967357967921169,
+    "pred": 1,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_1/Fall/06.mp4",
+    "split": "train",
+    "clase": 1,
+    "score": 0.9953030035151966,
+    "pred": 1,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_1/Fall/14.mp4",
+    "split": "train",
+    "clase": 1,
+    "score": 0.9911651189756837,
+    "pred": 1,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_1/Fall/16.mp4",
+    "split": "train",
+    "clase": 1,
+    "score": 0.984008642556996,
+    "pred": 1,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_1/Fall/10.mp4",
+    "split": "train",
+    "clase": 1,
+    "score": 0.9830571631027883,
+    "pred": 1,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_1/Fall/13.mp4",
+    "split": "train",
+    "clase": 1,
+    "score": 0.9330852048120705,
+    "pred": 1,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_1/Fall/01.mp4",
+    "split": "train",
+    "clase": 1,
+    "score": 0.9071743908547805,
+    "pred": 1,
+    "cobertura": 0.625
+  },
+  {
+    "archivo": "Subject_2/ADL/16.mp4",
+    "split": "train",
+    "clase": 0,
+    "score": 0.0216672081323647,
+    "pred": 0,
+    "cobertura": 0.9583333333333334
+  },
+  {
+    "archivo": "Subject_2/ADL/22.mp4",
+    "split": "train",
+    "clase": 0,
+    "score": null,
+    "pred": 0,
+    "cobertura": 0.041666666666666664
+  },
+  {
+    "archivo": "Subject_2/ADL/05.mp4",
+    "split": "train",
+    "clase": 0,
+    "score": 0.02155646012424107,
+    "pred": 0,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_2/ADL/04.mp4",
+    "split": "train",
+    "clase": 0,
+    "score": 0.020610516510204877,
+    "pred": 0,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_2/ADL/06.mp4",
+    "split": "train",
+    "clase": 0,
+    "score": 0.05142124483879849,
+    "pred": 0,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_2/ADL/07.mp4",
+    "split": "train",
+    "clase": 0,
+    "score": 0.0011254301310356328,
+    "pred": 0,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_2/ADL/17.mp4",
+    "split": "train",
+    "clase": 0,
+    "score": 0.012792367889439743,
+    "pred": 0,
+    "cobertura": 0.9583333333333334
+  },
+  {
+    "archivo": "Subject_2/ADL/12.mp4",
+    "split": "train",
+    "clase": 0,
+    "score": 0.05328071593720473,
+    "pred": 0,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_2/Fall/13.mp4",
+    "split": "train",
+    "clase": 1,
+    "score": 0.9714677366451543,
+    "pred": 1,
+    "cobertura": 0.5416666666666666
+  },
+  {
+    "archivo": "Subject_2/Fall/22.mp4",
+    "split": "train",
+    "clase": 1,
+    "score": 0.996513932570736,
+    "pred": 1,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_2/Fall/20.mp4",
+    "split": "train",
+    "clase": 1,
+    "score": 0.9719439966934674,
+    "pred": 1,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_2/Fall/21.mp4",
+    "split": "train",
+    "clase": 1,
+    "score": 0.9940528766311045,
+    "pred": 1,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_2/Fall/14.mp4",
+    "split": "train",
+    "clase": 1,
+    "score": 0.9535260858047583,
+    "pred": 1,
+    "cobertura": 0.8333333333333334
+  },
+  {
+    "archivo": "Subject_2/Fall/01.mp4",
+    "split": "train",
+    "clase": 1,
+    "score": 0.9992576996922348,
+    "pred": 1,
+    "cobertura": 0.9583333333333334
+  },
+  {
+    "archivo": "Subject_2/Fall/02.mp4",
+    "split": "train",
+    "clase": 1,
+    "score": null,
+    "pred": 0,
+    "cobertura": 0.4583333333333333
+  },
+  {
+    "archivo": "Subject_2/Fall/06.mp4",
+    "split": "train",
+    "clase": 1,
+    "score": 0.9996484017482746,
+    "pred": 1,
+    "cobertura": 0.7916666666666666
+  },
+  {
+    "archivo": "Subject_3/ADL/04.mp4",
+    "split": "val",
+    "clase": 0,
+    "score": 0.02093277157041395,
+    "pred": 0,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_3/ADL/01.mp4",
+    "split": "val",
+    "clase": 0,
+    "score": 0.0003226107850592871,
+    "pred": 0,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_3/ADL/22.mp4",
+    "split": "val",
+    "clase": 0,
+    "score": 0.00041098424854017697,
+    "pred": 0,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_3/ADL/21.mp4",
+    "split": "val",
+    "clase": 0,
+    "score": 0.006325933031468228,
+    "pred": 0,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_3/ADL/15.mp4",
+    "split": "val",
+    "clase": 0,
+    "score": 0.003523751390239329,
+    "pred": 0,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_3/ADL/03.mp4",
+    "split": "val",
+    "clase": 0,
+    "score": 0.01838430105373158,
+    "pred": 0,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_3/ADL/08.mp4",
+    "split": "val",
+    "clase": 0,
+    "score": 0.930649797275721,
+    "pred": 1,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_3/ADL/12.mp4",
+    "split": "val",
+    "clase": 0,
+    "score": 0.007652451576271525,
+    "pred": 0,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_3/Fall/16.mp4",
+    "split": "val",
+    "clase": 1,
+    "score": null,
+    "pred": 0,
+    "cobertura": 0.4583333333333333
+  },
+  {
+    "archivo": "Subject_3/Fall/06.mp4",
+    "split": "val",
+    "clase": 1,
+    "score": 0.24960627185135253,
+    "pred": 1,
+    "cobertura": 0.875
+  },
+  {
+    "archivo": "Subject_3/Fall/04.mp4",
+    "split": "val",
+    "clase": 1,
+    "score": null,
+    "pred": 0,
+    "cobertura": 0.4166666666666667
+  },
+  {
+    "archivo": "Subject_3/Fall/13.mp4",
+    "split": "val",
+    "clase": 1,
+    "score": 0.8829610016437753,
+    "pred": 1,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_3/Fall/11.mp4",
+    "split": "val",
+    "clase": 1,
+    "score": 0.9973978307790127,
+    "pred": 1,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_3/Fall/03.mp4",
+    "split": "val",
+    "clase": 1,
+    "score": 0.9956629976994876,
+    "pred": 1,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_3/Fall/10.mp4",
+    "split": "val",
+    "clase": 1,
+    "score": 0.7831734541273289,
+    "pred": 1,
+    "cobertura": 0.6666666666666666
+  },
+  {
+    "archivo": "Subject_3/Fall/17.mp4",
+    "split": "val",
+    "clase": 1,
+    "score": 0.7437948289407426,
+    "pred": 1,
+    "cobertura": 0.5833333333333334
+  },
+  {
+    "archivo": "Subject_4/ADL/10.mp4",
+    "split": "test",
+    "clase": 0,
+    "score": 0.9944941934406456,
+    "pred": 1,
+    "cobertura": 0.9583333333333334
+  },
+  {
+    "archivo": "Subject_4/ADL/19.mp4",
+    "split": "test",
+    "clase": 0,
+    "score": 0.013040608437808507,
+    "pred": 0,
+    "cobertura": 0.9583333333333334
+  },
+  {
+    "archivo": "Subject_4/ADL/18.mp4",
+    "split": "test",
+    "clase": 0,
+    "score": 0.003236733678727996,
+    "pred": 0,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_4/ADL/14.mp4",
+    "split": "test",
+    "clase": 0,
+    "score": 0.011548467846264742,
+    "pred": 0,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_4/ADL/04.mp4",
+    "split": "test",
+    "clase": 0,
+    "score": 0.0007569057196073958,
+    "pred": 0,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_4/ADL/13.mp4",
+    "split": "test",
+    "clase": 0,
+    "score": 0.0010843806696932815,
+    "pred": 0,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_4/ADL/12.mp4",
+    "split": "test",
+    "clase": 0,
+    "score": 0.011598896366151228,
+    "pred": 0,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_4/ADL/01.mp4",
+    "split": "test",
+    "clase": 0,
+    "score": 0.0020578917532817886,
+    "pred": 0,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_4/Fall/10.mp4",
+    "split": "test",
+    "clase": 1,
+    "score": 0.041773064565527145,
+    "pred": 0,
+    "cobertura": 0.5
+  },
+  {
+    "archivo": "Subject_4/Fall/16.mp4",
+    "split": "test",
+    "clase": 1,
+    "score": 0.9663739945475027,
+    "pred": 1,
+    "cobertura": 0.5833333333333334
+  },
+  {
+    "archivo": "Subject_4/Fall/11.mp4",
+    "split": "test",
+    "clase": 1,
+    "score": null,
+    "pred": 0,
+    "cobertura": 0.375
+  },
+  {
+    "archivo": "Subject_4/Fall/13.mp4",
+    "split": "test",
+    "clase": 1,
+    "score": 0.7552143077026164,
+    "pred": 1,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_4/Fall/08.mp4",
+    "split": "test",
+    "clase": 1,
+    "score": 0.9143391860685058,
+    "pred": 1,
+    "cobertura": 0.7083333333333334
+  },
+  {
+    "archivo": "Subject_4/Fall/12.mp4",
+    "split": "test",
+    "clase": 1,
+    "score": 0.9930524236343304,
+    "pred": 1,
+    "cobertura": 0.9166666666666666
+  },
+  {
+    "archivo": "Subject_4/Fall/05.mp4",
+    "split": "test",
+    "clase": 1,
+    "score": 0.8555646215324586,
+    "pred": 1,
+    "cobertura": 1.0
+  },
+  {
+    "archivo": "Subject_4/Fall/17.mp4",
+    "split": "test",
+    "clase": 1,
+    "score": 0.8703933908035734,
+    "pred": 1,
+    "cobertura": 1.0
+  }
+]

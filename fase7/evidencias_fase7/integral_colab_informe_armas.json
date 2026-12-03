@@ -1,0 +1,29 @@
+{
+  "estado": "piloto_sintetico_no_integrar",
+  "modelo": "YOLO26n",
+  "version": "8.4.225",
+  "dispositivo": "cpu",
+  "pesos_base_sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+  "pesos_best_sha256": "3bd1b1cda7d0f317211c0c3e6e3444a80963484c9ef2ae9f1687e8c2a3c23a65",
+  "manifest_sha256": "ab6ab72ecac2eb20117f88c9263cfd846498422820907702eae3613af7d801b5",
+  "epochs": 15,
+  "segundos": 567.069500168,
+  "test": {
+    "mAP50": 0.26609891035537153,
+    "mAP50_95": 0.11737209294635594,
+    "VP": 2,
+    "FP": 0,
+    "VN": 3,
+    "FN": 7,
+    "recall_alarma": 0.2222222222222222,
+    "precision_alarma": 1.0,
+    "conf_alarma": 0.25
+  },
+  "limitaciones": [
+    "60 imágenes sintéticas CC BY-NC 4.0; no uso comercial sin permiso.",
+    "12 test de mismo generador; no evaluación de cámaras reales.",
+    "Detectar arma no confirma asalto, muerte, amenaza o intención.",
+    "Cajas remapeadas a una clase; imágenes originales conservadas.",
+    "No permite estimar falsas alarmas por hora en video."
+  ]
+}

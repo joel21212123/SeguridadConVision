@@ -1,0 +1,185 @@
+{
+  "estado": "experimental_no_integrar",
+  "dataset": "CAUCAFall v5",
+  "modelo": "regresion_logistica",
+  "umbral": 0.9,
+  "validacion_candidatos": {
+    "regresion_logistica": {
+      "umbral": 0.9,
+      "metricas": {
+        "TP": 9,
+        "FP": 0,
+        "TN": 10,
+        "FN": 1,
+        "precision": 1.0,
+        "recall": 0.9,
+        "especificidad": 1.0,
+        "balanced_accuracy": 0.95,
+        "f1": 0.9473684210526315
+      }
+    },
+    "random_forest": {
+      "umbral": 0.625,
+      "metricas": {
+        "TP": 10,
+        "FP": 1,
+        "TN": 9,
+        "FN": 0,
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "especificidad": 0.9,
+        "balanced_accuracy": 0.95,
+        "f1": 0.9523809523809523
+      }
+    }
+  },
+  "minimo_recall_val_cumplido": true,
+  "metricas": {
+    "train": {
+      "TP": 24,
+      "FP": 0,
+      "TN": 30,
+      "FN": 6,
+      "precision": 1.0,
+      "recall": 0.8,
+      "especificidad": 1.0,
+      "balanced_accuracy": 0.9,
+      "f1": 0.8888888888888888,
+      "sin_cobertura_caja": 0,
+      "n": 60
+    },
+    "val": {
+      "TP": 9,
+      "FP": 0,
+      "TN": 10,
+      "FN": 1,
+      "precision": 1.0,
+      "recall": 0.9,
+      "especificidad": 1.0,
+      "balanced_accuracy": 0.95,
+      "f1": 0.9473684210526315,
+      "sin_cobertura_caja": 0,
+      "n": 20
+    },
+    "test": {
+      "TP": 8,
+      "FP": 0,
+      "TN": 10,
+      "FN": 2,
+      "precision": 1.0,
+      "recall": 0.8,
+      "especificidad": 1.0,
+      "balanced_accuracy": 0.9,
+      "f1": 0.8888888888888888,
+      "sin_cobertura_caja": 0,
+      "n": 20
+    }
+  },
+  "test_por_sujeto": {
+    "S09": {
+      "TP": 4,
+      "FP": 0,
+      "TN": 5,
+      "FN": 1,
+      "precision": 1.0,
+      "recall": 0.8,
+      "especificidad": 1.0,
+      "balanced_accuracy": 0.9,
+      "f1": 0.8888888888888888
+    },
+    "S10": {
+      "TP": 4,
+      "FP": 0,
+      "TN": 5,
+      "FN": 1,
+      "precision": 1.0,
+      "recall": 0.8,
+      "especificidad": 1.0,
+      "balanced_accuracy": 0.9,
+      "f1": 0.8888888888888888
+    }
+  },
+  "test_por_actividad": {
+    "Fall backwards": {
+      "n": 2,
+      "alarmas": 2
+    },
+    "Fall forward": {
+      "n": 2,
+      "alarmas": 0
+    },
+    "Fall left": {
+      "n": 2,
+      "alarmas": 2
+    },
+    "Fall right": {
+      "n": 2,
+      "alarmas": 2
+    },
+    "Fall sitting": {
+      "n": 2,
+      "alarmas": 2
+    },
+    "Hop": {
+      "n": 2,
+      "alarmas": 0
+    },
+    "Kneel": {
+      "n": 2,
+      "alarmas": 0
+    },
+    "Pick up object": {
+      "n": 2,
+      "alarmas": 0
+    },
+    "Sit down": {
+      "n": 2,
+      "alarmas": 0
+    },
+    "Walk": {
+      "n": 2,
+      "alarmas": 0
+    }
+  },
+  "cobertura": {
+    "train": {
+      "cobertura_caja": 0.9416666666666667,
+      "cobertura_pose": 0.934375
+    },
+    "val": {
+      "cobertura_caja": 0.9140625,
+      "cobertura_pose": 0.90625
+    },
+    "test": {
+      "cobertura_caja": 0.9328125,
+      "cobertura_pose": 0.921875
+    }
+  },
+  "particiones_sujeto": {
+    "S01": "train",
+    "S02": "train",
+    "S03": "train",
+    "S04": "train",
+    "S05": "train",
+    "S06": "train",
+    "S07": "val",
+    "S08": "val",
+    "S09": "test",
+    "S10": "test"
+  },
+  "manifest_sha256": "b9c2e836e60ab04e4700b1b94bd8518c585dc48dc2942cc546740aa698ba5c25",
+  "sha256_pose": "eb3bb8268828aeaf515cec23a4bfafd793944a86fe9af94ba7823609c14522a9",
+  "versiones": {
+    "torch": "2.14.1+cu130",
+    "ultralytics": "8.4.225",
+    "sklearn": "1.6.1"
+  },
+  "dispositivo": "0",
+  "segundos": 75.31405890999986,
+  "limitaciones": [
+    "Caídas simuladas, no diagnóstico ni confirmación de lesión.",
+    "Dos sujetos de test, actividades por clip; no mide latencia de alerta ni falsas alarmas por hora.",
+    "Caja como respaldo de pose; sin cobertura suficiente se cuenta como no alarma, no situación segura.",
+    "Reasociación del seguimiento puede elegir otra persona; no identifica personas."
+  ]
+}

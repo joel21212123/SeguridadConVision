@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="612pt" height="374.4pt" viewBox="0 0 612 374.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Seguridad con Visión · Fase 7</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 374.4 
+L 612 374.4 
+L 612 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 190.98 292.032 
+L 378.18 292.032 
+L 378.18 104.832 
+L 190.98 104.832 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 190.98 104.832 
+L 284.58 104.832 
+L 284.58 198.432 
+L 190.98 198.432 
+z
+" clip-path="url(#p9efdf6a158)" style="fill: #167a70; opacity: 0.244706; stroke: #ffffff; stroke-width: 3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 284.58 104.832 
+L 378.18 104.832 
+L 378.18 198.432 
+L 284.58 198.432 
+z
+" clip-path="url(#p9efdf6a158)" style="fill: #b44d48; opacity: 0.795294; stroke: #ffffff; stroke-width: 3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 190.98 198.432 
+L 284.58 198.432 
+L 284.58 292.032 
+L 190.98 292.032 
+z
+" clip-path="url(#p9efdf6a158)" style="fill: #b44d48; opacity: 0.16; stroke: #ffffff; stroke-width: 3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 284.58 198.432 
+L 378.18 198.432 
+L 378.18 292.032 
+L 284.58 292.032 
+z
+" clip-path="url(#p9efdf6a158)" style="fill: #167a70; opacity: 0.88; stroke: #ffffff; stroke-width: 3; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526373" x="237.78" y="303.890281" transform="rotate(-0 237.78 303.890281)">Normal</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526373" x="331.38" y="303.890281" transform="rotate(-0 331.38 303.890281)">Pelea</text>
+     </g>
+    </g>
+    <g id="text_3">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526373" x="284.58" y="324.536219" transform="rotate(-0 284.58 324.536219)">Clase predicha</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_3"/>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172b3a" x="187.48" y="155.811141" transform="rotate(-0 187.48 155.811141)">Normal</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_4"/>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172b3a" x="187.48" y="249.411141" transform="rotate(-0 187.48 249.411141)">Pelea</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526373" x="133.39125" y="198.432" transform="rotate(-90 133.39125 198.432)">Clase real</text>
+    </g>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b3a" x="237.78" y="143.662625" transform="rotate(-0 237.78 143.662625)">2</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b3a" x="237.78" y="174.983375" transform="rotate(-0 237.78 174.983375)">VN · 11,8 %</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="331.38" y="143.662625" transform="rotate(-0 331.38 143.662625)">15</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="331.38" y="174.983375" transform="rotate(-0 331.38 174.983375)">FP · 88,2 %</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b3a" x="237.78" y="237.262625" transform="rotate(-0 237.78 237.262625)">0</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b3a" x="237.78" y="268.583375" transform="rotate(-0 237.78 268.583375)">FN · 0,0 %</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="331.38" y="237.262625" transform="rotate(-0 331.38 237.262625)">25</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="331.38" y="268.583375" transform="rotate(-0 331.38 268.583375)">VP · 100,0 %</text>
+   </g>
+  </g>
+  <g id="text_15">
+   <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172b3a" x="45.9" y="39.805344" transform="rotate(-0 45.9 39.805344)">Flujo óptico: matriz de confusión</text>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526373" x="45.9" y="62.286438" transform="rotate(-0 45.9 62.286438)">Prueba histórica · 42 clips · umbral 0,250</text>
+  </g>
+  <g id="text_17">
+   <text style="font-weight: 700; font-size: 21px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b44d48" x="446.76" y="142.272" transform="rotate(-0 446.76 142.272)">88,2 %</text>
+  </g>
+  <g id="text_18">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526373" transform="translate(446.76 167.092838)">Falsos positivos</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #526373" transform="translate(446.76 178.29065)">en clips normales</text>
+  </g>
+  <g id="text_19">
+   <text style="font-weight: 700; font-size: 21px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #167a70" x="446.76" y="209.664" transform="rotate(-0 446.76 209.664)">100 %</text>
+  </g>
+  <g id="text_20">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526373" x="446.76" y="234.110437" transform="rotate(-0 446.76 234.110437)">Recall de peleas</text>
+  </g>
+  <g id="text_21">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b44d48" x="446.76" y="265.824" transform="rotate(-0 446.76 265.824)">NO INTEGRAR</text>
+  </g>
+  <g id="text_22">
+   <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526373" x="45.9" y="357.419859" transform="rotate(-0 45.9 357.419859)">Fuente: referencia_entrenamiento_no_integrar.json · porcentajes por clase real.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9efdf6a158">
+   <rect x="190.98" y="104.832" width="187.2" height="187.2"/>
+  </clipPath>
+ </defs>
+</svg>

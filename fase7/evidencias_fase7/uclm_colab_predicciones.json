@@ -1,0 +1,1584 @@
+{
+  "val": [
+    {
+      "archivo": "images/val/N12_C2_P5_V3_HB_1_f000027.jpg",
+      "arma": false,
+      "video": "N12_C2_P5_V3_HB_1",
+      "subject": "V3",
+      "category": "No_Gun",
+      "split": "val",
+      "score": 0.019647562876343727
+    },
+    {
+      "archivo": "images/val/N12_C2_P5_V3_HB_1_f000099.jpg",
+      "arma": false,
+      "video": "N12_C2_P5_V3_HB_1",
+      "subject": "V3",
+      "category": "No_Gun",
+      "split": "val",
+      "score": 0.025949744507670403
+    },
+    {
+      "archivo": "images/val/N12_C2_P5_V3_HB_1_f000171.jpg",
+      "arma": false,
+      "video": "N12_C2_P5_V3_HB_1",
+      "subject": "V3",
+      "category": "No_Gun",
+      "split": "val",
+      "score": 0.02990001067519188
+    },
+    {
+      "archivo": "images/val/N12_C2_P5_V3_HB_1_f000243.jpg",
+      "arma": false,
+      "video": "N12_C2_P5_V3_HB_1",
+      "subject": "V3",
+      "category": "No_Gun",
+      "split": "val",
+      "score": 0.021572859957814217
+    },
+    {
+      "archivo": "images/val/N1_C2_P5_V3_HB_2_f000036.jpg",
+      "arma": false,
+      "video": "N1_C2_P5_V3_HB_2",
+      "subject": "V3",
+      "category": "No_Gun",
+      "split": "val",
+      "score": 0.009839736856520176
+    },
+    {
+      "archivo": "images/val/N1_C2_P5_V3_HB_2_f000132.jpg",
+      "arma": false,
+      "video": "N1_C2_P5_V3_HB_2",
+      "subject": "V3",
+      "category": "No_Gun",
+      "split": "val",
+      "score": 0.016300398856401443
+    },
+    {
+      "archivo": "images/val/N1_C2_P5_V3_HB_2_f000228.jpg",
+      "arma": false,
+      "video": "N1_C2_P5_V3_HB_2",
+      "subject": "V3",
+      "category": "No_Gun",
+      "split": "val",
+      "score": 0.016795549541711807
+    },
+    {
+      "archivo": "images/val/N1_C2_P5_V3_HB_2_f000324.jpg",
+      "arma": false,
+      "video": "N1_C2_P5_V3_HB_2",
+      "subject": "V3",
+      "category": "No_Gun",
+      "split": "val",
+      "score": 0.013430566526949406
+    },
+    {
+      "archivo": "images/val/N2_C2_P5_V3_HB_2_f000024.jpg",
+      "arma": false,
+      "video": "N2_C2_P5_V3_HB_2",
+      "subject": "V3",
+      "category": "No_Gun",
+      "split": "val",
+      "score": 0.010298405773937702
+    },
+    {
+      "archivo": "images/val/N2_C2_P5_V3_HB_2_f000088.jpg",
+      "arma": false,
+      "video": "N2_C2_P5_V3_HB_2",
+      "subject": "V3",
+      "category": "No_Gun",
+      "split": "val",
+      "score": 0.010092129930853844
+    },
+    {
+      "archivo": "images/val/N2_C2_P5_V3_HB_2_f000152.jpg",
+      "arma": false,
+      "video": "N2_C2_P5_V3_HB_2",
+      "subject": "V3",
+      "category": "No_Gun",
+      "split": "val",
+      "score": 0.01725917123258114
+    },
+    {
+      "archivo": "images/val/N2_C2_P5_V3_HB_2_f000216.jpg",
+      "arma": false,
+      "video": "N2_C2_P5_V3_HB_2",
+      "subject": "V3",
+      "category": "No_Gun",
+      "split": "val",
+      "score": 0.012750151567161083
+    },
+    {
+      "archivo": "images/val/N3_C2_P5_V3_HB_1_f000018.jpg",
+      "arma": false,
+      "video": "N3_C2_P5_V3_HB_1",
+      "subject": "V3",
+      "category": "No_Gun",
+      "split": "val",
+      "score": 0.010907821357250214
+    },
+    {
+      "archivo": "images/val/N3_C2_P5_V3_HB_1_f000066.jpg",
+      "arma": false,
+      "video": "N3_C2_P5_V3_HB_1",
+      "subject": "V3",
+      "category": "No_Gun",
+      "split": "val",
+      "score": 0.05668910592794418
+    },
+    {
+      "archivo": "images/val/N3_C2_P5_V3_HB_1_f000114.jpg",
+      "arma": false,
+      "video": "N3_C2_P5_V3_HB_1",
+      "subject": "V3",
+      "category": "No_Gun",
+      "split": "val",
+      "score": 0.07805715501308441
+    },
+    {
+      "archivo": "images/val/N3_C2_P5_V3_HB_1_f000162.jpg",
+      "arma": false,
+      "video": "N3_C2_P5_V3_HB_1",
+      "subject": "V3",
+      "category": "No_Gun",
+      "split": "val",
+      "score": 0.024820448830723763
+    },
+    {
+      "archivo": "images/val/N6_C2_P5_V3_HB_1_f000027.jpg",
+      "arma": false,
+      "video": "N6_C2_P5_V3_HB_1",
+      "subject": "V3",
+      "category": "No_Gun",
+      "split": "val",
+      "score": 0.011426975019276142
+    },
+    {
+      "archivo": "images/val/N6_C2_P5_V3_HB_1_f000099.jpg",
+      "arma": false,
+      "video": "N6_C2_P5_V3_HB_1",
+      "subject": "V3",
+      "category": "No_Gun",
+      "split": "val",
+      "score": 0.00998793076723814
+    },
+    {
+      "archivo": "images/val/N6_C2_P5_V3_HB_1_f000171.jpg",
+      "arma": false,
+      "video": "N6_C2_P5_V3_HB_1",
+      "subject": "V3",
+      "category": "No_Gun",
+      "split": "val",
+      "score": 0.09097902476787567
+    },
+    {
+      "archivo": "images/val/N6_C2_P5_V3_HB_1_f000243.jpg",
+      "arma": false,
+      "video": "N6_C2_P5_V3_HB_1",
+      "subject": "V3",
+      "category": "No_Gun",
+      "split": "val",
+      "score": 0.02414819411933422
+    },
+    {
+      "archivo": "images/val/N9_C2_P5_V3_HB_1_f000045.jpg",
+      "arma": false,
+      "video": "N9_C2_P5_V3_HB_1",
+      "subject": "V3",
+      "category": "No_Gun",
+      "split": "val",
+      "score": 0.011839261278510094
+    },
+    {
+      "archivo": "images/val/N9_C2_P5_V3_HB_1_f000165.jpg",
+      "arma": false,
+      "video": "N9_C2_P5_V3_HB_1",
+      "subject": "V3",
+      "category": "No_Gun",
+      "split": "val",
+      "score": 0.21879111230373383
+    },
+    {
+      "archivo": "images/val/N9_C2_P5_V3_HB_1_f000285.jpg",
+      "arma": false,
+      "video": "N9_C2_P5_V3_HB_1",
+      "subject": "V3",
+      "category": "No_Gun",
+      "split": "val",
+      "score": 0.011801013723015785
+    },
+    {
+      "archivo": "images/val/N9_C2_P5_V3_HB_1_f000405.jpg",
+      "arma": false,
+      "video": "N9_C2_P5_V3_HB_1",
+      "subject": "V3",
+      "category": "No_Gun",
+      "split": "val",
+      "score": 0.042759694159030914
+    },
+    {
+      "archivo": "images/val/PAW6_C2_P5_V3_HB_2_f000068.jpg",
+      "arma": true,
+      "video": "PAW6_C2_P5_V3_HB_2",
+      "subject": "V3",
+      "category": "Machine_Gun",
+      "split": "val",
+      "score": 0.08740696310997009
+    },
+    {
+      "archivo": "images/val/PAW6_C2_P5_V3_HB_2_f000171.jpg",
+      "arma": true,
+      "video": "PAW6_C2_P5_V3_HB_2",
+      "subject": "V3",
+      "category": "Machine_Gun",
+      "split": "val",
+      "score": 0.13193738460540771
+    },
+    {
+      "archivo": "images/val/PAW6_C2_P5_V3_HB_2_f000275.jpg",
+      "arma": true,
+      "video": "PAW6_C2_P5_V3_HB_2",
+      "subject": "V3",
+      "category": "Machine_Gun",
+      "split": "val",
+      "score": 0.02453586645424366
+    },
+    {
+      "archivo": "images/val/PAW6_C2_P5_V3_HB_2_f000378.jpg",
+      "arma": true,
+      "video": "PAW6_C2_P5_V3_HB_2",
+      "subject": "V3",
+      "category": "Machine_Gun",
+      "split": "val",
+      "score": 0.23244062066078186
+    },
+    {
+      "archivo": "images/val/PAW8_C2_P5_V3_HB_2_f000052.jpg",
+      "arma": true,
+      "video": "PAW8_C2_P5_V3_HB_2",
+      "subject": "V3",
+      "category": "Machine_Gun",
+      "split": "val",
+      "score": 0.19605161249637604
+    },
+    {
+      "archivo": "images/val/PAW8_C2_P5_V3_HB_2_f000160.jpg",
+      "arma": true,
+      "video": "PAW8_C2_P5_V3_HB_2",
+      "subject": "V3",
+      "category": "Machine_Gun",
+      "split": "val",
+      "score": 0.2286253273487091
+    },
+    {
+      "archivo": "images/val/PAW8_C2_P5_V3_HB_2_f000267.jpg",
+      "arma": true,
+      "video": "PAW8_C2_P5_V3_HB_2",
+      "subject": "V3",
+      "category": "Machine_Gun",
+      "split": "val",
+      "score": 0.10312741249799728
+    },
+    {
+      "archivo": "images/val/PAW8_C2_P5_V3_HB_2_f000375.jpg",
+      "arma": true,
+      "video": "PAW8_C2_P5_V3_HB_2",
+      "subject": "V3",
+      "category": "Machine_Gun",
+      "split": "val",
+      "score": 0.27835389971733093
+    },
+    {
+      "archivo": "images/val/PCW1_C2_P5_V3_HB_1_f000036.jpg",
+      "arma": true,
+      "video": "PCW1_C2_P5_V3_HB_1",
+      "subject": "V3",
+      "category": "Machine_Gun",
+      "split": "val",
+      "score": 0.10513205081224442
+    },
+    {
+      "archivo": "images/val/PCW1_C2_P5_V3_HB_1_f000098.jpg",
+      "arma": true,
+      "video": "PCW1_C2_P5_V3_HB_1",
+      "subject": "V3",
+      "category": "Machine_Gun",
+      "split": "val",
+      "score": 0.022516310214996338
+    },
+    {
+      "archivo": "images/val/PCW1_C2_P5_V3_HB_1_f000161.jpg",
+      "arma": true,
+      "video": "PCW1_C2_P5_V3_HB_1",
+      "subject": "V3",
+      "category": "Machine_Gun",
+      "split": "val",
+      "score": 0.014399833045899868
+    },
+    {
+      "archivo": "images/val/PCW1_C2_P5_V3_HB_1_f000223.jpg",
+      "arma": true,
+      "video": "PCW1_C2_P5_V3_HB_1",
+      "subject": "V3",
+      "category": "Machine_Gun",
+      "split": "val",
+      "score": 0.12632103264331818
+    },
+    {
+      "archivo": "images/val/PCW2_C2_P5_V3_HB_2_f000054.jpg",
+      "arma": true,
+      "video": "PCW2_C2_P5_V3_HB_2",
+      "subject": "V3",
+      "category": "Machine_Gun",
+      "split": "val",
+      "score": 0.02286832220852375
+    },
+    {
+      "archivo": "images/val/PCW2_C2_P5_V3_HB_2_f000120.jpg",
+      "arma": true,
+      "video": "PCW2_C2_P5_V3_HB_2",
+      "subject": "V3",
+      "category": "Machine_Gun",
+      "split": "val",
+      "score": 0.12912322580814362
+    },
+    {
+      "archivo": "images/val/PCW2_C2_P5_V3_HB_2_f000204.jpg",
+      "arma": true,
+      "video": "PCW2_C2_P5_V3_HB_2",
+      "subject": "V3",
+      "category": "Machine_Gun",
+      "split": "val",
+      "score": 0.0468122661113739
+    },
+    {
+      "archivo": "images/val/PCW2_C2_P5_V3_HB_2_f000277.jpg",
+      "arma": true,
+      "video": "PCW2_C2_P5_V3_HB_2",
+      "subject": "V3",
+      "category": "Machine_Gun",
+      "split": "val",
+      "score": 0.07865430414676666
+    },
+    {
+      "archivo": "images/val/PCW4_C2_P5_V3_HB_1_f000073.jpg",
+      "arma": true,
+      "video": "PCW4_C2_P5_V3_HB_1",
+      "subject": "V3",
+      "category": "Machine_Gun",
+      "split": "val",
+      "score": 0.00946682970970869
+    },
+    {
+      "archivo": "images/val/PCW4_C2_P5_V3_HB_1_f000161.jpg",
+      "arma": true,
+      "video": "PCW4_C2_P5_V3_HB_1",
+      "subject": "V3",
+      "category": "Machine_Gun",
+      "split": "val",
+      "score": 0.03620515763759613
+    },
+    {
+      "archivo": "images/val/PCW4_C2_P5_V3_HB_1_f000249.jpg",
+      "arma": true,
+      "video": "PCW4_C2_P5_V3_HB_1",
+      "subject": "V3",
+      "category": "Machine_Gun",
+      "split": "val",
+      "score": 0.014466209337115288
+    },
+    {
+      "archivo": "images/val/PCW4_C2_P5_V3_HB_1_f000337.jpg",
+      "arma": true,
+      "video": "PCW4_C2_P5_V3_HB_1",
+      "subject": "V3",
+      "category": "Machine_Gun",
+      "split": "val",
+      "score": 0.009662625379860401
+    },
+    {
+      "archivo": "images/val/PCW8_C2_P5_V3_HB_1_f000047.jpg",
+      "arma": true,
+      "video": "PCW8_C2_P5_V3_HB_1",
+      "subject": "V3",
+      "category": "Machine_Gun",
+      "split": "val",
+      "score": 0.009600955992937088
+    },
+    {
+      "archivo": "images/val/PCW8_C2_P5_V3_HB_1_f000115.jpg",
+      "arma": true,
+      "video": "PCW8_C2_P5_V3_HB_1",
+      "subject": "V3",
+      "category": "Machine_Gun",
+      "split": "val",
+      "score": 0.00958543922752142
+    },
+    {
+      "archivo": "images/val/PCW8_C2_P5_V3_HB_1_f000183.jpg",
+      "arma": true,
+      "video": "PCW8_C2_P5_V3_HB_1",
+      "subject": "V3",
+      "category": "Machine_Gun",
+      "split": "val",
+      "score": 0.016458146274089813
+    },
+    {
+      "archivo": "images/val/PCW8_C2_P5_V3_HB_1_f000251.jpg",
+      "arma": true,
+      "video": "PCW8_C2_P5_V3_HB_1",
+      "subject": "V3",
+      "category": "Machine_Gun",
+      "split": "val",
+      "score": 0.04576965048909187
+    }
+  ],
+  "test": [
+    {
+      "archivo": "images/test/N10_C2_P3_V2_HB_2_f000021.jpg",
+      "arma": false,
+      "video": "N10_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.04891468957066536
+    },
+    {
+      "archivo": "images/test/N10_C2_P3_V2_HB_2_f000077.jpg",
+      "arma": false,
+      "video": "N10_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.20381250977516174
+    },
+    {
+      "archivo": "images/test/N10_C2_P3_V2_HB_2_f000133.jpg",
+      "arma": false,
+      "video": "N10_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.019340600818395615
+    },
+    {
+      "archivo": "images/test/N10_C2_P3_V2_HB_2_f000189.jpg",
+      "arma": false,
+      "video": "N10_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.02094844914972782
+    },
+    {
+      "archivo": "images/test/N11_C2_P3_V2_HB_2_f000027.jpg",
+      "arma": false,
+      "video": "N11_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.028314553201198578
+    },
+    {
+      "archivo": "images/test/N11_C2_P3_V2_HB_2_f000099.jpg",
+      "arma": false,
+      "video": "N11_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.03834833577275276
+    },
+    {
+      "archivo": "images/test/N11_C2_P3_V2_HB_2_f000171.jpg",
+      "arma": false,
+      "video": "N11_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.0416768342256546
+    },
+    {
+      "archivo": "images/test/N11_C2_P3_V2_HB_2_f000243.jpg",
+      "arma": false,
+      "video": "N11_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.014289293438196182
+    },
+    {
+      "archivo": "images/test/N11_C2_P5_V4_HB_1_f000024.jpg",
+      "arma": false,
+      "video": "N11_C2_P5_V4_HB_1",
+      "subject": "V4",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.017323538661003113
+    },
+    {
+      "archivo": "images/test/N11_C2_P5_V4_HB_1_f000088.jpg",
+      "arma": false,
+      "video": "N11_C2_P5_V4_HB_1",
+      "subject": "V4",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.011076285503804684
+    },
+    {
+      "archivo": "images/test/N11_C2_P5_V4_HB_1_f000152.jpg",
+      "arma": false,
+      "video": "N11_C2_P5_V4_HB_1",
+      "subject": "V4",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.1416088193655014
+    },
+    {
+      "archivo": "images/test/N11_C2_P5_V4_HB_1_f000216.jpg",
+      "arma": false,
+      "video": "N11_C2_P5_V4_HB_1",
+      "subject": "V4",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.024938693270087242
+    },
+    {
+      "archivo": "images/test/N3_C2_P3_V2_HB_1_f000021.jpg",
+      "arma": false,
+      "video": "N3_C2_P3_V2_HB_1",
+      "subject": "V2",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.0230087973177433
+    },
+    {
+      "archivo": "images/test/N3_C2_P3_V2_HB_1_f000077.jpg",
+      "arma": false,
+      "video": "N3_C2_P3_V2_HB_1",
+      "subject": "V2",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.03741314262151718
+    },
+    {
+      "archivo": "images/test/N3_C2_P3_V2_HB_1_f000133.jpg",
+      "arma": false,
+      "video": "N3_C2_P3_V2_HB_1",
+      "subject": "V2",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.046732138842344284
+    },
+    {
+      "archivo": "images/test/N3_C2_P3_V2_HB_1_f000189.jpg",
+      "arma": false,
+      "video": "N3_C2_P3_V2_HB_1",
+      "subject": "V2",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.045074690133333206
+    },
+    {
+      "archivo": "images/test/N5_C2_P5_V2_HB_1_f000027.jpg",
+      "arma": false,
+      "video": "N5_C2_P5_V2_HB_1",
+      "subject": "V2",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.015692604705691338
+    },
+    {
+      "archivo": "images/test/N5_C2_P5_V2_HB_1_f000099.jpg",
+      "arma": false,
+      "video": "N5_C2_P5_V2_HB_1",
+      "subject": "V2",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.010288281366229057
+    },
+    {
+      "archivo": "images/test/N5_C2_P5_V2_HB_1_f000171.jpg",
+      "arma": false,
+      "video": "N5_C2_P5_V2_HB_1",
+      "subject": "V2",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.09018008410930634
+    },
+    {
+      "archivo": "images/test/N5_C2_P5_V2_HB_1_f000243.jpg",
+      "arma": false,
+      "video": "N5_C2_P5_V2_HB_1",
+      "subject": "V2",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.013580124825239182
+    },
+    {
+      "archivo": "images/test/N5_C2_P5_V4_HB_2_f000027.jpg",
+      "arma": false,
+      "video": "N5_C2_P5_V4_HB_2",
+      "subject": "V4",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.011588849127292633
+    },
+    {
+      "archivo": "images/test/N5_C2_P5_V4_HB_2_f000099.jpg",
+      "arma": false,
+      "video": "N5_C2_P5_V4_HB_2",
+      "subject": "V4",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.025583453476428986
+    },
+    {
+      "archivo": "images/test/N5_C2_P5_V4_HB_2_f000171.jpg",
+      "arma": false,
+      "video": "N5_C2_P5_V4_HB_2",
+      "subject": "V4",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.021542830392718315
+    },
+    {
+      "archivo": "images/test/N5_C2_P5_V4_HB_2_f000243.jpg",
+      "arma": false,
+      "video": "N5_C2_P5_V4_HB_2",
+      "subject": "V4",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.04299997165799141
+    },
+    {
+      "archivo": "images/test/N7_C2_P5_V4_HB_1_f000030.jpg",
+      "arma": false,
+      "video": "N7_C2_P5_V4_HB_1",
+      "subject": "V4",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.010474744252860546
+    },
+    {
+      "archivo": "images/test/N7_C2_P5_V4_HB_1_f000110.jpg",
+      "arma": false,
+      "video": "N7_C2_P5_V4_HB_1",
+      "subject": "V4",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.025007622316479683
+    },
+    {
+      "archivo": "images/test/N7_C2_P5_V4_HB_1_f000190.jpg",
+      "arma": false,
+      "video": "N7_C2_P5_V4_HB_1",
+      "subject": "V4",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.245164692401886
+    },
+    {
+      "archivo": "images/test/N7_C2_P5_V4_HB_1_f000270.jpg",
+      "arma": false,
+      "video": "N7_C2_P5_V4_HB_1",
+      "subject": "V4",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.019011111930012703
+    },
+    {
+      "archivo": "images/test/N8_C2_P3_V2_HB_1_f000027.jpg",
+      "arma": false,
+      "video": "N8_C2_P3_V2_HB_1",
+      "subject": "V2",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.022039122879505157
+    },
+    {
+      "archivo": "images/test/N8_C2_P3_V2_HB_1_f000099.jpg",
+      "arma": false,
+      "video": "N8_C2_P3_V2_HB_1",
+      "subject": "V2",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.03851436823606491
+    },
+    {
+      "archivo": "images/test/N8_C2_P3_V2_HB_1_f000171.jpg",
+      "arma": false,
+      "video": "N8_C2_P3_V2_HB_1",
+      "subject": "V2",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.10982636362314224
+    },
+    {
+      "archivo": "images/test/N8_C2_P3_V2_HB_1_f000243.jpg",
+      "arma": false,
+      "video": "N8_C2_P3_V2_HB_1",
+      "subject": "V2",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.049427736550569534
+    },
+    {
+      "archivo": "images/test/N8_C2_P5_V4_HB_1_f000030.jpg",
+      "arma": false,
+      "video": "N8_C2_P5_V4_HB_1",
+      "subject": "V4",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.011231166310608387
+    },
+    {
+      "archivo": "images/test/N8_C2_P5_V4_HB_1_f000110.jpg",
+      "arma": false,
+      "video": "N8_C2_P5_V4_HB_1",
+      "subject": "V4",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.011979449540376663
+    },
+    {
+      "archivo": "images/test/N8_C2_P5_V4_HB_1_f000190.jpg",
+      "arma": false,
+      "video": "N8_C2_P5_V4_HB_1",
+      "subject": "V4",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.06999648362398148
+    },
+    {
+      "archivo": "images/test/N8_C2_P5_V4_HB_1_f000270.jpg",
+      "arma": false,
+      "video": "N8_C2_P5_V4_HB_1",
+      "subject": "V4",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.011806659400463104
+    },
+    {
+      "archivo": "images/test/N9_C2_P5_V2_HB_1_f000033.jpg",
+      "arma": false,
+      "video": "N9_C2_P5_V2_HB_1",
+      "subject": "V2",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.024137742817401886
+    },
+    {
+      "archivo": "images/test/N9_C2_P5_V2_HB_1_f000121.jpg",
+      "arma": false,
+      "video": "N9_C2_P5_V2_HB_1",
+      "subject": "V2",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.15938062965869904
+    },
+    {
+      "archivo": "images/test/N9_C2_P5_V2_HB_1_f000209.jpg",
+      "arma": false,
+      "video": "N9_C2_P5_V2_HB_1",
+      "subject": "V2",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.12135543674230576
+    },
+    {
+      "archivo": "images/test/N9_C2_P5_V2_HB_1_f000297.jpg",
+      "arma": false,
+      "video": "N9_C2_P5_V2_HB_1",
+      "subject": "V2",
+      "category": "No_Gun",
+      "split": "test",
+      "score": 0.023169150575995445
+    },
+    {
+      "archivo": "images/test/PAH1_C2_P5_V2_HB_4_f000043.jpg",
+      "arma": true,
+      "video": "PAH1_C2_P5_V2_HB_4",
+      "subject": "V2",
+      "category": "Handgun",
+      "split": "test",
+      "score": 0.13733027875423431
+    },
+    {
+      "archivo": "images/test/PAH1_C2_P5_V2_HB_4_f000097.jpg",
+      "arma": true,
+      "video": "PAH1_C2_P5_V2_HB_4",
+      "subject": "V2",
+      "category": "Handgun",
+      "split": "test",
+      "score": 0.598315417766571
+    },
+    {
+      "archivo": "images/test/PAH1_C2_P5_V2_HB_4_f000175.jpg",
+      "arma": true,
+      "video": "PAH1_C2_P5_V2_HB_4",
+      "subject": "V2",
+      "category": "Handgun",
+      "split": "test",
+      "score": 0.1406169831752777
+    },
+    {
+      "archivo": "images/test/PAH1_C2_P5_V2_HB_4_f000229.jpg",
+      "arma": true,
+      "video": "PAH1_C2_P5_V2_HB_4",
+      "subject": "V2",
+      "category": "Handgun",
+      "split": "test",
+      "score": 0.14639462530612946
+    },
+    {
+      "archivo": "images/test/PAH2_C2_P3_V2_HB_2_f000069.jpg",
+      "arma": true,
+      "video": "PAH2_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Handgun",
+      "split": "test",
+      "score": 0.41998523473739624
+    },
+    {
+      "archivo": "images/test/PAH2_C2_P3_V2_HB_2_f000128.jpg",
+      "arma": true,
+      "video": "PAH2_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Handgun",
+      "split": "test",
+      "score": 0.1293768435716629
+    },
+    {
+      "archivo": "images/test/PAH2_C2_P3_V2_HB_2_f000187.jpg",
+      "arma": true,
+      "video": "PAH2_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Handgun",
+      "split": "test",
+      "score": 0.04725314676761627
+    },
+    {
+      "archivo": "images/test/PAH2_C2_P3_V2_HB_2_f000246.jpg",
+      "arma": true,
+      "video": "PAH2_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Handgun",
+      "split": "test",
+      "score": 0.009381810203194618
+    },
+    {
+      "archivo": "images/test/PAH3_C2_P5_V2_HB_2_f000051.jpg",
+      "arma": true,
+      "video": "PAH3_C2_P5_V2_HB_2",
+      "subject": "V2",
+      "category": "Handgun",
+      "split": "test",
+      "score": 0.010844478383660316
+    },
+    {
+      "archivo": "images/test/PAH3_C2_P5_V2_HB_2_f000116.jpg",
+      "arma": true,
+      "video": "PAH3_C2_P5_V2_HB_2",
+      "subject": "V2",
+      "category": "Handgun",
+      "split": "test",
+      "score": 0.36650726199150085
+    },
+    {
+      "archivo": "images/test/PAH3_C2_P5_V2_HB_2_f000182.jpg",
+      "arma": true,
+      "video": "PAH3_C2_P5_V2_HB_2",
+      "subject": "V2",
+      "category": "Handgun",
+      "split": "test",
+      "score": 0.047661036252975464
+    },
+    {
+      "archivo": "images/test/PAH3_C2_P5_V2_HB_2_f000247.jpg",
+      "arma": true,
+      "video": "PAH3_C2_P5_V2_HB_2",
+      "subject": "V2",
+      "category": "Handgun",
+      "split": "test",
+      "score": 0.026802577078342438
+    },
+    {
+      "archivo": "images/test/PAH7_C2_P3_V2_HB_1_f000049.jpg",
+      "arma": true,
+      "video": "PAH7_C2_P3_V2_HB_1",
+      "subject": "V2",
+      "category": "Handgun",
+      "split": "test",
+      "score": 0.18458306789398193
+    },
+    {
+      "archivo": "images/test/PAH7_C2_P3_V2_HB_1_f000110.jpg",
+      "arma": true,
+      "video": "PAH7_C2_P3_V2_HB_1",
+      "subject": "V2",
+      "category": "Handgun",
+      "split": "test",
+      "score": 0.03739102557301521
+    },
+    {
+      "archivo": "images/test/PAH7_C2_P3_V2_HB_1_f000171.jpg",
+      "arma": true,
+      "video": "PAH7_C2_P3_V2_HB_1",
+      "subject": "V2",
+      "category": "Handgun",
+      "split": "test",
+      "score": 0.034581687301397324
+    },
+    {
+      "archivo": "images/test/PAH7_C2_P3_V2_HB_1_f000232.jpg",
+      "arma": true,
+      "video": "PAH7_C2_P3_V2_HB_1",
+      "subject": "V2",
+      "category": "Handgun",
+      "split": "test",
+      "score": 0.21978354454040527
+    },
+    {
+      "archivo": "images/test/PAH8_C2_P3_V2_HB_1_f000055.jpg",
+      "arma": true,
+      "video": "PAH8_C2_P3_V2_HB_1",
+      "subject": "V2",
+      "category": "Handgun",
+      "split": "test",
+      "score": 0.02182849682867527
+    },
+    {
+      "archivo": "images/test/PAH8_C2_P3_V2_HB_1_f000111.jpg",
+      "arma": true,
+      "video": "PAH8_C2_P3_V2_HB_1",
+      "subject": "V2",
+      "category": "Handgun",
+      "split": "test",
+      "score": 0.16098156571388245
+    },
+    {
+      "archivo": "images/test/PAH8_C2_P3_V2_HB_1_f000167.jpg",
+      "arma": true,
+      "video": "PAH8_C2_P3_V2_HB_1",
+      "subject": "V2",
+      "category": "Handgun",
+      "split": "test",
+      "score": 0.014890756458044052
+    },
+    {
+      "archivo": "images/test/PAH8_C2_P3_V2_HB_1_f000252.jpg",
+      "arma": true,
+      "video": "PAH8_C2_P3_V2_HB_1",
+      "subject": "V2",
+      "category": "Handgun",
+      "split": "test",
+      "score": 0.3092464208602905
+    },
+    {
+      "archivo": "images/test/PAW1_C2_P3_V2_HB_2_f000056.jpg",
+      "arma": true,
+      "video": "PAW1_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.21188107132911682
+    },
+    {
+      "archivo": "images/test/PAW1_C2_P3_V2_HB_2_f000115.jpg",
+      "arma": true,
+      "video": "PAW1_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.25451186299324036
+    },
+    {
+      "archivo": "images/test/PAW1_C2_P3_V2_HB_2_f000175.jpg",
+      "arma": true,
+      "video": "PAW1_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.34459084272384644
+    },
+    {
+      "archivo": "images/test/PAW1_C2_P3_V2_HB_2_f000234.jpg",
+      "arma": true,
+      "video": "PAW1_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.04312273859977722
+    },
+    {
+      "archivo": "images/test/PAW4_C2_P5_V4_HB_2_f000079.jpg",
+      "arma": true,
+      "video": "PAW4_C2_P5_V4_HB_2",
+      "subject": "V4",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.014153151772916317
+    },
+    {
+      "archivo": "images/test/PAW4_C2_P5_V4_HB_2_f000150.jpg",
+      "arma": true,
+      "video": "PAW4_C2_P5_V4_HB_2",
+      "subject": "V4",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.04592777043581009
+    },
+    {
+      "archivo": "images/test/PAW4_C2_P5_V4_HB_2_f000222.jpg",
+      "arma": true,
+      "video": "PAW4_C2_P5_V4_HB_2",
+      "subject": "V4",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.20443037152290344
+    },
+    {
+      "archivo": "images/test/PAW4_C2_P5_V4_HB_2_f000293.jpg",
+      "arma": true,
+      "video": "PAW4_C2_P5_V4_HB_2",
+      "subject": "V4",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.01761862076818943
+    },
+    {
+      "archivo": "images/test/PAW6_C2_P3_V2_HB_2_f000079.jpg",
+      "arma": true,
+      "video": "PAW6_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.3253704309463501
+    },
+    {
+      "archivo": "images/test/PAW6_C2_P3_V2_HB_2_f000139.jpg",
+      "arma": true,
+      "video": "PAW6_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.1448604166507721
+    },
+    {
+      "archivo": "images/test/PAW6_C2_P3_V2_HB_2_f000200.jpg",
+      "arma": true,
+      "video": "PAW6_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.1680946797132492
+    },
+    {
+      "archivo": "images/test/PAW6_C2_P3_V2_HB_2_f000260.jpg",
+      "arma": true,
+      "video": "PAW6_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.039109621196985245
+    },
+    {
+      "archivo": "images/test/PAW6_C2_P5_V4_HB_1_f000046.jpg",
+      "arma": true,
+      "video": "PAW6_C2_P5_V4_HB_1",
+      "subject": "V4",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.20498551428318024
+    },
+    {
+      "archivo": "images/test/PAW6_C2_P5_V4_HB_1_f000138.jpg",
+      "arma": true,
+      "video": "PAW6_C2_P5_V4_HB_1",
+      "subject": "V4",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.0328592024743557
+    },
+    {
+      "archivo": "images/test/PAW6_C2_P5_V4_HB_1_f000231.jpg",
+      "arma": true,
+      "video": "PAW6_C2_P5_V4_HB_1",
+      "subject": "V4",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.04166148975491524
+    },
+    {
+      "archivo": "images/test/PAW6_C2_P5_V4_HB_1_f000323.jpg",
+      "arma": true,
+      "video": "PAW6_C2_P5_V4_HB_1",
+      "subject": "V4",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.014257626608014107
+    },
+    {
+      "archivo": "images/test/PAW8_C2_P3_V2_HB_1_f000084.jpg",
+      "arma": true,
+      "video": "PAW8_C2_P3_V2_HB_1",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.2956432104110718
+    },
+    {
+      "archivo": "images/test/PAW8_C2_P3_V2_HB_1_f000151.jpg",
+      "arma": true,
+      "video": "PAW8_C2_P3_V2_HB_1",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.28294023871421814
+    },
+    {
+      "archivo": "images/test/PAW8_C2_P3_V2_HB_1_f000217.jpg",
+      "arma": true,
+      "video": "PAW8_C2_P3_V2_HB_1",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.17408542335033417
+    },
+    {
+      "archivo": "images/test/PAW8_C2_P3_V2_HB_1_f000284.jpg",
+      "arma": true,
+      "video": "PAW8_C2_P3_V2_HB_1",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.024197924882173538
+    },
+    {
+      "archivo": "images/test/PCH1_C2_P3_V2_HB_3_f000075.jpg",
+      "arma": true,
+      "video": "PCH1_C2_P3_V2_HB_3",
+      "subject": "V2",
+      "category": "Handgun",
+      "split": "test",
+      "score": 0.01248722430318594
+    },
+    {
+      "archivo": "images/test/PCH1_C2_P3_V2_HB_3_f000123.jpg",
+      "arma": true,
+      "video": "PCH1_C2_P3_V2_HB_3",
+      "subject": "V2",
+      "category": "Handgun",
+      "split": "test",
+      "score": 0.2740958034992218
+    },
+    {
+      "archivo": "images/test/PCH1_C2_P3_V2_HB_3_f000175.jpg",
+      "arma": true,
+      "video": "PCH1_C2_P3_V2_HB_3",
+      "subject": "V2",
+      "category": "Handgun",
+      "split": "test",
+      "score": 0.14541275799274445
+    },
+    {
+      "archivo": "images/test/PCH1_C2_P3_V2_HB_3_f000221.jpg",
+      "arma": true,
+      "video": "PCH1_C2_P3_V2_HB_3",
+      "subject": "V2",
+      "category": "Handgun",
+      "split": "test",
+      "score": 0.12987862527370453
+    },
+    {
+      "archivo": "images/test/PCW1_C2_P3_V2_HB_2_f000066.jpg",
+      "arma": true,
+      "video": "PCW1_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.16955046355724335
+    },
+    {
+      "archivo": "images/test/PCW1_C2_P3_V2_HB_2_f000121.jpg",
+      "arma": true,
+      "video": "PCW1_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.2919761538505554
+    },
+    {
+      "archivo": "images/test/PCW1_C2_P3_V2_HB_2_f000177.jpg",
+      "arma": true,
+      "video": "PCW1_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.19940152764320374
+    },
+    {
+      "archivo": "images/test/PCW1_C2_P3_V2_HB_2_f000232.jpg",
+      "arma": true,
+      "video": "PCW1_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.0570860281586647
+    },
+    {
+      "archivo": "images/test/PCW2_C2_P3_V2_HB_2_f000058.jpg",
+      "arma": true,
+      "video": "PCW2_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.1105782687664032
+    },
+    {
+      "archivo": "images/test/PCW2_C2_P3_V2_HB_2_f000113.jpg",
+      "arma": true,
+      "video": "PCW2_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.17606863379478455
+    },
+    {
+      "archivo": "images/test/PCW2_C2_P3_V2_HB_2_f000168.jpg",
+      "arma": true,
+      "video": "PCW2_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.05912464112043381
+    },
+    {
+      "archivo": "images/test/PCW2_C2_P3_V2_HB_2_f000223.jpg",
+      "arma": true,
+      "video": "PCW2_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.03137033432722092
+    },
+    {
+      "archivo": "images/test/PCW4_C2_P5_V4_HB_2_f000054.jpg",
+      "arma": true,
+      "video": "PCW4_C2_P5_V4_HB_2",
+      "subject": "V4",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.01759101077914238
+    },
+    {
+      "archivo": "images/test/PCW4_C2_P5_V4_HB_2_f000125.jpg",
+      "arma": true,
+      "video": "PCW4_C2_P5_V4_HB_2",
+      "subject": "V4",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.05273238196969032
+    },
+    {
+      "archivo": "images/test/PCW4_C2_P5_V4_HB_2_f000196.jpg",
+      "arma": true,
+      "video": "PCW4_C2_P5_V4_HB_2",
+      "subject": "V4",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.018281685188412666
+    },
+    {
+      "archivo": "images/test/PCW4_C2_P5_V4_HB_2_f000267.jpg",
+      "arma": true,
+      "video": "PCW4_C2_P5_V4_HB_2",
+      "subject": "V4",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.0768456757068634
+    },
+    {
+      "archivo": "images/test/PCW7_C2_P3_V2_HB_2_f000048.jpg",
+      "arma": true,
+      "video": "PCW7_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.3050001561641693
+    },
+    {
+      "archivo": "images/test/PCW7_C2_P3_V2_HB_2_f000105.jpg",
+      "arma": true,
+      "video": "PCW7_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.19783176481723785
+    },
+    {
+      "archivo": "images/test/PCW7_C2_P3_V2_HB_2_f000162.jpg",
+      "arma": true,
+      "video": "PCW7_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.13674849271774292
+    },
+    {
+      "archivo": "images/test/PCW7_C2_P3_V2_HB_2_f000219.jpg",
+      "arma": true,
+      "video": "PCW7_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.029791928827762604
+    },
+    {
+      "archivo": "images/test/PCW8_C2_P5_V4_HB_1_f000053.jpg",
+      "arma": true,
+      "video": "PCW8_C2_P5_V4_HB_1",
+      "subject": "V4",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.009335366077721119
+    },
+    {
+      "archivo": "images/test/PCW8_C2_P5_V4_HB_1_f000112.jpg",
+      "arma": true,
+      "video": "PCW8_C2_P5_V4_HB_1",
+      "subject": "V4",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.0225790124386549
+    },
+    {
+      "archivo": "images/test/PCW8_C2_P5_V4_HB_1_f000171.jpg",
+      "arma": true,
+      "video": "PCW8_C2_P5_V4_HB_1",
+      "subject": "V4",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.020455436781048775
+    },
+    {
+      "archivo": "images/test/PCW8_C2_P5_V4_HB_1_f000230.jpg",
+      "arma": true,
+      "video": "PCW8_C2_P5_V4_HB_1",
+      "subject": "V4",
+      "category": "Machine_Gun",
+      "split": "test",
+      "score": 0.012715115211904049
+    }
+  ],
+  "test_grabaciones": [
+    {
+      "video": "N10_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "No_Gun",
+      "arma": false,
+      "score": 0.20381250977516174,
+      "n": 4
+    },
+    {
+      "video": "N11_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "No_Gun",
+      "arma": false,
+      "score": 0.0416768342256546,
+      "n": 4
+    },
+    {
+      "video": "N11_C2_P5_V4_HB_1",
+      "subject": "V4",
+      "category": "No_Gun",
+      "arma": false,
+      "score": 0.1416088193655014,
+      "n": 4
+    },
+    {
+      "video": "N3_C2_P3_V2_HB_1",
+      "subject": "V2",
+      "category": "No_Gun",
+      "arma": false,
+      "score": 0.046732138842344284,
+      "n": 4
+    },
+    {
+      "video": "N5_C2_P5_V2_HB_1",
+      "subject": "V2",
+      "category": "No_Gun",
+      "arma": false,
+      "score": 0.09018008410930634,
+      "n": 4
+    },
+    {
+      "video": "N5_C2_P5_V4_HB_2",
+      "subject": "V4",
+      "category": "No_Gun",
+      "arma": false,
+      "score": 0.04299997165799141,
+      "n": 4
+    },
+    {
+      "video": "N7_C2_P5_V4_HB_1",
+      "subject": "V4",
+      "category": "No_Gun",
+      "arma": false,
+      "score": 0.245164692401886,
+      "n": 4
+    },
+    {
+      "video": "N8_C2_P3_V2_HB_1",
+      "subject": "V2",
+      "category": "No_Gun",
+      "arma": false,
+      "score": 0.10982636362314224,
+      "n": 4
+    },
+    {
+      "video": "N8_C2_P5_V4_HB_1",
+      "subject": "V4",
+      "category": "No_Gun",
+      "arma": false,
+      "score": 0.06999648362398148,
+      "n": 4
+    },
+    {
+      "video": "N9_C2_P5_V2_HB_1",
+      "subject": "V2",
+      "category": "No_Gun",
+      "arma": false,
+      "score": 0.15938062965869904,
+      "n": 4
+    },
+    {
+      "video": "PAH1_C2_P5_V2_HB_4",
+      "subject": "V2",
+      "category": "Handgun",
+      "arma": true,
+      "score": 0.598315417766571,
+      "n": 4
+    },
+    {
+      "video": "PAH2_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Handgun",
+      "arma": true,
+      "score": 0.41998523473739624,
+      "n": 4
+    },
+    {
+      "video": "PAH3_C2_P5_V2_HB_2",
+      "subject": "V2",
+      "category": "Handgun",
+      "arma": true,
+      "score": 0.36650726199150085,
+      "n": 4
+    },
+    {
+      "video": "PAH7_C2_P3_V2_HB_1",
+      "subject": "V2",
+      "category": "Handgun",
+      "arma": true,
+      "score": 0.21978354454040527,
+      "n": 4
+    },
+    {
+      "video": "PAH8_C2_P3_V2_HB_1",
+      "subject": "V2",
+      "category": "Handgun",
+      "arma": true,
+      "score": 0.3092464208602905,
+      "n": 4
+    },
+    {
+      "video": "PAW1_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "arma": true,
+      "score": 0.34459084272384644,
+      "n": 4
+    },
+    {
+      "video": "PAW4_C2_P5_V4_HB_2",
+      "subject": "V4",
+      "category": "Machine_Gun",
+      "arma": true,
+      "score": 0.20443037152290344,
+      "n": 4
+    },
+    {
+      "video": "PAW6_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "arma": true,
+      "score": 0.3253704309463501,
+      "n": 4
+    },
+    {
+      "video": "PAW6_C2_P5_V4_HB_1",
+      "subject": "V4",
+      "category": "Machine_Gun",
+      "arma": true,
+      "score": 0.20498551428318024,
+      "n": 4
+    },
+    {
+      "video": "PAW8_C2_P3_V2_HB_1",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "arma": true,
+      "score": 0.2956432104110718,
+      "n": 4
+    },
+    {
+      "video": "PCH1_C2_P3_V2_HB_3",
+      "subject": "V2",
+      "category": "Handgun",
+      "arma": true,
+      "score": 0.2740958034992218,
+      "n": 4
+    },
+    {
+      "video": "PCW1_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "arma": true,
+      "score": 0.2919761538505554,
+      "n": 4
+    },
+    {
+      "video": "PCW2_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "arma": true,
+      "score": 0.17606863379478455,
+      "n": 4
+    },
+    {
+      "video": "PCW4_C2_P5_V4_HB_2",
+      "subject": "V4",
+      "category": "Machine_Gun",
+      "arma": true,
+      "score": 0.0768456757068634,
+      "n": 4
+    },
+    {
+      "video": "PCW7_C2_P3_V2_HB_2",
+      "subject": "V2",
+      "category": "Machine_Gun",
+      "arma": true,
+      "score": 0.3050001561641693,
+      "n": 4
+    },
+    {
+      "video": "PCW8_C2_P5_V4_HB_1",
+      "subject": "V4",
+      "category": "Machine_Gun",
+      "arma": true,
+      "score": 0.0225790124386549,
+      "n": 4
+    }
+  ]
+}

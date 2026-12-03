@@ -1,0 +1,4520 @@
+[
+  {
+    "archivo": "casual_000.wav",
+    "categoria": "casual",
+    "clase": 0,
+    "duracion_s": 2.5941875,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 2.5941875,
+        "score": 0.01886458704286379,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "casual_006.wav",
+    "categoria": "casual",
+    "clase": 0,
+    "duracion_s": 7.737875,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 3.2396206338307964e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.0005301786862169291,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.0021260369134139395,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.007742293565852384,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.737875,
+        "fin_s": 7.737875,
+        "score": 0.006311794555004934,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "casual_009.wav",
+    "categoria": "casual",
+    "clase": 0,
+    "duracion_s": 9.7160625,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.00012107565032750066,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.00018686658839321414,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.00031434645031471213,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.0012564061661273782,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 0.004375042647740946,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 0.052712763738029245,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.7160625,
+        "fin_s": 9.7160625,
+        "score": 0.08552313493758364,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "casual_015.wav",
+    "categoria": "casual",
+    "clase": 0,
+    "duracion_s": 3.7151875,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 3.7151875,
+        "score": 0.18649124333236136,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "casual_020.wav",
+    "categoria": "casual",
+    "clase": 0,
+    "duracion_s": 11.7493125,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 3.603403400356298e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 5.806506015407443e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 3.8814893361318274e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 7.503495300064582e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 0.0008530257819955073,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 0.0017130461628514708,
+        "alarma": false
+      },
+      {
+        "inicio_s": 6.0,
+        "fin_s": 10.0,
+        "score": 0.0012897946567214209,
+        "alarma": false
+      },
+      {
+        "inicio_s": 7.0,
+        "fin_s": 11.0,
+        "score": 0.0012955689947405744,
+        "alarma": false
+      },
+      {
+        "inicio_s": 7.7493125,
+        "fin_s": 11.7493125,
+        "score": 0.001116216196117357,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "casual_027.wav",
+    "categoria": "casual",
+    "clase": 0,
+    "duracion_s": 15.557375,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.024241197847042623,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.03714984244905849,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.05552117655673998,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.06764378291943896,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 0.11170451903698912,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 0.03150277701837926,
+        "alarma": false
+      },
+      {
+        "inicio_s": 6.0,
+        "fin_s": 10.0,
+        "score": 0.007193447023335131,
+        "alarma": false
+      },
+      {
+        "inicio_s": 7.0,
+        "fin_s": 11.0,
+        "score": 0.001264270860928387,
+        "alarma": false
+      },
+      {
+        "inicio_s": 8.0,
+        "fin_s": 12.0,
+        "score": 0.0011394131230991228,
+        "alarma": false
+      },
+      {
+        "inicio_s": 9.0,
+        "fin_s": 13.0,
+        "score": 0.0030696389055254398,
+        "alarma": false
+      },
+      {
+        "inicio_s": 10.0,
+        "fin_s": 14.0,
+        "score": 0.0014872745366371184,
+        "alarma": false
+      },
+      {
+        "inicio_s": 11.0,
+        "fin_s": 15.0,
+        "score": 0.004123450458436155,
+        "alarma": false
+      },
+      {
+        "inicio_s": 11.557375,
+        "fin_s": 15.557375,
+        "score": 0.0061925320630032655,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "casual_031.wav",
+    "categoria": "casual",
+    "clase": 0,
+    "duracion_s": 13.5604375,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.0003157662534298209,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.00011921231514418505,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 6.401992275262271e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 6.267617415575111e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 3.066360593292498e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 4.713818899932029e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 6.0,
+        "fin_s": 10.0,
+        "score": 1.8760947230767854e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 7.0,
+        "fin_s": 11.0,
+        "score": 3.1441505689292855e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 8.0,
+        "fin_s": 12.0,
+        "score": 1.3677636387535393e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 9.0,
+        "fin_s": 13.0,
+        "score": 0.00012253142391877795,
+        "alarma": false
+      },
+      {
+        "inicio_s": 9.5604375,
+        "fin_s": 13.5604375,
+        "score": 0.000549366810585042,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "casual_035.wav",
+    "categoria": "casual",
+    "clase": 0,
+    "duracion_s": 18.9475,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.18897779141168008,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.1713646399613914,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.16985045165880516,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.25258277891432734,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 0.2982595582501134,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 0.3482875670700912,
+        "alarma": false
+      },
+      {
+        "inicio_s": 6.0,
+        "fin_s": 10.0,
+        "score": 0.2096943746772802,
+        "alarma": false
+      },
+      {
+        "inicio_s": 7.0,
+        "fin_s": 11.0,
+        "score": 0.07261384495942257,
+        "alarma": false
+      },
+      {
+        "inicio_s": 8.0,
+        "fin_s": 12.0,
+        "score": 0.034820935264628504,
+        "alarma": false
+      },
+      {
+        "inicio_s": 9.0,
+        "fin_s": 13.0,
+        "score": 0.05532564782206764,
+        "alarma": false
+      },
+      {
+        "inicio_s": 10.0,
+        "fin_s": 14.0,
+        "score": 0.2795571668563468,
+        "alarma": false
+      },
+      {
+        "inicio_s": 11.0,
+        "fin_s": 15.0,
+        "score": 0.4845946253525824,
+        "alarma": false
+      },
+      {
+        "inicio_s": 12.0,
+        "fin_s": 16.0,
+        "score": 0.39383155048059,
+        "alarma": false
+      },
+      {
+        "inicio_s": 13.0,
+        "fin_s": 17.0,
+        "score": 0.5317958878227561,
+        "alarma": false
+      },
+      {
+        "inicio_s": 14.0,
+        "fin_s": 18.0,
+        "score": 0.5666756523748924,
+        "alarma": false
+      },
+      {
+        "inicio_s": 14.9475,
+        "fin_s": 18.9475,
+        "score": 0.5846278575560426,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "casual_038.wav",
+    "categoria": "casual",
+    "clase": 0,
+    "duracion_s": 4.6,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.007174242267997907,
+        "alarma": false
+      },
+      {
+        "inicio_s": 0.6,
+        "fin_s": 4.6,
+        "score": 0.006144864300807853,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "casual_044.wav",
+    "categoria": "casual",
+    "clase": 0,
+    "duracion_s": 9.72875,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.135015679052287,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.06783435539859971,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.017735460566763072,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.011905863352211315,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 0.01106453261549563,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 0.009577175851750675,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.72875,
+        "fin_s": 9.72875,
+        "score": 0.017124633628540685,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "casual_047.wav",
+    "categoria": "casual",
+    "clase": 0,
+    "duracion_s": 9.45,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.16710788206975083,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.050102891432757556,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.05115323073454706,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.09335325633511674,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 0.13409877978491636,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 0.8886036016402756,
+        "alarma": true
+      },
+      {
+        "inicio_s": 5.45,
+        "fin_s": 9.45,
+        "score": 0.955048611232081,
+        "alarma": true
+      }
+    ],
+    "alarma_ventanas": true,
+    "episodios": [
+      [
+        9.0,
+        9.45
+      ]
+    ]
+  },
+  {
+    "archivo": "casual_054.wav",
+    "categoria": "casual",
+    "clase": 0,
+    "duracion_s": 10.4325,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.02805200189329374,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.024733223503080715,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.05568464942543442,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.06874436517680721,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 0.14485531478237113,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 0.18475346206912852,
+        "alarma": false
+      },
+      {
+        "inicio_s": 6.0,
+        "fin_s": 10.0,
+        "score": 0.011114858518389451,
+        "alarma": false
+      },
+      {
+        "inicio_s": 6.4325,
+        "fin_s": 10.4325,
+        "score": 0.00881754961009625,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "casual_059.wav",
+    "categoria": "casual",
+    "clase": 0,
+    "duracion_s": 11.046375,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.0002507852305062147,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.00023876060575786062,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.0001950626236454588,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.0003165602536419779,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 0.0005128401474772041,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 0.0003840608713854661,
+        "alarma": false
+      },
+      {
+        "inicio_s": 6.0,
+        "fin_s": 10.0,
+        "score": 0.00019403524233513596,
+        "alarma": false
+      },
+      {
+        "inicio_s": 7.0,
+        "fin_s": 11.0,
+        "score": 0.00011703072795924206,
+        "alarma": false
+      },
+      {
+        "inicio_s": 7.046375,
+        "fin_s": 11.046375,
+        "score": 0.00011958268455735543,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "casual_063.wav",
+    "categoria": "casual",
+    "clase": 0,
+    "duracion_s": 13.72425,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.8262706325388902,
+        "alarma": true
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.174489053355577,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.10923665385509462,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.12395422512932501,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 0.07640229418424409,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 0.08292189317762813,
+        "alarma": false
+      },
+      {
+        "inicio_s": 6.0,
+        "fin_s": 10.0,
+        "score": 0.09755959524297605,
+        "alarma": false
+      },
+      {
+        "inicio_s": 7.0,
+        "fin_s": 11.0,
+        "score": 0.1562484505918438,
+        "alarma": false
+      },
+      {
+        "inicio_s": 8.0,
+        "fin_s": 12.0,
+        "score": 0.1797093122901575,
+        "alarma": false
+      },
+      {
+        "inicio_s": 9.0,
+        "fin_s": 13.0,
+        "score": 0.14623984412844857,
+        "alarma": false
+      },
+      {
+        "inicio_s": 9.72425,
+        "fin_s": 13.72425,
+        "score": 0.46230183518034274,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": true,
+    "episodios": [
+      [
+        4.0,
+        4.0
+      ]
+    ]
+  },
+  {
+    "archivo": "casual_069.wav",
+    "categoria": "casual",
+    "clase": 0,
+    "duracion_s": 12.71275,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.024708318777042906,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.05021796248234411,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.038515200149502105,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.030667136629300908,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 0.009909494877713967,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 0.00739986653507222,
+        "alarma": false
+      },
+      {
+        "inicio_s": 6.0,
+        "fin_s": 10.0,
+        "score": 0.006913685268192495,
+        "alarma": false
+      },
+      {
+        "inicio_s": 7.0,
+        "fin_s": 11.0,
+        "score": 0.009012121164136423,
+        "alarma": false
+      },
+      {
+        "inicio_s": 8.0,
+        "fin_s": 12.0,
+        "score": 0.014106104783900194,
+        "alarma": false
+      },
+      {
+        "inicio_s": 8.71275,
+        "fin_s": 12.71275,
+        "score": 0.08596690820582,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "casual_075.wav",
+    "categoria": "casual",
+    "clase": 0,
+    "duracion_s": 8.6610625,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.09851501464530027,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.22528671490930094,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.4285782960875046,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.6185874757971311,
+        "alarma": true
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 0.7744002083183823,
+        "alarma": true
+      },
+      {
+        "inicio_s": 4.6610625,
+        "fin_s": 8.6610625,
+        "score": 0.7522199422873863,
+        "alarma": true
+      }
+    ],
+    "alarma_ventanas": true,
+    "episodios": [
+      [
+        7.0,
+        8.6610625
+      ]
+    ]
+  },
+  {
+    "archivo": "casual_079.wav",
+    "categoria": "casual",
+    "clase": 0,
+    "duracion_s": 4.817,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.34548908362927055,
+        "alarma": false
+      },
+      {
+        "inicio_s": 0.817,
+        "fin_s": 4.817,
+        "score": 0.2865200773874104,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "casual_083.wav",
+    "categoria": "casual",
+    "clase": 0,
+    "duracion_s": 3.982625,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 3.982625,
+        "score": 0.00017779306538534003,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "casual_089.wav",
+    "categoria": "casual",
+    "clase": 0,
+    "duracion_s": 11.8189375,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.04490261902552754,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.019482952059389488,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.022403026885910785,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.04127699136118137,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 0.07118228752726592,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 0.09346978229232278,
+        "alarma": false
+      },
+      {
+        "inicio_s": 6.0,
+        "fin_s": 10.0,
+        "score": 0.10692433219299227,
+        "alarma": false
+      },
+      {
+        "inicio_s": 7.0,
+        "fin_s": 11.0,
+        "score": 0.18309135209958785,
+        "alarma": false
+      },
+      {
+        "inicio_s": 7.8189375,
+        "fin_s": 11.8189375,
+        "score": 0.1572409701519988,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "casual_094.wav",
+    "categoria": "casual",
+    "clase": 0,
+    "duracion_s": 4.843125,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.7459857819504955,
+        "alarma": true
+      },
+      {
+        "inicio_s": 0.843125,
+        "fin_s": 4.843125,
+        "score": 0.8737232956432051,
+        "alarma": true
+      }
+    ],
+    "alarma_ventanas": true,
+    "episodios": [
+      [
+        4.0,
+        4.843125
+      ]
+    ]
+  },
+  {
+    "archivo": "casual_096.wav",
+    "categoria": "casual",
+    "clase": 0,
+    "duracion_s": 18.5295,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.4022131000831359,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.2743870481242221,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.4510985896358548,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.4236701993616124,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 0.3904075419073645,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 0.3693099910435116,
+        "alarma": false
+      },
+      {
+        "inicio_s": 6.0,
+        "fin_s": 10.0,
+        "score": 0.3078792848030267,
+        "alarma": false
+      },
+      {
+        "inicio_s": 7.0,
+        "fin_s": 11.0,
+        "score": 0.2110979558146686,
+        "alarma": false
+      },
+      {
+        "inicio_s": 8.0,
+        "fin_s": 12.0,
+        "score": 0.26069071901468355,
+        "alarma": false
+      },
+      {
+        "inicio_s": 9.0,
+        "fin_s": 13.0,
+        "score": 0.18855404664040679,
+        "alarma": false
+      },
+      {
+        "inicio_s": 10.0,
+        "fin_s": 14.0,
+        "score": 0.2064696575580017,
+        "alarma": false
+      },
+      {
+        "inicio_s": 11.0,
+        "fin_s": 15.0,
+        "score": 0.29501391030267965,
+        "alarma": false
+      },
+      {
+        "inicio_s": 12.0,
+        "fin_s": 16.0,
+        "score": 0.23162361942649531,
+        "alarma": false
+      },
+      {
+        "inicio_s": 13.0,
+        "fin_s": 17.0,
+        "score": 0.19736704824665915,
+        "alarma": false
+      },
+      {
+        "inicio_s": 14.0,
+        "fin_s": 18.0,
+        "score": 0.18515874582464711,
+        "alarma": false
+      },
+      {
+        "inicio_s": 14.5295,
+        "fin_s": 18.5295,
+        "score": 0.15928808268432074,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "casual_100.wav",
+    "categoria": "casual",
+    "clase": 0,
+    "duracion_s": 22.9554375,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 5.886463098476243e-07,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 3.02623528139607e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 3.2170458828050037e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 5.160875907327023e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 1.1986787907751128e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 8.190271908205413e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 6.0,
+        "fin_s": 10.0,
+        "score": 7.498192433164318e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 7.0,
+        "fin_s": 11.0,
+        "score": 5.624470338576436e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 8.0,
+        "fin_s": 12.0,
+        "score": 5.631634064379864e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 9.0,
+        "fin_s": 13.0,
+        "score": 7.02494392485184e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 10.0,
+        "fin_s": 14.0,
+        "score": 3.5721234147430276e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 11.0,
+        "fin_s": 15.0,
+        "score": 3.5645272501126824e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 12.0,
+        "fin_s": 16.0,
+        "score": 3.63505706620637e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 13.0,
+        "fin_s": 17.0,
+        "score": 6.747862757872318e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 14.0,
+        "fin_s": 18.0,
+        "score": 8.870200361635623e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 15.0,
+        "fin_s": 19.0,
+        "score": 1.037778537386066e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 16.0,
+        "fin_s": 20.0,
+        "score": 8.102185323464406e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 17.0,
+        "fin_s": 21.0,
+        "score": 3.3446837561740867e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 18.0,
+        "fin_s": 22.0,
+        "score": 8.049377417878009e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 18.9554375,
+        "fin_s": 22.9554375,
+        "score": 0.0003641068739065823,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "casual_108.wav",
+    "categoria": "casual",
+    "clase": 0,
+    "duracion_s": 2.589,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 2.589,
+        "score": 0.07142400084169652,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "casual_112.wav",
+    "categoria": "casual",
+    "clase": 0,
+    "duracion_s": 3.2258125,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 3.2258125,
+        "score": 0.1373071632365248,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "casual_116.wav",
+    "categoria": "casual",
+    "clase": 0,
+    "duracion_s": 3.8313125,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 3.8313125,
+        "score": 1.4765848393126153e-05,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "casual_121.wav",
+    "categoria": "casual",
+    "clase": 0,
+    "duracion_s": 5.638,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.17997439023390518,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.11791838945094776,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.638,
+        "fin_s": 5.638,
+        "score": 0.025308254951526193,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "casual_125.wav",
+    "categoria": "casual",
+    "clase": 0,
+    "duracion_s": 8.4539375,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.0029609894041101505,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.000994856354290859,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.00027426059198790056,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.0014974651077025564,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 0.0014942575682500858,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.4539375,
+        "fin_s": 8.4539375,
+        "score": 0.013839608233657794,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "casual_129.wav",
+    "categoria": "casual",
+    "clase": 0,
+    "duracion_s": 3.1099375,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 3.1099375,
+        "score": 0.014428236248300403,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "casual_139.wav",
+    "categoria": "casual",
+    "clase": 0,
+    "duracion_s": 1.6021875,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 1.6021875,
+        "score": 0.0002207656675468575,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_000.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 8.301125,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.03275093519971781,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.1462032672466222,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.03573758052495095,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.0002751304948025491,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 4.72878374724867e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.301125,
+        "fin_s": 8.301125,
+        "score": 0.0001338123186356859,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_007.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 10.05875,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.047457861705027624,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.4164415030460741,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.38155975142054754,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.10383970317390394,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 0.0019480602450844162,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 1.875127588717863e-10,
+        "alarma": false
+      },
+      {
+        "inicio_s": 6.0,
+        "fin_s": 10.0,
+        "score": 1.3252497154418818e-09,
+        "alarma": false
+      },
+      {
+        "inicio_s": 6.05875,
+        "fin_s": 10.05875,
+        "score": 1.533447246852786e-09,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_013.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 3.26,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 3.26,
+        "score": 0.006640696162338548,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_022.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 4.96,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.06153743991427892,
+        "alarma": false
+      },
+      {
+        "inicio_s": 0.96,
+        "fin_s": 4.96,
+        "score": 0.13175540434222366,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_025.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 5.13,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.005583291874247132,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.008208407446558394,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.13,
+        "fin_s": 5.13,
+        "score": 0.01659718266374642,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_031.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 4.42,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.09670424077392027,
+        "alarma": false
+      },
+      {
+        "inicio_s": 0.42,
+        "fin_s": 4.42,
+        "score": 0.16174755450262523,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_034.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 5.32,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.006330231136961593,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.03938103926536827,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.32,
+        "fin_s": 5.32,
+        "score": 0.13143128892784342,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_036.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 7.66,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.00043060006532404143,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.0005301435149346092,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.0016037498687169354,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.008492509710190466,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.66,
+        "fin_s": 7.66,
+        "score": 0.033810049943685645,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_040.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 4.81,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 1.1644433925416031e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 0.81,
+        "fin_s": 4.81,
+        "score": 1.4889056790475074e-05,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_046.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 3.45,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 3.45,
+        "score": 0.00831934787881773,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_052.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 3.761625,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 3.761625,
+        "score": 0.031789676223618134,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_057.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 3.494625,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 3.494625,
+        "score": 0.02699751445537554,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_063.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 8.4288125,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 1.0545356712697866e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.00011858559599982522,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.0002601969307233901,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.007006196083834503,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 1.0944762062560629e-09,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.4288125,
+        "fin_s": 8.4288125,
+        "score": 3.4948333906282485e-10,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_067.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 9.8685,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 4.774251182328706e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 1.632656667141429e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.0008594972336667591,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.030800542507173546,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 0.23628414075005225,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 0.03128362862829027,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.8685,
+        "fin_s": 9.8685,
+        "score": 2.177578043081239e-09,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_071.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 3.14275,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 3.14275,
+        "score": 3.829272376087881e-05,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_079.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 5.6656875,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.006119324286262738,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.0010012870384665722,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.6656875,
+        "fin_s": 5.6656875,
+        "score": 0.0053509712126177805,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_085.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 3.0650625,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 3.0650625,
+        "score": 0.15206921022568662,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_088.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 4.1911875,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.0006131156250143378,
+        "alarma": false
+      },
+      {
+        "inicio_s": 0.1911875,
+        "fin_s": 4.1911875,
+        "score": 0.0006640821744047671,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_095.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 12.260125,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 9.326528467434902e-09,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 8.114699662082664e-10,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 6.917668501444598e-10,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 3.806716813383171e-09,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 4.777424148227399e-09,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 3.051871110946818e-08,
+        "alarma": false
+      },
+      {
+        "inicio_s": 6.0,
+        "fin_s": 10.0,
+        "score": 1.1285737891087143e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 7.0,
+        "fin_s": 11.0,
+        "score": 1.3388727672791465e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 8.0,
+        "fin_s": 12.0,
+        "score": 0.00020895304834821313,
+        "alarma": false
+      },
+      {
+        "inicio_s": 8.260125,
+        "fin_s": 12.260125,
+        "score": 0.00034973753642114175,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_103.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 2.020125,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 2.020125,
+        "score": 0.5417262638933136,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_108.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 4.2260625,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.3933764987819213,
+        "alarma": false
+      },
+      {
+        "inicio_s": 0.2260625,
+        "fin_s": 4.2260625,
+        "score": 0.5048248171611016,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_113.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 6.4086875,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 1.3572230535451847e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 2.2605081825494716e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.0005675531369481114,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.4086875,
+        "fin_s": 6.4086875,
+        "score": 0.0013378758724553411,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_119.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 4.82975,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.002965403934251059,
+        "alarma": false
+      },
+      {
+        "inicio_s": 0.82975,
+        "fin_s": 4.82975,
+        "score": 0.012971079615470294,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_123.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 5.0851875,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 2.602381319971497e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 7.302508565180677e-09,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0851875,
+        "fin_s": 5.0851875,
+        "score": 6.213616807085231e-09,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_129.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 5.526375,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.001917239739912746,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.01504241426560568,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.526375,
+        "fin_s": 5.526375,
+        "score": 0.0025253864305109447,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_136.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 11.679625,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.0269948657521212,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.01058907969008231,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.004648058876480671,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.00034185076602680805,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 4.055566275026301e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 1.0569338786858335e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 6.0,
+        "fin_s": 10.0,
+        "score": 1.0748878486204716e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 7.0,
+        "fin_s": 11.0,
+        "score": 3.7922754085922957e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 7.679625,
+        "fin_s": 11.679625,
+        "score": 3.741158252063887e-06,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_140.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 4.435,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 1.564464966083594e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 0.435,
+        "fin_s": 4.435,
+        "score": 3.433622390275899e-05,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_147.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 13.4908125,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.00010708426069320176,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 7.214644268700665e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.00016474520478824408,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 7.375967271224295e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 9.799427674589025e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 1.5067503743582285e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 6.0,
+        "fin_s": 10.0,
+        "score": 7.014238635001878e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 7.0,
+        "fin_s": 11.0,
+        "score": 1.3819845588636869e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 8.0,
+        "fin_s": 12.0,
+        "score": 1.7632274448725905e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 9.0,
+        "fin_s": 13.0,
+        "score": 7.28501756770786e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 9.4908125,
+        "fin_s": 13.4908125,
+        "score": 6.272459885742202e-05,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_156.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 7.7554375,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 7.025545953758065e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 1.8249335669152112e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 4.880092781029968e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.0004033912460124136,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.7554375,
+        "fin_s": 7.7554375,
+        "score": 0.002234550275194545,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_164.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 4.8761875,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.001610281448746673,
+        "alarma": false
+      },
+      {
+        "inicio_s": 0.8761875,
+        "fin_s": 4.8761875,
+        "score": 0.016232395511438905,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_168.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 2.020125,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 2.020125,
+        "score": 0.04300623174488742,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_182.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 5.805,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.04733071833787506,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.2128190934569157,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.805,
+        "fin_s": 5.805,
+        "score": 0.32540205294206376,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_186.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 3.3436875,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 3.3436875,
+        "score": 0.0031521354211574235,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_189.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 1.4338125,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 1.4338125,
+        "score": 0.0010327640369844956,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_191.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 2.2639375,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 2.2639375,
+        "score": 5.211563321570538e-05,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_195.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 3.8545,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 3.8545,
+        "score": 6.7569689880970806e-06,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_199.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 3.274,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 3.274,
+        "score": 0.00016827230462613697,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_203.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 2.9256875,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 2.9256875,
+        "score": 0.04435976274498929,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "explosion_208.wav",
+    "categoria": "explosion",
+    "clase": 0,
+    "duracion_s": 5.108375,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.00018464383584811006,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.0024395126795176587,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.108375,
+        "fin_s": 5.108375,
+        "score": 0.002256875221882769,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "gunshot_000.wav",
+    "categoria": "gunshot",
+    "clase": 1,
+    "duracion_s": 3.3204375,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 3.3204375,
+        "score": 0.034069499983305475,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "gunshot_009.wav",
+    "categoria": "gunshot",
+    "clase": 1,
+    "duracion_s": 7.6624375,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.9940108182544637,
+        "alarma": true
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.9950817633035564,
+        "alarma": true
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.9957396583467437,
+        "alarma": true
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.9956445287724469,
+        "alarma": true
+      },
+      {
+        "inicio_s": 3.6624375,
+        "fin_s": 7.6624375,
+        "score": 0.9964921345052342,
+        "alarma": true
+      }
+    ],
+    "alarma_ventanas": true,
+    "episodios": [
+      [
+        4.0,
+        7.6624375
+      ]
+    ]
+  },
+  {
+    "archivo": "gunshot_014.wav",
+    "categoria": "gunshot",
+    "clase": 1,
+    "duracion_s": 9.4739375,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.9972329203291426,
+        "alarma": true
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.997227242045168,
+        "alarma": true
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.9966900386170782,
+        "alarma": true
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.9958058113891658,
+        "alarma": true
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 0.9953094666478459,
+        "alarma": true
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 0.9959954636949611,
+        "alarma": true
+      },
+      {
+        "inicio_s": 5.4739375,
+        "fin_s": 9.4739375,
+        "score": 0.9942471253644471,
+        "alarma": true
+      }
+    ],
+    "alarma_ventanas": true,
+    "episodios": [
+      [
+        4.0,
+        9.4739375
+      ]
+    ]
+  },
+  {
+    "archivo": "gunshot_019.wav",
+    "categoria": "gunshot",
+    "clase": 1,
+    "duracion_s": 3.7141875,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 3.7141875,
+        "score": 0.9981536178957915,
+        "alarma": true
+      }
+    ],
+    "alarma_ventanas": true,
+    "episodios": [
+      [
+        3.7141875,
+        3.7141875
+      ]
+    ]
+  },
+  {
+    "archivo": "gunshot_026.wav",
+    "categoria": "gunshot",
+    "clase": 1,
+    "duracion_s": 9.939125,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.994932204260101,
+        "alarma": true
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.9986077922692954,
+        "alarma": true
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.9987731862507411,
+        "alarma": true
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.9952521635783854,
+        "alarma": true
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 0.9951485696869034,
+        "alarma": true
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 0.9950497672568882,
+        "alarma": true
+      },
+      {
+        "inicio_s": 5.939125,
+        "fin_s": 9.939125,
+        "score": 0.9973231406881413,
+        "alarma": true
+      }
+    ],
+    "alarma_ventanas": true,
+    "episodios": [
+      [
+        4.0,
+        9.939125
+      ]
+    ]
+  },
+  {
+    "archivo": "gunshot_027.wav",
+    "categoria": "gunshot",
+    "clase": 1,
+    "duracion_s": 12.4728125,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.9979696246908981,
+        "alarma": true
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.9979533965834588,
+        "alarma": true
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.9977393730678855,
+        "alarma": true
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.9984303936811704,
+        "alarma": true
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 0.9981091319076738,
+        "alarma": true
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 0.9978490688207584,
+        "alarma": true
+      },
+      {
+        "inicio_s": 6.0,
+        "fin_s": 10.0,
+        "score": 0.9983938297151471,
+        "alarma": true
+      },
+      {
+        "inicio_s": 7.0,
+        "fin_s": 11.0,
+        "score": 0.9979477809741593,
+        "alarma": true
+      },
+      {
+        "inicio_s": 8.0,
+        "fin_s": 12.0,
+        "score": 0.9976313455307391,
+        "alarma": true
+      },
+      {
+        "inicio_s": 8.4728125,
+        "fin_s": 12.4728125,
+        "score": 0.9975797164184926,
+        "alarma": true
+      }
+    ],
+    "alarma_ventanas": true,
+    "episodios": [
+      [
+        4.0,
+        12.4728125
+      ]
+    ]
+  },
+  {
+    "archivo": "gunshot_032.wav",
+    "categoria": "gunshot",
+    "clase": 1,
+    "duracion_s": 6.485375,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.9755720366568498,
+        "alarma": true
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.9616987526840415,
+        "alarma": true
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.9783329507279274,
+        "alarma": true
+      },
+      {
+        "inicio_s": 2.485375,
+        "fin_s": 6.485375,
+        "score": 0.9835299430001403,
+        "alarma": true
+      }
+    ],
+    "alarma_ventanas": true,
+    "episodios": [
+      [
+        4.0,
+        6.485375
+      ]
+    ]
+  },
+  {
+    "archivo": "gunshot_041.wav",
+    "categoria": "gunshot",
+    "clase": 1,
+    "duracion_s": 15.380625,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.9826865099840704,
+        "alarma": true
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.9823625161329456,
+        "alarma": true
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.992971786028187,
+        "alarma": true
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.9900389230232021,
+        "alarma": true
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 0.9896604823884749,
+        "alarma": true
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 0.9902316085310513,
+        "alarma": true
+      },
+      {
+        "inicio_s": 6.0,
+        "fin_s": 10.0,
+        "score": 0.990606154245567,
+        "alarma": true
+      },
+      {
+        "inicio_s": 7.0,
+        "fin_s": 11.0,
+        "score": 0.9981566321856157,
+        "alarma": true
+      },
+      {
+        "inicio_s": 8.0,
+        "fin_s": 12.0,
+        "score": 0.9905109382317484,
+        "alarma": true
+      },
+      {
+        "inicio_s": 9.0,
+        "fin_s": 13.0,
+        "score": 0.9886706644457328,
+        "alarma": true
+      },
+      {
+        "inicio_s": 10.0,
+        "fin_s": 14.0,
+        "score": 0.9867020253297003,
+        "alarma": true
+      },
+      {
+        "inicio_s": 11.0,
+        "fin_s": 15.0,
+        "score": 0.9958936805981726,
+        "alarma": true
+      },
+      {
+        "inicio_s": 11.380625,
+        "fin_s": 15.380625,
+        "score": 0.9959277436879956,
+        "alarma": true
+      }
+    ],
+    "alarma_ventanas": true,
+    "episodios": [
+      [
+        4.0,
+        15.380625
+      ]
+    ]
+  },
+  {
+    "archivo": "gunshot_045.wav",
+    "categoria": "gunshot",
+    "clase": 1,
+    "duracion_s": 9.2731875,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.9875830374956972,
+        "alarma": true
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.994871182775115,
+        "alarma": true
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.987104496893035,
+        "alarma": true
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.9833234677058095,
+        "alarma": true
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 0.9763050448060707,
+        "alarma": true
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 0.9733031534073235,
+        "alarma": true
+      },
+      {
+        "inicio_s": 5.2731875,
+        "fin_s": 9.2731875,
+        "score": 0.9772021136765948,
+        "alarma": true
+      }
+    ],
+    "alarma_ventanas": true,
+    "episodios": [
+      [
+        4.0,
+        9.2731875
+      ]
+    ]
+  },
+  {
+    "archivo": "gunshot_047.wav",
+    "categoria": "gunshot",
+    "clase": 1,
+    "duracion_s": 2.6696875,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 2.6696875,
+        "score": 0.04092135632810559,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "gunshot_054.wav",
+    "categoria": "gunshot",
+    "clase": 1,
+    "duracion_s": 4.1181875,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.9694037112902522,
+        "alarma": true
+      },
+      {
+        "inicio_s": 0.1181875,
+        "fin_s": 4.1181875,
+        "score": 0.9904154476600158,
+        "alarma": true
+      }
+    ],
+    "alarma_ventanas": true,
+    "episodios": [
+      [
+        4.0,
+        4.1181875
+      ]
+    ]
+  },
+  {
+    "archivo": "gunshot_061.wav",
+    "categoria": "gunshot",
+    "clase": 1,
+    "duracion_s": 11.461375,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.9929937119981553,
+        "alarma": true
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.990054322035877,
+        "alarma": true
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.9926852555826001,
+        "alarma": true
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.9935600326717446,
+        "alarma": true
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 0.9934305218468522,
+        "alarma": true
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 0.9887631728616512,
+        "alarma": true
+      },
+      {
+        "inicio_s": 6.0,
+        "fin_s": 10.0,
+        "score": 0.9923773171504977,
+        "alarma": true
+      },
+      {
+        "inicio_s": 7.0,
+        "fin_s": 11.0,
+        "score": 0.99349316143576,
+        "alarma": true
+      },
+      {
+        "inicio_s": 7.461375,
+        "fin_s": 11.461375,
+        "score": 0.9937224310191177,
+        "alarma": true
+      }
+    ],
+    "alarma_ventanas": true,
+    "episodios": [
+      [
+        4.0,
+        11.461375
+      ]
+    ]
+  },
+  {
+    "archivo": "gunshot_063.wav",
+    "categoria": "gunshot",
+    "clase": 1,
+    "duracion_s": 6.8188125,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.998460961845734,
+        "alarma": true
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.9983927279726664,
+        "alarma": true
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.9982406698474917,
+        "alarma": true
+      },
+      {
+        "inicio_s": 2.8188125,
+        "fin_s": 6.8188125,
+        "score": 0.9979257933726864,
+        "alarma": true
+      }
+    ],
+    "alarma_ventanas": true,
+    "episodios": [
+      [
+        4.0,
+        6.8188125
+      ]
+    ]
+  },
+  {
+    "archivo": "gunshot_072.wav",
+    "categoria": "gunshot",
+    "clase": 1,
+    "duracion_s": 1.66025,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 1.66025,
+        "score": 0.9949719377436412,
+        "alarma": true
+      }
+    ],
+    "alarma_ventanas": true,
+    "episodios": [
+      [
+        1.66025,
+        1.66025
+      ]
+    ]
+  },
+  {
+    "archivo": "gunshot_076.wav",
+    "categoria": "gunshot",
+    "clase": 1,
+    "duracion_s": 1.8865,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 1.8865,
+        "score": 0.9963557561970058,
+        "alarma": true
+      }
+    ],
+    "alarma_ventanas": true,
+    "episodios": [
+      [
+        1.8865,
+        1.8865
+      ]
+    ]
+  },
+  {
+    "archivo": "gunshot_080.wav",
+    "categoria": "gunshot",
+    "clase": 1,
+    "duracion_s": 16.361375,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.9923684375971297,
+        "alarma": true
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.9713822805852095,
+        "alarma": true
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.9966114486075685,
+        "alarma": true
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.9965847533314951,
+        "alarma": true
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 0.9963993995606968,
+        "alarma": true
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 0.9964228447380511,
+        "alarma": true
+      },
+      {
+        "inicio_s": 6.0,
+        "fin_s": 10.0,
+        "score": 0.9943946753263361,
+        "alarma": true
+      },
+      {
+        "inicio_s": 7.0,
+        "fin_s": 11.0,
+        "score": 0.9941731650148655,
+        "alarma": true
+      },
+      {
+        "inicio_s": 8.0,
+        "fin_s": 12.0,
+        "score": 0.9942411550232799,
+        "alarma": true
+      },
+      {
+        "inicio_s": 9.0,
+        "fin_s": 13.0,
+        "score": 0.9940451924156994,
+        "alarma": true
+      },
+      {
+        "inicio_s": 10.0,
+        "fin_s": 14.0,
+        "score": 0.9936369874860068,
+        "alarma": true
+      },
+      {
+        "inicio_s": 11.0,
+        "fin_s": 15.0,
+        "score": 0.9934917778397307,
+        "alarma": true
+      },
+      {
+        "inicio_s": 12.0,
+        "fin_s": 16.0,
+        "score": 0.9932597567466719,
+        "alarma": true
+      },
+      {
+        "inicio_s": 12.361375,
+        "fin_s": 16.361375,
+        "score": 0.9930404627965782,
+        "alarma": true
+      }
+    ],
+    "alarma_ventanas": true,
+    "episodios": [
+      [
+        4.0,
+        16.361375
+      ]
+    ]
+  },
+  {
+    "archivo": "gunshot_084.wav",
+    "categoria": "gunshot",
+    "clase": 1,
+    "duracion_s": 8.8625625,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.9773268548826839,
+        "alarma": true
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.9932397413480063,
+        "alarma": true
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.9803175656943904,
+        "alarma": true
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.9908303687521655,
+        "alarma": true
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 0.9921398567758406,
+        "alarma": true
+      },
+      {
+        "inicio_s": 4.8625625,
+        "fin_s": 8.8625625,
+        "score": 0.9924698058619471,
+        "alarma": true
+      }
+    ],
+    "alarma_ventanas": true,
+    "episodios": [
+      [
+        4.0,
+        8.8625625
+      ]
+    ]
+  },
+  {
+    "archivo": "gunshot_091.wav",
+    "categoria": "gunshot",
+    "clase": 1,
+    "duracion_s": 2.47,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 2.47,
+        "score": 0.9980884674190273,
+        "alarma": true
+      }
+    ],
+    "alarma_ventanas": true,
+    "episodios": [
+      [
+        2.47,
+        2.47
+      ]
+    ]
+  },
+  {
+    "archivo": "gunshot_093.wav",
+    "categoria": "gunshot",
+    "clase": 1,
+    "duracion_s": 3.2244375,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 3.2244375,
+        "score": 0.9812480589844248,
+        "alarma": true
+      }
+    ],
+    "alarma_ventanas": true,
+    "episodios": [
+      [
+        3.2244375,
+        3.2244375
+      ]
+    ]
+  },
+  {
+    "archivo": "gunshot_098.wav",
+    "categoria": "gunshot",
+    "clase": 1,
+    "duracion_s": 6.6274375,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.7748406640906472,
+        "alarma": true
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.8278988946874813,
+        "alarma": true
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.978743738614908,
+        "alarma": true
+      },
+      {
+        "inicio_s": 2.6274375,
+        "fin_s": 6.6274375,
+        "score": 0.9822483513438385,
+        "alarma": true
+      }
+    ],
+    "alarma_ventanas": true,
+    "episodios": [
+      [
+        4.0,
+        6.6274375
+      ]
+    ]
+  },
+  {
+    "archivo": "gunshot_100.wav",
+    "categoria": "gunshot",
+    "clase": 1,
+    "duracion_s": 4.7246875,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.9706114934494758,
+        "alarma": true
+      },
+      {
+        "inicio_s": 0.7246875,
+        "fin_s": 4.7246875,
+        "score": 0.991381866099197,
+        "alarma": true
+      }
+    ],
+    "alarma_ventanas": true,
+    "episodios": [
+      [
+        4.0,
+        4.7246875
+      ]
+    ]
+  },
+  {
+    "archivo": "siren_018.wav",
+    "categoria": "siren",
+    "clase": 0,
+    "duracion_s": 19.56875,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.042164594386539765,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.767419154908475,
+        "alarma": true
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.9062656048492624,
+        "alarma": true
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.905975170704336,
+        "alarma": true
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 0.7793201068626214,
+        "alarma": true
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 0.17615824141827174,
+        "alarma": false
+      },
+      {
+        "inicio_s": 6.0,
+        "fin_s": 10.0,
+        "score": 0.005067897135662976,
+        "alarma": false
+      },
+      {
+        "inicio_s": 7.0,
+        "fin_s": 11.0,
+        "score": 0.0005669867491983809,
+        "alarma": false
+      },
+      {
+        "inicio_s": 8.0,
+        "fin_s": 12.0,
+        "score": 0.0002142892159059938,
+        "alarma": false
+      },
+      {
+        "inicio_s": 9.0,
+        "fin_s": 13.0,
+        "score": 0.00023188260400386853,
+        "alarma": false
+      },
+      {
+        "inicio_s": 10.0,
+        "fin_s": 14.0,
+        "score": 0.00019441217041547184,
+        "alarma": false
+      },
+      {
+        "inicio_s": 11.0,
+        "fin_s": 15.0,
+        "score": 0.0009593614133802415,
+        "alarma": false
+      },
+      {
+        "inicio_s": 12.0,
+        "fin_s": 16.0,
+        "score": 0.004505425310074725,
+        "alarma": false
+      },
+      {
+        "inicio_s": 13.0,
+        "fin_s": 17.0,
+        "score": 0.03845068502393674,
+        "alarma": false
+      },
+      {
+        "inicio_s": 14.0,
+        "fin_s": 18.0,
+        "score": 0.28238073234109795,
+        "alarma": false
+      },
+      {
+        "inicio_s": 15.0,
+        "fin_s": 19.0,
+        "score": 0.5649870265719515,
+        "alarma": false
+      },
+      {
+        "inicio_s": 15.56875,
+        "fin_s": 19.56875,
+        "score": 0.5840328297336967,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": true,
+    "episodios": [
+      [
+        5.0,
+        8.0
+      ]
+    ]
+  },
+  {
+    "archivo": "siren_030.wav",
+    "categoria": "siren",
+    "clase": 0,
+    "duracion_s": 5.92,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.27489436508167897,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.011158244931607348,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.92,
+        "fin_s": 5.92,
+        "score": 0.00546752234137905,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "siren_035.wav",
+    "categoria": "siren",
+    "clase": 0,
+    "duracion_s": 3.94,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 3.94,
+        "score": 7.191916882623698e-07,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "siren_042.wav",
+    "categoria": "siren",
+    "clase": 0,
+    "duracion_s": 18.37,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.0380372873148928,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.1147799175250027,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.15366929595345385,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.020881443099629426,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 0.022078164457274247,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 0.00010207266176536766,
+        "alarma": false
+      },
+      {
+        "inicio_s": 6.0,
+        "fin_s": 10.0,
+        "score": 0.0001373380025207663,
+        "alarma": false
+      },
+      {
+        "inicio_s": 7.0,
+        "fin_s": 11.0,
+        "score": 6.700182139914364e-07,
+        "alarma": false
+      },
+      {
+        "inicio_s": 8.0,
+        "fin_s": 12.0,
+        "score": 4.829946218729825e-07,
+        "alarma": false
+      },
+      {
+        "inicio_s": 9.0,
+        "fin_s": 13.0,
+        "score": 7.933291675406448e-07,
+        "alarma": false
+      },
+      {
+        "inicio_s": 10.0,
+        "fin_s": 14.0,
+        "score": 7.030143509596331e-07,
+        "alarma": false
+      },
+      {
+        "inicio_s": 11.0,
+        "fin_s": 15.0,
+        "score": 1.3789382308916574e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 12.0,
+        "fin_s": 16.0,
+        "score": 0.00025357719576013597,
+        "alarma": false
+      },
+      {
+        "inicio_s": 13.0,
+        "fin_s": 17.0,
+        "score": 0.0034923662075440395,
+        "alarma": false
+      },
+      {
+        "inicio_s": 14.0,
+        "fin_s": 18.0,
+        "score": 0.054082238578983914,
+        "alarma": false
+      },
+      {
+        "inicio_s": 14.37,
+        "fin_s": 18.37,
+        "score": 0.10921901407880776,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "siren_047.wav",
+    "categoria": "siren",
+    "clase": 0,
+    "duracion_s": 5.42,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.0013602548248359755,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 4.073569255090806e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.42,
+        "fin_s": 5.42,
+        "score": 4.343338484435863e-05,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "siren_050.wav",
+    "categoria": "siren",
+    "clase": 0,
+    "duracion_s": 20.42875,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.00914707911160281,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.009697728669243226,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.000143788035908887,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 4.399032142940484e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 1.143087932161635e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 9.794185793784565e-07,
+        "alarma": false
+      },
+      {
+        "inicio_s": 6.0,
+        "fin_s": 10.0,
+        "score": 2.288106614325071e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 7.0,
+        "fin_s": 11.0,
+        "score": 1.0130128340665962e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 8.0,
+        "fin_s": 12.0,
+        "score": 7.783346758222577e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 9.0,
+        "fin_s": 13.0,
+        "score": 0.00039605440989865914,
+        "alarma": false
+      },
+      {
+        "inicio_s": 10.0,
+        "fin_s": 14.0,
+        "score": 0.0004017273670799757,
+        "alarma": false
+      },
+      {
+        "inicio_s": 11.0,
+        "fin_s": 15.0,
+        "score": 0.0003225779469008907,
+        "alarma": false
+      },
+      {
+        "inicio_s": 12.0,
+        "fin_s": 16.0,
+        "score": 0.004033967054163518,
+        "alarma": false
+      },
+      {
+        "inicio_s": 13.0,
+        "fin_s": 17.0,
+        "score": 0.016381226016500623,
+        "alarma": false
+      },
+      {
+        "inicio_s": 14.0,
+        "fin_s": 18.0,
+        "score": 0.06990900692941586,
+        "alarma": false
+      },
+      {
+        "inicio_s": 15.0,
+        "fin_s": 19.0,
+        "score": 0.3163139884987217,
+        "alarma": false
+      },
+      {
+        "inicio_s": 16.0,
+        "fin_s": 20.0,
+        "score": 0.4711200704235178,
+        "alarma": false
+      },
+      {
+        "inicio_s": 16.42875,
+        "fin_s": 20.42875,
+        "score": 0.2265795533633126,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "siren_052.wav",
+    "categoria": "siren",
+    "clase": 0,
+    "duracion_s": 6.67,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 9.020238479777809e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 8.571818504793484e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.17760800174141086,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.67,
+        "fin_s": 6.67,
+        "score": 0.35564218197138353,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "siren_059.wav",
+    "categoria": "siren",
+    "clase": 0,
+    "duracion_s": 12.4850625,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 5.423236747921117e-07,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 1.8333010443056318e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 1.544066706813338e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 1.1250799279411931e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 1.1071827453324644e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 1.302818611451682e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 6.0,
+        "fin_s": 10.0,
+        "score": 1.2545983234572692e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 7.0,
+        "fin_s": 11.0,
+        "score": 0.0011210027361837514,
+        "alarma": false
+      },
+      {
+        "inicio_s": 8.0,
+        "fin_s": 12.0,
+        "score": 0.0005332364447105824,
+        "alarma": false
+      },
+      {
+        "inicio_s": 8.4850625,
+        "fin_s": 12.4850625,
+        "score": 0.0044873338824170765,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "siren_071.wav",
+    "categoria": "siren",
+    "clase": 0,
+    "duracion_s": 30.417,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 1.0185888139595256e-11,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 3.2480386557051126e-08,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 8.764473524896971e-07,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 2.247190209953258e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 5.90089271632215e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 3.0874077417022297e-07,
+        "alarma": false
+      },
+      {
+        "inicio_s": 6.0,
+        "fin_s": 10.0,
+        "score": 6.168831511577293e-08,
+        "alarma": false
+      },
+      {
+        "inicio_s": 7.0,
+        "fin_s": 11.0,
+        "score": 9.759025673336804e-09,
+        "alarma": false
+      },
+      {
+        "inicio_s": 8.0,
+        "fin_s": 12.0,
+        "score": 2.232616231165311e-08,
+        "alarma": false
+      },
+      {
+        "inicio_s": 9.0,
+        "fin_s": 13.0,
+        "score": 1.0478737946481237e-08,
+        "alarma": false
+      },
+      {
+        "inicio_s": 10.0,
+        "fin_s": 14.0,
+        "score": 1.4631067436275282e-08,
+        "alarma": false
+      },
+      {
+        "inicio_s": 11.0,
+        "fin_s": 15.0,
+        "score": 3.597064946897847e-09,
+        "alarma": false
+      },
+      {
+        "inicio_s": 12.0,
+        "fin_s": 16.0,
+        "score": 4.851837479027599e-10,
+        "alarma": false
+      },
+      {
+        "inicio_s": 13.0,
+        "fin_s": 17.0,
+        "score": 1.5809781384834553e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 14.0,
+        "fin_s": 18.0,
+        "score": 3.18202380214026e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 15.0,
+        "fin_s": 19.0,
+        "score": 0.0003161267779588085,
+        "alarma": false
+      },
+      {
+        "inicio_s": 16.0,
+        "fin_s": 20.0,
+        "score": 0.03147203484269187,
+        "alarma": false
+      },
+      {
+        "inicio_s": 17.0,
+        "fin_s": 21.0,
+        "score": 0.00018118084667542348,
+        "alarma": false
+      },
+      {
+        "inicio_s": 18.0,
+        "fin_s": 22.0,
+        "score": 6.765447614928696e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 19.0,
+        "fin_s": 23.0,
+        "score": 4.129385453080729e-10,
+        "alarma": false
+      },
+      {
+        "inicio_s": 20.0,
+        "fin_s": 24.0,
+        "score": 2.7235951029582696e-11,
+        "alarma": false
+      },
+      {
+        "inicio_s": 21.0,
+        "fin_s": 25.0,
+        "score": 2.4192669835228707e-12,
+        "alarma": false
+      },
+      {
+        "inicio_s": 22.0,
+        "fin_s": 26.0,
+        "score": 5.090638451175901e-12,
+        "alarma": false
+      },
+      {
+        "inicio_s": 23.0,
+        "fin_s": 27.0,
+        "score": 8.836058556352562e-13,
+        "alarma": false
+      },
+      {
+        "inicio_s": 24.0,
+        "fin_s": 28.0,
+        "score": 1.0862736290833244e-12,
+        "alarma": false
+      },
+      {
+        "inicio_s": 25.0,
+        "fin_s": 29.0,
+        "score": 2.276603321525031e-09,
+        "alarma": false
+      },
+      {
+        "inicio_s": 26.0,
+        "fin_s": 30.0,
+        "score": 1.7010941804968213e-05,
+        "alarma": false
+      },
+      {
+        "inicio_s": 26.417,
+        "fin_s": 30.417,
+        "score": 1.4598935121922128e-05,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "siren_086.wav",
+    "categoria": "siren",
+    "clase": 0,
+    "duracion_s": 15.666625,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.0074200409284509985,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.015440007354087562,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.06026509560796045,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.2804721759730077,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 0.18788916168634992,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 0.11572701197977509,
+        "alarma": false
+      },
+      {
+        "inicio_s": 6.0,
+        "fin_s": 10.0,
+        "score": 0.1112975778694206,
+        "alarma": false
+      },
+      {
+        "inicio_s": 7.0,
+        "fin_s": 11.0,
+        "score": 0.15710525694419464,
+        "alarma": false
+      },
+      {
+        "inicio_s": 8.0,
+        "fin_s": 12.0,
+        "score": 0.09955121550482997,
+        "alarma": false
+      },
+      {
+        "inicio_s": 9.0,
+        "fin_s": 13.0,
+        "score": 0.12487949450967466,
+        "alarma": false
+      },
+      {
+        "inicio_s": 10.0,
+        "fin_s": 14.0,
+        "score": 0.12014029250426658,
+        "alarma": false
+      },
+      {
+        "inicio_s": 11.0,
+        "fin_s": 15.0,
+        "score": 0.05893696226580205,
+        "alarma": false
+      },
+      {
+        "inicio_s": 11.666625,
+        "fin_s": 15.666625,
+        "score": 0.021669038664418955,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "siren_089.wav",
+    "categoria": "siren",
+    "clase": 0,
+    "duracion_s": 3.8196875,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 3.8196875,
+        "score": 0.024842744091203836,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "siren_093.wav",
+    "categoria": "siren",
+    "clase": 0,
+    "duracion_s": 4.423375,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.0046085542379456145,
+        "alarma": false
+      },
+      {
+        "inicio_s": 0.423375,
+        "fin_s": 4.423375,
+        "score": 0.00992186822026305,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "siren_097.wav",
+    "categoria": "siren",
+    "clase": 0,
+    "duracion_s": 15.7144375,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.04459163673587857,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.015904095104499128,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.0020027001619177267,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.0016904238897138054,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 0.0016121758851748822,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 0.0018401265346677871,
+        "alarma": false
+      },
+      {
+        "inicio_s": 6.0,
+        "fin_s": 10.0,
+        "score": 0.0018282102337165023,
+        "alarma": false
+      },
+      {
+        "inicio_s": 7.0,
+        "fin_s": 11.0,
+        "score": 0.002945021672382554,
+        "alarma": false
+      },
+      {
+        "inicio_s": 8.0,
+        "fin_s": 12.0,
+        "score": 0.0032517510346347224,
+        "alarma": false
+      },
+      {
+        "inicio_s": 9.0,
+        "fin_s": 13.0,
+        "score": 0.0029192655297405976,
+        "alarma": false
+      },
+      {
+        "inicio_s": 10.0,
+        "fin_s": 14.0,
+        "score": 0.0028674323676828304,
+        "alarma": false
+      },
+      {
+        "inicio_s": 11.0,
+        "fin_s": 15.0,
+        "score": 0.0017843472311897238,
+        "alarma": false
+      },
+      {
+        "inicio_s": 11.7144375,
+        "fin_s": 15.7144375,
+        "score": 0.001666757393088489,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "siren_099.wav",
+    "categoria": "siren",
+    "clase": 0,
+    "duracion_s": 9.833625,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 1.9401031867287734e-06,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 4.5945710921321085e-08,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 6.596594504348934e-08,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 6.385435866672999e-08,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 5.926715441596691e-08,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 2.8515064924780396e-08,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.833625,
+        "fin_s": 9.833625,
+        "score": 2.16792743977e-07,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "siren_102.wav",
+    "categoria": "siren",
+    "clase": 0,
+    "duracion_s": 4.0983125,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 4.6057992804279726e-07,
+        "alarma": false
+      },
+      {
+        "inicio_s": 0.0983125,
+        "fin_s": 4.0983125,
+        "score": 5.685744309317087e-07,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  },
+  {
+    "archivo": "siren_105.wav",
+    "categoria": "siren",
+    "clase": 0,
+    "duracion_s": 12.7839375,
+    "ventanas": [
+      {
+        "inicio_s": 0.0,
+        "fin_s": 4.0,
+        "score": 0.10187926580770451,
+        "alarma": false
+      },
+      {
+        "inicio_s": 1.0,
+        "fin_s": 5.0,
+        "score": 0.008124849708837213,
+        "alarma": false
+      },
+      {
+        "inicio_s": 2.0,
+        "fin_s": 6.0,
+        "score": 0.002590700077419529,
+        "alarma": false
+      },
+      {
+        "inicio_s": 3.0,
+        "fin_s": 7.0,
+        "score": 0.004647259750168943,
+        "alarma": false
+      },
+      {
+        "inicio_s": 4.0,
+        "fin_s": 8.0,
+        "score": 0.008726554716693306,
+        "alarma": false
+      },
+      {
+        "inicio_s": 5.0,
+        "fin_s": 9.0,
+        "score": 0.01928362176238183,
+        "alarma": false
+      },
+      {
+        "inicio_s": 6.0,
+        "fin_s": 10.0,
+        "score": 0.13757609427426698,
+        "alarma": false
+      },
+      {
+        "inicio_s": 7.0,
+        "fin_s": 11.0,
+        "score": 0.08575185291096758,
+        "alarma": false
+      },
+      {
+        "inicio_s": 8.0,
+        "fin_s": 12.0,
+        "score": 0.049404657433624294,
+        "alarma": false
+      },
+      {
+        "inicio_s": 8.7839375,
+        "fin_s": 12.7839375,
+        "score": 0.30217925908751425,
+        "alarma": false
+      }
+    ],
+    "alarma_ventanas": false,
+    "episodios": []
+  }
+]

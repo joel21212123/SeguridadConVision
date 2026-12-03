@@ -1,0 +1,74 @@
+[
+  {
+    "archivo": "images/test/weapon_0035.jpg",
+    "arma": true,
+    "alarma": false,
+    "detecciones": 0
+  },
+  {
+    "archivo": "images/test/weapon_0128.jpg",
+    "arma": true,
+    "alarma": false,
+    "detecciones": 0
+  },
+  {
+    "archivo": "images/test/weapon_0314.jpg",
+    "arma": true,
+    "alarma": false,
+    "detecciones": 0
+  },
+  {
+    "archivo": "images/test/weapon_0385.jpg",
+    "arma": false,
+    "alarma": false,
+    "detecciones": 0
+  },
+  {
+    "archivo": "images/test/weapon_0426.jpg",
+    "arma": false,
+    "alarma": false,
+    "detecciones": 0
+  },
+  {
+    "archivo": "images/test/weapon_0494.jpg",
+    "arma": true,
+    "alarma": false,
+    "detecciones": 0
+  },
+  {
+    "archivo": "images/test/weapon_0525.jpg",
+    "arma": true,
+    "alarma": true,
+    "detecciones": 1
+  },
+  {
+    "archivo": "images/test/weapon_0586.jpg",
+    "arma": true,
+    "alarma": false,
+    "detecciones": 0
+  },
+  {
+    "archivo": "images/test/weapon_0613.jpg",
+    "arma": true,
+    "alarma": false,
+    "detecciones": 0
+  },
+  {
+    "archivo": "images/test/weapon_0661.jpg",
+    "arma": true,
+    "alarma": false,
+    "detecciones": 0
+  },
+  {
+    "archivo": "images/test/weapon_0758.jpg",
+    "arma": false,
+    "alarma": false,
+    "detecciones": 0
+  },
+  {
+    "archivo": "images/test/weapon_0992.jpg",
+    "arma": true,
+    "alarma": true,
+    "detecciones": 1
+  }
+]

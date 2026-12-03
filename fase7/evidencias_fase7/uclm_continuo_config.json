@@ -1,0 +1,15 @@
+{
+  "sha256": "4002a06702e1cfd20176055ba94335ddfbc48f1ead9c136ccb7b98ff593623a8",
+  "manifest_sha256": "90f20de5a9891696427e6c54adead0e2ed1946c0d76bddf31b49c1f749adaa5f",
+  "parts": [
+    [
+      "uclm_continuo_v1.part00",
+      "954b1c1e73e3bbb55213529110a4b648db7a70c945da3e4ca7d82fe541b2bb5d"
+    ],
+    [
+      "uclm_continuo_v1.part01",
+      "14f9f2eac87e2939c829ed5c65be654bca8d9e66efc39a0282b07f3054a42f4d"
+    ]
+  ],
+  "archive_bytes": 182563007
+}

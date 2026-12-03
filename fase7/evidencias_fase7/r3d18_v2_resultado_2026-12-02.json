@@ -1,0 +1,187 @@
+{
+  "estado": "experimental_pendiente_validacion_camaras",
+  "modelo": "r3d_18_v2",
+  "pretrained": "KINETICS400_V1",
+  "extractor_congelado": true,
+  "semilla": 2026,
+  "epoch_elegida": 18,
+  "epochs_ejecutadas": 48,
+  "umbral_v1": 0.42499999999999993,
+  "umbral_v2": 0.49999999999999994,
+  "pesos_v1_sha256": "5f79e27b7596719946c675bcfa71671cb39efe39338b1672f3cbc7e7f86ec221",
+  "manifiestos": {
+    "historico": "aca548d092c8b63df24d3e8ded1658ea987ba7983dd1837a44f766ded43c627c",
+    "airtlab": "da1ca3bd9d0e53f2f94eaf212ba722a13326e252d46a3513e4fe5f9d8ef9fe18"
+  },
+  "conteos": {
+    "historico": {
+      "train": 212,
+      "val": 15,
+      "test": 42
+    },
+    "airtlab": {
+      "train": 130,
+      "val": 40,
+      "test": 60
+    }
+  },
+  "metricas": {
+    "historico": {
+      "v1": {
+        "train": {
+          "TP": 97,
+          "FP": 42,
+          "TN": 56,
+          "FN": 17,
+          "precision": 0.697841726618705,
+          "recall": 0.8508771929824561,
+          "especificidad": 0.5714285714285714,
+          "balanced_accuracy": 0.7111528822055138,
+          "f1": 0.766798418972332
+        },
+        "val": {
+          "TP": 10,
+          "FP": 0,
+          "TN": 4,
+          "FN": 1,
+          "precision": 1.0,
+          "recall": 0.9090909090909091,
+          "especificidad": 1.0,
+          "balanced_accuracy": 0.9545454545454546,
+          "f1": 0.9523809523809523
+        },
+        "test": {
+          "TP": 21,
+          "FP": 7,
+          "TN": 10,
+          "FN": 4,
+          "precision": 0.75,
+          "recall": 0.84,
+          "especificidad": 0.5882352941176471,
+          "balanced_accuracy": 0.7141176470588235,
+          "f1": 0.7924528301886793
+        }
+      },
+      "v2": {
+        "train": {
+          "TP": 86,
+          "FP": 15,
+          "TN": 83,
+          "FN": 28,
+          "precision": 0.8514851485148515,
+          "recall": 0.7543859649122807,
+          "especificidad": 0.8469387755102041,
+          "balanced_accuracy": 0.8006623702112424,
+          "f1": 0.8
+        },
+        "val": {
+          "TP": 6,
+          "FP": 0,
+          "TN": 4,
+          "FN": 5,
+          "precision": 1.0,
+          "recall": 0.5454545454545454,
+          "especificidad": 1.0,
+          "balanced_accuracy": 0.7727272727272727,
+          "f1": 0.7058823529411765
+        },
+        "test": {
+          "TP": 11,
+          "FP": 3,
+          "TN": 14,
+          "FN": 14,
+          "precision": 0.7857142857142857,
+          "recall": 0.44,
+          "especificidad": 0.8235294117647058,
+          "balanced_accuracy": 0.6317647058823529,
+          "f1": 0.5641025641025641
+        }
+      }
+    },
+    "airtlab": {
+      "v1": {
+        "train": {
+          "TP": 33,
+          "FP": 36,
+          "TN": 34,
+          "FN": 27,
+          "precision": 0.4782608695652174,
+          "recall": 0.55,
+          "especificidad": 0.4857142857142857,
+          "balanced_accuracy": 0.5178571428571429,
+          "f1": 0.5116279069767442
+        },
+        "val": {
+          "TP": 11,
+          "FP": 8,
+          "TN": 12,
+          "FN": 9,
+          "precision": 0.5789473684210527,
+          "recall": 0.55,
+          "especificidad": 0.6,
+          "balanced_accuracy": 0.575,
+          "f1": 0.5641025641025641
+        },
+        "test": {
+          "TP": 21,
+          "FP": 16,
+          "TN": 14,
+          "FN": 9,
+          "precision": 0.5675675675675675,
+          "recall": 0.7,
+          "especificidad": 0.4666666666666667,
+          "balanced_accuracy": 0.5833333333333333,
+          "f1": 0.6268656716417911
+        }
+      },
+      "v2": {
+        "train": {
+          "TP": 50,
+          "FP": 12,
+          "TN": 58,
+          "FN": 10,
+          "precision": 0.8064516129032258,
+          "recall": 0.8333333333333334,
+          "especificidad": 0.8285714285714286,
+          "balanced_accuracy": 0.830952380952381,
+          "f1": 0.819672131147541
+        },
+        "val": {
+          "TP": 16,
+          "FP": 4,
+          "TN": 16,
+          "FN": 4,
+          "precision": 0.8,
+          "recall": 0.8,
+          "especificidad": 0.8,
+          "balanced_accuracy": 0.8,
+          "f1": 0.8
+        },
+        "test": {
+          "TP": 20,
+          "FP": 8,
+          "TN": 22,
+          "FN": 10,
+          "precision": 0.7142857142857143,
+          "recall": 0.6666666666666666,
+          "especificidad": 0.7333333333333333,
+          "balanced_accuracy": 0.7,
+          "f1": 0.6896551724137931
+        }
+      }
+    }
+  },
+  "versiones": {
+    "torch": "2.9.1+cu128",
+    "torchvision": "0.24.1+cu128",
+    "numpy": "2.4.6"
+  },
+  "dispositivo": "cpu",
+  "segundos": 698.9944964570004,
+  "limitaciones": [
+    "AIRTLab es un dominio de escenas actuadas en una habitación; las dos vistas de una acción se agrupan, pero puede haber actores compartidos entre particiones.",
+    "Test histórico ya utilizado. El test AIRTLab queda apartado de train/val; no usar para escoger umbrales posteriores.",
+    "Etiquetas AIRTLab son agresiones físicas simuladas, no necesariamente peleas recíprocas. Se excluyeron acciones con armas.",
+    "El resultado es un candidato experimental, no una alerta operativa ni clasificación de delitos."
+  ]
+}

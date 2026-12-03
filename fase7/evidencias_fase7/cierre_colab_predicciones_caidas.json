@@ -1,0 +1,3038 @@
+{
+  "cauca_test_consultado": [
+    {
+      "archivo": "S09/S09_fall_backwards.mp4",
+      "grupo": "S09",
+      "clase": 1,
+      "duracion_s": 12.6,
+      "score_clip": 0.9886960392091455,
+      "cobertura_clip": 1.0,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.0,
+          "score": 0.9739478857858814,
+          "cobertura": 1.0,
+          "alarma": true
+        },
+        {
+          "inicio_s": 2.0,
+          "fin_s": 8.0,
+          "score": 0.9979902682024483,
+          "cobertura": 1.0,
+          "alarma": true
+        },
+        {
+          "inicio_s": 4.0,
+          "fin_s": 10.0,
+          "score": 0.9024339868146224,
+          "cobertura": 1.0,
+          "alarma": true
+        },
+        {
+          "inicio_s": 6.0,
+          "fin_s": 12.0,
+          "score": 0.8226012235125897,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 6.6,
+          "fin_s": 12.6,
+          "score": 0.8415183567872723,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": [
+        [
+          6.0,
+          10.0
+        ]
+      ]
+    },
+    {
+      "archivo": "S09/S09_fall_forward.mp4",
+      "grupo": "S09",
+      "clase": 1,
+      "duracion_s": 7.4,
+      "score_clip": 0.8647171494007287,
+      "cobertura_clip": 0.90625,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.0,
+          "score": 0.650895458915104,
+          "cobertura": 0.90625,
+          "alarma": false
+        },
+        {
+          "inicio_s": 1.4,
+          "fin_s": 7.4,
+          "score": 0.33494834950741365,
+          "cobertura": 0.875,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "S09/S09_fall_left.mp4",
+      "grupo": "S09",
+      "clase": 1,
+      "duracion_s": 10.35,
+      "score_clip": 0.9949483102905234,
+      "cobertura_clip": 0.875,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.0,
+          "score": 0.9997403812696426,
+          "cobertura": 0.75,
+          "alarma": true
+        },
+        {
+          "inicio_s": 2.0,
+          "fin_s": 8.0,
+          "score": 0.9994586162552012,
+          "cobertura": 0.84375,
+          "alarma": true
+        },
+        {
+          "inicio_s": 4.0,
+          "fin_s": 10.0,
+          "score": 0.7414299885715289,
+          "cobertura": 0.9375,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.35,
+          "fin_s": 10.35,
+          "score": 0.5907168344189719,
+          "cobertura": 0.96875,
+          "alarma": false
+        }
+      ],
+      "episodios": [
+        [
+          6.0,
+          8.0
+        ]
+      ]
+    },
+    {
+      "archivo": "S09/S09_fall_right.mp4",
+      "grupo": "S09",
+      "clase": 1,
+      "duracion_s": 9.45,
+      "score_clip": 0.9999808864408555,
+      "cobertura_clip": 0.9375,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.0,
+          "score": 0.9990394592207558,
+          "cobertura": 0.90625,
+          "alarma": true
+        },
+        {
+          "inicio_s": 2.0,
+          "fin_s": 8.0,
+          "score": 0.9998651375588896,
+          "cobertura": 0.84375,
+          "alarma": true
+        },
+        {
+          "inicio_s": 3.45,
+          "fin_s": 9.45,
+          "score": 0.998708164872432,
+          "cobertura": 0.9375,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          6.0,
+          9.45
+        ]
+      ]
+    },
+    {
+      "archivo": "S09/S09_fall_sitting.mp4",
+      "grupo": "S09",
+      "clase": 1,
+      "duracion_s": 10.8,
+      "score_clip": 0.9999998555201186,
+      "cobertura_clip": 0.875,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.0,
+          "score": 0.9994836247037608,
+          "cobertura": 0.8125,
+          "alarma": true
+        },
+        {
+          "inicio_s": 2.0,
+          "fin_s": 8.0,
+          "score": 0.999998987773069,
+          "cobertura": 0.75,
+          "alarma": true
+        },
+        {
+          "inicio_s": 4.0,
+          "fin_s": 10.0,
+          "score": 0.9999978207587046,
+          "cobertura": 0.75,
+          "alarma": true
+        },
+        {
+          "inicio_s": 4.8,
+          "fin_s": 10.8,
+          "score": 0.999990327946145,
+          "cobertura": 0.875,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          6.0,
+          10.8
+        ]
+      ]
+    },
+    {
+      "archivo": "S09/S09_hop.mp4",
+      "grupo": "S09",
+      "clase": 0,
+      "duracion_s": 10.6,
+      "score_clip": 0.002368363291256394,
+      "cobertura_clip": 0.96875,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.0,
+          "score": 0.0417390664547788,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.0,
+          "fin_s": 8.0,
+          "score": 0.01783536144965282,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.0,
+          "fin_s": 10.0,
+          "score": 0.000739619334667276,
+          "cobertura": 0.9375,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.6,
+          "fin_s": 10.6,
+          "score": 0.00025291227556173217,
+          "cobertura": 0.9375,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "S09/S09_kneel.mp4",
+      "grupo": "S09",
+      "clase": 0,
+      "duracion_s": 10.8,
+      "score_clip": 0.10424787896511752,
+      "cobertura_clip": 0.875,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.0,
+          "score": 0.0344356636373076,
+          "cobertura": 0.8125,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.0,
+          "fin_s": 8.0,
+          "score": 0.07650100241347448,
+          "cobertura": 0.875,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.0,
+          "fin_s": 10.0,
+          "score": 0.44405328666522326,
+          "cobertura": 0.8125,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.8,
+          "fin_s": 10.8,
+          "score": 0.20128730454845795,
+          "cobertura": 0.84375,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "S09/S09_pick_up_object.mp4",
+      "grupo": "S09",
+      "clase": 0,
+      "duracion_s": 11.0,
+      "score_clip": 0.018024586968782723,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.0,
+          "score": 0.026588919588717893,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.0,
+          "fin_s": 8.0,
+          "score": 0.07585322625324332,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.0,
+          "fin_s": 10.0,
+          "score": 0.01655781201525752,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 5.0,
+          "fin_s": 11.0,
+          "score": 0.002613961116194924,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "S09/S09_sit_down.mp4",
+      "grupo": "S09",
+      "clase": 0,
+      "duracion_s": 11.9,
+      "score_clip": 0.14661406307266078,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.0,
+          "score": 0.2865763730934834,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.0,
+          "fin_s": 8.0,
+          "score": 0.06444451175769879,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.0,
+          "fin_s": 10.0,
+          "score": 0.12877329470403456,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 5.9,
+          "fin_s": 11.9,
+          "score": 0.11251269958180399,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "S09/S09_walk.mp4",
+      "grupo": "S09",
+      "clase": 0,
+      "duracion_s": 11.7,
+      "score_clip": 0.0036073761718391295,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.0,
+          "score": 0.11690324164947744,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.0,
+          "fin_s": 8.0,
+          "score": 0.0036110081378235522,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.0,
+          "fin_s": 10.0,
+          "score": 0.0001542768494224962,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 5.7,
+          "fin_s": 11.7,
+          "score": 7.61396337121492e-05,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "S10/S10_fall_backwards.mp4",
+      "grupo": "S10",
+      "clase": 1,
+      "duracion_s": 13.7,
+      "score_clip": 0.9998609683137456,
+      "cobertura_clip": 1.0,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.0,
+          "score": 0.9760743386371614,
+          "cobertura": 1.0,
+          "alarma": true
+        },
+        {
+          "inicio_s": 2.0,
+          "fin_s": 8.0,
+          "score": 0.9815913876735314,
+          "cobertura": 1.0,
+          "alarma": true
+        },
+        {
+          "inicio_s": 4.0,
+          "fin_s": 10.0,
+          "score": 0.9781672833173355,
+          "cobertura": 1.0,
+          "alarma": true
+        },
+        {
+          "inicio_s": 6.0,
+          "fin_s": 12.0,
+          "score": 0.9993444413943736,
+          "cobertura": 1.0,
+          "alarma": true
+        },
+        {
+          "inicio_s": 7.7,
+          "fin_s": 13.7,
+          "score": 0.9982983995251011,
+          "cobertura": 1.0,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          6.0,
+          13.7
+        ]
+      ]
+    },
+    {
+      "archivo": "S10/S10_fall_forward.mp4",
+      "grupo": "S10",
+      "clase": 1,
+      "duracion_s": 12.15,
+      "score_clip": 0.608526312584241,
+      "cobertura_clip": 0.90625,
+      "alarma_clip": false,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.0,
+          "score": 0.9239074346100098,
+          "cobertura": 0.84375,
+          "alarma": true
+        },
+        {
+          "inicio_s": 2.0,
+          "fin_s": 8.0,
+          "score": 0.8723815006491401,
+          "cobertura": 0.90625,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.0,
+          "fin_s": 10.0,
+          "score": 0.8004085244312253,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 6.0,
+          "fin_s": 12.0,
+          "score": 0.5958588542384164,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 6.15,
+          "fin_s": 12.15,
+          "score": 0.7262437621086034,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": [
+        [
+          6.0,
+          6.0
+        ]
+      ]
+    },
+    {
+      "archivo": "S10/S10_fall_left.mp4",
+      "grupo": "S10",
+      "clase": 1,
+      "duracion_s": 10.6,
+      "score_clip": 0.9997129529270894,
+      "cobertura_clip": 0.84375,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.0,
+          "score": 0.9870119960312191,
+          "cobertura": 0.78125,
+          "alarma": true
+        },
+        {
+          "inicio_s": 2.0,
+          "fin_s": 8.0,
+          "score": 0.9998360018957362,
+          "cobertura": 0.6875,
+          "alarma": true
+        },
+        {
+          "inicio_s": 4.0,
+          "fin_s": 10.0,
+          "score": 0.9922266614792287,
+          "cobertura": 0.84375,
+          "alarma": true
+        },
+        {
+          "inicio_s": 4.6,
+          "fin_s": 10.6,
+          "score": 0.9930536317420227,
+          "cobertura": 0.96875,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          6.0,
+          10.6
+        ]
+      ]
+    },
+    {
+      "archivo": "S10/S10_fall_right.mp4",
+      "grupo": "S10",
+      "clase": 1,
+      "duracion_s": 10.1,
+      "score_clip": 0.9999999698520188,
+      "cobertura_clip": 0.75,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.0,
+          "score": 0.9868227036294023,
+          "cobertura": 0.96875,
+          "alarma": true
+        },
+        {
+          "inicio_s": 2.0,
+          "fin_s": 8.0,
+          "score": 0.9987535216885584,
+          "cobertura": 0.78125,
+          "alarma": true
+        },
+        {
+          "inicio_s": 4.0,
+          "fin_s": 10.0,
+          "score": 0.999994191023566,
+          "cobertura": 0.53125,
+          "alarma": true
+        },
+        {
+          "inicio_s": 4.1,
+          "fin_s": 10.1,
+          "score": 0.9999795370045851,
+          "cobertura": 0.53125,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          6.0,
+          10.1
+        ]
+      ]
+    },
+    {
+      "archivo": "S10/S10_fall_sitting.mp4",
+      "grupo": "S10",
+      "clase": 1,
+      "duracion_s": 14.4,
+      "score_clip": 0.9700096849035283,
+      "cobertura_clip": 1.0,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.0,
+          "score": 0.9388332228765588,
+          "cobertura": 0.96875,
+          "alarma": true
+        },
+        {
+          "inicio_s": 2.0,
+          "fin_s": 8.0,
+          "score": 0.9633943738018831,
+          "cobertura": 1.0,
+          "alarma": true
+        },
+        {
+          "inicio_s": 4.0,
+          "fin_s": 10.0,
+          "score": 0.9619123532462646,
+          "cobertura": 0.96875,
+          "alarma": true
+        },
+        {
+          "inicio_s": 6.0,
+          "fin_s": 12.0,
+          "score": 0.8360375296984743,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 8.0,
+          "fin_s": 14.0,
+          "score": 0.9238397628386401,
+          "cobertura": 1.0,
+          "alarma": true
+        },
+        {
+          "inicio_s": 8.4,
+          "fin_s": 14.4,
+          "score": 0.8715427106125215,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": [
+        [
+          6.0,
+          10.0
+        ],
+        [
+          14.0,
+          14.0
+        ]
+      ]
+    },
+    {
+      "archivo": "S10/S10_hop.mp4",
+      "grupo": "S10",
+      "clase": 0,
+      "duracion_s": 12.4,
+      "score_clip": 0.013193760962307597,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.0,
+          "score": 0.0034860486468892187,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.0,
+          "fin_s": 8.0,
+          "score": 0.0020418168186798185,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.0,
+          "fin_s": 10.0,
+          "score": 0.006840741271128932,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 6.0,
+          "fin_s": 12.0,
+          "score": 0.019853277942204744,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 6.4,
+          "fin_s": 12.4,
+          "score": 0.013877717154279715,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "S10/S10_kneel.mp4",
+      "grupo": "S10",
+      "clase": 0,
+      "duracion_s": 13.05,
+      "score_clip": 0.6130813246423098,
+      "cobertura_clip": 0.90625,
+      "alarma_clip": false,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.0,
+          "score": 0.9939314281071818,
+          "cobertura": 0.75,
+          "alarma": true
+        },
+        {
+          "inicio_s": 2.0,
+          "fin_s": 8.0,
+          "score": 0.3971035784580092,
+          "cobertura": 0.84375,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.0,
+          "fin_s": 10.0,
+          "score": 0.24321939913133478,
+          "cobertura": 0.875,
+          "alarma": false
+        },
+        {
+          "inicio_s": 6.0,
+          "fin_s": 12.0,
+          "score": 0.4730760363410044,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 7.05,
+          "fin_s": 13.05,
+          "score": 0.9058772103368535,
+          "cobertura": 1.0,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          6.0,
+          6.0
+        ],
+        [
+          13.05,
+          13.05
+        ]
+      ]
+    },
+    {
+      "archivo": "S10/S10_pick_up_object.mp4",
+      "grupo": "S10",
+      "clase": 0,
+      "duracion_s": 14.6,
+      "score_clip": 0.05153565846298018,
+      "cobertura_clip": 0.875,
+      "alarma_clip": false,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.0,
+          "score": 0.5947494653786525,
+          "cobertura": 0.90625,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.0,
+          "fin_s": 8.0,
+          "score": 0.823381305477355,
+          "cobertura": 0.8125,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.0,
+          "fin_s": 10.0,
+          "score": 0.9442634170376222,
+          "cobertura": 0.8125,
+          "alarma": true
+        },
+        {
+          "inicio_s": 6.0,
+          "fin_s": 12.0,
+          "score": 0.3520264712931395,
+          "cobertura": 0.84375,
+          "alarma": false
+        },
+        {
+          "inicio_s": 8.0,
+          "fin_s": 14.0,
+          "score": 0.013795399851172695,
+          "cobertura": 0.8125,
+          "alarma": false
+        },
+        {
+          "inicio_s": 8.6,
+          "fin_s": 14.6,
+          "score": 0.003512566089607731,
+          "cobertura": 0.8125,
+          "alarma": false
+        }
+      ],
+      "episodios": [
+        [
+          10.0,
+          10.0
+        ]
+      ]
+    },
+    {
+      "archivo": "S10/S10_sit_down.mp4",
+      "grupo": "S10",
+      "clase": 0,
+      "duracion_s": 11.7,
+      "score_clip": 0.29684947108569976,
+      "cobertura_clip": 0.9375,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.0,
+          "score": 0.47810290708382275,
+          "cobertura": 0.9375,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.0,
+          "fin_s": 8.0,
+          "score": 0.2562723235501248,
+          "cobertura": 0.90625,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.0,
+          "fin_s": 10.0,
+          "score": 0.6168466498683025,
+          "cobertura": 0.96875,
+          "alarma": false
+        },
+        {
+          "inicio_s": 5.7,
+          "fin_s": 11.7,
+          "score": 0.10050156863402702,
+          "cobertura": 0.9375,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "S10/S10_walk.mp4",
+      "grupo": "S10",
+      "clase": 0,
+      "duracion_s": 11.2,
+      "score_clip": 0.3667186032262896,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.0,
+          "score": 0.1898279386469141,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.0,
+          "fin_s": 8.0,
+          "score": 0.01813852820139091,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.0,
+          "fin_s": 10.0,
+          "score": 0.00026388509150940335,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 5.2,
+          "fin_s": 11.2,
+          "score": 0.00043328233955131377,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    }
+  ],
+  "gmdcsa_transferencia_consultada": [
+    {
+      "archivo": "Subject_1/ADL/06.mp4",
+      "grupo": "Subject 1",
+      "clase": 0,
+      "duracion_s": 12.225467,
+      "score_clip": 0.1108210368264822,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.011990384615385,
+          "score": 0.05193973890656145,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.015192307692308,
+          "fin_s": 8.027182692307694,
+          "score": 0.020539321733982593,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.030384615384616,
+          "fin_s": 10.042375,
+          "score": 0.0038202493486544065,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 6.045576923076924,
+          "fin_s": 12.057567307692308,
+          "score": 0.003626267736400649,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 6.213509615384615,
+          "fin_s": 12.2255,
+          "score": 0.003959652851134878,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_1/ADL/15.mp4",
+      "grupo": "Subject 1",
+      "clase": 0,
+      "duracion_s": 7.1692,
+      "score_clip": 0.0009228819129970351,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.985633490566038,
+          "score": 0.00042943759170418366,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 1.1835998427672956,
+          "fin_s": 7.169233333333334,
+          "score": 8.401409555612115e-05,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_1/ADL/12.mp4",
+      "grupo": "Subject 1",
+      "clase": 0,
+      "duracion_s": 7.3295,
+      "score_clip": 2.8642109374937507e-05,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.984664831804281,
+          "score": 5.351322422340003e-05,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 1.344868501529052,
+          "fin_s": 7.329533333333333,
+          "score": 2.6272906373362833e-05,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_1/ADL/08.mp4",
+      "grupo": "Subject 1",
+      "clase": 0,
+      "duracion_s": 6.289433,
+      "score_clip": 9.201439775675767e-05,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.9867333333333335,
+          "score": 0.00013220473494613227,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 0.30269999999999997,
+          "fin_s": 6.289433333333333,
+          "score": 0.00014549473017934163,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_1/ADL/10.mp4",
+      "grupo": "Subject 1",
+      "clase": 0,
+      "duracion_s": 3.9212,
+      "score_clip": 4.05425987699333e-05,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 3.9212333333333333,
+          "score": 4.05425987699333e-05,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_1/ADL/16.mp4",
+      "grupo": "Subject 1",
+      "clase": 0,
+      "duracion_s": 3.533333,
+      "score_clip": 0.008749608548689619,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 3.5333333333333337,
+          "score": 0.008749608548689619,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_1/ADL/04.mp4",
+      "grupo": "Subject 1",
+      "clase": 0,
+      "duracion_s": 5.809267,
+      "score_clip": 0.00020109557593674555,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.8092999999999995,
+          "score": 0.00020109557593674555,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_1/ADL/05.mp4",
+      "grupo": "Subject 1",
+      "clase": 0,
+      "duracion_s": 10.5456,
+      "score_clip": 7.549356442838564e-05,
+      "cobertura_clip": 0.96875,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.011663694267516,
+          "score": 0.0005422493870652582,
+          "cobertura": 0.90625,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.015082802547771,
+          "fin_s": 8.026746496815287,
+          "score": 9.406312346654818e-06,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.030165605095542,
+          "fin_s": 10.041829299363059,
+          "score": 0.00018156078894070852,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.533936305732484,
+          "fin_s": 10.5456,
+          "score": 0.00027920024540274225,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_1/Fall/08.mp4",
+      "grupo": "Subject 1",
+      "clase": 1,
+      "duracion_s": 4.3534,
+      "score_clip": 0.9997943538988129,
+      "cobertura_clip": 1.0,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 4.353433333333333,
+          "score": 0.9997943538988129,
+          "cobertura": 1.0,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          4.353433333333333,
+          4.353433333333333
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_1/Fall/07.mp4",
+      "grupo": "Subject 1",
+      "clase": 1,
+      "duracion_s": 5.166667,
+      "score_clip": 0.9949184527565487,
+      "cobertura_clip": 1.0,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.166666666666667,
+          "score": 0.9949184527565487,
+          "cobertura": 1.0,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          5.166666666666667,
+          5.166666666666667
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_1/Fall/06.mp4",
+      "grupo": "Subject 1",
+      "clase": 1,
+      "duracion_s": 5.7,
+      "score_clip": 0.9971949405480217,
+      "cobertura_clip": 1.0,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.7,
+          "score": 0.9971949405480217,
+          "cobertura": 1.0,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          5.7,
+          5.7
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_1/Fall/14.mp4",
+      "grupo": "Subject 1",
+      "clase": 1,
+      "duracion_s": 5.7,
+      "score_clip": 0.044378288199068,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.7,
+          "score": 0.044378288199068,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_1/Fall/16.mp4",
+      "grupo": "Subject 1",
+      "clase": 1,
+      "duracion_s": 6.0973,
+      "score_clip": 0.9979015158590823,
+      "cobertura_clip": 1.0,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.996239779005525,
+          "score": 0.9980372010850317,
+          "cobertura": 1.0,
+          "alarma": true
+        },
+        {
+          "inicio_s": 0.10106022099447513,
+          "fin_s": 6.0973,
+          "score": 0.995319208933535,
+          "cobertura": 1.0,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          5.996239779005525,
+          6.0973
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_1/Fall/10.mp4",
+      "grupo": "Subject 1",
+      "clase": 1,
+      "duracion_s": 4.497367,
+      "score_clip": 0.996072940309574,
+      "cobertura_clip": 1.0,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 4.4974,
+          "score": 0.996072940309574,
+          "cobertura": 1.0,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          4.4974,
+          4.4974
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_1/Fall/13.mp4",
+      "grupo": "Subject 1",
+      "clase": 1,
+      "duracion_s": 4.333333,
+      "score_clip": 0.16322386182506007,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 4.333333333333333,
+          "score": 0.16322386182506007,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_1/Fall/01.mp4",
+      "grupo": "Subject 1",
+      "clase": 1,
+      "duracion_s": 6.8655,
+      "score_clip": 0.9862628331499709,
+      "cobertura_clip": 0.65625,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.9862039408867,
+          "score": 0.9399401601722146,
+          "cobertura": 0.71875,
+          "alarma": true
+        },
+        {
+          "inicio_s": 0.8793293924466338,
+          "fin_s": 6.8655333333333335,
+          "score": 0.9993513813421574,
+          "cobertura": 0.65625,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          5.9862039408867,
+          6.8655333333333335
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_2/ADL/16.mp4",
+      "grupo": "Subject 2",
+      "clase": 0,
+      "duracion_s": 11.544867,
+      "score_clip": 0.9989593777004897,
+      "cobertura_clip": 1.0,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.006,
+          "score": 0.4966932261546822,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.0020000000000002,
+          "fin_s": 8.008000000000001,
+          "score": 0.18054682962700205,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.0040000000000004,
+          "fin_s": 10.01,
+          "score": 0.8244948739301021,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 5.538866666666666,
+          "fin_s": 11.544866666666667,
+          "score": 0.998064138056054,
+          "cobertura": 0.96875,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          11.544866666666667,
+          11.544866666666667
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_2/ADL/22.mp4",
+      "grupo": "Subject 2",
+      "clase": 0,
+      "duracion_s": 12.145467,
+      "score_clip": 0.00729589356776236,
+      "cobertura_clip": 0.65625,
+      "alarma_clip": false,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.006,
+          "score": 0.9999999779963205,
+          "cobertura": 0.65625,
+          "alarma": true
+        },
+        {
+          "inicio_s": 2.0020000000000002,
+          "fin_s": 8.008000000000001,
+          "score": 0.9999973855424147,
+          "cobertura": 0.5625,
+          "alarma": true
+        },
+        {
+          "inicio_s": 4.0040000000000004,
+          "fin_s": 10.01,
+          "score": 0.9999999995870323,
+          "cobertura": 0.8125,
+          "alarma": true
+        },
+        {
+          "inicio_s": 6.006,
+          "fin_s": 12.012,
+          "score": 0.9999998659729523,
+          "cobertura": 0.96875,
+          "alarma": true
+        },
+        {
+          "inicio_s": 6.139466666666666,
+          "fin_s": 12.145466666666668,
+          "score": 0.13739814354349195,
+          "cobertura": 0.9375,
+          "alarma": false
+        }
+      ],
+      "episodios": [
+        [
+          6.006,
+          12.012
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_2/ADL/05.mp4",
+      "grupo": "Subject 2",
+      "clase": 0,
+      "duracion_s": 10.833333,
+      "score_clip": 0.006094395655880219,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.003611971104231,
+          "score": 0.003934830924555876,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.0123839009287927,
+          "fin_s": 8.015995872033024,
+          "score": 8.334937144457805e-05,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.024767801857585,
+          "fin_s": 10.028379772961816,
+          "score": 0.0004673859082522932,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.829721362229102,
+          "fin_s": 10.833333333333334,
+          "score": 0.00014778028903412736,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_2/ADL/04.mp4",
+      "grupo": "Subject 2",
+      "clase": 0,
+      "duracion_s": 7.833333,
+      "score_clip": 1.1109692881200289e-05,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.9921652421652425,
+          "score": 5.0131660734109195e-05,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 1.8411680911680912,
+          "fin_s": 7.833333333333334,
+          "score": 4.138532025769779e-06,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_2/ADL/06.mp4",
+      "grupo": "Subject 2",
+      "clase": 0,
+      "duracion_s": 10.733333,
+      "score_clip": 0.00019830002829245315,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.985254413291797,
+          "score": 3.65500608145678e-05,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.006230529595016,
+          "fin_s": 7.991484942886812,
+          "score": 1.7376786837636e-05,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.012461059190032,
+          "fin_s": 9.997715472481827,
+          "score": 5.2189664731816206e-05,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.748078920041537,
+          "fin_s": 10.733333333333334,
+          "score": 8.089397445020153e-05,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_2/ADL/07.mp4",
+      "grupo": "Subject 2",
+      "clase": 0,
+      "duracion_s": 13.0,
+      "score_clip": 0.00037211823026888686,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.997422680412371,
+          "score": 0.00014699175178316173,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.0103092783505154,
+          "fin_s": 8.007731958762886,
+          "score": 0.0001951702744514013,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.020618556701031,
+          "fin_s": 10.018041237113401,
+          "score": 6.601670258750806e-05,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 6.030927835051546,
+          "fin_s": 12.028350515463917,
+          "score": 3.162275919312089e-05,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 7.002577319587629,
+          "fin_s": 13.0,
+          "score": 5.636863836048652e-05,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_2/ADL/17.mp4",
+      "grupo": "Subject 2",
+      "clase": 0,
+      "duracion_s": 11.678333,
+      "score_clip": 0.0005119884869498725,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.006,
+          "score": 0.006273592624411274,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.0020000000000002,
+          "fin_s": 8.008000000000001,
+          "score": 0.00046076349133865975,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.0040000000000004,
+          "fin_s": 10.01,
+          "score": 0.00019808935201471198,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 5.6723333333333334,
+          "fin_s": 11.678333333333333,
+          "score": 0.0004316722281674146,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_2/ADL/12.mp4",
+      "grupo": "Subject 2",
+      "clase": 0,
+      "duracion_s": 7.6,
+      "score_clip": 0.8012267060054276,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.99295154185022,
+          "score": 0.8387010217998837,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 1.6070484581497797,
+          "fin_s": 7.6,
+          "score": 0.9752895160290385,
+          "cobertura": 1.0,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          7.6,
+          7.6
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_2/Fall/13.mp4",
+      "grupo": "Subject 2",
+      "clase": 1,
+      "duracion_s": 8.875533,
+      "score_clip": 0.9990913247614523,
+      "cobertura_clip": 0.71875,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.006,
+          "score": 0.999139061347946,
+          "cobertura": 0.9375,
+          "alarma": true
+        },
+        {
+          "inicio_s": 2.0020000000000002,
+          "fin_s": 8.008000000000001,
+          "score": 0.9998426984819063,
+          "cobertura": 0.6875,
+          "alarma": true
+        },
+        {
+          "inicio_s": 2.8695333333333335,
+          "fin_s": 8.875533333333333,
+          "score": 0.9992968548398898,
+          "cobertura": 0.65625,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          6.006,
+          8.875533333333333
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_2/Fall/22.mp4",
+      "grupo": "Subject 2",
+      "clase": 1,
+      "duracion_s": 5.2,
+      "score_clip": 0.9999744920633441,
+      "cobertura_clip": 1.0,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.2,
+          "score": 0.9999744920633441,
+          "cobertura": 1.0,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          5.2,
+          5.2
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_2/Fall/20.mp4",
+      "grupo": "Subject 2",
+      "clase": 1,
+      "duracion_s": 11.466667,
+      "score_clip": 0.9999730571539148,
+      "cobertura_clip": 1.0,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.001559454191033,
+          "score": 4.759407836667899e-05,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.0116959064327484,
+          "fin_s": 8.013255360623782,
+          "score": 8.93797214124208e-05,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.023391812865497,
+          "fin_s": 10.02495126705653,
+          "score": 0.9966853924604089,
+          "cobertura": 1.0,
+          "alarma": true
+        },
+        {
+          "inicio_s": 5.465107212475633,
+          "fin_s": 11.466666666666667,
+          "score": 0.9998718060091638,
+          "cobertura": 1.0,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          10.02495126705653,
+          11.466666666666667
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_2/Fall/21.mp4",
+      "grupo": "Subject 2",
+      "clase": 1,
+      "duracion_s": 9.5,
+      "score_clip": 0.9999831719538628,
+      "cobertura_clip": 1.0,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.008833922261484,
+          "score": 5.1537737504421755e-05,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.0141342756183747,
+          "fin_s": 8.022968197879859,
+          "score": 0.9944448463972557,
+          "cobertura": 1.0,
+          "alarma": true
+        },
+        {
+          "inicio_s": 3.491166077738516,
+          "fin_s": 9.5,
+          "score": 0.9999900963245945,
+          "cobertura": 1.0,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          8.022968197879859,
+          9.5
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_2/Fall/14.mp4",
+      "grupo": "Subject 2",
+      "clase": 1,
+      "duracion_s": 11.2112,
+      "score_clip": 0.9392278752936609,
+      "cobertura_clip": 0.96875,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.006,
+          "score": 0.31703490685340335,
+          "cobertura": 0.84375,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.0020000000000002,
+          "fin_s": 8.008000000000001,
+          "score": 0.819611830406389,
+          "cobertura": 0.875,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.0040000000000004,
+          "fin_s": 10.01,
+          "score": 0.9776756188523992,
+          "cobertura": 0.8125,
+          "alarma": true
+        },
+        {
+          "inicio_s": 5.2052000000000005,
+          "fin_s": 11.2112,
+          "score": 0.8062144815696836,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": [
+        [
+          10.01,
+          10.01
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_2/Fall/01.mp4",
+      "grupo": "Subject 2",
+      "clase": 1,
+      "duracion_s": 6.366667,
+      "score_clip": 0.9993706934636856,
+      "cobertura_clip": 0.96875,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.998070175438596,
+          "score": 0.9997973412798442,
+          "cobertura": 0.96875,
+          "alarma": true
+        },
+        {
+          "inicio_s": 0.3685964912280702,
+          "fin_s": 6.366666666666666,
+          "score": 0.999835951603101,
+          "cobertura": 0.96875,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          5.998070175438596,
+          6.366666666666666
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_2/Fall/02.mp4",
+      "grupo": "Subject 2",
+      "clase": 1,
+      "duracion_s": 8.433333,
+      "score_clip": 0.9999991408742008,
+      "cobertura_clip": 0.5625,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.014021164021164,
+          "score": 0.9998394295747088,
+          "cobertura": 0.78125,
+          "alarma": true
+        },
+        {
+          "inicio_s": 2.015873015873016,
+          "fin_s": 8.02989417989418,
+          "score": null,
+          "cobertura": 0.4375,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.4526455026455025,
+          "fin_s": 8.466666666666667,
+          "score": null,
+          "cobertura": 0.40625,
+          "alarma": false
+        }
+      ],
+      "episodios": [
+        [
+          6.014021164021164,
+          6.014021164021164
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_2/Fall/06.mp4",
+      "grupo": "Subject 2",
+      "clase": 1,
+      "duracion_s": 6.5,
+      "score_clip": 0.9994025944133672,
+      "cobertura_clip": 0.9375,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.997422680412371,
+          "score": 0.9993438410761489,
+          "cobertura": 0.90625,
+          "alarma": true
+        },
+        {
+          "inicio_s": 0.5025773195876289,
+          "fin_s": 6.5,
+          "score": 0.9992838340539157,
+          "cobertura": 0.90625,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          5.997422680412371,
+          6.5
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_3/ADL/04.mp4",
+      "grupo": "Subject 3",
+      "clase": 0,
+      "duracion_s": 10.033333,
+      "score_clip": 0.0006979797931610428,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.986555555555555,
+          "score": 0.0006253082320283951,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.0066666666666664,
+          "fin_s": 7.993222222222222,
+          "score": 0.00029688797732136383,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.013333333333333,
+          "fin_s": 9.999888888888888,
+          "score": 0.0013600155968405516,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.046777777777778,
+          "fin_s": 10.033333333333333,
+          "score": 0.001524458858867511,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_3/ADL/01.mp4",
+      "grupo": "Subject 3",
+      "clase": 0,
+      "duracion_s": 8.766667,
+      "score_clip": 0.01736082594640465,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.012388250319285,
+          "score": 0.016441041208772496,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.0153256704980844,
+          "fin_s": 8.02771392081737,
+          "score": 0.015620258071135784,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.7542784163473817,
+          "fin_s": 8.766666666666666,
+          "score": 0.014238623627927171,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_3/ADL/22.mp4",
+      "grupo": "Subject 3",
+      "clase": 0,
+      "duracion_s": 9.466667,
+      "score_clip": 0.04984923771049499,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.9877502944640755,
+          "score": 0.04924052934614217,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.0070671378091873,
+          "fin_s": 7.994817432273262,
+          "score": 0.05812557205519887,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 3.4789163722025913,
+          "fin_s": 9.466666666666667,
+          "score": 0.061193215830565445,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_3/ADL/21.mp4",
+      "grupo": "Subject 3",
+      "clase": 0,
+      "duracion_s": 10.233333,
+      "score_clip": 0.006753815659095769,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.005792349726776,
+          "score": 0.0028145320595228942,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.0131147540983605,
+          "fin_s": 8.018907103825136,
+          "score": 0.00298931163636721,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.026229508196721,
+          "fin_s": 10.032021857923496,
+          "score": 0.004537804479724971,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.227540983606557,
+          "fin_s": 10.233333333333333,
+          "score": 0.003951463396981009,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_3/ADL/15.mp4",
+      "grupo": "Subject 3",
+      "clase": 0,
+      "duracion_s": 7.674333,
+      "score_clip": 0.7287394450047665,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.006,
+          "score": 0.7415175468882423,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 1.6683333333333334,
+          "fin_s": 7.674333333333333,
+          "score": 0.1635275279916396,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_3/ADL/03.mp4",
+      "grupo": "Subject 3",
+      "clase": 0,
+      "duracion_s": 9.933333,
+      "score_clip": 0.001679147692787917,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.0069819819819825,
+          "score": 0.12603091286268972,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.0135135135135136,
+          "fin_s": 8.020495495495496,
+          "score": 0.03830612829044389,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 3.9263513513513515,
+          "fin_s": 9.933333333333334,
+          "score": 0.00013117621218663162,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_3/ADL/08.mp4",
+      "grupo": "Subject 3",
+      "clase": 0,
+      "duracion_s": 4.9,
+      "score_clip": 0.999948303188997,
+      "cobertura_clip": 1.0,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 4.9,
+          "score": 0.999948303188997,
+          "cobertura": 1.0,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          4.9,
+          4.9
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_3/ADL/12.mp4",
+      "grupo": "Subject 3",
+      "clase": 0,
+      "duracion_s": 10.677333,
+      "score_clip": 0.00445725087396175,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.006,
+          "score": 0.013597189680761937,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.0020000000000002,
+          "fin_s": 8.008000000000001,
+          "score": 0.0828713992194267,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.0040000000000004,
+          "fin_s": 10.01,
+          "score": 0.0035535899445290164,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.671333333333333,
+          "fin_s": 10.677333333333333,
+          "score": 0.004746475599333538,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_3/Fall/16.mp4",
+      "grupo": "Subject 3",
+      "clase": 1,
+      "duracion_s": 6.072733,
+      "score_clip": 0.9983229007317685,
+      "cobertura_clip": 0.90625,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.006,
+          "score": 0.4404080680898545,
+          "cobertura": 0.65625,
+          "alarma": false
+        },
+        {
+          "inicio_s": 0.06673333333333334,
+          "fin_s": 6.072733333333334,
+          "score": 0.9991702672000069,
+          "cobertura": 0.875,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          6.072733333333334,
+          6.072733333333334
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_3/Fall/06.mp4",
+      "grupo": "Subject 3",
+      "clase": 1,
+      "duracion_s": 5.566667,
+      "score_clip": 0.9999980186126826,
+      "cobertura_clip": 1.0,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.566666666666667,
+          "score": 0.9999980186126826,
+          "cobertura": 1.0,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          5.566666666666667,
+          5.566666666666667
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_3/Fall/04.mp4",
+      "grupo": "Subject 3",
+      "clase": 1,
+      "duracion_s": 5.466667,
+      "score_clip": 0.2009707292072992,
+      "cobertura_clip": 0.78125,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.466666666666667,
+          "score": 0.2009707292072992,
+          "cobertura": 0.78125,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_3/Fall/13.mp4",
+      "grupo": "Subject 3",
+      "clase": 1,
+      "duracion_s": 4.048233,
+      "score_clip": 0.9999505002700633,
+      "cobertura_clip": 1.0,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 4.048233333333333,
+          "score": 0.9999505002700633,
+          "cobertura": 1.0,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          4.048233333333333,
+          4.048233333333333
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_3/Fall/11.mp4",
+      "grupo": "Subject 3",
+      "clase": 1,
+      "duracion_s": 8.933333,
+      "score_clip": 0.9999210573021228,
+      "cobertura_clip": 1.0,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.989013732833958,
+          "score": 0.10958844825716149,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.00749063670412,
+          "fin_s": 7.996504369538077,
+          "score": 0.999619195081368,
+          "cobertura": 1.0,
+          "alarma": true
+        },
+        {
+          "inicio_s": 2.9443196004993757,
+          "fin_s": 8.933333333333334,
+          "score": 0.9999215981164133,
+          "cobertura": 1.0,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          7.996504369538077,
+          8.933333333333334
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_3/Fall/03.mp4",
+      "grupo": "Subject 3",
+      "clase": 1,
+      "duracion_s": 5.6,
+      "score_clip": 0.9999521392422328,
+      "cobertura_clip": 1.0,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.6,
+          "score": 0.9999521392422328,
+          "cobertura": 1.0,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          5.6,
+          5.6
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_3/Fall/10.mp4",
+      "grupo": "Subject 3",
+      "clase": 1,
+      "duracion_s": 4.4,
+      "score_clip": 0.9999836268746575,
+      "cobertura_clip": 0.90625,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 4.3999999999999995,
+          "score": 0.9999836268746575,
+          "cobertura": 0.90625,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          4.3999999999999995,
+          4.3999999999999995
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_3/Fall/17.mp4",
+      "grupo": "Subject 3",
+      "clase": 1,
+      "duracion_s": 8.541867,
+      "score_clip": 0.9962487385228523,
+      "cobertura_clip": 0.96875,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.006,
+          "score": 0.9887286684856735,
+          "cobertura": 0.90625,
+          "alarma": true
+        },
+        {
+          "inicio_s": 2.0020000000000002,
+          "fin_s": 8.008000000000001,
+          "score": 0.9914764684377626,
+          "cobertura": 0.875,
+          "alarma": true
+        },
+        {
+          "inicio_s": 2.5358666666666667,
+          "fin_s": 8.541866666666667,
+          "score": 0.987229050794775,
+          "cobertura": 0.84375,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          6.006,
+          8.541866666666667
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_4/ADL/10.mp4",
+      "grupo": "Subject 4",
+      "clase": 0,
+      "duracion_s": 12.8,
+      "score_clip": 0.9999834652938544,
+      "cobertura_clip": 0.9375,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.997905759162304,
+          "score": 0.0173650871008035,
+          "cobertura": 0.875,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.0104712041884816,
+          "fin_s": 8.008376963350786,
+          "score": 0.9931469584336654,
+          "cobertura": 0.875,
+          "alarma": true
+        },
+        {
+          "inicio_s": 4.020942408376963,
+          "fin_s": 10.018848167539266,
+          "score": 0.9999999568506527,
+          "cobertura": 0.90625,
+          "alarma": true
+        },
+        {
+          "inicio_s": 6.031413612565445,
+          "fin_s": 12.029319371727748,
+          "score": 0.9999999881040859,
+          "cobertura": 0.96875,
+          "alarma": true
+        },
+        {
+          "inicio_s": 6.802094240837697,
+          "fin_s": 12.8,
+          "score": 0.9999999848988097,
+          "cobertura": 1.0,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          8.008376963350786,
+          12.8
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_4/ADL/19.mp4",
+      "grupo": "Subject 4",
+      "clase": 0,
+      "duracion_s": 9.9,
+      "score_clip": 0.00014221255018234569,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.986824324324324,
+          "score": 7.020479196241254e-05,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.0067567567567566,
+          "fin_s": 7.993581081081081,
+          "score": 6.679883633928622e-06,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 3.9131756756756757,
+          "fin_s": 9.9,
+          "score": 6.569597943409996e-05,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_4/ADL/18.mp4",
+      "grupo": "Subject 4",
+      "clase": 0,
+      "duracion_s": 14.1,
+      "score_clip": 0.0003064691401400411,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.995011876484561,
+          "score": 0.0002615027103130828,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.009501187648456,
+          "fin_s": 8.004513064133016,
+          "score": 0.004968749984516686,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.019002375296912,
+          "fin_s": 10.014014251781473,
+          "score": 0.0033030252800144012,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 6.028503562945368,
+          "fin_s": 12.023515439429929,
+          "score": 0.0014801283749089832,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 8.038004750593824,
+          "fin_s": 14.033016627078386,
+          "score": 0.0020051868034870234,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 8.10498812351544,
+          "fin_s": 14.100000000000001,
+          "score": 0.0020317380732953238,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_4/ADL/14.mp4",
+      "grupo": "Subject 4",
+      "clase": 0,
+      "duracion_s": 8.3,
+      "score_clip": 0.00023429593689110878,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.990725806451613,
+          "score": 0.0002100597014173765,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.0080645161290325,
+          "fin_s": 7.998790322580645,
+          "score": 2.9026566652013245e-05,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.3092741935483874,
+          "fin_s": 8.3,
+          "score": 2.975950236362689e-05,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_4/ADL/04.mp4",
+      "grupo": "Subject 4",
+      "clase": 0,
+      "duracion_s": 13.0,
+      "score_clip": 0.2397926869467207,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.997422680412371,
+          "score": 0.19933369899233985,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.0103092783505154,
+          "fin_s": 8.007731958762886,
+          "score": 0.05840370052367089,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.020618556701031,
+          "fin_s": 10.018041237113401,
+          "score": 0.07596541933926873,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 6.030927835051546,
+          "fin_s": 12.028350515463917,
+          "score": 0.06552679230692417,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 7.002577319587629,
+          "fin_s": 13.0,
+          "score": 0.05933393005146004,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_4/ADL/13.mp4",
+      "grupo": "Subject 4",
+      "clase": 0,
+      "duracion_s": 5.5,
+      "score_clip": 0.003042173052877577,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.5,
+          "score": 0.003042173052877577,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_4/ADL/12.mp4",
+      "grupo": "Subject 4",
+      "clase": 0,
+      "duracion_s": 8.6,
+      "score_clip": 0.09855227033969423,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.98988326848249,
+          "score": 0.10956699869240932,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.007782101167315,
+          "fin_s": 7.9976653696498055,
+          "score": 0.052687990760604965,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.61011673151751,
+          "fin_s": 8.6,
+          "score": 0.04075307042807433,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_4/ADL/01.mp4",
+      "grupo": "Subject 4",
+      "clase": 0,
+      "duracion_s": 12.4,
+      "score_clip": 0.0024948152025152455,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.9989189189189185,
+          "score": 0.0019443490899157324,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 2.0108108108108107,
+          "fin_s": 8.00972972972973,
+          "score": 0.001621802510719767,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 4.021621621621621,
+          "fin_s": 10.02054054054054,
+          "score": 0.0023990956344812,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 6.032432432432432,
+          "fin_s": 12.03135135135135,
+          "score": 0.002205257393170269,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 6.401081081081081,
+          "fin_s": 12.4,
+          "score": 0.002601572850301666,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_4/Fall/10.mp4",
+      "grupo": "Subject 4",
+      "clase": 1,
+      "duracion_s": 5.066667,
+      "score_clip": 0.8281570855939334,
+      "cobertura_clip": 0.8125,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.066666666666666,
+          "score": 0.8281570855939334,
+          "cobertura": 0.8125,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_4/Fall/16.mp4",
+      "grupo": "Subject 4",
+      "clase": 1,
+      "duracion_s": 7.1,
+      "score_clip": 0.9990593700509409,
+      "cobertura_clip": 0.90625,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.994811320754717,
+          "score": 0.9990352254068803,
+          "cobertura": 0.90625,
+          "alarma": true
+        },
+        {
+          "inicio_s": 1.105188679245283,
+          "fin_s": 7.1000000000000005,
+          "score": 0.6379172215062245,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": [
+        [
+          5.994811320754717,
+          5.994811320754717
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_4/Fall/11.mp4",
+      "grupo": "Subject 4",
+      "clase": 1,
+      "duracion_s": 4.566667,
+      "score_clip": 0.9900295018661778,
+      "cobertura_clip": 0.96875,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 4.566666666666666,
+          "score": 0.9900295018661778,
+          "cobertura": 0.96875,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          4.566666666666666,
+          4.566666666666666
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_4/Fall/13.mp4",
+      "grupo": "Subject 4",
+      "clase": 1,
+      "duracion_s": 5.0,
+      "score_clip": 0.9993118111766561,
+      "cobertura_clip": 1.0,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.0,
+          "score": 0.9993118111766561,
+          "cobertura": 1.0,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          5.0,
+          5.0
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_4/Fall/08.mp4",
+      "grupo": "Subject 4",
+      "clase": 1,
+      "duracion_s": 6.2575,
+      "score_clip": 0.20085163527231584,
+      "cobertura_clip": 0.71875,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.98983137254902,
+          "score": 0.18344644644558894,
+          "cobertura": 0.875,
+          "alarma": false
+        },
+        {
+          "inicio_s": 0.2677019607843137,
+          "fin_s": 6.257533333333333,
+          "score": 0.44365406149782477,
+          "cobertura": 0.96875,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_4/Fall/12.mp4",
+      "grupo": "Subject 4",
+      "clase": 1,
+      "duracion_s": 4.633333,
+      "score_clip": 0.8910963634313926,
+      "cobertura_clip": 1.0,
+      "alarma_clip": false,
+      "alarma_ventanas": false,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 4.633333333333334,
+          "score": 0.8910963634313926,
+          "cobertura": 1.0,
+          "alarma": false
+        }
+      ],
+      "episodios": []
+    },
+    {
+      "archivo": "Subject_4/Fall/05.mp4",
+      "grupo": "Subject 4",
+      "clase": 1,
+      "duracion_s": 7.4096,
+      "score_clip": 0.9056532220226309,
+      "cobertura_clip": 1.0,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 6.001467722473604,
+          "score": 0.8683627918344562,
+          "cobertura": 1.0,
+          "alarma": false
+        },
+        {
+          "inicio_s": 1.4081656108597285,
+          "fin_s": 7.409633333333334,
+          "score": 0.9722020573944785,
+          "cobertura": 1.0,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          7.409633333333334,
+          7.409633333333334
+        ]
+      ]
+    },
+    {
+      "archivo": "Subject_4/Fall/17.mp4",
+      "grupo": "Subject 4",
+      "clase": 1,
+      "duracion_s": 6.933333,
+      "score_clip": 0.9629206214272251,
+      "cobertura_clip": 1.0,
+      "alarma_clip": true,
+      "alarma_ventanas": true,
+      "ventanas": [
+        {
+          "inicio_s": 0.0,
+          "fin_s": 5.99549114331723,
+          "score": 0.9585588606666743,
+          "cobertura": 1.0,
+          "alarma": true
+        },
+        {
+          "inicio_s": 0.9378421900161031,
+          "fin_s": 6.933333333333334,
+          "score": 0.9412311433332353,
+          "cobertura": 1.0,
+          "alarma": true
+        }
+      ],
+      "episodios": [
+        [
+          5.99549114331723,
+          6.933333333333334
+        ]
+      ]
+    }
+  ]
+}

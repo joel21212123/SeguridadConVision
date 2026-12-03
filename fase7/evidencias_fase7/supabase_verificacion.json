@@ -1,0 +1,32 @@
+{
+  "project_ref": "zbgdisngsxkanuphmiud",
+  "bucket": "training-private",
+  "private": true,
+  "dataset": "peleas-v1",
+  "objects": 4,
+  "storage_bytes": 86657062,
+  "videos": 300,
+  "partitions": {
+    "train": 212,
+    "val": 15,
+    "test": 42,
+    "excluded": 31
+  },
+  "archive_sha256": "c33b8ce75d004f32bdc23fb479cebbf7cad14b89a2adbbe01b19311b472a3073",
+  "download_reconstructed_verified": true,
+  "video_hashes_verified": 300,
+  "cache_without_network_verified": true,
+  "unauthorized_no_token": 401,
+  "unauthorized_bad_token": 401,
+  "read_token_cannot_upload": 403,
+  "revoked_upload_token": 401,
+  "automated_tests": 10,
+  "notebook_bootstrap_verified": true,
+  "colab_web_session_executed": false,
+  "security_advisories": {
+    "critical": 0,
+    "warnings": 0,
+    "informational": 5,
+    "note": "RLS habilitado sin políticas: acceso directo cerrado por diseño"
+  }
+}

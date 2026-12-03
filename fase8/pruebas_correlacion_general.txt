@@ -1,0 +1,17 @@
+test_camera_isolation (test_correlacion_riesgos.RiskTests.test_camera_isolation) ... ok
+test_cooldown (test_correlacion_riesgos.RiskTests.test_cooldown) ... ok
+test_expiry (test_correlacion_riesgos.RiskTests.test_expiry) ... ok
+test_fall_zone (test_correlacion_riesgos.RiskTests.test_fall_zone) ... ok
+test_invalid_score (test_correlacion_riesgos.RiskTests.test_invalid_score) ... ok
+test_missing_signal_not_safe (test_correlacion_riesgos.RiskTests.test_missing_signal_not_safe) ... ok
+test_never_dispatch (test_correlacion_riesgos.RiskTests.test_never_dispatch) ... ok
+test_nonmonotonic (test_correlacion_riesgos.RiskTests.test_nonmonotonic) ... ok
+test_single_weapon_not_crime (test_correlacion_riesgos.RiskTests.test_single_weapon_not_crime) ... ok
+test_two_nonviolent_no_violent (test_correlacion_riesgos.RiskTests.test_two_nonviolent_no_violent) ... ok
+test_two_signals (test_correlacion_riesgos.RiskTests.test_two_signals) ... ok
+test_zone_alone_not_child (test_correlacion_riesgos.RiskTests.test_zone_alone_not_child) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.001s
+
+OK

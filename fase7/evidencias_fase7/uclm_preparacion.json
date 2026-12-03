@@ -1,0 +1,51 @@
+{
+  "fuente": "https://doi.org/10.17632/bbzpxhd22j.2",
+  "licencia": "CC BY-NC 3.0 (uso académico no comercial)",
+  "source_zip_bytes": 2248654752,
+  "selected_source_bytes": 490144320,
+  "archive_bytes": 41326923,
+  "archive_sha256": "0e0b7627fe99dbce746259a82f84735f6a2860b6f904356486f08f9d8fff8d19",
+  "videos": 68,
+  "frames": 272,
+  "particiones": {
+    "train": {
+      "No_Gun": 40,
+      "Handgun": 40,
+      "Machine_Gun": 40
+    },
+    "val": {
+      "No_Gun": 24,
+      "Machine_Gun": 24
+    },
+    "test": {
+      "No_Gun": 40,
+      "Handgun": 24,
+      "Machine_Gun": 40
+    }
+  },
+  "grabaciones_por_particion": {
+    "train": 30,
+    "test": 26,
+    "val": 12
+  },
+  "sujetos_por_particion": {
+    "train": [
+      "V1"
+    ],
+    "val": [
+      "V3"
+    ],
+    "test": [
+      "V2",
+      "V4"
+    ]
+  },
+  "cuadros_por_resolucion": {
+    "1920x1080": 212,
+    "640x480": 60
+  },
+  "luz": "HB en los 68 videos",
+  "cajas": 168,
+  "fecha": "2026-12-02",
+  "resultado_entrenamiento": "pendiente"
+}

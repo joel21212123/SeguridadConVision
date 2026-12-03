@@ -1,0 +1,263 @@
+{
+  "umbral": 0.05,
+  "metricas": {
+    "VP": 11,
+    "VN": 20,
+    "FP": 4,
+    "FN": 13,
+    "precision": 0.7333333333333333,
+    "recall": 0.4583333333333333,
+    "especificidad": 0.8333333333333334,
+    "f1": 0.5641025641025641
+  },
+  "cumple_recall": false,
+  "curva": [
+    [
+      0.05,
+      {
+        "VP": 11,
+        "VN": 20,
+        "FP": 4,
+        "FN": 13,
+        "precision": 0.7333333333333333,
+        "recall": 0.4583333333333333,
+        "especificidad": 0.8333333333333334,
+        "f1": 0.5641025641025641
+      }
+    ],
+    [
+      0.1,
+      {
+        "VP": 9,
+        "VN": 23,
+        "FP": 1,
+        "FN": 15,
+        "precision": 0.9,
+        "recall": 0.375,
+        "especificidad": 0.9583333333333334,
+        "f1": 0.5294117647058824
+      }
+    ],
+    [
+      0.15,
+      {
+        "VP": 4,
+        "VN": 23,
+        "FP": 1,
+        "FN": 20,
+        "precision": 0.8,
+        "recall": 0.16666666666666666,
+        "especificidad": 0.9583333333333334,
+        "f1": 0.27586206896551724
+      }
+    ],
+    [
+      0.2,
+      {
+        "VP": 3,
+        "VN": 23,
+        "FP": 1,
+        "FN": 21,
+        "precision": 0.75,
+        "recall": 0.125,
+        "especificidad": 0.9583333333333334,
+        "f1": 0.21428571428571427
+      }
+    ],
+    [
+      0.25,
+      {
+        "VP": 1,
+        "VN": 24,
+        "FP": 0,
+        "FN": 23,
+        "precision": 1.0,
+        "recall": 0.041666666666666664,
+        "especificidad": 1.0,
+        "f1": 0.08
+      }
+    ],
+    [
+      0.3,
+      {
+        "VP": 0,
+        "VN": 24,
+        "FP": 0,
+        "FN": 24,
+        "precision": 0.0,
+        "recall": 0.0,
+        "especificidad": 1.0,
+        "f1": 0.0
+      }
+    ],
+    [
+      0.35,
+      {
+        "VP": 0,
+        "VN": 24,
+        "FP": 0,
+        "FN": 24,
+        "precision": 0.0,
+        "recall": 0.0,
+        "especificidad": 1.0,
+        "f1": 0.0
+      }
+    ],
+    [
+      0.4,
+      {
+        "VP": 0,
+        "VN": 24,
+        "FP": 0,
+        "FN": 24,
+        "precision": 0.0,
+        "recall": 0.0,
+        "especificidad": 1.0,
+        "f1": 0.0
+      }
+    ],
+    [
+      0.45,
+      {
+        "VP": 0,
+        "VN": 24,
+        "FP": 0,
+        "FN": 24,
+        "precision": 0.0,
+        "recall": 0.0,
+        "especificidad": 1.0,
+        "f1": 0.0
+      }
+    ],
+    [
+      0.5,
+      {
+        "VP": 0,
+        "VN": 24,
+        "FP": 0,
+        "FN": 24,
+        "precision": 0.0,
+        "recall": 0.0,
+        "especificidad": 1.0,
+        "f1": 0.0
+      }
+    ],
+    [
+      0.55,
+      {
+        "VP": 0,
+        "VN": 24,
+        "FP": 0,
+        "FN": 24,
+        "precision": 0.0,
+        "recall": 0.0,
+        "especificidad": 1.0,
+        "f1": 0.0
+      }
+    ],
+    [
+      0.6,
+      {
+        "VP": 0,
+        "VN": 24,
+        "FP": 0,
+        "FN": 24,
+        "precision": 0.0,
+        "recall": 0.0,
+        "especificidad": 1.0,
+        "f1": 0.0
+      }
+    ],
+    [
+      0.65,
+      {
+        "VP": 0,
+        "VN": 24,
+        "FP": 0,
+        "FN": 24,
+        "precision": 0.0,
+        "recall": 0.0,
+        "especificidad": 1.0,
+        "f1": 0.0
+      }
+    ],
+    [
+      0.7,
+      {
+        "VP": 0,
+        "VN": 24,
+        "FP": 0,
+        "FN": 24,
+        "precision": 0.0,
+        "recall": 0.0,
+        "especificidad": 1.0,
+        "f1": 0.0
+      }
+    ],
+    [
+      0.75,
+      {
+        "VP": 0,
+        "VN": 24,
+        "FP": 0,
+        "FN": 24,
+        "precision": 0.0,
+        "recall": 0.0,
+        "especificidad": 1.0,
+        "f1": 0.0
+      }
+    ],
+    [
+      0.8,
+      {
+        "VP": 0,
+        "VN": 24,
+        "FP": 0,
+        "FN": 24,
+        "precision": 0.0,
+        "recall": 0.0,
+        "especificidad": 1.0,
+        "f1": 0.0
+      }
+    ],
+    [
+      0.85,
+      {
+        "VP": 0,
+        "VN": 24,
+        "FP": 0,
+        "FN": 24,
+        "precision": 0.0,
+        "recall": 0.0,
+        "especificidad": 1.0,
+        "f1": 0.0
+      }
+    ],
+    [
+      0.9,
+      {
+        "VP": 0,
+        "VN": 24,
+        "FP": 0,
+        "FN": 24,
+        "precision": 0.0,
+        "recall": 0.0,
+        "especificidad": 1.0,
+        "f1": 0.0
+      }
+    ],
+    [
+      0.95,
+      {
+        "VP": 0,
+        "VN": 24,
+        "FP": 0,
+        "FN": 24,
+        "precision": 0.0,
+        "recall": 0.0,
+        "especificidad": 1.0,
+        "f1": 0.0
+      }
+    ]
+  ]
+}

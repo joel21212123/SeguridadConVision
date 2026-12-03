@@ -1,0 +1,60 @@
+{
+  "fecha": "2026-12-02",
+  "zona_horaria": "America/Lima",
+  "entorno": "Google Colab",
+  "dispositivo": "cpu",
+  "origen_evidencia": [
+    "salida guardada del cuaderno del responsable",
+    "salida final proporcionada por el responsable",
+    "informe.json e historial.json verificados en Drive"
+  ],
+  "error_inicial": "RuntimeError: No hay GPU asignada. Selecciona GPU T4 y vuelve a ejecutar.",
+  "correccion": "Reanudar desde celda 2; cuaderno actualizado para CPU/GPU automáticas.",
+  "eventos": [
+    "Drive montado",
+    "Autorización preparada",
+    "Parte 1/3 verificada",
+    "Parte 2/3 verificada",
+    "Parte 3/3 verificada",
+    "Dataset verificado",
+    "Pesos oficiales R3D-18 descargados",
+    "Procesamiento completo de 269 clips",
+    "Modelo e informes guardados",
+    "Métricas mostradas en celda 5"
+  ],
+  "hitos": [
+    {
+      "hora_peru_aprox": "01:08",
+      "procesados": 70,
+      "total": 269
+    },
+    {
+      "hora_peru_aprox": "01:11",
+      "procesados": 150,
+      "total": 269
+    },
+    {
+      "hora_peru_aprox": "01:16",
+      "procesados": 269,
+      "total": 269
+    }
+  ],
+  "duracion_segundos": 665.359845849,
+  "epoch_elegida": 6,
+  "epochs_ejecutadas": 36,
+  "artefactos_verificados_drive": [
+    {
+      "nombre": "candidato_r3d_head.pt",
+      "bytes": 8715
+    },
+    {
+      "nombre": "informe.json",
+      "bytes": 8998
+    },
+    {
+      "nombre": "historial.json",
+      "bytes": 12274
+    }
+  ],
+  "estado": "entrenamiento_completo_experimental_pendiente_validacion_externa"
+}

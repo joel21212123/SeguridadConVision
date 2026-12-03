@@ -1,0 +1,106 @@
+{
+  "muestra": 12,
+  "misma_decision": 9,
+  "desviacion_media_abs": 0.02462761600812276,
+  "umbral": 0.42499999999999993,
+  "pesos_sha256": "5f79e27b7596719946c675bcfa71671cb39efe39338b1672f3cbc7e7f86ec221",
+  "filas": [
+    {
+      "archivo": "airtlab/non-violent/cam1/13.mp4",
+      "clase": 0,
+      "split": "train",
+      "original": 0.42385372519493103,
+      "comprimido": 0.4376150965690613,
+      "misma_decision": false
+    },
+    {
+      "archivo": "airtlab/non-violent/cam2/13.mp4",
+      "clase": 0,
+      "split": "train",
+      "original": 0.5224559903144836,
+      "comprimido": 0.5478073358535767,
+      "misma_decision": true
+    },
+    {
+      "archivo": "airtlab/non-violent/cam1/1.mp4",
+      "clase": 0,
+      "split": "train",
+      "original": 0.286123126745224,
+      "comprimido": 0.30567920207977295,
+      "misma_decision": true
+    },
+    {
+      "archivo": "airtlab/non-violent/cam2/1.mp4",
+      "clase": 0,
+      "split": "train",
+      "original": 0.5635761022567749,
+      "comprimido": 0.6106821894645691,
+      "misma_decision": true
+    },
+    {
+      "archivo": "airtlab/non-violent/cam1/15.mp4",
+      "clase": 0,
+      "split": "train",
+      "original": 0.45013895630836487,
+      "comprimido": 0.4678427577018738,
+      "misma_decision": true
+    },
+    {
+      "archivo": "airtlab/non-violent/cam2/15.mp4",
+      "clase": 0,
+      "split": "train",
+      "original": 0.5519413948059082,
+      "comprimido": 0.5197381377220154,
+      "misma_decision": true
+    },
+    {
+      "archivo": "airtlab/violent/cam1/101.mp4",
+      "clase": 1,
+      "split": "train",
+      "original": 0.5287473797798157,
+      "comprimido": 0.5305994153022766,
+      "misma_decision": true
+    },
+    {
+      "archivo": "airtlab/violent/cam2/101.mp4",
+      "clase": 1,
+      "split": "train",
+      "original": 0.4787796437740326,
+      "comprimido": 0.49807706475257874,
+      "misma_decision": true
+    },
+    {
+      "archivo": "airtlab/violent/cam1/107.mp4",
+      "clase": 1,
+      "split": "train",
+      "original": 0.4404281675815582,
+      "comprimido": 0.3977716565132141,
+      "misma_decision": false
+    },
+    {
+      "archivo": "airtlab/violent/cam2/107.mp4",
+      "clase": 1,
+      "split": "train",
+      "original": 0.4296640157699585,
+      "comprimido": 0.4107603132724762,
+      "misma_decision": false
+    },
+    {
+      "archivo": "airtlab/violent/cam1/102.mp4",
+      "clase": 1,
+      "split": "train",
+      "original": 0.3881321847438812,
+      "comprimido": 0.37446942925453186,
+      "misma_decision": true
+    },
+    {
+      "archivo": "airtlab/violent/cam2/102.mp4",
+      "clase": 1,
+      "split": "train",
+      "original": 0.39071983098983765,
+      "comprimido": 0.3472428023815155,
+      "misma_decision": true
+    }
+  ],
+  "limitacion": "Muestra de train no aleatoria: sólo control de compresión, no evaluación externa ni garantía para armas."
+}

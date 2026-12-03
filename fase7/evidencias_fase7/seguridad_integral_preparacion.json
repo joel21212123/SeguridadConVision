@@ -1,0 +1,64 @@
+{
+  "caidas": {
+    "videos": 64,
+    "participantes": 4,
+    "particiones": {
+      "train": 32,
+      "val": 16,
+      "test": 16
+    },
+    "por_clase": {
+      "train": {
+        "0": 16,
+        "1": 16
+      },
+      "val": {
+        "0": 8,
+        "1": 8
+      },
+      "test": {
+        "0": 8,
+        "1": 8
+      }
+    },
+    "bytes_original": 445234126,
+    "bytes_final": 163988325,
+    "modos": {
+      "original": 14,
+      "h264_redimensionado": 50
+    },
+    "ssim_minimo": 0.970051,
+    "ahorro_porcentaje": 63.17
+  },
+  "armas": {
+    "imagenes": 60,
+    "por_particion": {
+      "val": 12,
+      "train": 36,
+      "test": 12
+    },
+    "por_clase": {
+      "train": {
+        "arma": 28,
+        "sin_arma": 8
+      },
+      "val": {
+        "arma": 8,
+        "sin_arma": 4
+      },
+      "test": {
+        "arma": 9,
+        "sin_arma": 3
+      }
+    },
+    "cajas": 45,
+    "origen": "https://doi.org/10.5281/zenodo.23484059",
+    "licencia": "CC BY-NC 4.0",
+    "bytes": 23251881
+  },
+  "pruebas": {
+    "unitarias": 11,
+    "reconstruccion_cache_caidas_y_armas": "ok",
+    "entrenamiento_neuronal": "pendiente Colab"
+  }
+}

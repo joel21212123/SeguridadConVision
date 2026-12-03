@@ -1,0 +1,79 @@
+test_cambio_etiqueta_conserva_ambas_predicciones (test_captura_sospechosas.PruebasCapturaAutomatica.test_cambio_etiqueta_conserva_ambas_predicciones) ... ok
+test_confianza_baja_requiere_dos_observaciones (test_captura_sospechosas.PruebasCapturaAutomatica.test_confianza_baja_requiere_dos_observaciones) ... ok
+test_enfriamiento_y_deduplicacion (test_captura_sospechosas.PruebasCapturaAutomatica.test_enfriamiento_y_deduplicacion) ... ok
+test_limite_de_capturas (test_captura_sospechosas.PruebasCapturaAutomatica.test_limite_de_capturas) ... ok
+test_no_confunde_objetos_en_zonas_diferentes (test_captura_sospechosas.PruebasCapturaAutomatica.test_no_confunde_objetos_en_zonas_diferentes) ... ok
+test_no_marca_como_error_una_prediccion_estable_confiada (test_captura_sospechosas.PruebasCapturaAutomatica.test_no_marca_como_error_una_prediccion_estable_confiada) ... ok
+test_pausa_no_compara_con_imagenes_antiguas (test_captura_sospechosas.PruebasCapturaAutomatica.test_pausa_no_compara_con_imagenes_antiguas) ... ok
+test_clasifica_objetos_no_incidentes (test_criterios_armas.PruebasIndicios.test_clasifica_objetos_no_incidentes) ... ok
+test_no_hace_coincidencias_parciales_o_eventos (test_criterios_armas.PruebasIndicios.test_no_hace_coincidencias_parciales_o_eventos) ... ok
+test_borradores_no_se_exportan_para_evaluacion_humana (test_dataset_objetos.PruebasReferencias.test_borradores_no_se_exportan_para_evaluacion_humana) ... ok
+test_no_cuenta_iphone_como_mouse_aunque_caja_coincida (test_dataset_objetos.PruebasReferencias.test_no_cuenta_iphone_como_mouse_aunque_caja_coincida) ... ok
+test_normalizacion_y_limites (test_dataset_objetos.PruebasReferencias.test_normalizacion_y_limites) ... ok
+test_registra_caja_falsa_aunque_tambien_haya_correcta (test_dataset_objetos.PruebasReferencias.test_registra_caja_falsa_aunque_tambien_haya_correcta) ... ok
+test_clases_diferentes_no_se_fusionan (test_datos_publicos.PruebasDatosPublicos.test_clases_diferentes_no_se_fusionan) ... ok
+test_coordenadas_invalidas_se_rechazan (test_datos_publicos.PruebasDatosPublicos.test_coordenadas_invalidas_se_rechazan) ... ok
+test_grupo_no_se_convierte_en_instancia (test_datos_publicos.PruebasDatosPublicos.test_grupo_no_se_convierte_en_instancia) ... ok
+test_padre_e_hijo_no_duplican_persona (test_datos_publicos.PruebasDatosPublicos.test_padre_e_hijo_no_duplican_persona) ... ok
+test_no_se_puede_sustituir_personas (test_especialista_basicos.PruebasFusion.test_no_se_puede_sustituir_personas) ... ok
+test_otras_clases_del_especialista_no_se_cuelan (test_especialista_basicos.PruebasFusion.test_otras_clases_del_especialista_no_se_cuelan) ... ok
+test_persona_se_conserva_y_celular_viejo_se_sustituye (test_especialista_basicos.PruebasFusion.test_persona_se_conserva_y_celular_viejo_se_sustituye) ... ok
+test_si_no_hay_celular_nuevo_no_reutiliza_un_iphone_descartado (test_especialista_basicos.PruebasFusion.test_si_no_hay_celular_nuevo_no_reutiliza_un_iphone_descartado) ... ok
+[INFORME] C:\Users\ARTURO\AppData\Local\Temp\tmpz3z2vwna\20261130_184929_047e5d26.json
+[RESULTADO] 0 cuadros | 0.0 FPS | error
+test_error_sin_camara_no_se_reporta_como_validacion_exitosa (test_evaluacion_local.PruebasEvaluacion.test_error_sin_camara_no_se_reporta_como_validacion_exitosa) ... ok
+[EJEMPLO] C:\Users\ARTURO\AppData\Local\Temp\tmp1o03erys\20261130_184929_8aee9538\ba357520b665.json
+test_evidencia_conserva_prediccion_y_pide_revision (test_evaluacion_local.PruebasEvaluacion.test_evidencia_conserva_prediccion_y_pide_revision) ... ok
+[INFORME] C:\Users\ARTURO\AppData\Local\Temp\tmpk49xqss_\20261130_184929_161a0cf2.json
+[RESULTADO] 5 cuadros | 5000.0 FPS | limite_de_tiempo
+test_latencias_excluyen_calentamiento (test_evaluacion_local.PruebasEvaluacion.test_latencias_excluyen_calentamiento) ... ok
+test_celular_sobre_mouse_es_error (test_evaluar_basicos.PruebasEvaluacionCajas.test_celular_sobre_mouse_es_error) ... ok
+test_clase_correcta_en_lugar_equivocado_es_falso (test_evaluar_basicos.PruebasEvaluacionCajas.test_clase_correcta_en_lugar_equivocado_es_falso) ... ok
+test_no_cuenta_dos_cajas_para_el_mismo_objeto (test_evaluar_basicos.PruebasEvaluacionCajas.test_no_cuenta_dos_cajas_para_el_mismo_objeto) ... ok
+test_no_inventa_negativos_de_clases_sin_verificar (test_evaluar_basicos.PruebasEvaluacionCajas.test_no_inventa_negativos_de_clases_sin_verificar) ... C:\Users\ARTURO\OneDrive\Documentos\ChatGPT\PROYECTO MONITERIO DE CAMARAS\SeguridadConVision-main\backend\evaluar_basicos_fase2.py:59: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\ARTURO\\AppData\\Local\\Temp\\tmp_opoftgu\\backend\\datos\\fase_02\\openimages\\meta\\classes.csv' mode='r' encoding='utf-8'>
+  clases=dict(csv.reader((datos/'meta/classes.csv').open(encoding='utf-8')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_prediccion_perfecta_tiene_ap_uno (test_evaluar_basicos.PruebasEvaluacionCajas.test_prediccion_perfecta_tiene_ap_uno) ... ok
+test_exportacion_preserva_seis_clases_y_validacion (test_recoleccion.PruebasRecoleccion.test_exportacion_preserva_seis_clases_y_validacion) ... ok
+test_fotos_no_inventan_cajas_ni_aprobacion (test_recoleccion.PruebasRecoleccion.test_fotos_no_inventan_cajas_ni_aprobacion) ... ok
+test_no_guarda_rafaga_repetida (test_recoleccion.PruebasRecoleccion.test_no_guarda_rafaga_repetida) ... ok
+test_validacion_tiene_otro_grupo_y_particion (test_recoleccion.PruebasRecoleccion.test_validacion_tiene_otro_grupo_y_particion) ... ok
+test_alerta_no_se_repite_mientras_ocupada (test_reglas_intrusion.PruebasReglas.test_alerta_no_se_repite_mientras_ocupada) ... ok
+test_enfriamiento (test_reglas_intrusion.PruebasReglas.test_enfriamiento) ... ok
+test_pie_en_zona (test_reglas_intrusion.PruebasReglas.test_pie_en_zona) ... ok
+test_zona_invalida (test_reglas_intrusion.PruebasReglas.test_zona_invalida) ... ok
+test_zona_valida (test_reglas_intrusion.PruebasReglas.test_zona_valida) ... ok
+test_alias_y_umbral_sin_incluir_otras_clases (test_revision_asistente.PruebasAuditoria.test_alias_y_umbral_sin_incluir_otras_clases) ... ok
+test_iphone_es_falso_telefono_si_hay_mouse (test_revision_asistente.PruebasAuditoria.test_iphone_es_falso_telefono_si_hay_mouse) ... ok
+test_neckband_no_cuenta_como_audifonos (test_revision_asistente.PruebasAuditoria.test_neckband_no_cuenta_como_audifonos) ... ok
+test_objeto_borroso_excluido_no_inventa_etiqueta (test_revision_asistente.PruebasAuditoria.test_objeto_borroso_excluido_no_inventa_etiqueta) ... ok
+test_ausencia_prolongada_expira_id (test_seguimiento_fase2.PruebasSeguimiento.test_ausencia_prolongada_expira_id) ... ok
+test_clase_distinta_no_hereda_id_de_persona (test_seguimiento_fase2.PruebasSeguimiento.test_clase_distinta_no_hereda_id_de_persona) ... ok
+test_conserva_cajas_y_confianza_originales (test_seguimiento_fase2.PruebasSeguimiento.test_conserva_cajas_y_confianza_originales) ... ok
+test_corte_de_fuente_no_reutiliza_ids (test_seguimiento_fase2.PruebasSeguimiento.test_corte_de_fuente_no_reutiliza_ids) ... ok
+test_ids_no_dependen_del_orden_de_deteccion (test_seguimiento_fase2.PruebasSeguimiento.test_ids_no_dependen_del_orden_de_deteccion) ... ok
+test_movimiento_continuo_mantiene_id_y_trayectoria_acotada (test_seguimiento_fase2.PruebasSeguimiento.test_movimiento_continuo_mantiene_id_y_trayectoria_acotada) ... ok
+test_ocultamiento_corto_puede_recuperar_id (test_seguimiento_fase2.PruebasSeguimiento.test_ocultamiento_corto_puede_recuperar_id) ... ok
+test_salto_temporal_no_conserva_identidad (test_seguimiento_fase2.PruebasSeguimiento.test_salto_temporal_no_conserva_identidad) ... ok
+test_sin_deteccion_no_inventa_objetos_visibles (test_seguimiento_fase2.PruebasSeguimiento.test_sin_deteccion_no_inventa_objetos_visibles) ... ok
+test_health_no_expone_url_ni_clave (test_transmitir_ezviz.PruebasPuenteEZVIZ.test_health_no_expone_url_ni_clave) ... ok
+test_ip_no_permitida_se_rechaza (test_transmitir_ezviz.PruebasPuenteEZVIZ.test_ip_no_permitida_se_rechaza) ... ok
+test_no_permite_escuchar_en_todas_las_interfaces (test_transmitir_ezviz.PruebasPuenteEZVIZ.test_no_permite_escuchar_en_todas_las_interfaces) ... ok
+test_opencv_puede_recibir_el_video (test_transmitir_ezviz.PruebasPuenteEZVIZ.test_opencv_puede_recibir_el_video) ... ok
+test_segundo_receptor_recibe_conflicto (test_transmitir_ezviz.PruebasPuenteEZVIZ.test_segundo_receptor_recibe_conflicto) ... ok
+test_video_contiene_jpeg (test_transmitir_ezviz.PruebasPuenteEZVIZ.test_video_contiene_jpeg) ... ok
+test_evidencias_completas (test_verificar_sesion.PruebasVerificarSesion.test_evidencias_completas) ... ok
+test_foto_ausente_no_se_da_por_guardada (test_verificar_sesion.PruebasVerificarSesion.test_foto_ausente_no_se_da_por_guardada) ... ok
+test_inferencia_fallida_no_se_valida_por_tener_archivos (test_verificar_sesion.PruebasVerificarSesion.test_inferencia_fallida_no_se_valida_por_tener_archivos) ... ok
+test_video_truncado_no_pasa_por_primer_cuadro_legible (test_verificar_sesion.PruebasVerificarSesion.test_video_truncado_no_pasa_por_primer_cuadro_legible) ... ok
+test_http_mjpeg_y_reconexion_sin_acumular_cuadros (test_video_fase2.PruebasVideoFase2.test_http_mjpeg_y_reconexion_sin_acumular_cuadros) ... ok
+test_interrupcion_no_se_rellena_como_si_hubiera_video (test_video_fase2.PruebasVideoFase2.test_interrupcion_no_se_rellena_como_si_hubiera_video) ... ok
+test_limite_finaliza_video_y_estado (test_video_fase2.PruebasVideoFase2.test_limite_finaliza_video_y_estado) ... ok
+test_mp4_reabrible_con_tiempo_real_aunque_lleguen_pocos_cuadros (test_video_fase2.PruebasVideoFase2.test_mp4_reabrible_con_tiempo_real_aunque_lleguen_pocos_cuadros) ... ok
+
+----------------------------------------------------------------------
+Ran 65 tests in 5.222s
+
+OK
+[http @ 000001abb06c2b40] Stream ends prematurely at 3915, should be 18446744073709551615

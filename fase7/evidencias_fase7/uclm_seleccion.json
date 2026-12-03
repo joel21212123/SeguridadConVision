@@ -1,0 +1,1546 @@
+[
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PCH5_C1_P2_V1_HB_1/video.mp4",
+      "bytes": 793399,
+      "compressed": 787422,
+      "offset": 743286452,
+      "CRC": 980311922
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PCH5_C1_P2_V1_HB_1/label.json",
+      "bytes": 88990,
+      "compressed": 6309,
+      "offset": 743279997,
+      "CRC": 3959688871
+    },
+    "category": "Handgun",
+    "name": "PCH5_C1_P2_V1_HB_1",
+    "activity": "PCH5",
+    "cam": "C1",
+    "location": "P2",
+    "subject": "V1",
+    "light": "HB",
+    "take": "1",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PAH4_C1_P2_V1_HB_2/video.mp4",
+      "bytes": 765453,
+      "compressed": 759711,
+      "offset": 252505130,
+      "CRC": 4264119795
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PAH4_C1_P2_V1_HB_2/label.json",
+      "bytes": 93437,
+      "compressed": 6358,
+      "offset": 252498626,
+      "CRC": 2484988703
+    },
+    "category": "Handgun",
+    "name": "PAH4_C1_P2_V1_HB_2",
+    "activity": "PAH4",
+    "cam": "C1",
+    "location": "P2",
+    "subject": "V1",
+    "light": "HB",
+    "take": "2",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PAH2_C1_P4_V1_HB_1/video.mp4",
+      "bytes": 995240,
+      "compressed": 991255,
+      "offset": 87996833,
+      "CRC": 2554040970
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PAH2_C1_P4_V1_HB_1/label.json",
+      "bytes": 54565,
+      "compressed": 3600,
+      "offset": 87993087,
+      "CRC": 2157584339
+    },
+    "category": "Handgun",
+    "name": "PAH2_C1_P4_V1_HB_1",
+    "activity": "PAH2",
+    "cam": "C1",
+    "location": "P4",
+    "subject": "V1",
+    "light": "HB",
+    "take": "1",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PAH8_C1_P2_V1_HB_2/video.mp4",
+      "bytes": 682469,
+      "compressed": 676932,
+      "offset": 454113995,
+      "CRC": 2286999960
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PAH8_C1_P2_V1_HB_2/label.json",
+      "bytes": 82573,
+      "compressed": 5520,
+      "offset": 454108329,
+      "CRC": 2046330727
+    },
+    "category": "Handgun",
+    "name": "PAH8_C1_P2_V1_HB_2",
+    "activity": "PAH8",
+    "cam": "C1",
+    "location": "P2",
+    "subject": "V1",
+    "light": "HB",
+    "take": "2",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PCH2_C1_P2_V1_HB_2/video.mp4",
+      "bytes": 669514,
+      "compressed": 663101,
+      "offset": 621592334,
+      "CRC": 1955067935
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PCH2_C1_P2_V1_HB_2/label.json",
+      "bytes": 68680,
+      "compressed": 4271,
+      "offset": 621587917,
+      "CRC": 3546555691
+    },
+    "category": "Handgun",
+    "name": "PCH2_C1_P2_V1_HB_2",
+    "activity": "PCH2",
+    "cam": "C1",
+    "location": "P2",
+    "subject": "V1",
+    "light": "HB",
+    "take": "2",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PAH8_C2_P3_V1_HB_1/video.mp4",
+      "bytes": 8680788,
+      "compressed": 8671306,
+      "offset": 455666036,
+      "CRC": 1680275855
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PAH8_C2_P3_V1_HB_1/label.json",
+      "bytes": 91137,
+      "compressed": 8971,
+      "offset": 455656919,
+      "CRC": 958693432
+    },
+    "category": "Handgun",
+    "name": "PAH8_C2_P3_V1_HB_1",
+    "activity": "PAH8",
+    "cam": "C2",
+    "location": "P3",
+    "subject": "V1",
+    "light": "HB",
+    "take": "1",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PAH1_C2_P5_V1_HB_4/video.mp4",
+      "bytes": 8420123,
+      "compressed": 8416209,
+      "offset": 49017089,
+      "CRC": 1408844008
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PAH1_C2_P5_V1_HB_4/label.json",
+      "bytes": 101951,
+      "compressed": 9311,
+      "offset": 49007632,
+      "CRC": 393602909
+    },
+    "category": "Handgun",
+    "name": "PAH1_C2_P5_V1_HB_4",
+    "activity": "PAH1",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V1",
+    "light": "HB",
+    "take": "4",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PCH2_C2_P5_V1_HB_2/video.mp4",
+      "bytes": 10245231,
+      "compressed": 10241886,
+      "offset": 639962521,
+      "CRC": 2718701795
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PCH2_C2_P5_V1_HB_2/label.json",
+      "bytes": 113949,
+      "compressed": 10723,
+      "offset": 639951652,
+      "CRC": 1421677451
+    },
+    "category": "Handgun",
+    "name": "PCH2_C2_P5_V1_HB_2",
+    "activity": "PCH2",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V1",
+    "light": "HB",
+    "take": "2",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PAH3_C2_P5_V1_HB_2/video.mp4",
+      "bytes": 8855943,
+      "compressed": 8852558,
+      "offset": 215380837,
+      "CRC": 3115800540
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PAH3_C2_P5_V1_HB_2/label.json",
+      "bytes": 101581,
+      "compressed": 10087,
+      "offset": 215370604,
+      "CRC": 3905004431
+    },
+    "category": "Handgun",
+    "name": "PAH3_C2_P5_V1_HB_2",
+    "activity": "PAH3",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V1",
+    "light": "HB",
+    "take": "2",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PAH9_C2_P5_V1_HB_4/video.mp4",
+      "bytes": 8803674,
+      "compressed": 8798307,
+      "offset": 518055164,
+      "CRC": 3790064637
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PAH9_C2_P5_V1_HB_4/label.json",
+      "bytes": 91265,
+      "compressed": 7676,
+      "offset": 518047342,
+      "CRC": 2489524570
+    },
+    "category": "Handgun",
+    "name": "PAH9_C2_P5_V1_HB_4",
+    "activity": "PAH9",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V1",
+    "light": "HB",
+    "take": "4",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW6_C1_P2_V1_HB_4/video.mp4",
+      "bytes": 870277,
+      "compressed": 864764,
+      "offset": 1075631801,
+      "CRC": 1740534952
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW6_C1_P2_V1_HB_4/label.json",
+      "bytes": 87090,
+      "compressed": 6050,
+      "offset": 1075625601,
+      "CRC": 605607735
+    },
+    "category": "Machine_Gun",
+    "name": "PAW6_C1_P2_V1_HB_4",
+    "activity": "PAW6",
+    "cam": "C1",
+    "location": "P2",
+    "subject": "V1",
+    "light": "HB",
+    "take": "4",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW7_C1_P2_V1_HB_1/video.mp4",
+      "bytes": 866253,
+      "compressed": 862166,
+      "offset": 1417023477,
+      "CRC": 2239791046
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW7_C1_P2_V1_HB_1/label.json",
+      "bytes": 95576,
+      "compressed": 7004,
+      "offset": 1417016323,
+      "CRC": 1857015306
+    },
+    "category": "Machine_Gun",
+    "name": "PCW7_C1_P2_V1_HB_1",
+    "activity": "PCW7",
+    "cam": "C1",
+    "location": "P2",
+    "subject": "V1",
+    "light": "HB",
+    "take": "1",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW4_C1_P1_V1_HB_1/video.mp4",
+      "bytes": 1455468,
+      "compressed": 1453422,
+      "offset": 973365618,
+      "CRC": 3714467210
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW4_C1_P1_V1_HB_1/label.json",
+      "bytes": 71381,
+      "compressed": 5089,
+      "offset": 973360379,
+      "CRC": 571460986
+    },
+    "category": "Machine_Gun",
+    "name": "PAW4_C1_P1_V1_HB_1",
+    "activity": "PAW4",
+    "cam": "C1",
+    "location": "P1",
+    "subject": "V1",
+    "light": "HB",
+    "take": "1",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C1_P1_V1_HB_7/video.mp4",
+      "bytes": 1254318,
+      "compressed": 1246868,
+      "offset": 1125672211,
+      "CRC": 1488803601
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C1_P1_V1_HB_7/label.json",
+      "bytes": 55388,
+      "compressed": 4016,
+      "offset": 1125668045,
+      "CRC": 2350090853
+    },
+    "category": "Machine_Gun",
+    "name": "PAW8_C1_P1_V1_HB_7",
+    "activity": "PAW8",
+    "cam": "C1",
+    "location": "P1",
+    "subject": "V1",
+    "light": "HB",
+    "take": "7",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW2_C1_P2_V1_HB_1/video.mp4",
+      "bytes": 998940,
+      "compressed": 992751,
+      "offset": 927748793,
+      "CRC": 52655578
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW2_C1_P2_V1_HB_1/label.json",
+      "bytes": 90855,
+      "compressed": 6243,
+      "offset": 927742400,
+      "CRC": 2213212787
+    },
+    "category": "Machine_Gun",
+    "name": "PAW2_C1_P2_V1_HB_1",
+    "activity": "PAW2",
+    "cam": "C1",
+    "location": "P2",
+    "subject": "V1",
+    "light": "HB",
+    "take": "1",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C2_P3_V1_HB_4/video.mp4",
+      "bytes": 10937957,
+      "compressed": 10932314,
+      "offset": 1537703225,
+      "CRC": 3923392870
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C2_P3_V1_HB_4/label.json",
+      "bytes": 94999,
+      "compressed": 9558,
+      "offset": 1537693517,
+      "CRC": 4087502879
+    },
+    "category": "Machine_Gun",
+    "name": "PCW9_C2_P3_V1_HB_4",
+    "activity": "PCW9",
+    "cam": "C2",
+    "location": "P3",
+    "subject": "V1",
+    "light": "HB",
+    "take": "4",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C2_P3_V1_HB_1/video.mp4",
+      "bytes": 10495271,
+      "compressed": 10486423,
+      "offset": 1144146621,
+      "CRC": 1208509666
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C2_P3_V1_HB_1/label.json",
+      "bytes": 100382,
+      "compressed": 10281,
+      "offset": 1144136190,
+      "CRC": 3365845272
+    },
+    "category": "Machine_Gun",
+    "name": "PAW8_C2_P3_V1_HB_1",
+    "activity": "PAW8",
+    "cam": "C2",
+    "location": "P3",
+    "subject": "V1",
+    "light": "HB",
+    "take": "1",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW2_C2_P3_V1_HB_2/video.mp4",
+      "bytes": 10503127,
+      "compressed": 10495247,
+      "offset": 929856985,
+      "CRC": 2329929721
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW2_C2_P3_V1_HB_2/label.json",
+      "bytes": 103013,
+      "compressed": 9974,
+      "offset": 929846861,
+      "CRC": 2112446678
+    },
+    "category": "Machine_Gun",
+    "name": "PAW2_C2_P3_V1_HB_2",
+    "activity": "PAW2",
+    "cam": "C2",
+    "location": "P3",
+    "subject": "V1",
+    "light": "HB",
+    "take": "2",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C2_P3_V1_HB_4/video.mp4",
+      "bytes": 9857941,
+      "compressed": 9847948,
+      "offset": 1465809624,
+      "CRC": 532278259
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C2_P3_V1_HB_4/label.json",
+      "bytes": 76463,
+      "compressed": 5994,
+      "offset": 1465803480,
+      "CRC": 280928023
+    },
+    "category": "Machine_Gun",
+    "name": "PCW8_C2_P3_V1_HB_4",
+    "activity": "PCW8",
+    "cam": "C2",
+    "location": "P3",
+    "subject": "V1",
+    "light": "HB",
+    "take": "4",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW5_C2_P3_V1_HB_1/video.mp4",
+      "bytes": 9828762,
+      "compressed": 9819138,
+      "offset": 1380041004,
+      "CRC": 3040813615
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW5_C2_P3_V1_HB_1/label.json",
+      "bytes": 98532,
+      "compressed": 9536,
+      "offset": 1380031318,
+      "CRC": 3219368900
+    },
+    "category": "Machine_Gun",
+    "name": "PCW5_C2_P3_V1_HB_1",
+    "activity": "PCW5",
+    "cam": "C2",
+    "location": "P3",
+    "subject": "V1",
+    "light": "HB",
+    "take": "1",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/No_Gun/N12_C1_P4_V1_HB_1/video.mp4",
+      "bytes": 730599,
+      "compressed": 728400,
+      "offset": 1686975141,
+      "CRC": 4208850894
+    },
+    "label": null,
+    "category": "No_Gun",
+    "name": "N12_C1_P4_V1_HB_1",
+    "activity": "N12",
+    "cam": "C1",
+    "location": "P4",
+    "subject": "V1",
+    "light": "HB",
+    "take": "1",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/No_Gun/N7_C1_P1_V1_HB_1/video.mp4",
+      "bytes": 1800700,
+      "compressed": 1786757,
+      "offset": 2039787089,
+      "CRC": 2365577605
+    },
+    "label": null,
+    "category": "No_Gun",
+    "name": "N7_C1_P1_V1_HB_1",
+    "activity": "N7",
+    "cam": "C1",
+    "location": "P1",
+    "subject": "V1",
+    "light": "HB",
+    "take": "1",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/No_Gun/N10_C1_P4_V1_HB_2/video.mp4",
+      "bytes": 739085,
+      "compressed": 736848,
+      "offset": 1586237789,
+      "CRC": 1188147015
+    },
+    "label": null,
+    "category": "No_Gun",
+    "name": "N10_C1_P4_V1_HB_2",
+    "activity": "N10",
+    "cam": "C1",
+    "location": "P4",
+    "subject": "V1",
+    "light": "HB",
+    "take": "2",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/No_Gun/N1_C1_P1_V1_HB_1/video.mp4",
+      "bytes": 1072515,
+      "compressed": 1070651,
+      "offset": 1736550830,
+      "CRC": 749136185
+    },
+    "label": null,
+    "category": "No_Gun",
+    "name": "N1_C1_P1_V1_HB_1",
+    "activity": "N1",
+    "cam": "C1",
+    "location": "P1",
+    "subject": "V1",
+    "light": "HB",
+    "take": "1",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/No_Gun/N8_C1_P1_V1_HB_1/video.mp4",
+      "bytes": 1671736,
+      "compressed": 1659959,
+      "offset": 2072655951,
+      "CRC": 3859313117
+    },
+    "label": null,
+    "category": "No_Gun",
+    "name": "N8_C1_P1_V1_HB_1",
+    "activity": "N8",
+    "cam": "C1",
+    "location": "P1",
+    "subject": "V1",
+    "light": "HB",
+    "take": "1",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/No_Gun/N8_C2_P3_V1_HB_4/video.mp4",
+      "bytes": 9036045,
+      "compressed": 9013463,
+      "offset": 2077422686,
+      "CRC": 396430070
+    },
+    "label": null,
+    "category": "No_Gun",
+    "name": "N8_C2_P3_V1_HB_4",
+    "activity": "N8",
+    "cam": "C2",
+    "location": "P3",
+    "subject": "V1",
+    "light": "HB",
+    "take": "4",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/No_Gun/N6_C2_P3_V1_HB_3/video.mp4",
+      "bytes": 8015342,
+      "compressed": 7992301,
+      "offset": 1951961483,
+      "CRC": 1500678424
+    },
+    "label": null,
+    "category": "No_Gun",
+    "name": "N6_C2_P3_V1_HB_3",
+    "activity": "N6",
+    "cam": "C2",
+    "location": "P3",
+    "subject": "V1",
+    "light": "HB",
+    "take": "3",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/No_Gun/N5_C2_P5_V1_HB_1/video.mp4",
+      "bytes": 11190767,
+      "compressed": 11191119,
+      "offset": 1899154308,
+      "CRC": 1311618948
+    },
+    "label": null,
+    "category": "No_Gun",
+    "name": "N5_C2_P5_V1_HB_1",
+    "activity": "N5",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V1",
+    "light": "HB",
+    "take": "1",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/No_Gun/N1_C2_P5_V1_HB_1/video.mp4",
+      "bytes": 6956695,
+      "compressed": 6950153,
+      "offset": 1749980877,
+      "CRC": 3520442732
+    },
+    "label": null,
+    "category": "No_Gun",
+    "name": "N1_C2_P5_V1_HB_1",
+    "activity": "N1",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V1",
+    "light": "HB",
+    "take": "1",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/No_Gun/N3_C2_P3_V1_HB_1/video.mp4",
+      "bytes": 4239012,
+      "compressed": 4187103,
+      "offset": 1822036134,
+      "CRC": 3533695336
+    },
+    "label": null,
+    "category": "No_Gun",
+    "name": "N3_C2_P3_V1_HB_1",
+    "activity": "N3",
+    "cam": "C2",
+    "location": "P3",
+    "subject": "V1",
+    "light": "HB",
+    "take": "1",
+    "split": "train"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PAH3_C2_P5_V2_HB_2/video.mp4",
+      "bytes": 9470708,
+      "compressed": 9468306,
+      "offset": 243030055,
+      "CRC": 3593874591
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PAH3_C2_P5_V2_HB_2/label.json",
+      "bytes": 110574,
+      "compressed": 11875,
+      "offset": 243018034,
+      "CRC": 319579481
+    },
+    "category": "Handgun",
+    "name": "PAH3_C2_P5_V2_HB_2",
+    "activity": "PAH3",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V2",
+    "light": "HB",
+    "take": "2",
+    "split": "test"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PAH2_C2_P3_V2_HB_2/video.mp4",
+      "bytes": 10646827,
+      "compressed": 10635187,
+      "offset": 117458461,
+      "CRC": 347504054
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PAH2_C2_P3_V2_HB_2/label.json",
+      "bytes": 107924,
+      "compressed": 10272,
+      "offset": 117448043,
+      "CRC": 3333917791
+    },
+    "category": "Handgun",
+    "name": "PAH2_C2_P3_V2_HB_2",
+    "activity": "PAH2",
+    "cam": "C2",
+    "location": "P3",
+    "subject": "V2",
+    "light": "HB",
+    "take": "2",
+    "split": "test"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PAH1_C2_P5_V2_HB_4/video.mp4",
+      "bytes": 8977795,
+      "compressed": 8974077,
+      "offset": 74372509,
+      "CRC": 866113176
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PAH1_C2_P5_V2_HB_4/label.json",
+      "bytes": 98468,
+      "compressed": 9716,
+      "offset": 74362647,
+      "CRC": 4171252644
+    },
+    "category": "Handgun",
+    "name": "PAH1_C2_P5_V2_HB_4",
+    "activity": "PAH1",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V2",
+    "light": "HB",
+    "take": "4",
+    "split": "test"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PCH1_C2_P3_V2_HB_3/video.mp4",
+      "bytes": 9133393,
+      "compressed": 9121408,
+      "offset": 567369210,
+      "CRC": 2035666549
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PCH1_C2_P3_V2_HB_3/label.json",
+      "bytes": 75107,
+      "compressed": 5460,
+      "offset": 567363604,
+      "CRC": 714855374
+    },
+    "category": "Handgun",
+    "name": "PCH1_C2_P3_V2_HB_3",
+    "activity": "PCH1",
+    "cam": "C2",
+    "location": "P3",
+    "subject": "V2",
+    "light": "HB",
+    "take": "3",
+    "split": "test"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PAH8_C2_P3_V2_HB_1/video.mp4",
+      "bytes": 11342164,
+      "compressed": 11332287,
+      "offset": 464347277,
+      "CRC": 3774438730
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PAH8_C2_P3_V2_HB_1/label.json",
+      "bytes": 104546,
+      "compressed": 9524,
+      "offset": 464337607,
+      "CRC": 1886489248
+    },
+    "category": "Handgun",
+    "name": "PAH8_C2_P3_V2_HB_1",
+    "activity": "PAH8",
+    "cam": "C2",
+    "location": "P3",
+    "subject": "V2",
+    "light": "HB",
+    "take": "1",
+    "split": "test"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PAH7_C2_P3_V2_HB_1/video.mp4",
+      "bytes": 9926697,
+      "compressed": 9915823,
+      "offset": 423484287,
+      "CRC": 757291568
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Handgun/PAH7_C2_P3_V2_HB_1/label.json",
+      "bytes": 105019,
+      "compressed": 10663,
+      "offset": 423473478,
+      "CRC": 3863623195
+    },
+    "category": "Handgun",
+    "name": "PAH7_C2_P3_V2_HB_1",
+    "activity": "PAH7",
+    "cam": "C2",
+    "location": "P3",
+    "subject": "V2",
+    "light": "HB",
+    "take": "1",
+    "split": "test"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW2_C2_P3_V2_HB_2/video.mp4",
+      "bytes": 11178330,
+      "compressed": 11175677,
+      "offset": 1304562509,
+      "CRC": 2318721306
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW2_C2_P3_V2_HB_2/label.json",
+      "bytes": 99631,
+      "compressed": 10390,
+      "offset": 1304551969,
+      "CRC": 4031648862
+    },
+    "category": "Machine_Gun",
+    "name": "PCW2_C2_P3_V2_HB_2",
+    "activity": "PCW2",
+    "cam": "C2",
+    "location": "P3",
+    "subject": "V2",
+    "light": "HB",
+    "take": "2",
+    "split": "test"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C2_P3_V2_HB_1/video.mp4",
+      "bytes": 12735256,
+      "compressed": 12725184,
+      "offset": 1154644757,
+      "CRC": 2353797192
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C2_P3_V2_HB_1/label.json",
+      "bytes": 120297,
+      "compressed": 11290,
+      "offset": 1154633317,
+      "CRC": 2424595036
+    },
+    "category": "Machine_Gun",
+    "name": "PAW8_C2_P3_V2_HB_1",
+    "activity": "PAW8",
+    "cam": "C2",
+    "location": "P3",
+    "subject": "V2",
+    "light": "HB",
+    "take": "1",
+    "split": "test"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C2_P3_V2_HB_2/video.mp4",
+      "bytes": 10877853,
+      "compressed": 10875751,
+      "offset": 1253712636,
+      "CRC": 35640321
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C2_P3_V2_HB_2/label.json",
+      "bytes": 99376,
+      "compressed": 8499,
+      "offset": 1253703987,
+      "CRC": 2983218865
+    },
+    "category": "Machine_Gun",
+    "name": "PCW1_C2_P3_V2_HB_2",
+    "activity": "PCW1",
+    "cam": "C2",
+    "location": "P3",
+    "subject": "V2",
+    "light": "HB",
+    "take": "2",
+    "split": "test"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW1_C2_P3_V2_HB_2/video.mp4",
+      "bytes": 10926272,
+      "compressed": 10914297,
+      "offset": 893190479,
+      "CRC": 2687967138
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW1_C2_P3_V2_HB_2/label.json",
+      "bytes": 108737,
+      "compressed": 10730,
+      "offset": 893179599,
+      "CRC": 2191960570
+    },
+    "category": "Machine_Gun",
+    "name": "PAW1_C2_P3_V2_HB_2",
+    "activity": "PAW1",
+    "cam": "C2",
+    "location": "P3",
+    "subject": "V2",
+    "light": "HB",
+    "take": "2",
+    "split": "test"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW6_C2_P3_V2_HB_2/video.mp4",
+      "bytes": 10930104,
+      "compressed": 10918880,
+      "offset": 1089243601,
+      "CRC": 1752649210
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW6_C2_P3_V2_HB_2/label.json",
+      "bytes": 109991,
+      "compressed": 11442,
+      "offset": 1089232009,
+      "CRC": 1072225901
+    },
+    "category": "Machine_Gun",
+    "name": "PAW6_C2_P3_V2_HB_2",
+    "activity": "PAW6",
+    "cam": "C2",
+    "location": "P3",
+    "subject": "V2",
+    "light": "HB",
+    "take": "2",
+    "split": "test"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW7_C2_P3_V2_HB_2/video.mp4",
+      "bytes": 9125368,
+      "compressed": 9119002,
+      "offset": 1429819132,
+      "CRC": 3036189609
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW7_C2_P3_V2_HB_2/label.json",
+      "bytes": 95744,
+      "compressed": 9297,
+      "offset": 1429809685,
+      "CRC": 3511139933
+    },
+    "category": "Machine_Gun",
+    "name": "PCW7_C2_P3_V2_HB_2",
+    "activity": "PCW7",
+    "cam": "C2",
+    "location": "P3",
+    "subject": "V2",
+    "light": "HB",
+    "take": "2",
+    "split": "test"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/No_Gun/N8_C2_P3_V2_HB_1/video.mp4",
+      "bytes": 8691891,
+      "compressed": 8678441,
+      "offset": 2095339748,
+      "CRC": 169486430
+    },
+    "label": null,
+    "category": "No_Gun",
+    "name": "N8_C2_P3_V2_HB_1",
+    "activity": "N8",
+    "cam": "C2",
+    "location": "P3",
+    "subject": "V2",
+    "light": "HB",
+    "take": "1",
+    "split": "test"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/No_Gun/N3_C2_P3_V2_HB_1/video.mp4",
+      "bytes": 4379006,
+      "compressed": 4334147,
+      "offset": 1826223496,
+      "CRC": 1711160248
+    },
+    "label": null,
+    "category": "No_Gun",
+    "name": "N3_C2_P3_V2_HB_1",
+    "activity": "N3",
+    "cam": "C2",
+    "location": "P3",
+    "subject": "V2",
+    "light": "HB",
+    "take": "1",
+    "split": "test"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/No_Gun/N9_C2_P5_V2_HB_1/video.mp4",
+      "bytes": 12579603,
+      "compressed": 12580483,
+      "offset": 2215342231,
+      "CRC": 4096393122
+    },
+    "label": null,
+    "category": "No_Gun",
+    "name": "N9_C2_P5_V2_HB_1",
+    "activity": "N9",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V2",
+    "light": "HB",
+    "take": "1",
+    "split": "test"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/No_Gun/N10_C2_P3_V2_HB_2/video.mp4",
+      "bytes": 4079070,
+      "compressed": 4032900,
+      "offset": 1592158856,
+      "CRC": 2223841099
+    },
+    "label": null,
+    "category": "No_Gun",
+    "name": "N10_C2_P3_V2_HB_2",
+    "activity": "N10",
+    "cam": "C2",
+    "location": "P3",
+    "subject": "V2",
+    "light": "HB",
+    "take": "2",
+    "split": "test"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/No_Gun/N11_C2_P3_V2_HB_2/video.mp4",
+      "bytes": 5215845,
+      "compressed": 5154155,
+      "offset": 1639548602,
+      "CRC": 2881908287
+    },
+    "label": null,
+    "category": "No_Gun",
+    "name": "N11_C2_P3_V2_HB_2",
+    "activity": "N11",
+    "cam": "C2",
+    "location": "P3",
+    "subject": "V2",
+    "light": "HB",
+    "take": "2",
+    "split": "test"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/No_Gun/N5_C2_P5_V2_HB_1/video.mp4",
+      "bytes": 9996998,
+      "compressed": 9997094,
+      "offset": 1910345686,
+      "CRC": 3454518094
+    },
+    "label": null,
+    "category": "No_Gun",
+    "name": "N5_C2_P5_V2_HB_1",
+    "activity": "N5",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V2",
+    "light": "HB",
+    "take": "1",
+    "split": "test"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW4_C2_P5_V3_HB_1/video.mp4",
+      "bytes": 9550500,
+      "compressed": 9485106,
+      "offset": 1357277910,
+      "CRC": 2114948621
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW4_C2_P5_V3_HB_1/label.json",
+      "bytes": 153983,
+      "compressed": 16916,
+      "offset": 1357260844,
+      "CRC": 153769880
+    },
+    "category": "Machine_Gun",
+    "name": "PCW4_C2_P5_V3_HB_1",
+    "activity": "PCW4",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V3",
+    "light": "HB",
+    "take": "1",
+    "split": "val"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C2_P5_V3_HB_2/video.mp4",
+      "bytes": 10969558,
+      "compressed": 10919715,
+      "offset": 1178833354,
+      "CRC": 2258042602
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C2_P5_V3_HB_2/label.json",
+      "bytes": 177663,
+      "compressed": 19296,
+      "offset": 1178813908,
+      "CRC": 697540702
+    },
+    "category": "Machine_Gun",
+    "name": "PAW8_C2_P5_V3_HB_2",
+    "activity": "PAW8",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V3",
+    "light": "HB",
+    "take": "2",
+    "split": "val"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW6_C2_P5_V3_HB_2/video.mp4",
+      "bytes": 11143903,
+      "compressed": 11068383,
+      "offset": 1100181720,
+      "CRC": 313198652
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW6_C2_P5_V3_HB_2/label.json",
+      "bytes": 173777,
+      "compressed": 18816,
+      "offset": 1100162754,
+      "CRC": 4022029076
+    },
+    "category": "Machine_Gun",
+    "name": "PAW6_C2_P5_V3_HB_2",
+    "activity": "PAW6",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V3",
+    "light": "HB",
+    "take": "2",
+    "split": "val"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C2_P5_V3_HB_1/video.mp4",
+      "bytes": 6676049,
+      "compressed": 6627785,
+      "offset": 1274167663,
+      "CRC": 3797050778
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C2_P5_V3_HB_1/label.json",
+      "bytes": 102493,
+      "compressed": 11723,
+      "offset": 1274155790,
+      "CRC": 3751663007
+    },
+    "category": "Machine_Gun",
+    "name": "PCW1_C2_P5_V3_HB_1",
+    "activity": "PCW1",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V3",
+    "light": "HB",
+    "take": "1",
+    "split": "val"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C2_P5_V3_HB_1/video.mp4",
+      "bytes": 8552966,
+      "compressed": 8486761,
+      "offset": 1505001894,
+      "CRC": 732007244
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C2_P5_V3_HB_1/label.json",
+      "bytes": 116002,
+      "compressed": 11439,
+      "offset": 1504990305,
+      "CRC": 1318827086
+    },
+    "category": "Machine_Gun",
+    "name": "PCW8_C2_P5_V3_HB_1",
+    "activity": "PCW8",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V3",
+    "light": "HB",
+    "take": "1",
+    "split": "val"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW2_C2_P5_V3_HB_2/video.mp4",
+      "bytes": 8282523,
+      "compressed": 8218341,
+      "offset": 1315750266,
+      "CRC": 1305007809
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW2_C2_P5_V3_HB_2/label.json",
+      "bytes": 114341,
+      "compressed": 11657,
+      "offset": 1315738459,
+      "CRC": 3928154806
+    },
+    "category": "Machine_Gun",
+    "name": "PCW2_C2_P5_V3_HB_2",
+    "activity": "PCW2",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V3",
+    "light": "HB",
+    "take": "2",
+    "split": "val"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/No_Gun/N12_C2_P5_V3_HB_1/video.mp4",
+      "bytes": 7378755,
+      "compressed": 7350904,
+      "offset": 1722078382,
+      "CRC": 2009713639
+    },
+    "label": null,
+    "category": "No_Gun",
+    "name": "N12_C2_P5_V3_HB_1",
+    "activity": "N12",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V3",
+    "light": "HB",
+    "take": "1",
+    "split": "val"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/No_Gun/N2_C2_P5_V3_HB_2/video.mp4",
+      "bytes": 5978637,
+      "compressed": 5938190,
+      "offset": 1808883646,
+      "CRC": 586824901
+    },
+    "label": null,
+    "category": "No_Gun",
+    "name": "N2_C2_P5_V3_HB_2",
+    "activity": "N2",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V3",
+    "light": "HB",
+    "take": "2",
+    "split": "val"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/No_Gun/N1_C2_P5_V3_HB_2/video.mp4",
+      "bytes": 9767995,
+      "compressed": 9727562,
+      "offset": 1764620878,
+      "CRC": 738000054
+    },
+    "label": null,
+    "category": "No_Gun",
+    "name": "N1_C2_P5_V3_HB_2",
+    "activity": "N1",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V3",
+    "light": "HB",
+    "take": "2",
+    "split": "val"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/No_Gun/N6_C2_P5_V3_HB_1/video.mp4",
+      "bytes": 7326908,
+      "compressed": 7282609,
+      "offset": 2024478937,
+      "CRC": 1450379228
+    },
+    "label": null,
+    "category": "No_Gun",
+    "name": "N6_C2_P5_V3_HB_1",
+    "activity": "N6",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V3",
+    "light": "HB",
+    "take": "1",
+    "split": "val"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/No_Gun/N9_C2_P5_V3_HB_1/video.mp4",
+      "bytes": 12233994,
+      "compressed": 12153815,
+      "offset": 2227922973,
+      "CRC": 2394418971
+    },
+    "label": null,
+    "category": "No_Gun",
+    "name": "N9_C2_P5_V3_HB_1",
+    "activity": "N9",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V3",
+    "light": "HB",
+    "take": "1",
+    "split": "val"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/No_Gun/N3_C2_P5_V3_HB_1/video.mp4",
+      "bytes": 4761207,
+      "compressed": 4734956,
+      "offset": 1844517787,
+      "CRC": 231034284
+    },
+    "label": null,
+    "category": "No_Gun",
+    "name": "N3_C2_P5_V3_HB_1",
+    "activity": "N3",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V3",
+    "light": "HB",
+    "take": "1",
+    "split": "val"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW6_C2_P5_V4_HB_1/video.mp4",
+      "bytes": 10327665,
+      "compressed": 10265740,
+      "offset": 1111267256,
+      "CRC": 2646204723
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW6_C2_P5_V4_HB_1/label.json",
+      "bytes": 157482,
+      "compressed": 16730,
+      "offset": 1111250376,
+      "CRC": 673359493
+    },
+    "category": "Machine_Gun",
+    "name": "PAW6_C2_P5_V4_HB_1",
+    "activity": "PAW6",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V4",
+    "light": "HB",
+    "take": "1",
+    "split": "test"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C2_P5_V4_HB_1/video.mp4",
+      "bytes": 6992052,
+      "compressed": 6959284,
+      "offset": 1513499780,
+      "CRC": 4240035699
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C2_P5_V4_HB_1/label.json",
+      "bytes": 103147,
+      "compressed": 10702,
+      "offset": 1513488928,
+      "CRC": 941128607
+    },
+    "category": "Machine_Gun",
+    "name": "PCW8_C2_P5_V4_HB_1",
+    "activity": "PCW8",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V4",
+    "light": "HB",
+    "take": "1",
+    "split": "test"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW4_C2_P5_V4_HB_2/video.mp4",
+      "bytes": 7413901,
+      "compressed": 7369937,
+      "offset": 1366777000,
+      "CRC": 1388980960
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PCW4_C2_P5_V4_HB_2/label.json",
+      "bytes": 121713,
+      "compressed": 13561,
+      "offset": 1366763289,
+      "CRC": 2452108034
+    },
+    "category": "Machine_Gun",
+    "name": "PCW4_C2_P5_V4_HB_2",
+    "activity": "PCW4",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V4",
+    "light": "HB",
+    "take": "2",
+    "split": "test"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW4_C2_P5_V4_HB_2/video.mp4",
+      "bytes": 8822254,
+      "compressed": 8770542,
+      "offset": 1013525120,
+      "CRC": 2148198240
+    },
+    "label": {
+      "filename": "Gun_Action_Recognition_Dataset/Machine_Gun/PAW4_C2_P5_V4_HB_2/label.json",
+      "bytes": 126040,
+      "compressed": 13171,
+      "offset": 1013511799,
+      "CRC": 2378240796
+    },
+    "category": "Machine_Gun",
+    "name": "PAW4_C2_P5_V4_HB_2",
+    "activity": "PAW4",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V4",
+    "light": "HB",
+    "take": "2",
+    "split": "test"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/No_Gun/N5_C2_P5_V4_HB_2/video.mp4",
+      "bytes": 6800925,
+      "compressed": 6771573,
+      "offset": 1938982248,
+      "CRC": 2688545796
+    },
+    "label": null,
+    "category": "No_Gun",
+    "name": "N5_C2_P5_V4_HB_2",
+    "activity": "N5",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V4",
+    "light": "HB",
+    "take": "2",
+    "split": "test"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/No_Gun/N8_C2_P5_V4_HB_1/video.mp4",
+      "bytes": 7675827,
+      "compressed": 7645523,
+      "offset": 2172539953,
+      "CRC": 3553467922
+    },
+    "label": null,
+    "category": "No_Gun",
+    "name": "N8_C2_P5_V4_HB_1",
+    "activity": "N8",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V4",
+    "light": "HB",
+    "take": "1",
+    "split": "test"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/No_Gun/N7_C2_P5_V4_HB_1/video.mp4",
+      "bytes": 7311933,
+      "compressed": 7273594,
+      "offset": 2065382098,
+      "CRC": 2743902582
+    },
+    "label": null,
+    "category": "No_Gun",
+    "name": "N7_C2_P5_V4_HB_1",
+    "activity": "N7",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V4",
+    "light": "HB",
+    "take": "1",
+    "split": "test"
+  },
+  {
+    "video": {
+      "filename": "Gun_Action_Recognition_Dataset/No_Gun/N11_C2_P5_V4_HB_1/video.mp4",
+      "bytes": 6187082,
+      "compressed": 6165977,
+      "offset": 1677700549,
+      "CRC": 641380286
+    },
+    "label": null,
+    "category": "No_Gun",
+    "name": "N11_C2_P5_V4_HB_1",
+    "activity": "N11",
+    "cam": "C2",
+    "location": "P5",
+    "subject": "V4",
+    "light": "HB",
+    "take": "1",
+    "split": "test"
+  }
+]

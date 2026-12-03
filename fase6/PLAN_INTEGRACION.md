@@ -6,7 +6,7 @@
 
 | Hito | Evidencia requerida | Situación |
 |---|---|---|
-| Fase 6: backend real | instalación Windows; login, roles, consultas REST; cámara, evento, evidencia privada y revisión en Supabase | arranque Windows confirmado; flujo HTTP real pendiente |
+| Fase 6: backend real | instalación Windows; login, roles, consultas REST; cámara, evento, evidencia privada y revisión en Supabase | arranque Windows, inicio de sesión y lecturas HTTP reales confirmados; escritura y Storage pendientes |
 | Fase 7: entrenamiento y evaluación | código, pesos privados, datasets, informe y contrato experimental | cierre académico documentado; candidatos no autorizados para vigilancia real |
 | Unión de código | pruebas existentes de ambas ramas; resolver README raíz conservando ambas contribuciones; manifestos/verificación de integridad | pendiente |
 | Fase 8: adaptador y pruebas | vínculo de cámaras, hora UTC, idempotencia, seguridad, fallos, latencia y revisión humana | pendiente |

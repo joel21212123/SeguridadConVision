@@ -2,7 +2,7 @@
 
 **Fecha:** 2 de diciembre de 2026 (Perú).  
 **Rama:** Joel/fase6-backend; base main, commit 54becb951985bd2114412f012db0ee587de07b69.  
-**Estado:** backend funcional con PostgreSQL y Storage reales instalados en Supabase. Validación del transporte HTTP real con la cuenta del responsable pendiente desde su Dell.
+**Estado:** backend funcional con PostgreSQL y Storage reales instalados en Supabase. Inicio de sesión y consultas HTTP reales verificados en la Dell; escritura y evidencia real pendientes.
 
 ## Alcance
 
@@ -54,8 +54,14 @@ Código, pruebas, Swagger, SQL aplicado, adaptador Auth/REST/Storage, inicio Pow
 
 ## Arranque verificado en la Dell (02/12/2026, hora de Perú)
 
-El responsable compartió la salida de PowerShell 5.1: clonación de `Joel/fase6-backend` terminada, instalación de dependencias exitosa dentro de `D:\Proyectos\SeguridadConVision-Fase6\fase6\.venv`, y Uvicorn con `Application startup complete` y escucha local `127.0.0.1:8086`. El aviso de actualización de pip no es un fallo. El entorno virtual está en D:; caché o temporales gestionados por Windows/pip pueden residir en C:. No se registraron credenciales. Esta evidencia confirma arranque del proceso en Windows, no una sesión autenticada contra Supabase ni transferencia de imágenes. Siguiente: ejecutar `scripts/verificar_conexion.py` en otra terminal sin cerrar Uvicorn y registrar el resumen sin tokens. Evidencia: `evidencias/arranque_windows.json`.
+El responsable compartió la salida de PowerShell 5.1: clonación de `Joel/fase6-backend` terminada, instalación de dependencias exitosa dentro de `D:\Proyectos\SeguridadConVision-Fase6\fase6\.venv`, y Uvicorn con `Application startup complete` y escucha local `127.0.0.1:8086`. El aviso de actualización de pip no es un fallo. El entorno virtual está en D:; caché o temporales gestionados por Windows/pip pueden residir en C:. No se registraron credenciales. Esta evidencia confirma arranque del proceso en Windows; la sesión autenticada se confirmó posteriormente (véase el nuevo apartado). Siguiente: ejecutar `scripts/verificar_conexion.py` en otra terminal sin cerrar Uvicorn y registrar el resumen sin tokens. Evidencia: `evidencias/arranque_windows.json`.
 
 ## Integración posterior de las fases
 
 Se preparó `PLAN_INTEGRACION.md` para unir Fase 6 y Fase 7 en una rama separada, preservar el historial de ambos trabajos y planificar adaptadores y pruebas de extremo a extremo. La unión depende de validar el flujo Auth/REST/Storage, de no activar detectores experimentales como alertas reales, y de coordinar las demás ramas con sus responsables. No se ha ejecutado ninguna fusión.
+
+## Conexión Auth/REST real verificada (02/12/2026, Perú)
+
+El responsable ejecutó `scripts/verificar_conexion.py` desde la Dell en D:. La salida confirma `Sede: SeguridadConVision | Rol: admin | Cámaras consultadas: 0 | Eventos consultados: 0 | Auditoría consultada: 0` y `CONEXIÓN REAL VERIFICADA. No se crearon registros.` Por tanto se verificaron login, identificación de membresía y consultas autorizadas por HTTP con la cuenta real. No se guardaron correo, contraseña ni JWT en esta evidencia. Véase `evidencias/conexion_windows_real.json`. No prueba creación ni Storage binario todavía.
+
+Se añadió `scripts/verificar_flujo_real.py`, con consentimiento explícito para escribir una cámara técnica, evento de cobertura no operativa identificado como prueba, PNG sintético sin personas, revisión descartada y auditoría. 2 pruebas aisladas nuevas aprobaron flujo, reanudación sin duplicar y rechazo de cámara incompatible. Este test de software no reemplaza el flujo real en la Dell. La prueba real de escritura y Storage queda pendiente.

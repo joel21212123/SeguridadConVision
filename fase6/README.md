@@ -22,7 +22,7 @@ Introduce tu correo y contraseña de **Supabase Authentication → Users** (la c
 
 **Arranque en la Dell (confirmado el 02/12/2026, hora de Perú):** repositorio clonado en `D:\Proyectos\SeguridadConVision-Fase6\fase6`, dependencias instaladas con éxito y Uvicorn escuchando en `http://127.0.0.1:8086`. No es todavía comprobación de autenticación o almacenamiento remoto. Véase [evidencia de arranque](evidencias/arranque_windows.json).
 
-La migración y pruebas RLS ya se ejecutaron en Supabase. No hace falta crear otra base ni volver a ejecutar `01_schema.sql`. La API se ejecuta localmente en tu Dell; la persistencia es remota. La última comprobación HTTP con credenciales reales está pendiente de ejecutarse en el equipo del responsable: el entorno de desarrollo no llega por red al dominio de Supabase.
+La migración y pruebas RLS ya se ejecutaron en Supabase. No hace falta crear otra base ni volver a ejecutar `01_schema.sql`. La API se ejecuta localmente en tu Dell; la persistencia es remota. La comprobación HTTP de inicio de sesión y consultas ya pasó en la Dell (02/12/2026, Perú); la sede SeguridadConVision devolvió rol admin y cero cámaras/eventos/auditoría. Queda la prueba de escritura y evidencia real.
 
 Pruebas de código (solo desarrolladores; no conectan a la base real):
 
@@ -89,7 +89,7 @@ Sin `--send` solo cuenta y valida los eventos. Para importar, configura el token
 
 [Guía de instalación y seguridad](SUPABASE.md). La migración `scv6_backend_initial` se aplicó exitosamente en el proyecto SeguridadConVision-Entrenamiento; se añadieron seis tablas con prefijo scv6_, esquema privado para funciones, 20 políticas RLS, índices, disparadores y bucket privado scv6-evidence (2 MiB por objeto). El responsable tiene el rol admin en la sede SeguridadConVision. La API verifica el usuario con Supabase Auth antes de cada solicitud, y usa su JWT para Data API y Storage, no service_role.
 
-Las pruebas transaccionales sobre PostgreSQL real comprobaron creación y revisión, auditoría obligatoria, bloqueo de actores falsificados, permisos por rol y aislamiento de sedes; los datos de prueba se revirtieron. La membresía real del administrador también se verificó bajo el rol autenticado, sin acceder a su contraseña. La autenticación HTTP y transferencia de archivos con el JWT real deben probarse desde la Dell; no confundir con pruebas aisladas del adaptador.
+Las pruebas transaccionales sobre PostgreSQL real comprobaron creación y revisión, auditoría obligatoria, bloqueo de actores falsificados, permisos por rol y aislamiento de sedes; los datos de prueba se revirtieron. La membresía real del administrador también se verificó bajo el rol autenticado, sin acceder a su contraseña. La autenticación HTTP y consultas con JWT real se verificaron desde la Dell. Falta confirmar escritura y transferencia de archivos en la nube; no confundir con pruebas aisladas del adaptador.
 
 ## 5. Evidencias y límites
 
@@ -106,3 +106,7 @@ El backend todavía no está autorizado para Internet/producción: aplicar TLS, 
 ## 6. Plan de unión con Fase 7 y otras fases
 
 [Plan de integración](PLAN_INTEGRACION.md). Las ramas originales se conservan; la unión se hará en una rama separada tras verificar el flujo real de Fase 6 y respetar los límites de los modelos de Fase 7. No fusionar automáticamente con main.
+
+## 7. Verificación de escritura y Storage real
+
+Con Uvicorn abierto, actualiza esta rama (`git pull --ff-only`) y ejecuta `scripts/verificar_flujo_real.py` con el Python de `.venv`. Requiere confirmar las escrituras escribiendo CONFIRMAR y usar la cuenta administradora. Crea o reutiliza una cámara técnica, un evento marcado `PRUEBA_TECNICA_SIN_IA`, una imagen PNG sintética sin datos personales, la revisión `descartado` y sus registros de auditoría. No activa modelos, cámaras físicas ni alarmas. Comprueba reintentos, SHA256, descarga, bloqueo anónimo y versión. No duplica el registro al reanudar; las filas y auditoría permanecen en la base real, identificadas como prueba. Enviar solo salida final sin credenciales. La prueba de código del verificador (2 pruebas nuevas aisladas) pasó; el resultado real se registra después de ejecutarlo en la Dell.

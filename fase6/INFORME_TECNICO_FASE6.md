@@ -51,3 +51,11 @@ La ejecución de migración agregó objetos aislados, no modificó el almacenami
 ## Entrega y siguiente verificación
 
 Código, pruebas, Swagger, SQL aplicado, adaptador Auth/REST/Storage, inicio PowerShell y script de verificación. La API se ejecuta en Dell, sin GPU ni Docker, con datos reales en Supabase. El archivo `evidencias/supabase_real.json` documenta comprobaciones remotas. Para cierre del flujo real se requiere iniciar el servicio, verificar credenciales y registrar una cámara/evento/evidencia autorizados; no presentar prueba SQL como prueba de transferencia de archivos. El despliegue público queda fuera de este cierre: HTTPS, rate limiting, retención, autorización de imágenes, evaluación con usuarios de distintas sedes y pruebas de carga.
+
+## Arranque verificado en la Dell (02/12/2026, hora de Perú)
+
+El responsable compartió la salida de PowerShell 5.1: clonación de `Joel/fase6-backend` terminada, instalación de dependencias exitosa dentro de `D:\Proyectos\SeguridadConVision-Fase6\fase6\.venv`, y Uvicorn con `Application startup complete` y escucha local `127.0.0.1:8086`. El aviso de actualización de pip no es un fallo. El entorno virtual está en D:; caché o temporales gestionados por Windows/pip pueden residir en C:. No se registraron credenciales. Esta evidencia confirma arranque del proceso en Windows, no una sesión autenticada contra Supabase ni transferencia de imágenes. Siguiente: ejecutar `scripts/verificar_conexion.py` en otra terminal sin cerrar Uvicorn y registrar el resumen sin tokens. Evidencia: `evidencias/arranque_windows.json`.
+
+## Integración posterior de las fases
+
+Se preparó `PLAN_INTEGRACION.md` para unir Fase 6 y Fase 7 en una rama separada, preservar el historial de ambos trabajos y planificar adaptadores y pruebas de extremo a extremo. La unión depende de validar el flujo Auth/REST/Storage, de no activar detectores experimentales como alertas reales, y de coordinar las demás ramas con sus responsables. No se ha ejecutado ninguna fusión.

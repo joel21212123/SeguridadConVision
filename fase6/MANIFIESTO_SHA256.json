@@ -1,8 +1,8 @@
 {
   ".env.example": "aa561e31effefa6cbb301d43ab225bcd2ffff1782edc14d5c00c4c2d9f110b7f",
   ".gitignore": "96b3bb1e4270b759c71f76c23e9bfef06acd157963d6dde6a4408fd4e8872fcd",
-  "INFORME_TECNICO_FASE6.md": "f805c3e774e9557b24451738064a692bec6bc0f56e946cd33cd1091b921b11b3",
-  "README.md": "3d07ff252ae45c01873299f4b275a6ad14ae05d1b07301cc27506a16597f47a4",
+  "INFORME_TECNICO_FASE6.md": "ac57650f551ade43039d35cef9abb22739bb1668615fe1e81f1fc7c746c2d4fc",
+  "README.md": "064ea982e9be7b93e0fd1f595f923bf289b922905b2ddbe29679bd44d1818ced",
   "SUPABASE.md": "5ae9446c143dc0d9d725e1f0770dd9eac1c6794c670473d78a1c1718a70fd92d",
   "config_public.json": "15f0f29900ed8bcbcc127b7ad2ca7bdeaf5acf89383e38835901d866057389f5",
   "evidencias/prueba_http_local.json": "38ee0bd0742797a66fdceda0612c2a8ff59c4de81a180668a5b610d856437078",
@@ -29,5 +29,7 @@
   "tests/support/local.py": "f7e78920ea6f74005d89b5e74675cd67a0768bbb5e79afb695c5d858b99cf437",
   "tests/test_api.py": "f21fab8c258080ca778d34110ecf40cffd0e245a3e64f1c782d04d77bf01c74c",
   "tests/test_import_monitor.py": "b166d2374ae14e429e64a1bbf51c3cbe4cc2ceeb68bba65ed81cec934b8b4def",
-  "tests/test_supabase_adapter.py": "505f5acd4c128104267671ed568f5d2a55d15957ad47bdffd00f33b5bbaf30b3"
+  "tests/test_supabase_adapter.py": "505f5acd4c128104267671ed568f5d2a55d15957ad47bdffd00f33b5bbaf30b3",
+  "evidencias/arranque_windows.json": "cdeaeb864b55d475746351c11034fdd3bd2e1292df14b9d691d9ddd1ee019a8c",
+  "PLAN_INTEGRACION.md": "b03209f48f3993603a8e4d4ca47d442b34227df91c3430cf039fc0041a5905e7"
 }

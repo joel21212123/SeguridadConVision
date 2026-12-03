@@ -20,6 +20,8 @@ En otra terminal desde `fase6`:
 
 Introduce tu correo y contraseña de **Supabase Authentication → Users** (la contraseña no aparece ni se almacena). La prueba usa la API real: inicio de sesión, consulta sede y rol, cámaras, eventos y auditoría, y cierra sesión. No crea registros. Si se confirma la conexión, puedes usar Swagger en `/docs`: abre POST /api/v1/auth/login, inicia sesión, copia el access_token al botón Authorize (sin escribir Bearer), consulta GET /api/v1/me y utiliza el site_id para registrar cámaras y revisar eventos. No compartas tokens, no guardes contraseñas en archivos, no pegues la respuesta de login en chat.
 
+**Arranque en la Dell (confirmado el 02/12/2026, hora de Perú):** repositorio clonado en `D:\Proyectos\SeguridadConVision-Fase6\fase6`, dependencias instaladas con éxito y Uvicorn escuchando en `http://127.0.0.1:8086`. No es todavía comprobación de autenticación o almacenamiento remoto. Véase [evidencia de arranque](evidencias/arranque_windows.json).
+
 La migración y pruebas RLS ya se ejecutaron en Supabase. No hace falta crear otra base ni volver a ejecutar `01_schema.sql`. La API se ejecuta localmente en tu Dell; la persistencia es remota. La última comprobación HTTP con credenciales reales está pendiente de ejecutarse en el equipo del responsable: el entorno de desarrollo no llega por red al dominio de Supabase.
 
 Pruebas de código (solo desarrolladores; no conectan a la base real):
@@ -100,3 +102,7 @@ Las pruebas transaccionales sobre PostgreSQL real comprobaron creación y revisi
 - `INFORME_TECNICO_FASE6.md`: arquitectura, resultados, problemas resueltos, límites y siguiente prueba.
 
 El backend todavía no está autorizado para Internet/producción: aplicar TLS, límites de tasa/tamaño, revisión de autorización de fotos, retención/borrado, respaldo, verificación HTTP real completa y pruebas de carga. El asesor Auth advierte que la protección contra contraseñas filtradas está deshabilitada; revisar configuración y disponibilidad del plan. No se cambió la configuración general de Auth. No hay notificaciones push ni activación de modelos reales.
+
+## 6. Plan de unión con Fase 7 y otras fases
+
+[Plan de integración](PLAN_INTEGRACION.md). Las ramas originales se conservan; la unión se hará en una rama separada tras verificar el flujo real de Fase 6 y respetar los límites de los modelos de Fase 7. No fusionar automáticamente con main.

@@ -1,0 +1,24 @@
+test_alta_persistente (test_demo.EventosTests.test_alta_persistente) ... ok
+test_conflicto (test_demo.EventosTests.test_conflicto) ... ok
+test_demo_integrada (test_demo.EventosTests.test_demo_integrada) ... ok
+test_descarte_final (test_demo.EventosTests.test_descarte_final) ... ok
+test_duplicado_persistente (test_demo.EventosTests.test_duplicado_persistente) ... ok
+test_estado_inicial (test_demo.EventosTests.test_estado_inicial) ... ok
+test_evidencia_sin_archivo (test_demo.EventosTests.test_evidencia_sin_archivo) ... ok
+test_evidencias_metadatos (test_demo.EventosTests.test_evidencias_metadatos) ... ok
+test_fecha_invalida (test_demo.EventosTests.test_fecha_invalida) ... ok
+test_origen_invalido (test_demo.EventosTests.test_origen_invalido) ... ok
+test_revision (test_demo.EventosTests.test_revision) ... ok
+test_revision_sin_evento (test_demo.EventosTests.test_revision_sin_evento) ... ok
+test_uuid_invalido (test_demo.EventosTests.test_uuid_invalido) ... ok
+test_cambio_y_ausencia (test_demo.SeguimientoTests.test_cambio_y_ausencia) ... ok
+test_colision (test_demo.SeguimientoTests.test_colision) ... ok
+test_duplicado (test_demo.SeguimientoTests.test_duplicado) ... ok
+test_estable (test_demo.SeguimientoTests.test_estable) ... ok
+test_id_invalido (test_demo.SeguimientoTests.test_id_invalido) ... ok
+test_orden (test_demo.SeguimientoTests.test_orden) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.167s
+
+OK

@@ -1,0 +1,16 @@
+[
+  {
+    "caso": "pistola_publica",
+    "etiquetas": [
+      "stop light"
+    ],
+    "indicios": []
+  },
+  {
+    "caso": "cuchillo_publico",
+    "etiquetas": [
+      "manatee"
+    ],
+    "indicios": []
+  }
+]

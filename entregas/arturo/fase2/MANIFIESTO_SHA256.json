@@ -1,0 +1,747 @@
+[
+  {
+    "archivo": ".gitignore",
+    "bytes": 815,
+    "sha256": "a7193eba0c84203ee3b51abf4f1daa45518b29100617e5ebbdea70d4ad64ed55"
+  },
+  {
+    "archivo": "AVANCE_FASE_2.md",
+    "bytes": 3653,
+    "sha256": "84c374c86effb0497525c50eea1ddb3e43b84497c3153a180944976590fc5943"
+  },
+  {
+    "archivo": "backend/analizar_audio_fase3.py",
+    "bytes": 2678,
+    "sha256": "64f18093cf0c25d3f64efbbfbdf362a11a141c53c02f78fe7d4d3a9bec1e2fe7"
+  },
+  {
+    "archivo": "backend/analizar_incidente_fase3.py",
+    "bytes": 1781,
+    "sha256": "7b23bc8e08033ad0fa3dd95726739a607446a1f1a97b197d8406dcc875d358ba"
+  },
+  {
+    "archivo": "backend/analizar_video_fase3.py",
+    "bytes": 2902,
+    "sha256": "8bfdce23b0bac27e6ddc80d96a86d68f7e7e2dc1fb565aca59ecff4b5201180d"
+  },
+  {
+    "archivo": "backend/camara.py",
+    "bytes": 1467,
+    "sha256": "9410bdcbef3ab8b089dbdc1df6c28738e573006f123817e6c22dc2e60c9b56f7"
+  },
+  {
+    "archivo": "backend/captura_sospechosas.py",
+    "bytes": 2943,
+    "sha256": "f0574d22370c044609974455fd1901c69e02674d860c6b7f3e7fea4dfbc46ab1"
+  },
+  {
+    "archivo": "backend/clasificar_pelea_fase3.py",
+    "bytes": 5310,
+    "sha256": "587f5a2aba59e2236ab81dbafcfc718e20502ef94854d45bbea077125f4312e6"
+  },
+  {
+    "archivo": "backend/comparar_capturas.py",
+    "bytes": 4471,
+    "sha256": "bf5e59f3202e45fc1a09f084ee9afdb5383e635375477e86dcb83ae7325024a9"
+  },
+  {
+    "archivo": "backend/comparar_modelos_fase2.py",
+    "bytes": 2800,
+    "sha256": "f9b3fbf401fb4d8cfa0c96f9c7a3af835a088e58184da0c34033bdce5841d797"
+  },
+  {
+    "archivo": "backend/crear_perfil_basicos.py",
+    "bytes": 2103,
+    "sha256": "938745c53e02c1d26d24a5ca815a57e39fd9d9c00c7b1c3f3f79e475344be005"
+  },
+  {
+    "archivo": "backend/criterios_armas.py",
+    "bytes": 443,
+    "sha256": "8eac89e32ad5966e8a697a8e873ead8e5b444383b0f6bbf9910b1cdfccd77f34"
+  },
+  {
+    "archivo": "backend/dataset_objetos.py",
+    "bytes": 4861,
+    "sha256": "9e48e2932ef381512e167dc2abdff7aaf66e913e93804bfb44318d3b894898ae"
+  },
+  {
+    "archivo": "backend/datos/fase_02/evaluaciones/20261130_184820_fa682b34.json",
+    "bytes": 18822,
+    "sha256": "a0c4cd77820c8b2c78737674a1ab009e5b9a13cddd2dc8f8c817c8422be3201e"
+  },
+  {
+    "archivo": "backend/datos/fase_02/evaluaciones/20261130_185142_a5928d86.json",
+    "bytes": 6061,
+    "sha256": "7672b035dffdd9c76320fee2857ec31fc487ede794e8edbaba8640a1016e0b39"
+  },
+  {
+    "archivo": "backend/datos/fase_02/evaluaciones/verificaciones/20261130_184820_fa682b34.json",
+    "bytes": 918,
+    "sha256": "bf87ff189f279ecf3b8dbf7ea3c2954f304a3731d87cdf8c1a519f3f77323e43"
+  },
+  {
+    "archivo": "backend/datos/fase_02/openimages/evaluacion_actual.json",
+    "bytes": 159008,
+    "sha256": "789a0e099de0a75ea38855dfff4f9f0ecc089b6940a18c7f258fad3dc24fd121"
+  },
+  {
+    "archivo": "backend/datos/fase_02/openimages/evaluacion_candidato_40.json",
+    "bytes": 436709,
+    "sha256": "ccd0b57d7c90c265e692c324f3a3f0cc341a26d41a3e2845bcbbf7efa84e3222"
+  },
+  {
+    "archivo": "backend/datos/fase_02/openimages/evaluacion_combinado.json",
+    "bytes": 283569,
+    "sha256": "eaeb45d1acdac8025805eafbfeb8049e3142feecad41e9c4639479ef58b923e0"
+  },
+  {
+    "archivo": "backend/datos/fase_02/openimages/evaluacion_privada_combinado.json",
+    "bytes": 120700,
+    "sha256": "891696d619362283c1b6eaeb5cd8e4b32688bbe2dd7c55f6ac824d5db8833f80"
+  },
+  {
+    "archivo": "backend/datos/fase_02/pruebas_2026-11-30.txt",
+    "bytes": 9873,
+    "sha256": "541c2135de4fa5e14b07fa49ed46ac704f483f34aa960d99b3212806af0ed17f"
+  },
+  {
+    "archivo": "backend/datos/fase_02/validacion_seguimiento_2026-11-30.json",
+    "bytes": 808,
+    "sha256": "f009bc6bf7c138a658f27804358afc705d8be8a401c69f3c0a5454d628baa9c1"
+  },
+  {
+    "archivo": "backend/datos_basicos_publicos.py",
+    "bytes": 9625,
+    "sha256": "49f0ec72f54eac913282c3fa7170bac960d9cc783d3007ad1e3175bf3b514645"
+  },
+  {
+    "archivo": "backend/empaquetar_fase2.py",
+    "bytes": 5060,
+    "sha256": "ed0ab8126f6b6612b564b3610135af2651d51d3070ca744d49c6c907aa9df0ea"
+  },
+  {
+    "archivo": "backend/entrenar_basicos_fase2.py",
+    "bytes": 3854,
+    "sha256": "30cb0b1616c663bef274dfde2527eb889125b0e1dba313d25b54862748c9c108"
+  },
+  {
+    "archivo": "backend/especialista_basicos.py",
+    "bytes": 3055,
+    "sha256": "2486773e3290cdf94ccc28a1575a24e791a2436d963e384fbd479e1ec1ff9960"
+  },
+  {
+    "archivo": "backend/etapa_01_camara.py",
+    "bytes": 3649,
+    "sha256": "38e54b4799c352a9fc1be1970101ef4e213cacd0b32b2e19cf771556a3d86847"
+  },
+  {
+    "archivo": "backend/etapa_01_fuentes_externas.py",
+    "bytes": 13096,
+    "sha256": "40d7a50f6f67097c1e5fc4f53b467baad1de62058d6ad4c4d427f71e2d2e010e"
+  },
+  {
+    "archivo": "backend/etapa_02_deteccion.py",
+    "bytes": 1628,
+    "sha256": "45da19a767fe8c49e606d8ceac49bb6b7a3d7ff0960c11637f6f8a01b3895f64"
+  },
+  {
+    "archivo": "backend/etapa_03_intrusos.py",
+    "bytes": 4307,
+    "sha256": "a5f455a9eeff57243ff485274a26f9ff2fef876cdc4140a5cdb9b87831b1f351"
+  },
+  {
+    "archivo": "backend/etiquetar_objetos.py",
+    "bytes": 6060,
+    "sha256": "777ac061a274ecb8863f9ebbdac4c0abd21c4e8f33fcef43c9ea7db4b34baa6e"
+  },
+  {
+    "archivo": "backend/evaluacion_local.py",
+    "bytes": 6028,
+    "sha256": "e28adb5728b4b035995709b573b67a57af8d035c8e35d79104dc15fe16bf1066"
+  },
+  {
+    "archivo": "backend/evaluar_basicos_fase2.py",
+    "bytes": 6507,
+    "sha256": "c7fa52fff391c69223855b24cda189dc427b00340c3949c3ca94cae043c928c0"
+  },
+  {
+    "archivo": "backend/evaluar_privado_basicos.py",
+    "bytes": 2245,
+    "sha256": "f620f7c76f90bc3a9acf80d2f06dc62f4852e7e0d27f2cfa0ac69485c056eff1"
+  },
+  {
+    "archivo": "backend/fase_02_deteccion.py",
+    "bytes": 8218,
+    "sha256": "53aa96aaa144a5f7c3d973f4704d0aa285e96d2e1c7778dec0bc9a8ad2fdce6d"
+  },
+  {
+    "archivo": "backend/formato_informe_fase2.py",
+    "bytes": 3343,
+    "sha256": "0af503107167336c0f201011c3e03c6ea3e1de0a516dc3743e387075b8001bc4"
+  },
+  {
+    "archivo": "backend/generar_entrega_fase2.py",
+    "bytes": 21889,
+    "sha256": "85d7c63264b89629c7c93ec4a4ebb9198dbf60a5fffae9e0b7e21dfa8edbd0dd"
+  },
+  {
+    "archivo": "backend/grounding_dino_local.py",
+    "bytes": 2689,
+    "sha256": "83a5cbb8deb1ac00331788c189cf1b0c835a457d34212484a6267b1c69305a93"
+  },
+  {
+    "archivo": "backend/monitor_fase2.py",
+    "bytes": 13785,
+    "sha256": "7a3112ae5f34a2b82a59d157c5fcbd839429f970173f446443253a1c642db49b"
+  },
+  {
+    "archivo": "backend/probar_dino_archivos.py",
+    "bytes": 5360,
+    "sha256": "2a9a24403a67aa9169689552145665780c97cd8e15db54794fc3c79525ab0b4c"
+  },
+  {
+    "archivo": "backend/probar_yoloe.py",
+    "bytes": 6712,
+    "sha256": "19c3d6e2d7c55949960f66ba3b54de1b9aed3b5b871fb8b5dc532654f39053ef"
+  },
+  {
+    "archivo": "backend/recolectar_objetos.py",
+    "bytes": 6320,
+    "sha256": "59d9ddf1c0f511bf98e9a46c4bc78a98e43bf69c2f96925216670d965670a94b"
+  },
+  {
+    "archivo": "backend/reglas_intrusion.py",
+    "bytes": 2070,
+    "sha256": "2a6e7a91490155c53b437438500606d83656c87592f18de0f0a31f8a5d684f86"
+  },
+  {
+    "archivo": "backend/requirements-dino.txt",
+    "bytes": 61,
+    "sha256": "b8778397a93d269acfcd3d31cc5e72c94c41cf13b007e82cc4f1afa93194a935"
+  },
+  {
+    "archivo": "backend/requirements-ia.txt",
+    "bytes": 61,
+    "sha256": "6c27462a7c4b935b0e314ddae795c0726b660e33e78de01f0e5521f3afe21181"
+  },
+  {
+    "archivo": "backend/requirements.txt",
+    "bytes": 19,
+    "sha256": "686c186b51096e40378a84344e5475127822f34abc2b121d87313ab26eb96bb1"
+  },
+  {
+    "archivo": "backend/revision_asistente_fase2.py",
+    "bytes": 5081,
+    "sha256": "505ff2031ba56682e10bf21911073973456cedde74d0d4626baf3ace706903f4"
+  },
+  {
+    "archivo": "backend/revision_riesgos_fase3.py",
+    "bytes": 1227,
+    "sha256": "6a3650c7bec2da5828a4174fe16af2aa350ef55d6352964ebce1a61f3a10f20a"
+  },
+  {
+    "archivo": "backend/seguimiento_fase2.py",
+    "bytes": 4255,
+    "sha256": "e61f0aea0bae340b2284298f95e38a146643d40b29f21ba429a9f6bc416429b3"
+  },
+  {
+    "archivo": "backend/servidor_celular.py",
+    "bytes": 15248,
+    "sha256": "7083e8c15c0486cd6d94b119cccab6fc98209c3f3eb14ce824c151d763245a27"
+  },
+  {
+    "archivo": "backend/servidor_celular_fase2.py",
+    "bytes": 10405,
+    "sha256": "7fd4a6a5a2488b2da7687ee1e475af8455423c8474e718cc4a48432195bf6146"
+  },
+  {
+    "archivo": "backend/tests/test_captura_sospechosas.py",
+    "bytes": 2571,
+    "sha256": "5779d17aff7c76bce7f54319b9f5aec7a79f4ba0e2756093b8ab129296324359"
+  },
+  {
+    "archivo": "backend/tests/test_criterios_armas.py",
+    "bytes": 601,
+    "sha256": "25a45614f68991612c402b8101e704032d35a2fd4e373fdcf861f00c3947725d"
+  },
+  {
+    "archivo": "backend/tests/test_dataset_objetos.py",
+    "bytes": 2050,
+    "sha256": "be296ab54ef91e93cfb4c07fa980c26aab39dd7da8a48e16d2f555e88de9a890"
+  },
+  {
+    "archivo": "backend/tests/test_datos_publicos.py",
+    "bytes": 898,
+    "sha256": "8e11011c7b8f1eb95eb552504531ca5d0011ae5649339e3a3f09f735b7e36876"
+  },
+  {
+    "archivo": "backend/tests/test_especialista_basicos.py",
+    "bytes": 1062,
+    "sha256": "b9d1dcec608ce0db53cf1e96236641e6c0fc01837489b451b12fda90939adc9c"
+  },
+  {
+    "archivo": "backend/tests/test_evaluacion_local.py",
+    "bytes": 2669,
+    "sha256": "397c97180b229e8d5d2a9452ce129315be8c0669c7c87cb2f4ed27373433e0d5"
+  },
+  {
+    "archivo": "backend/tests/test_evaluar_basicos.py",
+    "bytes": 1828,
+    "sha256": "4cea798519db210d01a961d97b4cf64ed929904ba794e70e011c4a0e1a74c888"
+  },
+  {
+    "archivo": "backend/tests/test_recoleccion.py",
+    "bytes": 2766,
+    "sha256": "9bebc9e8e6a8b288c531e323e20bd436e18fc1c1af928a2b6b940f284892e7e2"
+  },
+  {
+    "archivo": "backend/tests/test_reglas_intrusion.py",
+    "bytes": 1605,
+    "sha256": "74e9a1dc08991704e69403511775ca4dd44911896b3faf614754fd3021c98458"
+  },
+  {
+    "archivo": "backend/tests/test_revision_asistente.py",
+    "bytes": 1448,
+    "sha256": "6b9ad2a74fc76c123e2edf2f47b7c0f00ef1a639c21fe55d52073b492d8b6fef"
+  },
+  {
+    "archivo": "backend/tests/test_seguimiento_fase2.py",
+    "bytes": 3459,
+    "sha256": "d94c5013e007373588e696168a120952626f0d4d8f329a3e0aec3f5ea7b63786"
+  },
+  {
+    "archivo": "backend/tests/test_transmitir_ezviz.py",
+    "bytes": 2609,
+    "sha256": "a7e89610f8ec5502e5ead71e159702780d6278b8a45fe338027549128cd83499"
+  },
+  {
+    "archivo": "backend/tests/test_verificar_sesion.py",
+    "bytes": 1993,
+    "sha256": "b2446b7b4c5fed0ad57b7d55aec557098b930bec76d997c9ddaf90bdf72ef6e0"
+  },
+  {
+    "archivo": "backend/tests/test_video_fase2.py",
+    "bytes": 3759,
+    "sha256": "b0c5517241bdf63449cff34f25a10d3af75edfd89d4d3f73b6eff0fc0a8c9fbd"
+  },
+  {
+    "archivo": "backend/transmitir_ezviz.py",
+    "bytes": 5751,
+    "sha256": "6d7cab6b2c26c0b075603528becd8c99c2ddaa81865c58c012f2ce6150741a9c"
+  },
+  {
+    "archivo": "backend/validar_integracion_fase2.py",
+    "bytes": 4649,
+    "sha256": "19bb62f7511ea2523b9bc1dedeaf6502e725b7345986a5425ac10a8bc76e4376"
+  },
+  {
+    "archivo": "backend/verificar_sesion_fase2.py",
+    "bytes": 3856,
+    "sha256": "8da3402134883f7f4ac833828c41f960bec84599eaa191f0db33c4504d25d4cd"
+  },
+  {
+    "archivo": "backend/video_fase2.py",
+    "bytes": 6895,
+    "sha256": "78631b297f2da79459b1ebe9efb3ad541c6ed5910a63c1ec6be76ccec4427d67"
+  },
+  {
+    "archivo": "CONEXION_REMOTA_FASE_2.md",
+    "bytes": 4542,
+    "sha256": "dfcfe0a3425ddaf1489cb617a9830736ed0591bbcd85aae1e61fc3e8e6ebf850"
+  },
+  {
+    "archivo": "CONFIGURAR_ZEROTIER.ps1",
+    "bytes": 2844,
+    "sha256": "2b188426c2d52cc134698a914539e56cc657931a97b6ed1a36e618dd87b6debc"
+  },
+  {
+    "archivo": "CONSULTAR_RED.ps1",
+    "bytes": 919,
+    "sha256": "49faab1ebbe999f4a466ecde0f16d9d74995adc4f6f073f8e4a3f35dd60c235e"
+  },
+  {
+    "archivo": "DATASET_Y_COMPARACION.md",
+    "bytes": 6166,
+    "sha256": "ce4a4bc014adba057926413966cb39a287ae94dbf110f2bc270978f8e881a8e2"
+  },
+  {
+    "archivo": "docs/historial/INFORME_FASE_2_OCTUBRE.md",
+    "bytes": 8020,
+    "sha256": "22c2ce5703ac1d1d5370dddda43d56891b0f9c399a5aab96a22fe5a22137f2f8"
+  },
+  {
+    "archivo": "entrega_ezviz/1_INSTALAR.cmd",
+    "bytes": 444,
+    "sha256": "52c1458293e8bbdd2c5cf9fda97059f0e13a13215508da070896f9f30c364c07"
+  },
+  {
+    "archivo": "entrega_ezviz/2_FIREWALL.ps1",
+    "bytes": 2117,
+    "sha256": "7db328a1611cd3a1270080272238027c65df75ce7d9d7efc27dda61f6662872c"
+  },
+  {
+    "archivo": "entrega_ezviz/3_TRANSMITIR.cmd",
+    "bytes": 210,
+    "sha256": "90a994d64b9fc4f79a1c05f35f0c87085283fc064764e21a4631cc1df749b69a"
+  },
+  {
+    "archivo": "entrega_ezviz/LEEME.md",
+    "bytes": 5632,
+    "sha256": "7c429f837a9ed79215b4e9e26fcf5335f1de29891ae5014c3738848ba003ea12"
+  },
+  {
+    "archivo": "entrega_ezviz/requirements.txt",
+    "bytes": 38,
+    "sha256": "af44626df82d679694f59bd0523bc8bbd28e1ae0ffba8811fe1d65bb0018940b"
+  },
+  {
+    "archivo": "entrega_ezviz/transmitir_ezviz.py",
+    "bytes": 5751,
+    "sha256": "6d7cab6b2c26c0b075603528becd8c99c2ddaa81865c58c012f2ce6150741a9c"
+  },
+  {
+    "archivo": "entrega_ezviz/video_fase2.py",
+    "bytes": 6895,
+    "sha256": "78631b297f2da79459b1ebe9efb3ad541c6ed5910a63c1ec6be76ccec4427d67"
+  },
+  {
+    "archivo": "entrega_fase2/INFORME_FASE_2_ENTREGA.md",
+    "bytes": 20291,
+    "sha256": "d6696e888508c51755935d45455ee65ff9cd930e7c54c8010dfcef2d91a8b5d0"
+  },
+  {
+    "archivo": "entrega_fase2/INFORME_FASE_2_ENTREGA.pdf",
+    "bytes": 110038,
+    "sha256": "0a7e38930ea4606d39dbd3a374df3b8fa81fe1bbc2bf5f073f669b9d125bfb57"
+  },
+  {
+    "archivo": "ETIQUETAR_OBJETOS.cmd",
+    "bytes": 245,
+    "sha256": "ce41d7f283e4928860bc92cc88086ad901e51fd87b0329504698365f676ebe75"
+  },
+  {
+    "archivo": "ETIQUETAR_RECOLECCION.cmd",
+    "bytes": 167,
+    "sha256": "80060907b9cfc6a6db070f5c60d26a9ca64266a8251063159a84dfa2e326fa9c"
+  },
+  {
+    "archivo": "evidencias_fase3/fase3_audio_positivo_informe.json",
+    "bytes": 320,
+    "sha256": "f72400b3e6acc17fba897321c3a83ab58a79585b9ffa270b622d8d86e23161fa"
+  },
+  {
+    "archivo": "evidencias_fase3/fase3_audio_prueba.json",
+    "bytes": 478,
+    "sha256": "9edfc38f23f38eefd8314393bdc617b352c02b5197ada2ef5714208f2ab25b63"
+  },
+  {
+    "archivo": "evidencias_fase3/fase3_positivos_yoloe.json",
+    "bytes": 208,
+    "sha256": "1a477876cd370c2f2bf52b224ddfc453f098afc96797b17985b5f86b6ad9d53d"
+  },
+  {
+    "archivo": "INFORME_FASE_2.md",
+    "bytes": 20291,
+    "sha256": "d6696e888508c51755935d45455ee65ff9cd930e7c54c8010dfcef2d91a8b5d0"
+  },
+  {
+    "archivo": "INFORME_FASE_3.md",
+    "bytes": 6597,
+    "sha256": "3b9a86355958400a1734d8e81e02d03ee242089b4697e83e35590558b310654f"
+  },
+  {
+    "archivo": "INICIAR_CAMARA_REMOTA.cmd",
+    "bytes": 508,
+    "sha256": "32dee636e2034f35f31c07cfb259b1facaf9aa7499725da96aa4697fe98ed4b2"
+  },
+  {
+    "archivo": "INICIAR_CAMARA_TELEFONO.cmd",
+    "bytes": 347,
+    "sha256": "6dd9a845d2b0be8b68f514dfde12af658dcce2b2e8881985bddf75c07ebf69c7"
+  },
+  {
+    "archivo": "INSTALAR_DEMO.cmd",
+    "bytes": 1160,
+    "sha256": "cdb79fa27baa0e4112f3c455a586997a4e1627fee8288efccf5cf386c2b07c11"
+  },
+  {
+    "archivo": "MEJORA_PRECISION_2026-10-28.md",
+    "bytes": 7059,
+    "sha256": "01fb44e7ccc515f0b317a84f1e02f8f831df585d73f5114b783c8f1bac2dd0f9"
+  },
+  {
+    "archivo": "mobile/README.md",
+    "bytes": 344,
+    "sha256": "ba54b19a3fb291dabfe78f3a51fc0b318f4d7e467939f573d1c3207bc3ebddfc"
+  },
+  {
+    "archivo": "modelos/peleas-fase3/informe.json",
+    "bytes": 1979,
+    "sha256": "ef3e7f0f57590e047bd7a02adff0ff5aefcb5d2b7a5cac948af12c04fc1167fb"
+  },
+  {
+    "archivo": "modelos/precision_fase2/20261028_174527/weights/best.pt",
+    "bytes": 5474778,
+    "sha256": "a6199faa43cc3cbdb39ef9b8dccdafca97439c1ccd5336849b422205ab7d1bb1"
+  },
+  {
+    "archivo": "modelos/precision_fase2/perfil_evaluado.json",
+    "bytes": 4843,
+    "sha256": "4f571fff8e50a9b0abe03f00a5c2a75e1aa79897e890e75208e00e876cb90724"
+  },
+  {
+    "archivo": "MONITOREAR_ERRORES.cmd",
+    "bytes": 445,
+    "sha256": "1d1f77ee29a3fe4ab35a8a578307865f4de84fa8cf81b3134d74aeddc681bca3"
+  },
+  {
+    "archivo": "movil/.gitignore",
+    "bytes": 746,
+    "sha256": "441eaa1de5b3db9fae056e7503567e9f8dd94173e1389c60f76956abf729015a"
+  },
+  {
+    "archivo": "movil/.metadata",
+    "bytes": 968,
+    "sha256": "efc9d830c3d630092d3c8bc4c749c4586e14b9de6d3003e763d1bebe5e7bd923"
+  },
+  {
+    "archivo": "movil/analysis_options.yaml",
+    "bytes": 1474,
+    "sha256": "3c1d3a31c6e127bc372b40c6c19ea4766eed3a024880ea551a55c2dd2efbd9ce"
+  },
+  {
+    "archivo": "movil/android/.gitignore",
+    "bytes": 253,
+    "sha256": "b027c9de1011765c015e5819bf857c0d75bfcd0886fb01721c091159012e50f1"
+  },
+  {
+    "archivo": "movil/android/app/build.gradle.kts",
+    "bytes": 1794,
+    "sha256": "913590b65bfcad70ad9122a4f0b9a1d1a5be79777e1dfb9ac68a063fe0d2d0db"
+  },
+  {
+    "archivo": "movil/android/app/src/debug/AndroidManifest.xml",
+    "bytes": 378,
+    "sha256": "30b0832ed8b92dfbd6ae2abfa939ccf26333d37600056b1572bd4a397a18a74b"
+  },
+  {
+    "archivo": "movil/android/app/src/main/AndroidManifest.xml",
+    "bytes": 1939,
+    "sha256": "e292400624ec8959ff2cb2a1d983e734bc46e5cf1c94026395a969ab158ccc71"
+  },
+  {
+    "archivo": "movil/android/app/src/main/kotlin/com/example/seguridad_vision_movil/MainActivity.kt",
+    "bytes": 136,
+    "sha256": "7288be353df26c4e94d627170cff67bc88c6030be2d5d86b3dcd2e4763a77788"
+  },
+  {
+    "archivo": "movil/android/app/src/main/res/drawable/launch_background.xml",
+    "bytes": 434,
+    "sha256": "94433756fe10005ddd6fc55cc5c0b1e9f3c10b66a08ceac795ece6713d34e28a"
+  },
+  {
+    "archivo": "movil/android/app/src/main/res/drawable-v21/launch_background.xml",
+    "bytes": 438,
+    "sha256": "7ca6d5cec2169c5a98661a119db23a6f3399c8fef2256ff04f3a642831282478"
+  },
+  {
+    "archivo": "movil/android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+    "bytes": 544,
+    "sha256": "6a7c8f0d703e3682108f9662f813302236240d3f8f638bb391e32bfb96055fef"
+  },
+  {
+    "archivo": "movil/android/app/src/main/res/mipmap-mdpi/ic_launcher.png",
+    "bytes": 442,
+    "sha256": "c7c0c0189145e4e32a401c61c9bdc615754b0264e7afae24e834bb81049eaf81"
+  },
+  {
+    "archivo": "movil/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+    "bytes": 721,
+    "sha256": "e14aa40904929bf313fded22cf7e7ffcbf1d1aac4263b5ef1be8bfce650397aa"
+  },
+  {
+    "archivo": "movil/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+    "bytes": 1031,
+    "sha256": "4d470bf22d5c17d84edc5f82516d1ba8a1c09559cd761cefb792f86d9f52b540"
+  },
+  {
+    "archivo": "movil/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "bytes": 1443,
+    "sha256": "3c34e1f298d0c9ea3455d46db6b7759c8211a49e9ec6e44b635fc5c87dfb4180"
+  },
+  {
+    "archivo": "movil/android/app/src/main/res/values/styles.xml",
+    "bytes": 996,
+    "sha256": "937d7c82f539c72eb94fd3a3773f29b3d3fef1997213c92cb632298cedf4bda9"
+  },
+  {
+    "archivo": "movil/android/app/src/main/res/values-night/styles.xml",
+    "bytes": 995,
+    "sha256": "8c5bad5152f217e837519f9c15211d19f39bd45f5f67faf6dd81cb4b299e518f"
+  },
+  {
+    "archivo": "movil/android/app/src/profile/AndroidManifest.xml",
+    "bytes": 378,
+    "sha256": "30b0832ed8b92dfbd6ae2abfa939ccf26333d37600056b1572bd4a397a18a74b"
+  },
+  {
+    "archivo": "movil/android/build.gradle.kts",
+    "bytes": 537,
+    "sha256": "6a26dba2cb8dfba1e74f540b0d17a89d96c1301d3c3bfda14348bed257fddcba"
+  },
+  {
+    "archivo": "movil/android/gradle/wrapper/gradle-wrapper.properties",
+    "bytes": 202,
+    "sha256": "b690d26223576fe4e63889fad9a00df81945cb870b9476cc5a563152a1a88a74"
+  },
+  {
+    "archivo": "movil/android/gradle.properties",
+    "bytes": 487,
+    "sha256": "a425f2f7243e67d9bd948f41173e74ed13e8dd1c16d948043f627f42e1d5d0c3"
+  },
+  {
+    "archivo": "movil/android/settings.gradle.kts",
+    "bytes": 770,
+    "sha256": "016759283e88ade6eba92910583feeef88b962839b957aa414296afd2952d122"
+  },
+  {
+    "archivo": "movil/lib/main.dart",
+    "bytes": 19264,
+    "sha256": "97bcd3317181fff054d41e4c188fa91c1be74b8c3ac11f9ef995616f38e9072e"
+  },
+  {
+    "archivo": "movil/pubspec.lock",
+    "bytes": 9323,
+    "sha256": "45367fab14e78d76689722273ae6589ae7a7c9b52baef7e9d29021a9ab5ad501"
+  },
+  {
+    "archivo": "movil/pubspec.yaml",
+    "bytes": 3883,
+    "sha256": "b7fdae84d4daef00882075790be2454894025ccfff943b818993573cf9470ef6"
+  },
+  {
+    "archivo": "movil/README.md",
+    "bytes": 644,
+    "sha256": "29946302c3d521deb686776d3dac2030e2552db970cd8c8e5548d1ed1337c113"
+  },
+  {
+    "archivo": "movil/test/widget_test.dart",
+    "bytes": 279,
+    "sha256": "dda63e65fa1357fcb499c7ad9ccd9ad287230a1efbe48af631ff72f939ec137a"
+  },
+  {
+    "archivo": "PROBAR_ARMAS_EN_ARCHIVOS.cmd",
+    "bytes": 286,
+    "sha256": "24ee63cf545e0d6033cdf5f4b96a5c1f2fa123dc558dd9106b4180dd06552e77"
+  },
+  {
+    "archivo": "PROBAR_CAMARA.cmd",
+    "bytes": 356,
+    "sha256": "b9a42ceaba63c94e1d2ce9eb732d0850d6865721adc7fd38d887ee1f972c9c00"
+  },
+  {
+    "archivo": "PROBAR_FASE3.cmd",
+    "bytes": 297,
+    "sha256": "5f3e86bd7547f2b731f050841891ef2652f8a9b67c46b397c9c638e2de1532bd"
+  },
+  {
+    "archivo": "PROBAR_PRECISION_MEJORADA.cmd",
+    "bytes": 545,
+    "sha256": "7cd37abd13afcb713a1447a8800203be947096db21ffe1d959ac99f1f465e644"
+  },
+  {
+    "archivo": "PROBAR_SEGUIMIENTO.cmd",
+    "bytes": 399,
+    "sha256": "27c15757b1bc7ee662ad53baf1b0a858b335dd84e335d46ea86ffae815cd3dca"
+  },
+  {
+    "archivo": "PROBAR_YOLOE.cmd",
+    "bytes": 277,
+    "sha256": "cf10f960af42e1ce610d5bf6033b6257ea4a442f62f8658629b5d48bb8900ccb"
+  },
+  {
+    "archivo": "PROBAR_YOLOE_AMPLIO.cmd",
+    "bytes": 380,
+    "sha256": "a9b6e7b6d96f698ed07efdfcaa0992babc0bf526416966844f6bc73bd289a0d5"
+  },
+  {
+    "archivo": "PROBAR_YOLOE_MEDIANO.cmd",
+    "bytes": 395,
+    "sha256": "0b9cdbff9563b864ec85e52d2057eb7697394dcae01f003a0f31c791fc7e3b00"
+  },
+  {
+    "archivo": "PRUEBA_GROUNDING_DINO_ARMAS.md",
+    "bytes": 5079,
+    "sha256": "01988c5642863997a82acf64fe93f79a3ae7f60a4701feaa4dfdee094e6ab0ae"
+  },
+  {
+    "archivo": "PRUEBA_LOCAL.md",
+    "bytes": 4753,
+    "sha256": "9663a3af70f2d4e376814399bb1f696849cc8cc5c7ba38f39be817b257800c86"
+  },
+  {
+    "archivo": "README.md",
+    "bytes": 6225,
+    "sha256": "e0e5ceb1c8d621194eb930c37897363f14fc8c0a824fd76e609232bc8c5fe6c4"
+  },
+  {
+    "archivo": "RECOLECTAR_ENTRENAMIENTO.cmd",
+    "bytes": 202,
+    "sha256": "15305c2b2ea2e3030e12ebdc005e2c77197f847377ae5fa92e140e4e1ffc4da9"
+  },
+  {
+    "archivo": "RECOLECTAR_VALIDACION.cmd",
+    "bytes": 177,
+    "sha256": "74b36546d13f0efd5b1c881f06d463b608c1f1781d5cf48f35c007d43c6ef499"
+  },
+  {
+    "archivo": "requirements-local-lock.txt",
+    "bytes": 1015,
+    "sha256": "273dee6a5f881c2c34169f0def113cabcd11e33c865716e0d5595404dd245f51"
+  },
+  {
+    "archivo": "REVISION_CAPTURAS_2026-10-23.md",
+    "bytes": 5635,
+    "sha256": "0ed850ca9dc70c682d7727ab8c15b05504cbf55cdf4afc128e944b160f395592"
+  },
+  {
+    "archivo": "REVISION_IA_2026-10-26.md",
+    "bytes": 6708,
+    "sha256": "1e7e08d0e7ba06ff0a058cc7f0ee1d4f69daa940b686714d4a69eca35bcddbde"
+  },
+  {
+    "archivo": "REVISION_RECOLECCION_2026-10-23.md",
+    "bytes": 2133,
+    "sha256": "6f9b9a0ffa2ac23dac0149719db45a169719b1bc5e45dce950ed82595ea07fac"
+  },
+  {
+    "archivo": "VALIDACION_FASE_2.md",
+    "bytes": 6100,
+    "sha256": "16241d0ba8aab803f2408a99139ffa33217610d534222f31d147e44e2e4e4bf0"
+  },
+  {
+    "archivo": "VALIDAR_DETECCION.cmd",
+    "bytes": 422,
+    "sha256": "26b0025b4623b25138c2da300e1f358f234f079298b6df98d91e856b35955c00"
+  },
+  {
+    "archivo": "VALIDAR_EZVIZ.cmd",
+    "bytes": 576,
+    "sha256": "2db6d8683055274a5ab34f9a1e897b23edcfe1037c153e0a7eedd92bace4ae4b"
+  },
+  {
+    "archivo": "VALIDAR_TELEFONO.cmd",
+    "bytes": 549,
+    "sha256": "def5a0e00d095742348ee69744472f36d5f46888a13526ff8ed0e93cddddcb97"
+  },
+  {
+    "archivo": "VER_ESTADO_ZEROTIER.cmd",
+    "bytes": 184,
+    "sha256": "0b966351be6525db0ead871aba146bf33a42603e54278284cdcc9deb346b94c2"
+  },
+  {
+    "archivo": "yoloe-11s-seg-pf.pt",
+    "bytes": 27948751,
+    "sha256": "292bdf157a9ec7315f34b567cb93467c5043cd1889a1cc18abbfdeb88d7a948d"
+  }
+]

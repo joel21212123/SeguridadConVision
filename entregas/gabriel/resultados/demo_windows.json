@@ -1,0 +1,19 @@
+{
+  "alcance": "simulacion offline; no detector ni tracker ejecutado",
+  "seguimiento": {
+    "registros": 7,
+    "objetos_ficticios": 2,
+    "sin_id": 1,
+    "cambios_id_entre_observaciones": 1,
+    "ids_compartidos_entre_objetos": 0
+  },
+  "eventos": {
+    "alta": true,
+    "duplicado_rechazado": true,
+    "estado_final": "descartado",
+    "historial_estados": [
+      "pendiente",
+      "descartado"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "archivo": "fase3_silencio.wav",
+  "dispositivo": "cuda",
+  "umbral": 0.5,
+  "ventanas": [
+    {
+      "inicio_s": 0.0,
+      "fin_s": 5.0,
+      "puntuacion": 0.0007732835947535932,
+      "posible_disparo": false,
+      "etiqueta_principal": "Silence"
+    },
+    {
+      "inicio_s": 5.0,
+      "fin_s": 6.0,
+      "puntuacion": 0.0014644238399341702,
+      "posible_disparo": false,
+      "etiqueta_principal": "Silence"
+    }
+  ],
+  "estado": "pendiente_revision_humana"
+}

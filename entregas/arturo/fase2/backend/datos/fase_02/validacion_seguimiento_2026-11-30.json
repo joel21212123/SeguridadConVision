@@ -1,0 +1,14 @@
+{
+  "estado": "continuidad_breve_comprobada_con_limitaciones",
+  "sesion": "20261130_185142_a5928d86",
+  "cuadros_IA": 251,
+  "detecciones_persona_con_id": 251,
+  "ids_persona": [
+    2,
+    6,
+    18
+  ],
+  "fuente": "Foto privada antigua, desplazamiento horizontal artificial, tres cuadros negros en el video; no video nuevo de persona real en movimiento.",
+  "descripcion_resultado": "el ID principal 6 se mantuvo antes y despues de tres cuadros sin deteccion de persona; se emitieron tres IDs de persona en total: uno inicial reiniciado por el salto temporal del arranque, el principal y uno adicional sobre una caja pequeña. Esta caja adicional demuestra que el seguimiento tambien puede asociar un falso positivo del detector",
+  "recupero_id_principal_tras_3_cuadros_sin_persona": true
+}

@@ -8,7 +8,7 @@ Sistema de videovigilancia asistida por inteligencia artificial para viviendas y
 
 - [Estado de las fases](#estado-de-las-fases)
 - [Ramas y entregas](#ramas-y-entregas)
-- [Informe técnico de Fase 1 y evidencias](fase1/INFORME_TECNICO_FASE1.md)
+- [Informe técnico de Fase 1 y evidencias](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase1-camaras/fase1/INFORME_TECNICO_FASE1.md)
 - [Instalación y ejecución](#instalación-y-ejecución-en-windows)
 - [Entrega de Arturo](#entrega-de-detección-y-seguimiento-arturo)
 - [Fase 6: backend](#fase-6--backend-real-y-supabase)
@@ -21,7 +21,7 @@ Sistema de videovigilancia asistida por inteligencia artificial para viviendas y
 
 | Fase / componente | Estado | Trabajo disponible y límites |
 |---|---|---|
-| 01 — Captura | **Cierre funcional histórico** en `main` | Cuatro fuentes probadas: webcam local, Android, USB remota y EZVIZ mediante OBS/ZeroTier. Ocho casos validados; rendimiento y evidencia de MP4 local pendientes. [Informe y evidencias](fase1/INFORME_TECNICO_FASE1.md). |
+| 01 — Captura | **Cierre funcional histórico**; código base en `main`, informe en `Joel/fase1-camaras` | Cuatro fuentes probadas: webcam local, Android, USB remota y EZVIZ mediante OBS/ZeroTier. Ocho casos validados; rendimiento y evidencia de MP4 local pendientes. [Informe y evidencias](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase1-camaras/fase1/INFORME_TECNICO_FASE1.md). |
 | 02 — Detección | **YOLO26** como modelo principal; entrega ampliada | Ejecución de la base con YOLO26n. La entrega histórica de Arturo incluye detección combinada y ByteTrack; 65 pruebas aprobadas, con errores de clasificación aún pendientes. |
 | 03 — Alertas locales / riesgos | Base en `main`; ampliación experimental | Zona rectangular, foto y evento JSONL; revisión de riesgos, marcas manuales y análisis de archivos en entrega de Arturo. No hay detección operativa de armas/violencia certificada. |
 | 04 — Seguimiento | Avance en entrega de Arturo | IDs temporales ByteTrack; falta unificar el monitor, evaluar cambios de ID y cámaras remotas. No es identificación biométrica. |
@@ -39,7 +39,8 @@ El README visible al entrar al repositorio está en `main`. Los archivos de las 
 
 | Rama | Contenido y documentación | Estado |
 |---|---|---|
-| [main](https://github.com/joel21212123/SeguridadConVision/tree/main) | `backend/`, `movil/`, `mobile/`, [informe técnico de Fase 1](fase1/INFORME_TECNICO_FASE1.md) | Base principal y documentación histórica |
+| [main](https://github.com/joel21212123/SeguridadConVision/tree/main) | `backend/`, `movil/`, `mobile/` | Base principal e índice de entregas |
+| [Joel/fase1-camaras](https://github.com/joel21212123/SeguridadConVision/tree/Joel/fase1-camaras) | `fase1/`: [guía e informe técnico](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase1-camaras/fase1/README.md), evidencias y código base de captura | Fase 1, entrega documental y funcional |
 | [codex/arturo-fase2](https://github.com/joel21212123/SeguridadConVision/tree/codex/arturo-fase2) | [Entrega de Arturo, fases 2 y 3](https://github.com/joel21212123/SeguridadConVision/blob/codex/arturo-fase2/entregas/arturo/README.md), código, modelos y ZIP | Entrega separada |
 | [Joel/fase6-backend](https://github.com/joel21212123/SeguridadConVision/tree/Joel/fase6-backend) | `fase6/`: [guía, API y pruebas](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase6-backend/fase6/README.md) | Backend funcional |
 | [Joel/fase7-entrenamiento](https://github.com/joel21212123/SeguridadConVision/tree/Joel/fase7-entrenamiento) | `fase7/`: [cuadernos y guía](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase7-entrenamiento/fase7/README.md) | Cierre académico |
@@ -76,7 +77,7 @@ En VS Code seleccionar `.venv\Scripts\python.exe` como intérprete. Si Python no
 
 ### 3. Fase 1: cámaras y grabación
 
-Desarrollada por [@joel21212123](https://github.com/joel21212123). El [informe técnico de Fase 1](fase1/INFORME_TECNICO_FASE1.md) reúne arquitectura, resultados históricos, incidencias, reproducción e [índice de las 119 figuras originales con ocho capturas seleccionadas](fase1/evidencias/INDICE.md). El Word original queda en custodia privada. EZVIZ fue integrada mediante el puente EZVIZ Studio/OBS y ZeroTier, **no por RTSP directo**; el receptor necesita que la fuente remota autorizada esté activa.
+Desarrollada por [@joel21212123](https://github.com/joel21212123). El [informe técnico de Fase 1](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase1-camaras/fase1/INFORME_TECNICO_FASE1.md) reúne arquitectura, resultados históricos, incidencias, reproducción e [índice de las 119 figuras originales con ocho capturas seleccionadas](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase1-camaras/fase1/evidencias/INDICE.md). El Word original queda en custodia privada. EZVIZ fue integrada mediante el puente EZVIZ Studio/OBS y ZeroTier, **no por RTSP directo**; el receptor necesita que la fuente remota autorizada esté activa.
 
 ~~~powershell
 # Webcam principal

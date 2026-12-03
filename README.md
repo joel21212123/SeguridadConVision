@@ -2,7 +2,7 @@
 
 Sistema de videovigilancia asistida por inteligencia artificial para viviendas y lugares de trabajo. Combina captura de cámaras locales y remotas autorizadas, detección de objetos con **YOLO26**, evaluación de indicios de riesgo, revisión humana y almacenamiento seguro de evidencias.
 
-**Estado actualizado: 2 de diciembre de 2026 (Perú).** Existe una base ejecutable en `main`, entregas en ramas separadas, un backend real validado en Windows y entrenamiento de IA evaluado académicamente. La conexión operativa de todos los módulos, la validación en cámaras reales y el despliegue público todavía requieren trabajo.
+**Estado actualizado: 3 de diciembre de 2026 (Perú).** Existe una base ejecutable en `main`, entregas en ramas separadas, un backend real validado en Windows y entrenamiento de IA evaluado académicamente. La conexión operativa de todos los módulos, la validación en cámaras reales y el despliegue público todavía requieren trabajo.
 
 > Las señales de IA requieren revisión humana. El proyecto no diagnostica enfermedades, confirma delitos ni despacha emergencias automáticamente.
 
@@ -17,6 +17,14 @@ Sistema de videovigilancia asistida por inteligencia artificial para viviendas y
 - [Acceso del equipo](#acceso-del-equipo)
 - [Integrantes](#integrantes)
 
+## Fase 8 — Prueba prioritaria de la integración general
+
+**Rama vigente para pruebas de cámara:** `Joel/fase8-integracion-general`. El visor integral permite probar video, YOLO26, IDs temporales, cruce de zona y candidatos de IA que muestran indicios para revisión. **No envía automáticamente predicciones ni emergencias.** Los pesos privados fueron recuperados y verificados por SHA-256 en un ZIP separado. No volver a entrenar para empezar las pruebas.
+
+- [Guía de arranque en Windows (D:), cámara USB/OBS/EZVIZ, modelos y API](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase8-integracion-general/fase8/GUIA_CAMARAS_REALES.md)
+- [Informe técnico y evidencias de 128 pruebas seleccionadas](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase8-integracion-general/fase8/INFORME_FASE8_INTEGRACION_GENERAL.md)
+- La prueba visual, los pesos base y las dependencias se comprueban en el equipo del usuario; no se ha certificado rendimiento operativo.
+
 ## Estado de las fases
 
 | Fase / componente | Estado | Trabajo disponible y límites |
@@ -24,11 +32,11 @@ Sistema de videovigilancia asistida por inteligencia artificial para viviendas y
 | 01 — Captura | **Cierre funcional histórico**; código base en `main`, informe en `Joel/fase1-camaras` | Cuatro fuentes probadas: webcam local, Android, USB remota y EZVIZ mediante OBS/ZeroTier. Ocho casos validados; rendimiento y evidencia de MP4 local pendientes. [Informe y evidencias](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase1-camaras/fase1/INFORME_TECNICO_FASE1.md). |
 | 02 — Detección | **YOLO26** como modelo principal; entrega ampliada | Ejecución de la base con YOLO26n. La entrega histórica de Arturo incluye detección combinada y ByteTrack; 65 pruebas aprobadas, con errores de clasificación aún pendientes. |
 | 03 — Alertas locales / riesgos | Base en `main`; ampliación experimental | Zona rectangular, foto y evento JSONL; revisión de riesgos, marcas manuales y análisis de archivos en entrega de Arturo. No hay detección operativa de armas/violencia certificada. |
-| 04 — Seguimiento | **Responsable: Gabriel**; avance previo de Arturo | IDs temporales ByteTrack en la entrega de Arturo; falta consolidar la Fase 4, evaluar cambios de ID, trayectorias y cámaras remotas. No es identificación biométrica. |
-| 05 — Riesgos complejos | **Responsable: Gabriel**; avance experimental | Datasets y candidatos de agresión, caída, armas y audio; métricas experimentales documentadas en Fase 7. Falta consolidación de Fase 5 y validación independiente. |
+| 04 — Seguimiento | **Entrega preliminar de Gabriel** | Auditoría de IDs ficticios y pruebas seleccionadas de ByteTrack de Arturo. La rama integral reutiliza el tracker y prepara cruce por ID; prueba visual real pendiente. |
+| 05 — Riesgos complejos | **Entrega preliminar de Gabriel** | SQLite de eventos simulados y revisión; 25 pruebas propias y 17 originales seleccionadas. Los candidatos de Fase 7 siguen experimentales. Falta aceptación operativa. |
 | 06 — Backend y base de datos | **Cierre funcional verificado (7/7)** | FastAPI, Supabase Auth, seis tablas, veinte políticas RLS, Storage privado, roles y auditoría. Verificado desde Windows. |
 | 07 — Entrenamiento de IA | **Cierre académico** | Colab CPU/GPU, candidatos, métricas, evidencias y 32 gráficas. No habilitados para vigilancia real. |
-| 08 — Integración de 6 y 7 | **Preintegración verificada** | Rama conjunta, adaptador offline y 78 pruebas seleccionadas aprobadas. Pendiente flujo operativo, cámaras, seguridad y demás entregas. |
+| 08 — Integración general | **Código reunido, 128 pruebas seleccionadas aprobadas** | Visor integral, YOLO26, ByteTrack, zona, candidatos congelados y puente de revisión. Prueba física, rendimiento, app y validación operativa pendientes. |
 | App móvil Flutter | Captura Android parcial en `movil/` | Existe una app que transmite al receptor Python. El cliente completo con Auth, historial y notificaciones push aún no está conectado a Fase 6. `mobile/` es un marcador del plan anterior. |
 
 **Numeración:** la Fase 7 de los entregables actuales corresponde al entrenamiento. La etapa 07 del plan original del monitor correspondía a Flutter; se distinguen ambas actividades para no dar por terminada la app.
@@ -42,12 +50,14 @@ El README visible al entrar al repositorio está en `main`. Los archivos de las 
 | [main](https://github.com/joel21212123/SeguridadConVision/tree/main) | `backend/`, `movil/`, `mobile/` | Base principal e índice de entregas |
 | [Joel/fase1-camaras](https://github.com/joel21212123/SeguridadConVision/tree/Joel/fase1-camaras) | `fase1/`: [guía e informe técnico](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase1-camaras/fase1/README.md), evidencias y código base de captura | Fase 1, entrega documental y funcional |
 | [codex/arturo-fase2](https://github.com/joel21212123/SeguridadConVision/tree/codex/arturo-fase2) | [Entrega de Arturo, fases 2 y 3](https://github.com/joel21212123/SeguridadConVision/blob/codex/arturo-fase2/entregas/arturo/README.md), código, modelos y ZIP | Entrega separada |
+| [codex/gabriel-fase4-fase5](https://github.com/joel21212123/SeguridadConVision/tree/codex/gabriel-fase4-fase5) | [Entrega preliminar de Gabriel](https://github.com/joel21212123/SeguridadConVision/tree/codex/gabriel-fase4-fase5/entregas/gabriel), pruebas y revisión simulada | Fases 4 y 5: aporte offline, 42/42 seleccionadas reportadas |
 | [Joel/fase6-backend](https://github.com/joel21212123/SeguridadConVision/tree/Joel/fase6-backend) | `fase6/`: [guía, API y pruebas](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase6-backend/fase6/README.md) | Backend funcional |
 | [Joel/fase7-entrenamiento](https://github.com/joel21212123/SeguridadConVision/tree/Joel/fase7-entrenamiento) | `fase7/`: [cuadernos y guía](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase7-entrenamiento/fase7/README.md) | Cierre académico |
 | [Joel/integracion-fase6-fase7](https://github.com/joel21212123/SeguridadConVision/tree/Joel/integracion-fase6-fase7) | `fase6/` + `fase7/` + `fase8/`: [preintegración](https://github.com/joel21212123/SeguridadConVision/blob/Joel/integracion-fase6-fase7/fase8/README.md) | Rama conjunta de trabajo |
+| [Joel/fase8-integracion-general](https://github.com/joel21212123/SeguridadConVision/tree/Joel/fase8-integracion-general) | Unión fases 1–7, [guía de pruebas con cámaras reales](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase8-integracion-general/fase8/GUIA_CAMARAS_REALES.md) | Rama nueva para pruebas físicas, no producción |
 | `codex/fase7-entrenamiento` | Rama histórica anterior a la rama Joel | Conservada; utilizar la rama Joel vigente |
 
-Las ramas conservan sus entregas e historiales. La rama integrada une Fases 6 y 7, **no la entrega de Arturo ni todo el sistema**. No se ha fusionado ese código con `main`.
+Las ramas conservan sus entregas e historiales. La rama histórica integra 6–7; la rama general reúne además Fase 1, Arturo y Gabriel y añade las herramientas de prueba. Ninguna se ha fusionado con `main`.
 
 ## Instalación y ejecución en Windows
 

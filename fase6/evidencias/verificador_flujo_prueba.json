@@ -1,0 +1,11 @@
+{
+  "estado": "ok",
+  "pruebas": 2,
+  "fallos": 0,
+  "metodo": "TestClient con repositorio de pruebas temporal, no Supabase",
+  "tests": [
+    "test_flow_and_resume_without_duplicates",
+    "test_no_write_on_incompatible_camera"
+  ],
+  "flujo_real": "pendiente Dell"
+}

@@ -1,0 +1,47 @@
+{
+  "estado": "flujo_http_real_verificado_y_contrastado_en_supabase",
+  "fecha_local": "2026-12-02",
+  "commit_codigo": "262695686da2098f7509e0602799af60a5a60db8",
+  "sede": "SeguridadConVision",
+  "rol": "admin",
+  "plataforma": "Dell Windows, D:\\Proyectos\\SeguridadConVision-Fase6\\fase6",
+  "script": "scripts/verificar_flujo_real.py",
+  "resultado": "FLUJO REAL VERIFICADO: 7/7",
+  "comprobaciones": [
+    "camara tecnica",
+    "evento tecnico",
+    "reintento sin duplicado",
+    "Storage privado y SHA256",
+    "bloqueo sin autenticacion",
+    "revision humana y version",
+    "auditoria"
+  ],
+  "resultado_sql": {
+    "event_id": "e1527074-e69f-4b60-9465-73810aedaee3",
+    "event_type": "cobertura_insuficiente",
+    "source_event_id": "scv6.verificacion.backend.v1",
+    "model_name": "PRUEBA_TECNICA_SIN_IA",
+    "status": "descartado",
+    "version": 2,
+    "device_code": "PRUEBA_TECNICA_SCV6",
+    "unique_event_count": 1,
+    "evidence_count": 1,
+    "evidence": [
+      {
+        "mime": "image/png",
+        "sha256": "104bba11fd99485e991847297fcedbd5e9723811ebcb010ad89b877e97653a78",
+        "size_bytes": 3567,
+        "object_exists": true
+      }
+    ],
+    "audit_actions": [
+      "camera_created",
+      "event_created",
+      "event_reviewed",
+      "evidence_reserved"
+    ],
+    "bucket_public": false,
+    "training_datasets": 2
+  },
+  "nota": "Primera ejecucion cancelada sin escrituras al introducir confirmar en minúsculas; segunda ejecucion autorizada con CONFIRMAR. La imagen es sintetica no personal y el evento tecnico descartado, no alerta real. Sin contraseñas, correo ni JWT. Fuente: salida del responsable y consulta SQL independiente."
+}

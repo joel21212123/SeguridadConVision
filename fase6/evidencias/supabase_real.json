@@ -1,0 +1,72 @@
+{
+  "estado": "verificado_en_postgresql_real",
+  "proyecto": "SeguridadConVision-Entrenamiento",
+  "migracion": "scv6_backend_initial",
+  "verificacion": {
+    "sites": 1,
+    "admins": 1,
+    "cameras": 0,
+    "events": 0,
+    "evidence": 0,
+    "audit": 0,
+    "training_datasets": 2,
+    "policies": 20,
+    "tables": [
+      {
+        "rls": true,
+        "table": "scv6_audit",
+        "anon_select": false,
+        "auth_select": true
+      },
+      {
+        "rls": true,
+        "table": "scv6_cameras",
+        "anon_select": false,
+        "auth_select": true
+      },
+      {
+        "rls": true,
+        "table": "scv6_events",
+        "anon_select": false,
+        "auth_select": true
+      },
+      {
+        "rls": true,
+        "table": "scv6_evidence",
+        "anon_select": false,
+        "auth_select": true
+      },
+      {
+        "rls": true,
+        "table": "scv6_memberships",
+        "anon_select": false,
+        "auth_select": true
+      },
+      {
+        "rls": true,
+        "table": "scv6_sites",
+        "anon_select": false,
+        "auth_select": true
+      }
+    ],
+    "bucket": {
+      "id": "scv6-evidence",
+      "limit": 2097152,
+      "mimes": [
+        "image/jpeg",
+        "image/png"
+      ],
+      "public": false
+    }
+  },
+  "rls_transaccional": "aprobado; fixtures revertidos",
+  "membresia_admin": "confirmada y visible bajo rol authenticated; no autenticacion HTTP",
+  "asesores": {
+    "warning": 1,
+    "critical": 0,
+    "warning_id": "auth_leaked_password_protection",
+    "url": "https://supabase.com/docs/guides/auth/password-security#password-strength-and-leaked-password-protection"
+  },
+  "transporte_http": "pendiente de probar desde Dell; entorno de desarrollo no alcanza URL Supabase",
+  "pruebas_no_realizadas": "login real y transferencia binaria real de Storage, carga y exposición pública"
+}

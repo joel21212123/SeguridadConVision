@@ -1,0 +1,26 @@
+{
+  "estado": "conexion_http_real_verificada_por_salida_del_responsable",
+  "fecha_local": "2026-12-02",
+  "ruta": "D:\\Proyectos\\SeguridadConVision-Fase6\\fase6",
+  "script": "scripts/verificar_conexion.py",
+  "sede": "SeguridadConVision",
+  "rol": "admin",
+  "camaras_consultadas": 0,
+  "eventos_consultados": 0,
+  "auditoria_consultada": 0,
+  "resultado": "CONEXIÓN REAL VERIFICADA. No se crearon registros.",
+  "alcance": [
+    "Auth login real",
+    "membresia",
+    "GET cameras",
+    "GET events",
+    "GET audit"
+  ],
+  "pendiente": [
+    "registro de camara",
+    "registro de evento",
+    "upload/download de evidencia privada",
+    "revision y auditoria real"
+  ],
+  "nota": "Fuente: salida de PowerShell compartida por el responsable; sin correo, contraseña ni tokens."
+}

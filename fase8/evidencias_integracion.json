@@ -1,0 +1,28 @@
+{
+  "estado": "compatibilidad_local_verificada",
+  "fase6_commit": "ffbb56b3d53a00e7f9b91b79779ddaba604e1242",
+  "fase7_commit": "baff6339337019c0e323aa9a2a798c74e9f0d36b",
+  "base_comun": "54becb951985bd2114412f012db0ee587de07b69",
+  "fase6_manifiesto": {
+    "archivos": 38,
+    "sha256_verificados": 38
+  },
+  "fase7": {
+    "archivos_manifiesto": 148,
+    "lista_comparacion_coincide": true,
+    "contenido_heredado_sin_cambio": true
+  },
+  "pruebas": {
+    "fase6": 58,
+    "correlador_fase7": 12,
+    "adaptador_fase8": 8,
+    "fallos": 0
+  },
+  "fixture": {
+    "filas": 9,
+    "payloads": 8,
+    "omitidas_zona": 1,
+    "reintentos": "8/8 HTTP 200 sin duplicados, repositorio aislado"
+  },
+  "limites": "No se reentrenó ni se ejecutó IA; no se transmitieron predicciones a Supabase. Pruebas aisladas no acreditan integración operativa ni despliegue."
+}

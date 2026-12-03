@@ -5,7 +5,10 @@
 - **Etapa 01 (implementada):** abre webcam, vídeo o cámara RTSP y permite guardar una fotografía.
 - **Etapa 02 (implementada):** detecta objetos con YOLO26n y muestra cajas en el vídeo.
 - **Etapa 03 (implementada):** detecta personas en una zona rectangular, crea alertas *locales*, guarda imagen y añade un evento JSONL.
-- **Etapas 04–08 (pendientes):** seguimiento por identidad, detección de riesgos complejos, API, base de datos, aplicación Flutter y despliegue.
+- **Etapa 06 (backend funcional verificado):** FastAPI y Supabase real, 7/7 verificaciones en la Dell. Véase [Fase 6](fase6/README.md).
+- **Fase 7 (entrenamiento, cierre académico):** candidatos evaluados y documentación; no habilitados para vigilancia real.
+- **Fase 8 (preintegración):** código de Fase 6 y 7 unido en rama propia; adaptador local de revisión, sin envío de predicciones a Supabase.
+- **Etapas restantes del monitor:** seguimiento, riesgos complejos operativos, aplicación Flutter y despliegue requieren validación y coordinación.
 
 El código de las tres primeras etapas está escrito y validado sintácticamente; sus reglas tienen pruebas unitarias. Para demostrar el resultado completo con webcam y YOLO hay que instalar dependencias y probarlo en **tu Windows, con tu cámara**. No se garantiza detectar todas las situaciones ni se considera un sistema certificado de seguridad.
 
@@ -74,6 +77,10 @@ Comprueba que al cruzar esa zona:
 
 Verifican que la geometría, las entradas y los tiempos de espera funcionen independientemente del modelo de IA.
 
+## Fase 6 — Backend verificado en la Dell
+
+API real con Supabase Auth y RLS, seis tablas, veinte políticas, Storage privado y auditoría. Las siete comprobaciones Auth/REST/Storage se completaron desde Windows; SQL confirmó un evento técnico descartado v2 y una imagen PNG con SHA256 coincidente, sin duplicados. No se modificaron los datasets de entrenamiento. Documentos: [README Fase 6](fase6/README.md), [informe técnico](fase6/INFORME_TECNICO_FASE6.md), [evidencia de cierre](fase6/evidencias/flujo_windows_real.json).
+
 ## Fase 7 — Entrenamiento y evaluación de IA (cierre académico)
 
 El objetivo es aportar alertas de seguridad integral en viviendas y lugares de trabajo: asaltos, violencia asociada a robos, emergencias visibles y accidentes domésticos. Se buscan señales observables, no diagnósticos médicos ni determinaciones de delito. El trabajo se encuentra en [`fase7/`](fase7/README.md), en la rama `Joel/fase7-entrenamiento`.
@@ -92,11 +99,15 @@ El objetivo es aportar alertas de seguridad integral en viviendas y lugares de t
 
 **Archivos principales:** [Informe técnico de Fase 7](fase7/INFORME_TECNICO_FASE7.md) · [Colab V1](fase7/ENTRENAR_COLAB.ipynb) · [Colab V2](fase7/ENTRENAR_COLAB_V2.ipynb) · [Continuar en el mismo Colab](fase7/CONTINUAR_COLAB.md) · [Configuración de Supabase](fase7/SUPABASE_FASE7.md) · [Preparación de videos](fase7/VIDEOS_NUBE_FASE7.md).
 
+## Preintegración de fases 6 y 7
+
+Esta rama de trabajo conserva el historial de ambos entregables. [Fase 8 — contrato, pruebas y prevalidación](fase8/README.md). Pasaron 58 pruebas de Fase 6, 12 del correlador y 8 de compatibilidad. El adaptador es offline, no transmite ni activa detecciones. No se fusiona con main ni se habilita el despliegue público. La numeración de las ramas de trabajo (Fase 7 entrenamiento) se conserva; la etapa 07 de la hoja de ruta original del monitor (app Flutter) sigue pendiente.
+
 ## Próximas etapas
 
 - 04: ByteTrack/BoT-SORT, identificadores y trayectorias; métricas para eventos por individuo.
 - 05: datasets anotados y validación temporal de caídas y situaciones de riesgo; detección acústica de disparos solo si hay audio y un modelo compatible.
-- 06: FastAPI, PostgreSQL/Supabase, roles, permisos, logs y carga segura de evidencias.
+- 06: backend, completado y verificado dentro del alcance; pendiente endurecimiento para despliegue público.
 - 07: Flutter Android, historial, conexión autenticada y notificaciones push.
 - 08: múltiples cámaras, reconexión RTSP, pruebas de estrés, privacidad, precisión, latencia y FPS.
 

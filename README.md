@@ -1,6 +1,6 @@
 # Seguridad con Visión (SCV)
 
-Sistema de videovigilancia asistida por inteligencia artificial para viviendas y lugares de trabajo. Combina captura de cámaras locales y remotas autorizadas, detección de objetos e indicios de riesgo, revisión humana y almacenamiento seguro de evidencias.
+Sistema de videovigilancia asistida por inteligencia artificial para viviendas y lugares de trabajo. Combina captura de cámaras locales y remotas autorizadas, detección de objetos con **YOLO26**, evaluación de indicios de riesgo, revisión humana y almacenamiento seguro de evidencias.
 
 **Estado actualizado: 2 de diciembre de 2026 (Perú).** Existe una base ejecutable en `main`, entregas en ramas separadas, un backend real validado en Windows y entrenamiento de IA evaluado académicamente. La conexión operativa de todos los módulos, la validación en cámaras reales y el despliegue público todavía requieren trabajo.
 
@@ -21,7 +21,7 @@ Sistema de videovigilancia asistida por inteligencia artificial para viviendas y
 | Fase / componente | Estado | Trabajo disponible y límites |
 |---|---|---|
 | 01 — Captura | Implementada en `main` | Webcam, USB, RTSP/HTTP compatible y videos locales. Receptor de fotogramas Android y grabación; probar cada dispositivo autorizado. |
-| 02 — Detección | Base en `main`; entrega ampliada | YOLO; Arturo añadió YOLOE11s PF + YOLO11n especialista y ByteTrack. 65 pruebas aprobadas; persisten errores de clasificación. |
+| 02 — Detección | **YOLO26** como modelo principal; entrega ampliada | Ejecución de la base con YOLO26n. La entrega histórica de Arturo incluye detección combinada y ByteTrack; 65 pruebas aprobadas, con errores de clasificación aún pendientes. |
 | 03 — Alertas locales / riesgos | Base en `main`; ampliación experimental | Zona rectangular, foto y evento JSONL; revisión de riesgos, marcas manuales y análisis de archivos en entrega de Arturo. No hay detección operativa de armas/violencia certificada. |
 | 04 — Seguimiento | Avance en entrega de Arturo | IDs temporales ByteTrack; falta unificar el monitor, evaluar cambios de ID y cámaras remotas. No es identificación biométrica. |
 | 05 — Riesgos complejos | Avance experimental | Datasets y candidatos de agresión, caída, armas y audio; métricas documentadas en Fase 7. Falta validación independiente. |
@@ -118,7 +118,7 @@ cd D:\Proyectos\SeguridadConVision-Base
 .\.venv\Scripts\python.exe .\backend\etapa_03_intrusos.py --source 0 --zone "0.55,0.15,1.0,1.0" --model yolo26n.pt
 ~~~
 
-**Nota YOLO:** los scripts de `main` aún tienen `yolo11n.pt` como valor predeterminado en el código; se selecciona YOLO26 explícitamente con `--model yolo26n.pt`. Se requiere una versión compatible de Ultralytics y descargar pesos la primera vez. Medir el rendimiento según el equipo.
+**Modelo principal: YOLO26n.** Utilizar el argumento `--model yolo26n.pt` en los comandos anteriores para seleccionar el modelo correcto independientemente del valor predeterminado heredado de los scripts. Instalar una versión de Ultralytics compatible con YOLO26 y descargar los pesos la primera vez. Medir el rendimiento según el equipo.
 
 La zona usa coordenadas normalizadas (izquierda, arriba, derecha, abajo) y estima los pies de la persona. Genera alerta **local**, JPG en `backend/datos/evidencias/` y una línea en `backend/datos/eventos.jsonl`. No realiza identificación individual persistente, ni detección de armas, disparos o caídas; no transmite automáticamente a Fase 6 ni envía avisos al celular.
 
@@ -130,7 +130,7 @@ Pruebas de la base:
 
 ## Entrega de detección y seguimiento (Arturo)
 
-Disponible en `codex/arturo-fase2`, directorio `entregas/arturo/fase2/`. Fase 3 reutiliza el mismo monitor, entorno y pesos.
+Disponible en `codex/arturo-fase2`, directorio `entregas/arturo/fase2/`. Fase 3 reutiliza el mismo monitor, entorno y pesos. Los resultados históricos de esta entrega corresponden a YOLOE11s PF + YOLO11n especialista; no se presentan como métricas de YOLO26. Su migración y evaluación con YOLO26 requiere coordinación y una nueva prueba.
 
 Para instalar en otra PC Windows:
 

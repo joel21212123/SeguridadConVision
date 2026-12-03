@@ -24,8 +24,8 @@ Sistema de videovigilancia asistida por inteligencia artificial para viviendas y
 | 01 — Captura | **Cierre funcional histórico**; código base en `main`, informe en `Joel/fase1-camaras` | Cuatro fuentes probadas: webcam local, Android, USB remota y EZVIZ mediante OBS/ZeroTier. Ocho casos validados; rendimiento y evidencia de MP4 local pendientes. [Informe y evidencias](https://github.com/joel21212123/SeguridadConVision/blob/Joel/fase1-camaras/fase1/INFORME_TECNICO_FASE1.md). |
 | 02 — Detección | **YOLO26** como modelo principal; entrega ampliada | Ejecución de la base con YOLO26n. La entrega histórica de Arturo incluye detección combinada y ByteTrack; 65 pruebas aprobadas, con errores de clasificación aún pendientes. |
 | 03 — Alertas locales / riesgos | Base en `main`; ampliación experimental | Zona rectangular, foto y evento JSONL; revisión de riesgos, marcas manuales y análisis de archivos en entrega de Arturo. No hay detección operativa de armas/violencia certificada. |
-| 04 — Seguimiento | Avance en entrega de Arturo | IDs temporales ByteTrack; falta unificar el monitor, evaluar cambios de ID y cámaras remotas. No es identificación biométrica. |
-| 05 — Riesgos complejos | Avance experimental | Datasets y candidatos de agresión, caída, armas y audio; métricas documentadas en Fase 7. Falta validación independiente. |
+| 04 — Seguimiento | **Responsable: Gabriel**; avance previo de Arturo | IDs temporales ByteTrack en la entrega de Arturo; falta consolidar la Fase 4, evaluar cambios de ID, trayectorias y cámaras remotas. No es identificación biométrica. |
+| 05 — Riesgos complejos | **Responsable: Gabriel**; avance experimental | Datasets y candidatos de agresión, caída, armas y audio; métricas experimentales documentadas en Fase 7. Falta consolidación de Fase 5 y validación independiente. |
 | 06 — Backend y base de datos | **Cierre funcional verificado (7/7)** | FastAPI, Supabase Auth, seis tablas, veinte políticas RLS, Storage privado, roles y auditoría. Verificado desde Windows. |
 | 07 — Entrenamiento de IA | **Cierre académico** | Colab CPU/GPU, candidatos, métricas, evidencias y 32 gráficas. No habilitados para vigilancia real. |
 | 08 — Integración de 6 y 7 | **Preintegración verificada** | Rama conjunta, adaptador offline y 78 pruebas seleccionadas aprobadas. Pendiente flujo operativo, cámaras, seguridad y demás entregas. |
@@ -274,11 +274,14 @@ Documentación oficial: [OpenCV](https://docs.opencv.org/) · [YOLO26](https://d
 
 ## Integrantes
 
-Contribuciones confirmadas hasta esta revisión:
+Equipo de investigación y desarrollo (Ingeniería de Sistemas, Piura, 2026). Nombres según la portada del trabajo de investigación formativa.
 
-| Integrante | Entregas |
+| Integrante | Responsabilidad |
 |---|---|
-| [@joel21212123](https://github.com/joel21212123) | Fase 1 (captura y documentación original), Fase 6 (backend), Fase 7 (entrenamiento) y preintegración 6–7. |
-| Arturo | Continuación de Fase 1: entregas de Fases 2 y 3 y avances de seguimiento en su rama. |
+| Aponte Porras, Jordan Jose | Exposición y sustentación del proyecto ante el docente. |
+| Castro Palacios, Daniel Jair | Cámaras de seguridad: apoyo en fuentes de video, equipos de vigilancia y pruebas de integración. |
+| Cordova Rios, Gabriel de Jesus | Responsable de las Fases 4 (seguimiento) y 5 (análisis de riesgos complejos). |
+| Flores Riofrio, Arturo Joseloy | Responsable de las entregas de Fases 2 y 3, con avances de seguimiento en su rama. |
+| Saldaña Peralta, Cristopher Joel ([`@joel21212123`](https://github.com/joel21212123)) | Responsable de Fase 1 (captura e informe), Fase 6 (backend), Fase 7 (entrenamiento) y preintegración de Fases 6–7. |
 
-*Los nombres completos, responsabilidades de los demás integrantes y asignación definitiva de fases se completarán cuando el equipo confirme la lista.*
+Las responsabilidades identifican las entregas asignadas al equipo. Los avances experimentales y las pruebas pendientes no se consideran módulos operativos definitivos.

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SeguridadConVision | Validacion</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6f8;color:#203044;
+font-family:Segoe UI,Arial,sans-serif}
+header{background:#142e40;color:white;padding:28px}
+main{max-width:1100px;margin:auto;padding:30px}
+h1{margin:0;font-size:26px}
+h2{font-size:19px}
+small{color:#64748b}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
+article,section{background:white;border:1px solid #dde4eb;
+border-radius:12px;padding:24px}
+strong{display:block;font-size:32px;margin-top:12px;color:#176b62}
+section{margin-top:22px}
+table{width:100%;border-collapse:collapse}
+td{padding:14px;border-bottom:1px solid #e5e7eb}
+td:last-child{text-align:right}
+footer{padding:22px;color:#64748b;text-align:center}
+</style>
+</head>
+<body>
+<header>
+<h1>SeguridadConVision</h1>
+<p>Fases 4 y 5 | Panel de validacion tecnica</p>
+</header>
+<main>
+<p>Demostracion offline con datos sinteticos.</p>
+<div class="grid"><article><small>Pruebas aprobadas</small><strong>19</strong></article><article><small>Archivosintegros</small><strong>149</strong></article><article><small>Archivos faltantes</small><strong>0</strong></article><article><small>Diferencias SHA-256</small><strong>0</strong></article></div>
+<section>
+<h2>Evaluacion de registros sinteticos</h2>
+<table><tr><td>Observaciones</td><td>7</td></tr><tr><td>Objetos ficticios</td><td>2</td></tr><tr><td>Observaciones sin ID</td><td>1</td></tr><tr><td>Cambios de ID</td><td>1</td></tr><tr><td>IDs compartidos</td><td>0</td></tr></table>
+</section>
+<section>
+<h2>Historial del evento simulado</h2>
+<p>pendiente &rarr; descartado</p>
+<p>Duplicado rechazado: Si</p>
+</section>
+<section>
+<h2>Alcance y limitaciones</h2>
+<p>No se ejecutaron detectores ni ByteTrack.
+La conexion con el backend real sigue pendiente.
+La integridad SHA-256 no certifica el rendimiento de los modelos.</p>
+</section>
+</main>
+<footer>SeguridadConVision | Informe de validacion local</footer>
+</body>
+</html>

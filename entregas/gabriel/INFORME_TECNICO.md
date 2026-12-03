@@ -19,3 +19,20 @@ Se eligió SQLite y un contrato de ejemplo sin dependencias externas para evitar
 ## Criterios pendientes
 
 Ejecutar estas pruebas en Windows con Python 3.12, revisar SHA-256 de la entrega original en D, reproducir la base de Arturo con su entorno compatible, acordar el contrato real con Joel y revisar los resultados con el equipo antes de declarar cerradas las fases. El paquete no es una implementación completa de las fases 4 y 5.
+
+## Cierre de la entrega preliminar
+
+- Validacion en Windows: 19 de 19 pruebas aprobadas.
+- Validacion en Linux: 19 de 19 pruebas aprobadas.
+- Integridad SHA-256: 149 de 149 archivos correctos.
+- Archivos faltantes: 0.
+- Diferencias de integridad: 0.
+- Panel HTML de resultados generado localmente.
+- Sin dependencias adicionales para el prototipo.
+- Sin modificaciones en las entregas originales.
+
+El aporte permite evaluar registros sinteticos y gestionar
+eventos simulados con persistencia y revision humana.
+
+La reproduccion de ByteTrack, la deteccion operativa de
+riesgos y la integracion real con el backend siguen pendientes.

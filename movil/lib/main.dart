@@ -6,6 +6,7 @@ import 'package:camera/camera.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:http/http.dart' as http;
+import 'monitor_remoto.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -28,9 +29,41 @@ class SeguridadVision extends StatelessWidget {
         colorSchemeSeed: Colors.teal,
         useMaterial3: true,
       ),
-      home: const PantallaCamara(),
+      home: const InicioSeguridad(),
     );
   }
+}
+
+class InicioSeguridad extends StatelessWidget {
+  const InicioSeguridad({super.key});
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+    appBar: AppBar(title: const Text('Seguridad con Visión')),
+    body: ListView(padding: const EdgeInsets.all(20), children: [
+      const Text('Centro de monitoreo', style: TextStyle(fontSize: 26, fontWeight: FontWeight.bold)),
+      const SizedBox(height: 6),
+      const Text('Selecciona cómo deseas usar este dispositivo.'),
+      const SizedBox(height: 22),
+      Card(child: ListTile(
+        leading: const Icon(Icons.monitor_heart_outlined, size: 36),
+        title: const Text('Ver cámara en vivo'),
+        subtitle: const Text('Conéctate al monitor autorizado del PC: video, eventos y alertas.'),
+        trailing: const Icon(Icons.chevron_right),
+        onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const MonitorRemoto())),
+      )),
+      const SizedBox(height: 12),
+      Card(child: ListTile(
+        leading: const Icon(Icons.videocam_outlined, size: 36),
+        title: const Text('Usar celular como cámara'),
+        subtitle: const Text('Captura y transmisión al receptor original de la Fase 1.'),
+        trailing: const Icon(Icons.chevron_right),
+        onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const PantallaCamara())),
+      )),
+      const SizedBox(height: 20),
+      const Text('Los indicadores de IA requieren revisión humana.'),
+    ]),
+  );
 }
 
 class PantallaCamara extends StatefulWidget {

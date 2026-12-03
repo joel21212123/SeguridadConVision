@@ -2,9 +2,34 @@
   "estado": "integracion_general_prueba_fisica_pendiente",
   "archivos": [
     {
+      "ruta": "INFORME_TECNICO_CONSOLIDADO.md",
+      "sha256": "f8e9c773649af97dcd14c714a4145895daaed690d1a21768772f1a1887c25e21",
+      "bytes": 25834
+    },
+    {
       "ruta": "backend/etapa_02_deteccion.py",
       "sha256": "b41eed43906c73b3a7dcd6f9354456470e0db7710708fcee101dcfa62f811fcc",
       "bytes": 2038
+    },
+    {
+      "ruta": "fase7/CONTEXTO_V3.md",
+      "sha256": "2076e1b429d87dce10d57c878b120d40f1d26e8616e8080390dd91bf1f55e1f7",
+      "bytes": 3915
+    },
+    {
+      "ruta": "fase7/ENTRENAR_CONTEXTO_COLAB.ipynb",
+      "sha256": "d37478a29e770d4f8cfdd26123bad306dd04803a4e2a329a7453683611838cd8",
+      "bytes": 3160
+    },
+    {
+      "ruta": "fase7/backend/entrenar_contexto.py",
+      "sha256": "b9b7e2afefe1169745055ce91fa5b8e043d73baa51de0a2241212e542f00cc6e",
+      "bytes": 8324
+    },
+    {
+      "ruta": "fase7/contexto_manifest_plantilla.csv",
+      "sha256": "1e34a1cf6ef7cf85de7317ec451660546e95c9f3c383b8a080dddad585a45123",
+      "bytes": 43
     },
     {
       "ruta": "fase8/.gitignore",
@@ -13,13 +38,13 @@
     },
     {
       "ruta": "fase8/GUIA_CAMARAS_REALES.md",
-      "sha256": "c54bec93bda1d2ef619e4944b690ff538a8fd72556c060a4ae435c39f6f4f84d",
-      "bytes": 19126
+      "sha256": "302cb302add95bd3a4e6ac483c275d3d28d0a2dfa6326551f2bd7372747e1d08",
+      "bytes": 22433
     },
     {
       "ruta": "fase8/INFORME_FASE8_INTEGRACION_GENERAL.md",
-      "sha256": "d3fce9f4402a1fc41d5b44daad3db61c1506cea55c3a81829bb515ed4cdc7e28",
-      "bytes": 7842
+      "sha256": "3e5e8137a5411cac4aee0d6c9c72583bfa31e5b05743c0d7efb52c588741065b",
+      "bytes": 9639
     },
     {
       "ruta": "fase8/audio_vivo.py",
@@ -30,6 +55,16 @@
       "ruta": "fase8/clasificar_audio.py",
       "sha256": "a63b30efdf5df0a599c6df41b9da7f8ef0af34a54d4fc5fef3f50cb13b8d3d32",
       "bytes": 2835
+    },
+    {
+      "ruta": "fase8/contexto_escena.py",
+      "sha256": "1fdce30d91cc5381dff25d6ac80dd8bf0a4dc744b0904e31e25f058a01403d1b",
+      "bytes": 5304
+    },
+    {
+      "ruta": "fase8/episodios.py",
+      "sha256": "0551e9530030e2b4a4bc9383758fbdd9ed59da182f2e6bc188be3f11fb4fb64e",
+      "bytes": 6024
     },
     {
       "ruta": "fase8/evaluar_clip_experimental.py",
@@ -43,8 +78,8 @@
     },
     {
       "ruta": "fase8/monitor_experimental.py",
-      "sha256": "6f6ff45bc30ea57dfff88126c5727be7b470a4071393cd9a07369f887b7a574f",
-      "bytes": 40490
+      "sha256": "00ddca9b48e93b64f6c76ce6e979bfc70c051b33e67d0ab101388d5922c82be8",
+      "bytes": 52254
     },
     {
       "ruta": "fase8/monitor_integral.py",
@@ -55,6 +90,11 @@
       "ruta": "fase8/pruebas_backend_general.txt",
       "sha256": "f35a63ce8eaf64c752444b3d8b2fa422f36ae1f08f5d348b7c7d555d0b2008a9",
       "bytes": 5406
+    },
+    {
+      "ruta": "fase8/pruebas_contexto_movil.txt",
+      "sha256": "22bbdb242d509da2e3447c1f5a061c8e70a29981670cb074b2f0b4cdc612e1ad",
+      "bytes": 10305
     },
     {
       "ruta": "fase8/pruebas_correlacion_general.txt",
@@ -97,6 +137,11 @@
       "bytes": 72
     },
     {
+      "ruta": "fase8/requirements-movil.txt",
+      "sha256": "40abd4ce06726352f43965261419f8417ac42bb24f1c5cbecf4edd03ddb8c3a7",
+      "bytes": 21
+    },
+    {
       "ruta": "fase8/requirements-vision.txt",
       "sha256": "75d1275d3a3b3a85be87960bf22b1970935e8bbfd2f75c4a5354873ba8bc4fc1",
       "bytes": 33
@@ -127,6 +172,11 @@
       "bytes": 10418
     },
     {
+      "ruta": "fase8/tests/test_contexto_movil.py",
+      "sha256": "9bf638df0fb29982519055b58a039984440ef34675438908900da5e8d562f306",
+      "bytes": 7407
+    },
+    {
       "ruta": "fase8/tests/test_rendimiento.py",
       "sha256": "95f40f3d6d15be841f36de10950a8b1e6b65229380839f4a76929c2b6bf233ac",
       "bytes": 3121
@@ -142,9 +192,39 @@
       "bytes": 2001
     },
     {
+      "ruta": "fase8/visor_movil.py",
+      "sha256": "8ba9e77231dc27653c53edf9e0a70f0a43c8c2ee9a08d539426df771b702fe38",
+      "bytes": 5841
+    },
+    {
       "ruta": "fase8/zona_por_id.py",
       "sha256": "81b8d17391dd5fd208b2f867fe99ea3881391402e7cae98f7b4fbea136ed7161",
       "bytes": 3303
+    },
+    {
+      "ruta": "movil/MONITOR_EN_VIVO.md",
+      "sha256": "10294b98b45ab406aea2581a8d055449736c788a19ef8632ce235a0a3b466459",
+      "bytes": 3569
+    },
+    {
+      "ruta": "movil/lib/main.dart",
+      "sha256": "78da68569042dfeb2effd17a1e2af60a99e1b03359e0f56bc5855c5dbb342f6d",
+      "bytes": 20789
+    },
+    {
+      "ruta": "movil/lib/monitor_remoto.dart",
+      "sha256": "9d427ad5b306f225b5573c1528265ce494f38b2591f3d74745894ee095b38532",
+      "bytes": 10058
+    },
+    {
+      "ruta": "movil/pubspec.yaml",
+      "sha256": "361747c8ce1a16d9080db75eb057677fe95a6b799f92f25bfcbfd5da6fdc697e",
+      "bytes": 3943
+    },
+    {
+      "ruta": "movil/test/monitor_remoto_test.dart",
+      "sha256": "4e4cf75836fda007e6bfeda35f016330364f126ac47b0ac8c009a84a8658887a",
+      "bytes": 606
     }
   ]
 }

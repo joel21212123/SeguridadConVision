@@ -165,6 +165,36 @@ Si el equipo tiene CPU limitada, cambiar a `--perfil ligero`. Se puede omitir `-
 
 El micrófono independiente no se fusiona con las señales visuales para inferir asalto. Para el audio del flujo se usan ventanas PCM mono 16 kHz de 4 s; se descartan discontinuidades, atrasos y resultados vencidos. La recepción de red es aproximada, no un reloj sincronizado de captura. No se guardan grabaciones: el extractor SESA utiliza un WAV temporal que se elimina tras cada ventana y YAMNet recibe PCM por una tubería local. No se realiza reconocimiento de identidad ni transcripción. La predicción de categorías no confirma disparos reales; ensayar con clips controlados y verificar falsos positivos antes de cualquier uso operativo.
 
+### Contexto de la escena, duración de alertas y actividad en accesos
+
+El monitor muestra recuentos de personas, vehículos y otros objetos detectados, así como desplazamientos observados de IDs temporales. Si solo detecta peatones o vehículos en movimiento, indica **TRÁNSITO OBSERVADO**; no declara ausencia de peligro. Las cajas se dibujan en una miniatura de máximo 720 px, sobre su propio cuadro, para reducir trabajo de render.
+
+Las tarjetas de caída, agresión y arma agrupan observaciones distintas en un episodio: primer indicio, persistencia, última señal positiva y dos observaciones negativas posteriores para cierre. La consola y el JSONL opcional muestran fechas UTC aproximadas y tiempo entre indicios. Si se pierde video o la inferencia queda obsoleta, muestra FIN NO DETERMINADO, no “calma confirmada”. Un indicio aislado no confirma un hecho.
+
+En cámaras fijas se puede configurar una puerta o acceso. **Sustituir las coordenadas del ejemplo por la región real de la puerta** (x1,y1,x2,y2 normalizados):
+
+~~~powershell
+& $py .\fase8\monitor_integral.py --source 0 --device auto --perfil ligero --zona "0.55,0.15,1.0,1.0" --acceso "0.60,0.20,0.85,0.93" --duracion 300 --guardar-resultados
+~~~
+
+La regla examina cambio localizado en el acceso con presencia de persona y tres observaciones positivas. Si cambia la escena global o falta cobertura, no declara un negativo. Una apertura normal también puede dar indicio; **no identifica si alguien fuerza la puerta**. Cuando una persona que cruzó una zona deja de desplazarse cerca de otra, indica interacción posterior al cruce. Tras un indicio armado/agresión muestra proximidad posterior cuando la observa, sin atribuir identidad, rol, culpabilidad ni detención policial.
+
+El **entrenamiento contextual V3** está preparado en [CONTEXTO_V3.md](../fase7/CONTEXTO_V3.md): clases de tránsito, ingreso normal, interacción física, agresión, acceso forzado y asalto anotado, con un cuaderno Colab. No se ha entrenado un nuevo peso contextual; se requieren intervalos anotados autorizados, particiones por fuente y evaluación independiente. El candidato futuro se carga con `--contexto-peso` y `--contexto-sha256`, reutilizando R3D de agresión.
+
+### Visor móvil Android de solo lectura
+
+Instalar la dependencia opcional y arrancar el monitor con la IPv4 privada de esta PC:
+
+~~~powershell
+& $py -m pip install -r .\fase8\requirements-movil.txt
+$pc = Read-Host "IPv4 privada real de esta PC"
+& $py .\fase8\monitor_integral.py --source 0 --device auto --perfil ligero --movil-host $pc --movil-port 8766 --duracion 1800 --guardar-resultados
+~~~
+
+En el teléfono, elegir **Ver cámara en vivo** e introducir IP, puerto, código efímero y huella TLS SHA-256 que imprime la consola. La app presenta la imagen del monitor (hasta 2 FPS), estados, recuentos, audio clasificado y últimos episodios. Es de solo lectura y no expone Supabase; no habilitar puertos en Internet. Para otra cámara, utilizar una instancia y puerto distintos; una sesión sirve una fuente.
+
+[Preparación, compilación APK e instrucciones de emparejamiento](../movil/MONITOR_EN_VIVO.md). HTTPS local y autenticación están probados en loopback. Flutter no está instalado en este entorno; el APK y la prueba física Android–Windows están pendientes.
+
 ### Revisión de clips con la metodología Fase 7
 
 Además del modo en vivo, `evaluar_clip_experimental.py` reutiliza los extractores de la evaluación congelada sobre clips autorizados y genera un JSON local. Ejemplo para caída y armas:

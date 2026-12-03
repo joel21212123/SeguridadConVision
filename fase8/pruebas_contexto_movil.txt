@@ -1,0 +1,113 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_api_real_con_repositorio_aislado (test_camaras_reales.BatchTests.test_api_real_con_repositorio_aislado) ... ok
+test_camara_equivocada (test_camaras_reales.BatchTests.test_camara_equivocada) ... ok
+test_duplicado_y_traversal (test_camaras_reales.BatchTests.test_duplicado_y_traversal) ... ok
+test_foto_hash_y_api_schema (test_camaras_reales.BatchTests.test_foto_hash_y_api_schema) ... ok
+test_foto_modificada (test_camaras_reales.BatchTests.test_foto_modificada) ... ok
+test_futuro_y_score_rechazados (test_camaras_reales.BatchTests.test_futuro_y_score_rechazados) ... ok
+test_metadata_sin_fotos (test_camaras_reales.BatchTests.test_metadata_sin_fotos) ... ok
+test_origen_simulado_rechazado (test_camaras_reales.BatchTests.test_origen_simulado_rechazado) ... ok
+test_tipo_experimental_rechazado (test_camaras_reales.BatchTests.test_tipo_experimental_rechazado) ... ok
+test_falta_tiempo_o_cuadros_no_predice (test_camaras_reales.VentanaTemporalTests.test_falta_tiempo_o_cuadros_no_predice) ... ok
+test_interrupcion_y_estado_obsoleto (test_camaras_reales.VentanaTemporalTests.test_interrupcion_y_estado_obsoleto) ... ok
+test_muestrea_cuadros_unicos (test_camaras_reales.VentanaTemporalTests.test_muestrea_cuadros_unicos) ... ok
+test_hash_pesos_no_carga_otros (test_camaras_reales.VisorYModelosTests.test_hash_pesos_no_carga_otros) ... ok
+test_letterbox_cuatro_tres_en_pantalla_ancha (test_camaras_reales.VisorYModelosTests.test_letterbox_cuatro_tres_en_pantalla_ancha) ... ok
+test_letterbox_rotacion (test_camaras_reales.VisorYModelosTests.test_letterbox_rotacion) ... ok
+test_ausencia_no_es_salida (test_camaras_reales.ZonaTests.test_ausencia_no_es_salida) ... ok
+test_caja_y_zona_invalidas (test_camaras_reales.ZonaTests.test_caja_y_zona_invalidas) ... ok
+test_cruce_nuevo_tras_salida (test_camaras_reales.ZonaTests.test_cruce_nuevo_tras_salida) ... ok
+test_cruce_y_no_duplicacion (test_camaras_reales.ZonaTests.test_cruce_y_no_duplicacion) ... ok
+test_dos_ids_independientes (test_camaras_reales.ZonaTests.test_dos_ids_independientes) ... ok
+test_fuentes_solo_vivas (test_camaras_reales.ZonaTests.test_fuentes_solo_vivas) ... ok
+test_id_distinto_no_hereda (test_camaras_reales.ZonaTests.test_id_distinto_no_hereda) ... ok
+test_inicia_dentro_no_cruce (test_camaras_reales.ZonaTests.test_inicia_dentro_no_cruce) ... ok
+test_reconexion_y_gap (test_camaras_reales.ZonaTests.test_reconexion_y_gap) ... ok
+test_reloj (test_camaras_reales.ZonaTests.test_reloj) ... ok
+test_acceso_local_y_movimiento_global (test_contexto_movil.Contexto.test_acceso_local_y_movimiento_global) ... ok
+test_acceso_sin_persona_no_concluye (test_contexto_movil.Contexto.test_acceso_sin_persona_no_concluye) ... ok
+test_entrada_y_detencion_cercana_no_identifica_roles (test_contexto_movil.Contexto.test_entrada_y_detencion_cercana_no_identifica_roles) ... ok
+test_transito_y_objetos (test_contexto_movil.Contexto.test_transito_y_objetos) ... ok
+test_manifiesto_fuentes_y_hash (test_contexto_movil.Entrenamiento.test_manifiesto_fuentes_y_hash) ... ok
+test_metricas_abstencion_no_es_acierto (test_contexto_movil.Entrenamiento.test_metricas_abstencion_no_es_acierto) ... ok
+test_muestras_16_unicas (test_contexto_movil.Entrenamiento.test_muestras_16_unicas) ... ok
+test_atrasado_no_activa (test_contexto_movil.Episodios.test_atrasado_no_activa) ... ok
+test_cobertura_no_es_negativo (test_contexto_movil.Episodios.test_cobertura_no_es_negativo) ... ok
+test_inicia_persistencia_y_cierre_real_distinto (test_contexto_movil.Episodios.test_inicia_persistencia_y_cierre_real_distinto) ... ok
+test_perdida_no_declara_fin (test_contexto_movil.Episodios.test_perdida_no_declara_fin) ... ok
+test_sin_cobertura_final_incierto (test_contexto_movil.Episodios.test_sin_cobertura_final_incierto) ... ok
+test_utc_aproximada (test_contexto_movil.Episodios.test_utc_aproximada) ... ok
+test_https_real_token_y_caducidad (test_contexto_movil.Movil.test_https_real_token_y_caducidad) ... ----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 40682)
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/http/server.py", line 408, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py", line 720, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/ssl.py", line 1280, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/ssl.py", line 1132, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+ok
+test_ip_privada_explica_limite (test_contexto_movil.Movil.test_ip_privada_explica_limite) ... ok
+test_absolute_time_required (test_prevalidar_eventos.BridgeTests.test_absolute_time_required) ... ok
+test_duplicate_uuid_rejected (test_prevalidar_eventos.BridgeTests.test_duplicate_uuid_rejected) ... ok
+test_fixture_matches_api (test_prevalidar_eventos.BridgeTests.test_fixture_matches_api) ... ok
+test_incompatible_signals (test_prevalidar_eventos.BridgeTests.test_incompatible_signals) ... ok
+test_no_dispatch (test_prevalidar_eventos.BridgeTests.test_no_dispatch) ... ok
+test_no_unknown_camera (test_prevalidar_eventos.BridgeTests.test_no_unknown_camera) ... ok
+test_real_api_contract_with_isolated_repo (test_prevalidar_eventos.BridgeTests.test_real_api_contract_with_isolated_repo) ... ok
+test_stable_ids_retry (test_prevalidar_eventos.BridgeTests.test_stable_ids_retry) ... ok
+test_auto_cpu_ligero (test_rendimiento.RendimientoTests.test_auto_cpu_ligero) ... ok
+test_auto_cuda_equilibrado (test_rendimiento.RendimientoTests.test_auto_cuda_equilibrado) ... ok
+test_cobertura_caidas_no_inventa_score (test_rendimiento.RendimientoTests.test_cobertura_caidas_no_inventa_score) ... ok
+test_cola_no_acumula_fotogramas (test_rendimiento.RendimientoTests.test_cola_no_acumula_fotogramas) ... ok
+test_configurable (test_rendimiento.RendimientoTests.test_configurable) ... ok
+test_error_modelo_es_independiente (test_rendimiento.RendimientoTests.test_error_modelo_es_independiente) ... ok
+test_fotograma_analizado_exacto (test_rendimiento.RendimientoTests.test_fotograma_analizado_exacto) ... ok
+test_no_valores_invalidos (test_rendimiento.RendimientoTests.test_no_valores_invalidos) ... ok
+test_rotacion_incluye_todos_los_candidatos (test_rendimiento.RendimientoTests.test_rotacion_incluye_todos_los_candidatos) ... ok
+test_rotacion_no_duplica_cuadros (test_rendimiento.RendimientoTests.test_rotacion_no_duplica_cuadros) ... ok
+test_ventana_atrasada_o_fuente_distinta (test_rendimiento.RendimientoTests.test_ventana_atrasada_o_fuente_distinta) ... ok
+test_video_nuevo_no_se_sustituye (test_rendimiento.RendimientoTests.test_video_nuevo_no_se_sustituye) ... ok
+test_clasificacion_general_deduplica_y_prioriza (test_riesgo_audio.Audio.test_clasificacion_general_deduplica_y_prioriza) ... ok
+test_clasificacion_rechaza_scores_invalidos (test_riesgo_audio.Audio.test_clasificacion_rechaza_scores_invalidos) ... ok
+test_cola_acotada_marca_corte (test_riesgo_audio.Audio.test_cola_acotada_marca_corte) ... ok
+test_comando_red_no_shell_ni_video_ni_archivo (test_riesgo_audio.Audio.test_comando_red_no_shell_ni_video_ni_archivo) ... ok
+test_cuatro_bloques_sin_duplicar (test_riesgo_audio.Audio.test_cuatro_bloques_sin_duplicar) ... ok
+test_ffmpeg_ausente_declara_sin_audio (test_riesgo_audio.Audio.test_ffmpeg_ausente_declara_sin_audio) ... ok
+test_interrupcion_recorta (test_riesgo_audio.Audio.test_interrupcion_recorta) ... ok
+test_llegada_masiva_no_correlaciona (test_riesgo_audio.Audio.test_llegada_masiva_no_correlaciona) ... ok
+test_no_mezcla_epoch_ni_bloque_obsoleto (test_riesgo_audio.Audio.test_no_mezcla_epoch_ni_bloque_obsoleto) ... ok
+test_protocolo_subproceso_general (test_riesgo_audio.Audio.test_protocolo_subproceso_general) ... ok
+test_agresion_sonido (test_riesgo_audio.Riesgo.test_agresion_sonido) ... ok
+test_arma_agresion_coincidente (test_riesgo_audio.Riesgo.test_arma_agresion_coincidente) ... ok
+test_arma_disparo (test_riesgo_audio.Riesgo.test_arma_disparo) ... ok
+test_arma_no_persistente (test_riesgo_audio.Riesgo.test_arma_no_persistente) ... ok
+test_arma_sola_no_asalto (test_riesgo_audio.Riesgo.test_arma_sola_no_asalto) ... ok
+test_mic_independiente_no_correlaciona (test_riesgo_audio.Riesgo.test_mic_independiente_no_correlaciona) ... ok
+test_persistencia_dos_cuadros_unicos (test_riesgo_audio.Riesgo.test_persistencia_dos_cuadros_unicos) ... ok
+test_sin_video_no_fusion_visual (test_riesgo_audio.Riesgo.test_sin_video_no_fusion_visual) ... ok
+test_sonido_sin_arma (test_riesgo_audio.Riesgo.test_sonido_sin_arma) ... ok
+test_ventanas_no_coinciden (test_riesgo_audio.Riesgo.test_ventanas_no_coinciden) ... ok
+test_ventanas_vencidas_y_fuente_distinta (test_riesgo_audio.Riesgo.test_ventanas_vencidas_y_fuente_distinta) ... ok
+
+----------------------------------------------------------------------
+Ran 81 tests in 0.804s
+
+OK

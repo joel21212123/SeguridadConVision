@@ -2,7 +2,7 @@
 
 **Fecha:** 2 de diciembre de 2026 (Perú).  
 **Rama:** Joel/fase6-backend; base main, commit 54becb951985bd2114412f012db0ee587de07b69.  
-**Estado:** backend funcional con PostgreSQL y Storage reales instalados en Supabase. Inicio de sesión y consultas HTTP reales verificados en la Dell; escritura y evidencia real pendientes.
+**Estado:** backend funcional con PostgreSQL y Storage reales instalados en Supabase. **Cierre funcional en la Dell:** Auth/REST/Storage real y flujo de escritura/revisión verificados (7/7).
 
 ## Alcance
 
@@ -44,13 +44,13 @@ La ejecución de migración agregó objetos aislados, no modificó el almacenami
 
 - Primera consulta Supabase interrumpida; se retomó y completó migración real tras aclarar el requisito del responsable. Solo el código de pruebas usa SQLite inyectado, no el arranque operativo.
 - HTTP local heredaba proxy SOCKS sin dependencia; los clientes de prueba y el adaptador usan conexión explícita sin proxy ambiental. Las 16 comprobaciones locales concluyeron.
-- El entorno de desarrollo no tiene acceso HTTP directo al dominio del proyecto (timeout); la verificación real se completó por SQL y queda pendiente el flujo Auth/REST/Storage con credenciales del responsable en su Dell.
+- El entorno de desarrollo no tiene acceso HTTP directo al dominio del proyecto (timeout); la verificación real se completó por SQL y posteriormente se completó el flujo Auth/REST/Storage desde la Dell.
 - Asesor Auth: protección contra contraseñas filtradas deshabilitada. No modificar ajustes globales sin revisar disponibilidad/plan; no equivale a auditoría de seguridad completa.
 - Starlette informó advertencia por deprecación del transporte TestClient; pruebas y servidor local concluyeron sin fallos.
 
 ## Entrega y siguiente verificación
 
-Código, pruebas, Swagger, SQL aplicado, adaptador Auth/REST/Storage, inicio PowerShell y script de verificación. La API se ejecuta en Dell, sin GPU ni Docker, con datos reales en Supabase. El archivo `evidencias/supabase_real.json` documenta comprobaciones remotas. Para cierre del flujo real se requiere iniciar el servicio, verificar credenciales y registrar una cámara/evento/evidencia autorizados; no presentar prueba SQL como prueba de transferencia de archivos. El despliegue público queda fuera de este cierre: HTTPS, rate limiting, retención, autorización de imágenes, evaluación con usuarios de distintas sedes y pruebas de carga.
+Código, pruebas, Swagger, SQL aplicado, adaptador Auth/REST/Storage, inicio PowerShell y script de verificación. La API se ejecuta en Dell, sin GPU ni Docker, con datos reales en Supabase. El archivo `evidencias/supabase_real.json` documenta comprobaciones remotas. La escritura de cámara técnica/evento/evidencia y la descarga se completaron desde la Dell; la consulta SQL independiente corroboró la existencia del objeto y metadatos. El despliegue público queda fuera de este cierre: HTTPS, rate limiting, retención, autorización de imágenes, evaluación con usuarios de distintas sedes y pruebas de carga.
 
 ## Arranque verificado en la Dell (02/12/2026, hora de Perú)
 
@@ -64,4 +64,20 @@ Se preparó `PLAN_INTEGRACION.md` para unir Fase 6 y Fase 7 en una rama separada
 
 El responsable ejecutó `scripts/verificar_conexion.py` desde la Dell en D:. La salida confirma `Sede: SeguridadConVision | Rol: admin | Cámaras consultadas: 0 | Eventos consultados: 0 | Auditoría consultada: 0` y `CONEXIÓN REAL VERIFICADA. No se crearon registros.` Por tanto se verificaron login, identificación de membresía y consultas autorizadas por HTTP con la cuenta real. No se guardaron correo, contraseña ni JWT en esta evidencia. Véase `evidencias/conexion_windows_real.json`. No prueba creación ni Storage binario todavía.
 
-Se añadió `scripts/verificar_flujo_real.py`, con consentimiento explícito para escribir una cámara técnica, evento de cobertura no operativa identificado como prueba, PNG sintético sin personas, revisión descartada y auditoría. 2 pruebas aisladas nuevas aprobaron flujo, reanudación sin duplicar y rechazo de cámara incompatible. Este test de software no reemplaza el flujo real en la Dell. La prueba real de escritura y Storage queda pendiente.
+Se añadió `scripts/verificar_flujo_real.py`, con consentimiento explícito para escribir una cámara técnica, evento de cobertura no operativa identificado como prueba, PNG sintético sin personas, revisión descartada y auditoría. 2 pruebas aisladas nuevas aprobaron flujo, reanudación sin duplicar y rechazo de cámara incompatible. Este test de software no reemplaza el flujo real en la Dell. La prueba real se completó posteriormente (véase cierre).
+
+## Cierre: 7/7 en Windows y Supabase real (02/12/2026, Perú)
+
+El usuario ejecutó el verificador y canceló inicialmente porque escribió `confirmar` en minúsculas; no hubo escrituras. Al introducir `CONFIRMAR` y sus credenciales, pasaron los siete pasos de la prueba. La comprobación adicional SQL del registro identificado por el responsable confirma un evento único, un metadato de imagen PNG de 3.567 bytes con objeto existente en el bucket privado, estado descartado, versión 2 y auditoría `camera_created`, `event_created`, `event_reviewed` y `evidence_reserved`. SHA256: `104bba11fd99485e991847297fcedbd5e9723811ebcb010ad89b877e97653a78`. La descarga de bytes y hash se verificó en el cliente Dell, no solo mediante SQL.
+
+| Comprobación | Resultado |
+|---|---|
+| Cámara técnica real en DB | OK |
+| Evento técnico | OK |
+| Idempotencia | OK, un solo evento |
+| Storage, subida y descarga | OK, SHA256 coincide |
+| Acceso sin autenticación | OK, bloqueado |
+| Revisión y control de versión | OK, descartado v2 |
+| Auditoría | OK, cuatro acciones |
+
+Evidencias conservadas en `evidencias/flujo_windows_real.json`. La prueba no representa uso de IA ni vigilancia real. Se verificó el backend en entorno local con la base remota real; todavía no es despliegue público ni prueba de carga o de todos los roles vía HTTP. Los dos datasets de entrenamiento permanecen en el proyecto y las ramas de colaboradores no se alteraron. Estado: cierre funcional Fase 6 dentro del alcance aprobado; integración posterior de Fase 7 en rama propia, sin activar modelos no validados.

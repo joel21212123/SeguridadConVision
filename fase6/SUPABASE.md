@@ -41,3 +41,7 @@ El almacenamiento no permite sobrescritura desde clientes. Se reserva metadata y
 Asesores del proyecto: una advertencia Auth por protección contra contraseñas filtradas deshabilitada. No se modificó configuración global ni plan. Revisar esta y otras medidas antes del despliegue público. Es necesario definir TLS, cuotas, límites de tasa, retención, respaldo y revisión de acceso; no es una certificación de seguridad.
 
 Referencias oficiales: [seguridad de Data API](https://supabase.com/docs/guides/api/securing-your-api), [Storage access control](https://supabase.com/docs/guides/storage/security/access-control), [Auth getUser](https://supabase.com/docs/reference/python/auth-getuser), [password security](https://supabase.com/docs/guides/auth/password-security#password-strength-and-leaked-password-protection).
+
+## Cierre verificable 02/12/2026
+
+El flujo Auth/REST/Storage real pasó 7/7 desde la Dell. SQL corroboró un evento técnico descartado v2, imagen PNG de 3.567 bytes con objeto existente y cuatro acciones de auditoría. Bucket privado, dos datasets de entrenamiento preservados. Ver `evidencias/flujo_windows_real.json`. La prueba no acredita uso de cámaras reales ni producción.

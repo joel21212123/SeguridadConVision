@@ -22,7 +22,7 @@ Introduce tu correo y contraseña de **Supabase Authentication → Users** (la c
 
 **Arranque en la Dell (confirmado el 02/12/2026, hora de Perú):** repositorio clonado en `D:\Proyectos\SeguridadConVision-Fase6\fase6`, dependencias instaladas con éxito y Uvicorn escuchando en `http://127.0.0.1:8086`. No es todavía comprobación de autenticación o almacenamiento remoto. Véase [evidencia de arranque](evidencias/arranque_windows.json).
 
-La migración y pruebas RLS ya se ejecutaron en Supabase. No hace falta crear otra base ni volver a ejecutar `01_schema.sql`. La API se ejecuta localmente en tu Dell; la persistencia es remota. La comprobación HTTP de inicio de sesión y consultas ya pasó en la Dell (02/12/2026, Perú); la sede SeguridadConVision devolvió rol admin y cero cámaras/eventos/auditoría. Queda la prueba de escritura y evidencia real.
+La migración y pruebas RLS ya se ejecutaron en Supabase. No hace falta crear otra base ni volver a ejecutar `01_schema.sql`. La API se ejecuta localmente en tu Dell; la persistencia es remota. La comprobación HTTP de inicio de sesión y consultas ya pasó en la Dell (02/12/2026, Perú); la sede SeguridadConVision devolvió rol admin y cero cámaras/eventos/auditoría. La prueba de escritura y evidencia real concluyó también con 7/7 (véase sección 8).
 
 Pruebas de código (solo desarrolladores; no conectan a la base real):
 
@@ -89,7 +89,7 @@ Sin `--send` solo cuenta y valida los eventos. Para importar, configura el token
 
 [Guía de instalación y seguridad](SUPABASE.md). La migración `scv6_backend_initial` se aplicó exitosamente en el proyecto SeguridadConVision-Entrenamiento; se añadieron seis tablas con prefijo scv6_, esquema privado para funciones, 20 políticas RLS, índices, disparadores y bucket privado scv6-evidence (2 MiB por objeto). El responsable tiene el rol admin en la sede SeguridadConVision. La API verifica el usuario con Supabase Auth antes de cada solicitud, y usa su JWT para Data API y Storage, no service_role.
 
-Las pruebas transaccionales sobre PostgreSQL real comprobaron creación y revisión, auditoría obligatoria, bloqueo de actores falsificados, permisos por rol y aislamiento de sedes; los datos de prueba se revirtieron. La membresía real del administrador también se verificó bajo el rol autenticado, sin acceder a su contraseña. La autenticación HTTP y consultas con JWT real se verificaron desde la Dell. Falta confirmar escritura y transferencia de archivos en la nube; no confundir con pruebas aisladas del adaptador.
+Las pruebas transaccionales sobre PostgreSQL real comprobaron creación y revisión, auditoría obligatoria, bloqueo de actores falsificados, permisos por rol y aislamiento de sedes; los datos de prueba se revirtieron. La membresía real del administrador también se verificó bajo el rol autenticado, sin acceder a su contraseña. La autenticación HTTP y consultas con JWT real se verificaron desde la Dell. La escritura y transferencia real de archivos se verificaron posteriormente; no confundir con pruebas aisladas del adaptador.
 
 ## 5. Evidencias y límites
 
@@ -101,7 +101,7 @@ Las pruebas transaccionales sobre PostgreSQL real comprobaron creación y revisi
 - `sql/03_pruebas_rls_transaccionales.sql`: pruebas en una transacción con rollback; utilizar solo entorno autorizado.
 - `INFORME_TECNICO_FASE6.md`: arquitectura, resultados, problemas resueltos, límites y siguiente prueba.
 
-El backend todavía no está autorizado para Internet/producción: aplicar TLS, límites de tasa/tamaño, revisión de autorización de fotos, retención/borrado, respaldo, verificación HTTP real completa y pruebas de carga. El asesor Auth advierte que la protección contra contraseñas filtradas está deshabilitada; revisar configuración y disponibilidad del plan. No se cambió la configuración general de Auth. No hay notificaciones push ni activación de modelos reales.
+El backend todavía no está autorizado para Internet/producción: aplicar TLS, límites de tasa/tamaño, revisión de autorización de fotos, retención/borrado, respaldo, verificación multiusuario por HTTP y pruebas de carga. El asesor Auth advierte que la protección contra contraseñas filtradas está deshabilitada; revisar configuración y disponibilidad del plan. No se cambió la configuración general de Auth. No hay notificaciones push ni activación de modelos reales.
 
 ## 6. Plan de unión con Fase 7 y otras fases
 
@@ -109,4 +109,8 @@ El backend todavía no está autorizado para Internet/producción: aplicar TLS, 
 
 ## 7. Verificación de escritura y Storage real
 
-Con Uvicorn abierto, actualiza esta rama (`git pull --ff-only`) y ejecuta `scripts/verificar_flujo_real.py` con el Python de `.venv`. Requiere confirmar las escrituras escribiendo CONFIRMAR y usar la cuenta administradora. Crea o reutiliza una cámara técnica, un evento marcado `PRUEBA_TECNICA_SIN_IA`, una imagen PNG sintética sin datos personales, la revisión `descartado` y sus registros de auditoría. No activa modelos, cámaras físicas ni alarmas. Comprueba reintentos, SHA256, descarga, bloqueo anónimo y versión. No duplica el registro al reanudar; las filas y auditoría permanecen en la base real, identificadas como prueba. Enviar solo salida final sin credenciales. La prueba de código del verificador (2 pruebas nuevas aisladas) pasó; el resultado real se registra después de ejecutarlo en la Dell.
+Con Uvicorn abierto, actualiza esta rama (`git pull --ff-only`) y ejecuta `scripts/verificar_flujo_real.py` con el Python de `.venv`. Requiere confirmar las escrituras escribiendo CONFIRMAR y usar la cuenta administradora. Crea o reutiliza una cámara técnica, un evento marcado `PRUEBA_TECNICA_SIN_IA`, una imagen PNG sintética sin datos personales, la revisión `descartado` y sus registros de auditoría. No activa modelos, cámaras físicas ni alarmas. Comprueba reintentos, SHA256, descarga, bloqueo anónimo y versión. No duplica el registro al reanudar; las filas y auditoría permanecen en la base real, identificadas como prueba. Enviar solo salida final sin credenciales. La prueba de código del verificador (2 pruebas nuevas aisladas) pasó; el resultado real se registró en la Dell (sección 8).
+
+## 8. Cierre funcional en Supabase real — 02/12/2026
+
+**7/7 aprobadas** desde la Dell con el administrador real: cámara, evento, reintento sin duplicado, Storage privado con SHA256 de bytes descargados, bloqueo sin token, revisión versionada y auditoría. Se contrastó el evento con SQL remoto: un registro, un PNG de 3.567 bytes (objeto existe), bucket privado, estado descartado, versión 2 y cuatro acciones de auditoría. Dos datasets de entrenamiento siguen presentes; no se modificaron. La imagen técnica no contiene personas y no fue una alerta operativa. Evidencia: `evidencias/flujo_windows_real.json`. Se cierra la Fase 6 funcional según este alcance; queda pendiente seguridad de despliegue público, multiusuario por HTTP y rendimiento bajo carga. La integración con IA permanece experimental.

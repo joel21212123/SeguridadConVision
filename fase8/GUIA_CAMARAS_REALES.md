@@ -195,6 +195,33 @@ En el teléfono, elegir **Ver cámara en vivo** e introducir IP, puerto, código
 
 [Preparación, compilación APK e instrucciones de emparejamiento](../movil/MONITOR_EN_VIVO.md). HTTPS local y autenticación están probados en loopback. Flutter no está instalado en este entorno; el APK y la prueba física Android–Windows están pendientes.
 
+### Interfaz moderna y notificaciones
+
+El tablero de escritorio utiliza un diseño oscuro, tipografía legible y tarjetas con estados separados. Las cuatro vistas se cambian sin reiniciar la inferencia:
+
+| Control | Función |
+|---|---|
+| Directo / V | Video reciente con miniatura de análisis |
+| Clic en Ampliar o A | Fotograma analizado ampliado, con antigüedad |
+| Comparar / B | Directo y analizado lado a lado |
+| Historial / H | Bandeja paginada de notificaciones de la sesión |
+| Esc | Volver a directo desde una vista ampliada |
+| F / Q | Pantalla completa / salir |
+
+La vista de análisis se actualiza con el último resultado reciente y no presenta imágenes vencidas como directas. Los avisos locales muestran nombre del indicio, hora local, detalle, severidad experimental, persistencia y tiempo entre observaciones cuando corresponda. Se encolan sin repetir por cada fotograma; se conservan hasta 100 avisos en memoria y, con `--guardar-resultados`, se registran los avisos en JSONL. No son notificaciones push ni alertas externas. Un cese observado no confirma que la situación sea segura.
+
+La app Flutter añade las vistas Directo, Análisis y Comparar; ampliar abre una vista navegable con zoom y botón para volver. Mientras está abierta y conectada recibe avisos nuevos y el historial de sesión. Las vistas de PC y teléfono son independientes. El servidor HTTPS autenticado entrega las imágenes separadas y rechaza las vencidas.
+
+Actualizar el clon existente de main (cerrar antes el monitor) y verificar Pillow:
+
+~~~powershell
+git pull --ff-only
+$py = (Resolve-Path .\fase8\.venv-vision\Scripts\python.exe).Path
+& $py -c "import PIL; print(PIL.__version__)"
+~~~
+
+Si faltara Pillow, instalar `& $py -m pip install "Pillow>=10,<14"`. Ejecutar el mismo comando de cámara que ya se utilizaba. Recompilar Android para usar el nuevo cliente. Las pruebas de render se realizaron con fotogramas de prueba y las rutas HTTPS en loopback, no en cámara física ni APK.
+
 ### Revisión de clips con la metodología Fase 7
 
 Además del modo en vivo, `evaluar_clip_experimental.py` reutiliza los extractores de la evaluación congelada sobre clips autorizados y genera un JSON local. Ejemplo para caída y armas:

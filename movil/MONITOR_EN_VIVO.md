@@ -49,3 +49,7 @@ El APK generado por Flutter queda en `build/app/outputs/flutter-apk/app-release.
 Una instancia del monitor sirve una cámara. Para otra fuente autorizada, seleccionar la IP/puerto de otra instancia que esté en ejecución (puertos distintos), sin prometer rendimiento multicámara. El emparejamiento no sustituye un sistema multiusuario ni roles de Supabase. La interfaz no permite revisar evidencias en la nube ni notificaciones push.
 
 **Verificado localmente:** servidor HTTPS real en loopback, pin de huella, token exigido, lectura de estado e imagen, rechazo de datos vencidos. Pendiente: compilación Flutter, enlace real Android–Windows, uso de cámara real y medición de latencia y estabilidad.
+
+## Vistas y notificaciones del cliente renovado
+
+Seleccionar Directo, Análisis o Comparar sin cambiar la vista del PC. Pulsar el icono Ampliar o tocar dos veces la imagen para abrirla en grande; el botón Atrás vuelve al panel. Los estados de cada detector y el historial de hasta cien notificaciones se reciben del monitor. Los avisos nuevos se muestran dentro de la app mientras se encuentra abierta y conectada; no hay push en segundo plano. El canal HTTPS y emparejamiento se mantienen; los endpoints de lectura de las dos vistas rechazan imágenes sin cobertura reciente. Recompilar APK tras actualizar main.

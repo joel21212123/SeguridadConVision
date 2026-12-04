@@ -26,7 +26,8 @@ class SeguridadVision extends StatelessWidget {
       title: 'Seguridad con Vision',
       theme: ThemeData(
         brightness: Brightness.dark,
-        colorSchemeSeed: Colors.teal,
+        colorSchemeSeed: const Color(0xFF62D7C7),
+        scaffoldBackgroundColor: const Color(0xFF0C111D),
         useMaterial3: true,
       ),
       home: const InicioSeguridad(),
@@ -41,11 +42,17 @@ class InicioSeguridad extends StatelessWidget {
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(title: const Text('Seguridad con Visión')),
     body: ListView(padding: const EdgeInsets.all(20), children: [
-      const Text('Centro de monitoreo', style: TextStyle(fontSize: 26, fontWeight: FontWeight.bold)),
+      Container(padding: const EdgeInsets.all(20), decoration: BoxDecoration(
+        color: const Color(0xFF172437), borderRadius: BorderRadius.circular(18)),
+        child: const Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Icon(Icons.shield_outlined, size: 42, color: Color(0xFF62D7C7)),
+          SizedBox(height: 12), Text('Centro de monitoreo', style: TextStyle(fontSize: 26, fontWeight: FontWeight.bold)),
+          Text('Seguridad con Visión • Red local', style: TextStyle(color: Colors.white60)),
+        ])),
       const SizedBox(height: 6),
       const Text('Selecciona cómo deseas usar este dispositivo.'),
       const SizedBox(height: 22),
-      Card(child: ListTile(
+      Card(color: const Color(0xFF172437), child: ListTile(
         leading: const Icon(Icons.monitor_heart_outlined, size: 36),
         title: const Text('Ver cámara en vivo'),
         subtitle: const Text('Conéctate al monitor autorizado del PC: video, eventos y alertas.'),
@@ -53,7 +60,7 @@ class InicioSeguridad extends StatelessWidget {
         onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const MonitorRemoto())),
       )),
       const SizedBox(height: 12),
-      Card(child: ListTile(
+      Card(color: const Color(0xFF172437), child: ListTile(
         leading: const Icon(Icons.videocam_outlined, size: 36),
         title: const Text('Usar celular como cámara'),
         subtitle: const Text('Captura y transmisión al receptor original de la Fase 1.'),

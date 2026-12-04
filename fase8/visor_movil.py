@@ -56,7 +56,7 @@ class VisorMovil:
         ip_local(host)
         if not 0<=port<=65535:raise ValueError("Puerto inválido")
         self.host=host;self.token=secrets.token_hex(16)
-        self.lock=threading.Lock();self.imagen=None;self.estado={};self.recibido=0.
+        self.lock=threading.Lock();self.imagen=None;self.vivo=None;self.analizado=None;self.estado={};self.recibido=0.
         self.limite=0.;self.detener=threading.Event()
         self.tmp=tempfile.TemporaryDirectory(prefix="visor_tls_",dir=datos)
         try:
@@ -69,15 +69,19 @@ class VisorMovil:
             self.thread.start()
         except Exception:self.tmp.cleanup();raise
 
-    def publicar(self,jpeg,estado,recibido=None):
+    def publicar(self,jpeg,estado,recibido=None,*,vivo=None,analizado=None):
         # JPEG solo en memoria. Estado producido por la misma sesión.
         if not isinstance(jpeg,bytes) or not 4<=len(jpeg)<=2_000_000 or not jpeg.startswith(b"\xff\xd8"):
             return
         recibido=time.monotonic() if recibido is None else recibido
         if not 0<=time.monotonic()-recibido<=3:return
+        def valido(img):
+            return img if isinstance(img,bytes) and 4<=len(img)<=2_000_000 and img.startswith(b"\xff\xd8") else None
+        vivo=valido(vivo);analizado=valido(analizado)
         data=dict(estado)
+        data["vista_vivo"]=vivo is not None;data["vista_analizada"]=analizado is not None
         data["actualizado_utc"]=datetime.now(timezone.utc).isoformat()
-        with self.lock:self.imagen=jpeg;self.estado=data;self.recibido=recibido
+        with self.lock:self.imagen=jpeg;self.vivo=vivo;self.analizado=analizado;self.estado=data;self.recibido=recibido
 
     def _handler(self):
         dueño=self
@@ -93,11 +97,21 @@ class VisorMovil:
                 auth=self.headers.get("Authorization","")
                 if not hmac.compare_digest(auth.encode("utf8"),("Bearer "+dueño.token).encode("ascii")):
                     self._send(401,b'{"error":"no autorizado"}',"application/json");return
-                if self.path not in ("/v1/estado","/v1/imagen"):
+                if self.path not in ("/v1/estado","/v1/imagen","/v1/vivo","/v1/analizado"):
                     self._send(404,b'{"error":"no encontrado"}',"application/json");return
                 with dueño.lock:
                     age=time.monotonic()-dueño.recibido
-                    img=dueño.imagen;data=dict(dueño.estado)
+                    data=dict(dueño.estado)
+                    vivo_ok=dueño.vivo is not None and age+float(data.get("edad_vivo") or 0)<=3
+                    anal_ok=dueño.analizado is not None and age+float(data.get("edad_analisis") or 0)<=3
+                    data["vista_vivo"]=vivo_ok;data["vista_analizada"]=anal_ok
+                    if vivo_ok:data["edad_vivo"]=round(age+float(data.get("edad_vivo") or 0),2)
+                    else:
+                        if dueño.vivo is not None or "edad_vivo" in data:data["video"]=False
+                    if anal_ok:data["edad_analisis"]=round(age+float(data.get("edad_analisis") or 0),2)
+                    else:data["edad_analisis"]=None
+                    img={"/v1/vivo":dueño.vivo if vivo_ok else None,
+                         "/v1/analizado":dueño.analizado if anal_ok else None}.get(self.path,dueño.imagen)
                 if img is None or age>3:
                     self._send(503,b'{"error":"sin datos recientes"}',"application/json");return
                 if self.path=="/v1/estado":

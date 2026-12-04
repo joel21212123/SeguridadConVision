@@ -16,8 +16,10 @@ DATOS=ROOT/"fase8"/"datos"
 sys.path.insert(0,str(ROOT))
 from fase8.evaluar_clip_experimental import check_hash,R3D_V1_HASH
 from fase8.monitor_camaras import resolver_fuente
-from fase8.visor import Visor, dimensiones
-from fase8.rendimiento import perfil, ofrecer_reciente, modo_imagen, etapa_siguiente, ventana_reciente
+from fase8.visor import Visor
+from fase8.tablero import Tablero, ControlVista
+from fase8.alertas_ui import CentroAlertas
+from fase8.rendimiento import perfil, ofrecer_reciente, etapa_siguiente, ventana_reciente
 from fase8.zona_por_id import CrucePorID, zona_desde_texto
 from fase8.sesion_camara import Sesion, instante_recepcion, MAX_FOTO
 from uuid import UUID
@@ -261,7 +263,8 @@ def main():
             if cap.isOpened():
                 cap.set(cv2.CAP_PROP_FRAME_WIDTH,640);cap.set(cv2.CAP_PROP_FRAME_HEIGHT,480)
             return cap
-    source=FuenteSCV(origen);visor=Visor(cv2,"SCV - candidatos experimentales")
+    source=FuenteSCV(origen);visor=Visor(cv2,"Seguridad con Vision - Centro de monitoreo",1280,720)
+    control=ControlVista();tablero=Tablero(control);visor.configurar_click(control.click)
     movil=None
     if a.movil_host:
         try:
@@ -548,7 +551,7 @@ def main():
         athread=threading.Thread(target=audio_worker,daemon=True);athread.start();threads.append(athread)
     source.iniciar()
 
-    print("F: pantalla completa | Q/Esc: salir | pruebas académicas; nunca despacha alertas",flush=True)
+    print("A: análisis | V: directo | B: comparar | H: historial | F: pantalla completa | Q: salir",flush=True)
     samples=deque(maxlen=80);last_seq=-1;last_time=-1.;last_submission=0.;last_rec=0
     start=time.monotonic();frames_seen=0;ended_file=False;last_obj=0.;last_objseq=-1;last_file_frame=None;final_submitted=False
     last_weapon=0.;last_weapon_seq=-1;ultimo_riesgo={};riesgo_epoch=-1
@@ -558,6 +561,11 @@ def main():
     episodios={k:SeguimientoEpisodio(k,max_gap=gap_temporal,max_edad=15.) for k in ("agresion","caidas") if k in a.etapas}
     if arma_vivo:episodios["armas"]=SeguimientoEpisodio("armas",max_gap=8.,max_edad=5.)
     if acceso:episodios["acceso"]=SeguimientoEpisodio("acceso",min_positivos=3,max_gap=8.,max_edad=3.)
+    alertas=CentroAlertas();cruces_vistos=0;video_previo=None
+    def registrar_aviso(item):
+        if item:
+            print("AVISO LOCAL:",item["titulo"],"|",item["detalle"],flush=True)
+            guardar_resultado({"notificacion":item},revision_humana=True)
     def emitir_episodios(rows):
         for fila in rows:
             data=fechas_episodio(fila,reloj_mono,reloj_utc)
@@ -565,19 +573,26 @@ def main():
                   fila["duracion_entre_indicios_s"],"s | inicio",data["primer_indicio_fin_utc"],
                   "| ultimo",data["ultimo_indicio_fin_utc"],"| cierre",data["fin_decision_utc"],flush=True)
             guardar_resultado({"episodio":data},revision_humana=True)
+            registrar_aviso(alertas.episodio(data,time.monotonic()))
     movil_tasks=Queue(maxsize=1);ultimo_movil=0.
     def publicar_movil():
         while not stop.is_set():
-            try:frame_movil,datos,t_movil=movil_tasks.get(timeout=.2)
+            try:frame_movil,vivo_movil,analisis_movil,datos,t_movil=movil_tasks.get(timeout=.2)
             except Empty:continue
             try:
                 mini=cv2.resize(frame_movil,(960,540),interpolation=cv2.INTER_AREA)
                 ok,buf=cv2.imencode(".jpg",mini,[cv2.IMWRITE_JPEG_QUALITY,72])
-                if ok:movil.publicar(buf.tobytes(),datos,t_movil)
+                def jpeg(frame):
+                    if frame is None:return None
+                    h,w=frame.shape[:2];escala=min(1.,960/max(h,w))
+                    if escala<1:frame=cv2.resize(frame,(max(1,round(w*escala)),max(1,round(h*escala))),interpolation=cv2.INTER_AREA)
+                    valido,b=cv2.imencode(".jpg",frame,[cv2.IMWRITE_JPEG_QUALITY,76])
+                    return b.tobytes() if valido else None
+                if ok:movil.publicar(buf.tobytes(),datos,t_movil,vivo=jpeg(vivo_movil),analizado=jpeg(analisis_movil))
             except Exception:pass
     if movil:
         mthread=threading.Thread(target=publicar_movil,daemon=True);mthread.start();threads.append(mthread)
-    dibujados=deque(maxlen=30);last_preview_seq=-1;canvas=np.empty((720,1280,3),np.uint8)
+    dibujados=deque(maxlen=30);last_preview_seq=-1;vista_previa=None;clave_previa=None
     try:
         while time.monotonic()-start<a.duracion:
             frame,seq,received,state=source.vista();now=time.monotonic();tick=now
@@ -612,11 +627,8 @@ def main():
                         ofrecer_reciente(obj_tasks,(epoch,seq,received,fecha,frame))
                         last_obj=now;last_objseq=seq
                     except (ValueError,Full):pass
-                view=frame
                 if seq!=last_preview_seq:
                     dibujados.append(now);last_preview_seq=seq
-            else:
-                view=np.zeros((480,640,3),np.uint8)
             if temporales and ended_file and not final_submitted and len(samples)>=16:
                 span=samples[-1][1]-samples[0][1]
                 if span>=1:
@@ -627,6 +639,7 @@ def main():
             with lock:
                 current=dict(status);current["resultados"]=dict(status["resultados"])
                 objects=dict(obj_status);mic=dict(audio_status);general=dict(general_status);arma_estado=estado_arma
+            alertas.cambiar_fuente(epoch)
             # Solo consumir cada ventana de inferencia una vez; no confundir los fotogramas del visor con evidencia.
             if not a.archivo:
                 for k,ep_track in episodios.items():
@@ -639,55 +652,37 @@ def main():
                         item=r["item"];positivo=item.get("indicio") if not item.get("error") else None
                         emitir_episodios(ep_track.observar(epoch,r.get("inicio",r["final"]),r["final"],positivo,now))
             contexto_actual=objects.get("contexto") if good and objects["epoch"]==epoch and 0<=now-objects["final"]<=3 else None
-            modo=modo_imagen(epoch,seq,objects,now) if good else "vivo"
-            if modo=="exacto":view=objects["imagen"]
-            # Un panel de estado integra cámara, seguimiento y candidatos temporales.
-            canvas[:]=[31,25,20]
-            cv2.putText(canvas,"SEGURIDAD CON VISION | FASE 8 - PRUEBA", (24,35),cv2.FONT_HERSHEY_SIMPLEX,.82,(245,245,245),2)
-            cv2.putText(canvas,"F pantalla completa | Q/Esc salir | Indicadores sujetos a revision", (24,62),cv2.FONT_HERSHEY_SIMPLEX,.48,(180,190,195),1)
-            h,w=view.shape[:2];vw,vh,dx,dy=dimensiones(w,h,846,614)
-            cv2.rectangle(canvas,(18,82),(882,712),(55,49,42),-1)
-            canvas[90+dy:90+dy+vh,27+dx:27+dx+vw]=cv2.resize(view,(vw,vh))
-            if good and acceso:
-                x1,y1,x2,y2=acceso
-                cv2.rectangle(canvas,(27+dx+round(x1*vw),90+dy+round(y1*vh)),
-                              (27+dx+round(x2*vw),90+dy+round(y2*vh)),(255,190,60),2)
+            fps_video=0.;fps_reciente=0.;texto=""
+            vivo_view=None;analizado_view=None;edad_analisis=None
             if good:
                 while dibujados and now-dibujados[0]>3:dibujados.popleft()
                 fps_video=(len(dibujados)-1)/max(.001,dibujados[-1]-dibujados[0]) if len(dibujados)>1 else 0.
                 fps_reciente=objects["fps"] if objects["epoch"]==epoch and now-objects["final"]<=3 else 0.
-                cv2.putText(canvas,f"{'CLIP' if a.archivo else 'VIVO'} {fps_video:.1f} FPS | IA {fps_reciente:.1f} FPS | {cfg.nombre}",
-                            (35,108),cv2.FONT_HERSHEY_SIMPLEX,.55,(70,245,145),2)
+                clave=(epoch,seq)
+                if clave!=clave_previa:
+                    h,w=frame.shape[:2];scale=min(1.,960/max(h,w))
+                    vista_previa=cv2.resize(frame,(max(1,round(w*scale)),max(1,round(h*scale))),interpolation=cv2.INTER_AREA) if scale<1 else frame.copy()
+                    if acceso:
+                        h,w=vista_previa.shape[:2];x1,y1,x2,y2=acceso
+                        cv2.rectangle(vista_previa,(round(x1*w),round(y1*h)),(round(x2*w),round(y2*h)),(255,190,60),2)
+                    clave_previa=clave
+                vivo_view=vista_previa
+                if objects["epoch"]==epoch and objects["imagen"] is not None and 0<=now-objects["final"]<=3:
+                    analizado_view=objects["imagen"];edad_analisis=max(0,now-objects["final"])
                 if contexto_actual:
                     ctx=contexto_actual
                     if ctx["interaccion_posterior_cruce"]:
-                        texto="Interaccion posterior a cruce - REVISAR (no identifica roles)"
+                        texto="Interacción posterior al cruce · revisar; no identifica roles"
                     elif ctx["persona_se_detiene_cerca_de_otra"] and any(
                         e.actual or (e.ultimo_cierre and now-e.ultimo_cierre["fin_decision"]<=30)
                         for k,e in episodios.items() if k in ("agresion","armas")):
-                        texto="Personas se detienen cerca tras indicio - REVISAR"
+                        texto="Personas se detienen cerca tras indicio · revisar"
                     else:
-                        texto=f"En movimiento: {ctx['personas_mov']} personas / {ctx['vehiculos_mov']} vehiculos"
-                    cv2.rectangle(canvas,(31,116),(873,140),(47,39,31),-1)
-                    cv2.putText(canvas,texto,(35,132),cv2.FONT_HERSHEY_SIMPLEX,.43,(240,240,240),1)
-                if modo=="miniatura":
-                    # Cajas solo sobre su propio fotograma, nunca sobre otro instante.
-                    img=objects["imagen"];ih,iw=img.shape[:2]
-                    tw,th,_,_=dimensiones(iw,ih,268,174)
-                    x,y=35,690-th
-                    cv2.rectangle(canvas,(x-4,y-26),(x+tw+4,y+th+4),(35,31,24),-1)
-                    canvas[y:y+th,x:x+tw]=cv2.resize(img,(tw,th),interpolation=cv2.INTER_AREA)
-                    cv2.putText(canvas,f"Analizado hace {max(0,now-objects['final']):.1f}s",
-                                (x,y-8),cv2.FONT_HERSHEY_SIMPLEX,.46,(235,235,235),1)
-            if not good:
-                cv2.putText(canvas,"SIN VIDEO RECIENTE",(45,135),cv2.FONT_HERSHEY_SIMPLEX,.85,(0,180,255),2)
-            
+                        texto=f"Tránsito observado: {ctx['personas_mov']} personas / {ctx['vehiculos_mov']} vehículos en movimiento"
+            cards=[]
             def card(y,title,line,detail,color):
-                cv2.rectangle(canvas,(900,y),(1263,y+79),(47,39,31),-1)
-                cv2.rectangle(canvas,(900,y),(906,y+79),color,-1)
-                cv2.putText(canvas,title,(916,y+20),cv2.FONT_HERSHEY_SIMPLEX,.52,(226,226,226),1)
-                cv2.putText(canvas,line[:39],(916,y+47),cv2.FONT_HERSHEY_SIMPLEX,.56,color,1)
-                cv2.putText(canvas,detail[:51],(916,y+67),cv2.FONT_HERSHEY_SIMPLEX,.37,(181,185,188),1)
+                nivel={(70,85,245):"alto",(0,185,255):"aviso",(80,210,140):"ok"}.get(color,"neutro")
+                cards.append({"titulo":title,"estado":line,"detalle":detail,"nivel":nivel})
             okcolor=(80,210,140);warn=(0,185,255);neutral=(162,169,177);red=(70,85,245)
             if contexto_actual:
                 ctx=contexto_actual
@@ -761,25 +756,41 @@ def main():
                 ultimo_riesgo[tipo]=now
                 print("REVISION HUMANA:",riesgo["linea"],"|",riesgo["detalle"],flush=True)
                 guardar_resultado({"riesgo_armado":riesgo},revision_humana=True)
+            if not a.archivo:
+                if video_previo is not None and video_previo!=good:
+                    registrar_aviso(alertas.nueva("Señal de cámara restablecida" if good else "Señal de cámara perdida",
+                        "Video disponible nuevamente." if good else "No se confirma el final de los episodios sin cobertura.","info" if good else "aviso",now,tipo="conexion"))
+                video_previo=good
+                if reciente and objects["cruces"]>cruces_vistos:
+                    registrar_aviso(alertas.nueva("Cruce de zona observado",f"{objects['cruces']-cruces_vistos} nuevo(s) cruce(s). No confirma intrusión delictiva.","aviso",now,tipo="zona"))
+                cruces_vistos=max(cruces_vistos,objects["cruces"])
+                registrar_aviso(alertas.condicion("riesgo",riesgo["tipo"],riesgo["linea"],riesgo["detalle"]+" · revisión humana",riesgo["nivel"],now))
+                registrar_aviso(alertas.condicion("disparo","sesa" if s_sound and mic["score"]>=.6 else None,
+                    "Posible sonido de disparo",f"SESA {mic['score']:.2f}; fuente {audio_mode}. No confirma disparo." if s_sound else "",
+                    "alto",now))
+                registrar_aviso(alertas.condicion("audio",prioridad["etiqueta"] if prioridad else None,
+                    f"Sonido para revisar: {prioridad['etiqueta']}" if prioridad else "",
+                    f"YAMNet {prioridad['score']:.2f}; candidato acústico no calibrado." if prioridad else "","aviso",now))
+                registrar_aviso(alertas.condicion("contexto","cruce" if contexto_actual and contexto_actual["interaccion_posterior_cruce"] else None,
+                    "Interacción posterior al cruce","Cercanía y detención observadas; no identifica personas ni roles.","aviso",now))
             c=current["resultados"].get("contexto")
             if good and c and c["epoch"]==epoch and 0<=now-c["final"]<=15 and c["item"].get("indicio"):
-                label=c["item"]["clase"].replace("_"," ")
-                cv2.putText(canvas,f"Contexto EXP: {label[:35]} {c['item']['score']:.2f}",(35,154),
-                            cv2.FONT_HERSHEY_SIMPLEX,.46,(0,185,255),1)
-            cv2.putText(canvas,"EXP | No confirma delitos ni envia emergencias.",(912,701),
-                        cv2.FONT_HERSHEY_SIMPLEX,.36,(230,230,230),1)
+                texto=(texto+" · " if texto else "")+f"Contexto EXP: {c['item']['clase'].replace('_',' ')} {c['item']['score']:.2f}"
+            tarjetas={k:{"estado":e.vista(now)[0],"detalle":e.vista(now)[1],"nivel":e.vista(now)[2]} for k,e in episodios.items()}
+            ultimos=[fechas_episodio(e.ultimo_cierre,reloj_mono,reloj_utc) for e in episodios.values() if e.ultimo_cierre]
+            datos={"video":bool(good),"archivo":bool(a.archivo),"perfil":cfg.nombre,"fps_video":round(fps_video,1),
+                   "fps_ia":round(fps_reciente,1),"contexto":contexto_actual,"contexto_texto":texto,
+                   "edad_analisis":edad_analisis,"edad_vivo":max(0,now-received) if good else None,"episodios":tarjetas,"ultimos":ultimos,"riesgo":riesgo,
+                   "audio":top["etiqueta"] if top else ("SESA" if s_sound else "sin audio reciente"),
+                   "cards":cards,"notificaciones":alertas.recientes(),
+                   "aviso":"Experimental: revisar; no confirma delitos ni emergencias"}
+            ui_now=time.monotonic()
+            canvas=tablero.render(datos,vivo_view,analizado_view,datos["notificaciones"],alertas.toast(ui_now),ui_now)
             if movil and now-ultimo_movil>=.5:
                 ultimo_movil=now
-                tarjetas={k:{"estado":e.vista(now)[0],"detalle":e.vista(now)[1],"nivel":e.vista(now)[2]}
-                         for k,e in episodios.items()}
-                ultimos=[fechas_episodio(e.ultimo_cierre,reloj_mono,reloj_utc) for e in episodios.values() if e.ultimo_cierre]
-                datos={"video":bool(good),"perfil":cfg.nombre,"fps_video":round(fps_video,1) if good else 0,
-                       "contexto":contexto_actual,"episodios":tarjetas,"ultimos":ultimos,"riesgo":riesgo,
-                       "audio":top["etiqueta"] if top else ("SESA" if s_sound else "sin audio reciente"),
-                       "aviso":"Experimental: revisar; no confirma delitos ni emergencias"}
-                ofrecer_reciente(movil_tasks,(canvas.copy(),datos,now))
+                ofrecer_reciente(movil_tasks,(canvas.copy(),vivo_view,analizado_view,datos,now))
             visor.mostrar(canvas)
-            if not visor.tecla():break
+            if not visor.tecla(control.tecla):break
             if state=="error":break
             # Al terminar el archivo, esperar un resultado que ya esté en cálculo.
             time.sleep(max(.001,1/cfg.fps_visor-(time.monotonic()-tick)))

@@ -10,7 +10,7 @@ Seguridad con Visión (SCV) es un prototipo de videovigilancia asistida por inte
 
 El aporte de ingeniería es una arquitectura modular que aprovecha cámaras existentes, combina información visual y acústica, distingue el estado de cobertura de la inferencia y conserva trazabilidad de los experimentos. No sustituye una alarma certificada, no identifica delincuentes ni diagnostica enfermedades. Los candidatos de riesgos complejos se mantienen experimentales.
 
-La rama principal reúne las ocho fases, informes originales y código de cada integrante. El backend obtuvo 7/7 comprobaciones funcionales con Supabase real. Las suites seleccionadas de integración suman 176/176 pruebas aprobadas de lógica y contrato (81 de Fase 8); esta cifra no mide precisión de IA. Los resultados de las cámaras y modelos integrados, la compilación Android y la evaluación contextual ampliada siguen pendientes de validación física.
+La rama principal reúne las ocho fases, informes originales y código de cada integrante. El backend obtuvo 7/7 comprobaciones funcionales con Supabase real. Las suites seleccionadas de integración suman 183/183 pruebas aprobadas de lógica y contrato (88 de Fase 8); esta cifra no mide precisión de IA. Los resultados de las cámaras y modelos integrados, la compilación Android y la evaluación contextual ampliada siguen pendientes de validación física.
 
 ## 1. Problema, objetivos y alcance
 
@@ -217,6 +217,10 @@ El servidor es local de solo lectura y está deshabilitado por defecto. No expon
 
 Fuente: [guía de visor móvil](movil/MONITOR_EN_VIVO.md), [código Flutter](movil/lib/monitor_remoto.dart).
 
+### Interfaz renovada
+
+El tablero PC permite ampliar el fotograma analizado, volver al directo, comparar las dos imágenes y consultar historial paginado. Cada aviso incluye título, hora, detalle y severidad experimental; se muestran avisos nuevos en cola, sin duplicar por fotograma. El móvil recibe las dos vistas separadamente, permite ampliarlas con zoom y presenta la bandeja de notificaciones mientras está abierto. La actualización conserva los pesos y umbrales. El rendimiento físico, la interacción HighGUI y el APK requieren pruebas en los dispositivos.
+
 ## 11. Pruebas, alcance y criterios de aceptación
 
 Las pruebas de software se conservan con sus resultados. Solo se totalizan grupos seleccionados sin sumarles la prueba 7/7 real ni los resultados históricos de clasificadores.
@@ -230,9 +234,10 @@ Las pruebas de software se conservan con sus resultados. Solo se totalizan grupo
 | Rendimiento | 12/12 |
 | Riesgo armado y audio | 21/21 |
 | Contexto, episodios y visor móvil | 15/15 |
-| Total seleccionado acumulado | 176/176 |
+| Interfaz moderna y avisos | 7/7 |
+| Total seleccionado acumulado | 183/183 |
 
-La suite actual de Fase 8 se volvió a ejecutar y pasó 81/81. Se incluyen reglas, colas, fotogramas únicos, límites de persistencia, cierres y pérdida de fuente, validación de manifiestos de entrenamiento y servidor HTTPS real en loopback. La prueba de FFmpeg reconstruyó 128000 bytes PCM de cuatro segundos mediante transporte HTTP local. No se ejecutó una nueva inferencia de ML ni se midieron FPS físicos en el entorno actual sin OpenCV/PyTorch/MediaPipe/cámara.
+La suite actual de Fase 8 se volvió a ejecutar y pasó 88/88. Se incluyen reglas, colas, fotogramas únicos, límites de persistencia, cierres y pérdida de fuente, validación de manifiestos de entrenamiento y servidor HTTPS real en loopback. La prueba de FFmpeg reconstruyó 128000 bytes PCM de cuatro segundos mediante transporte HTTP local. No se ejecutó una nueva inferencia de ML ni se midieron FPS físicos en el entorno actual sin OpenCV/PyTorch/MediaPipe/cámara.
 
 Para validar en campo deben ensayarse fuentes autorizadas, cambios de iluminación, tránsito normal, escenas seguras y controladas, interrupciones y oclusiones. Medir por categoría recall, precisión, alarmas falsas por hora, latencia extremo a extremo, cobertura, FPS efectivo, carga CPU/GPU y reconexión. Presentar las métricas con tamaño de muestra y partición. No actuar peleas, caídas peligrosas, disparos o delitos reales para probar el sistema.
 

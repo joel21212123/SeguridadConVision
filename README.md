@@ -6,7 +6,7 @@ Sistema de videovigilancia asistida por inteligencia artificial para viviendas y
 
 **Actualización: 3 de diciembre de 2026 (Perú).** La rama oficial `main` reúne el código, informes, pruebas y entregas de todas las fases. Ya no es necesario cambiar de rama para acceder a ellas. Se conservan las ramas e historiales originales de trabajo.
 
-> **Estado de la entrega:** integración técnica preparada para pruebas con cámaras reales; 176 pruebas seleccionadas aprobadas (128 de integración, 12 de rendimiento, 21 de riesgo/audio y 15 de contexto/móvil). El backend de Fase 6 ya fue validado de extremo a extremo (7/7) en Windows con Supabase real. La inferencia y el visor integrados aún deben comprobarse en el equipo con cámaras autorizadas. Los candidatos de IA son experimentales: sus indicios requieren revisión humana, no confirman delitos ni diagnósticos, ni activan emergencias automáticamente.
+> **Estado de la entrega:** integración técnica preparada para pruebas con cámaras reales; 183 pruebas seleccionadas aprobadas (128 de integración, 12 de rendimiento, 21 de riesgo/audio, 15 de contexto/móvil y 7 de interfaz). El backend de Fase 6 ya fue validado de extremo a extremo (7/7) en Windows con Supabase real. La inferencia y el visor integrados aún deben comprobarse en el equipo con cámaras autorizadas. Los candidatos de IA son experimentales: sus indicios requieren revisión humana, no confirman delitos ni diagnósticos, ni activan emergencias automáticamente.
 
 - [Informe técnico consolidado (fases 1–8)](INFORME_TECNICO_CONSOLIDADO.md)
 - [Arranque rápido en Windows (Fase 8)](#arranque-rápido-en-windows-fase-8)
@@ -232,6 +232,33 @@ En el teléfono, elegir **Ver cámara en vivo** e introducir IP, puerto, código
 
 [Preparación, compilación APK e instrucciones de emparejamiento](movil/MONITOR_EN_VIVO.md). HTTPS local y autenticación están probados en loopback. Flutter no está instalado en este entorno; el APK y la prueba física Android–Windows están pendientes.
 
+### Interfaz moderna y notificaciones
+
+El tablero de escritorio utiliza un diseño oscuro, tipografía legible y tarjetas con estados separados. Las cuatro vistas se cambian sin reiniciar la inferencia:
+
+| Control | Función |
+|---|---|
+| Directo / V | Video reciente con miniatura de análisis |
+| Clic en Ampliar o A | Fotograma analizado ampliado, con antigüedad |
+| Comparar / B | Directo y analizado lado a lado |
+| Historial / H | Bandeja paginada de notificaciones de la sesión |
+| Esc | Volver a directo desde una vista ampliada |
+| F / Q | Pantalla completa / salir |
+
+La vista de análisis se actualiza con el último resultado reciente y no presenta imágenes vencidas como directas. Los avisos locales muestran nombre del indicio, hora local, detalle, severidad experimental, persistencia y tiempo entre observaciones cuando corresponda. Se encolan sin repetir por cada fotograma; se conservan hasta 100 avisos en memoria y, con `--guardar-resultados`, se registran los avisos en JSONL. No son notificaciones push ni alertas externas. Un cese observado no confirma que la situación sea segura.
+
+La app Flutter añade las vistas Directo, Análisis y Comparar; ampliar abre una vista navegable con zoom y botón para volver. Mientras está abierta y conectada recibe avisos nuevos y el historial de sesión. Las vistas de PC y teléfono son independientes. El servidor HTTPS autenticado entrega las imágenes separadas y rechaza las vencidas.
+
+Actualizar el clon existente de main (cerrar antes el monitor) y verificar Pillow:
+
+~~~powershell
+git pull --ff-only
+$py = (Resolve-Path .\fase8\.venv-vision\Scripts\python.exe).Path
+& $py -c "import PIL; print(PIL.__version__)"
+~~~
+
+Si faltara Pillow, instalar `& $py -m pip install "Pillow>=10,<14"`. Ejecutar el mismo comando de cámara que ya se utilizaba. Recompilar Android para usar el nuevo cliente. Las pruebas de render se realizaron con fotogramas de prueba y las rutas HTTPS en loopback, no en cámara física ni APK.
+
 **Guía de operación:** [cámara remota, audio opcional, validación de clips y envío autorizado a Fase 6](fase8/GUIA_CAMARAS_REALES.md). El ZIP de cuatro pesos entrenados se comparte de forma privada con el equipo; no está incorporado en GitHub y no se necesitan datasets para probar la inferencia.
 
 ## Estado de las fases
@@ -245,7 +272,7 @@ En el teléfono, elegir **Ver cámara en vivo** e introducir IP, puerto, código
 | 05 — Riesgos complejos | **Entrega preliminar de Gabriel** | SQLite de eventos simulados y revisión; 25 pruebas propias y 17 originales seleccionadas. Los candidatos de Fase 7 siguen experimentales. Falta aceptación operativa. |
 | 06 — Backend y base de datos | **Cierre funcional verificado (7/7)** | FastAPI, Supabase Auth, seis tablas, veinte políticas RLS, Storage privado, roles y auditoría. Verificado desde Windows. |
 | 07 — Entrenamiento de IA | **Cierre académico** | Colab CPU/GPU, candidatos, métricas, evidencias y 32 gráficas. No habilitados para vigilancia real. |
-| 08 — Integración general | **Código reunido, 176 pruebas seleccionadas aprobadas (128 de integración, 12 de rendimiento, 21 de riesgo/audio y 15 de contexto/móvil)** | Visor integral, YOLO26, ByteTrack, zona, candidatos congelados y puente de revisión. Prueba física, rendimiento, app y validación operativa pendientes. |
+| 08 — Integración general | **Código reunido, 183 pruebas seleccionadas aprobadas (128 de integración, 12 de rendimiento, 21 de riesgo/audio, 15 de contexto/móvil y 7 de interfaz)** | Visor integral, YOLO26, ByteTrack, zona, candidatos congelados y puente de revisión. Prueba física, rendimiento, app y validación operativa pendientes. |
 | App móvil Flutter | Captura Android parcial en `movil/` | Existe una app que transmite al receptor Python. Ahora incluye un visor de solo lectura HTTPS local del monitor PC; compilación y prueba Android–Windows pendientes. El cliente completo con Auth de Fase 6 y notificaciones push siguen pendientes. `mobile/` es un marcador del plan anterior. |
 
 **Numeración:** la Fase 7 de los entregables actuales corresponde al entrenamiento. La etapa 07 del plan original del monitor correspondía a Flutter; se distinguen ambas actividades para no dar por terminada la app.
@@ -426,8 +453,8 @@ La evaluación final procesó 215 archivos en 238,04 s de GPU; el informe contie
 | Fase 6 (backend) | 58/58 |
 | Fase 7 (correlación) | 12/12 |
 | Fases 4–5 (Gabriel, simulaciones locales) | 25/25 |
-| Fase 8 (integración, rendimiento, riesgo/audio, contexto y móvil) | 81/81 |
-| **Total seleccionado** | **176/176** |
+| Fase 8 (integración, rendimiento, riesgo/audio, contexto y móvil) | 88/88 |
+| **Total seleccionado** | **183/183** |
 
 Los registros de pruebas se conservan en [fase8/](fase8/) junto al [informe de integración](fase8/INFORME_FASE8_INTEGRACION_GENERAL.md). No equivalen a una prueba física de cámaras ni a un 100 % de precisión. La comprobación histórica de la Fase 6 (7/7) es una prueba separada sobre Supabase real.
 

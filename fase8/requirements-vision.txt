@@ -1,2 +1,3 @@
 ultralytics==8.4.225
 lap==0.5.14
+Pillow>=10,<14

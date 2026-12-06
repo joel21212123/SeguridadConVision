@@ -27,6 +27,7 @@ from fase8.riesgo_armado import PersistenciaArma, evaluar_riesgo
 from fase8.audio_vivo import VentanaAudio, bloques_red, enviar_bloque, clasificar_remoto
 from fase8.episodios import SeguimientoEpisodio, fechas_episodio
 from fase8.contexto_escena import ContextoEscena, AccesoObservador, VEHICULOS
+from fase8.facial import configuracion_valida, estado_facial, recortar
 R3D_REL="resultados/20261202_060546_156405/candidato_r3d_head.pt"
 
 
@@ -165,7 +166,7 @@ def main():
     m=p.add_mutually_exclusive_group()
     m.add_argument("--sin-objetos",action="store_true",help="Candidatos temporales solamente")
     m.add_argument("--solo-objetos",action="store_true",help="Video fluido y YOLO26/IDs, sin candidatos temporales")
-    p.add_argument("--perfil",choices=["auto","ligero","equilibrado","potente"],default="auto")
+    p.add_argument("--perfil",choices=["auto","ligero","equilibrado","potente","rapido"],default="auto")
     p.add_argument("--imgsz",type=int,choices=[320,416,640],help="Resolución del detector general; no modifica los candidatos")
     p.add_argument("--fps-objetos",type=float)
     p.add_argument("--fps-visor",type=float)
@@ -184,7 +185,15 @@ def main():
     p.add_argument("--fps-armas",type=float,help="Límite de análisis de arma en vivo; 0.5 a 3 FPS")
     p.add_argument("--movil-host",help="IP privada de esta PC para habilitar visor móvil HTTPS; desactivado por defecto")
     p.add_argument("--movil-port",type=int,default=8766)
+    p.add_argument("--facial",action="store_true",help="Detección facial anónima local en cámara privada")
+    p.add_argument("--zona-facial",help="Zona privada normalizada; no usar cámaras públicas")
+    p.add_argument("--consentimiento-facial",action="store_true",help="Confirma cámara privada con consentimiento de todas las personas")
     a=p.parse_args()
+    try:
+        zona_facial=zona_desde_texto(a.zona_facial) if a.zona_facial else None
+        configuracion_valida(a.facial,zona_facial,a.consentimiento_facial,a.archivo)
+    except ValueError as exc:p.error(str(exc))
+    if a.facial and (a.movil_host or a.guardar_foto or a.camara or a.guardar_resultados):p.error("Sesión facial local aislada; desactiva visor móvil, evidencias y registro")
     if not 10<=a.duracion<=1800:p.error("Duración fuera de rango")
     if a.solo_objetos:a.etapas=[]
     a.etapas=list(dict.fromkeys(a.etapas))
@@ -239,7 +248,8 @@ def main():
     device="cuda" if a.device=="auto" and torch.cuda.is_available() else "cpu"
     cfg=perfil(a.perfil,device,a.imgsz,a.fps_objetos,a.fps_visor,a.intervalo_modelos,a.hilos)
     a.imgsz,a.fps_objetos=cfg.imgsz,cfg.fps_objetos
-    fps_armas=a.fps_armas or {"ligero":1.,"equilibrado":2.,"potente":3.}[cfg.nombre]
+    fps_armas=a.fps_armas or {"ligero":1.,"equilibrado":2.,"potente":3.,"rapido":2. if device=="cuda" else 1.}[cfg.nombre]
+    obj_max_edad=1.5 if cfg.nombre=="rapido" else 3.
     torch.set_num_threads(cfg.hilos)
     try:torch.set_num_interop_threads(1)
     except RuntimeError:pass
@@ -462,6 +472,22 @@ def main():
             estado_audio("ERROR AUDIO "+type(exc).__name__)
             print("AUDIO NO DISPONIBLE",type(exc).__name__,flush=True)
 
+    facial_tasks=Queue(maxsize=1);facial_status={}
+    def facial_worker():
+        try:
+            from fase8.facial import Detector
+            detector=Detector()
+            while not stop.is_set():
+                try:ep,recibido,frame=facial_tasks.get(timeout=.2)
+                except Empty:continue
+                if not ventana_reciente(epoch,ep,time.monotonic(),recibido,2.5):continue
+                n=detector.contar(recortar(frame,zona_facial))
+                if ventana_reciente(epoch,ep,time.monotonic(),recibido,2.5):
+                    with lock:facial_status.update(epoch=ep,recibido=recibido,rostros=n,error=False)
+        except Exception as exc:
+            with lock:facial_status.update(error=True)
+            print("DETECCION FACIAL NO DISPONIBLE:",type(exc).__name__,flush=True)
+
     def object_worker():
         try:
             from ultralytics import YOLO
@@ -477,14 +503,16 @@ def main():
                 try:ep,seq,received,fecha,frame=obj_tasks.get(timeout=.2)
                 except Empty:continue
                 try:
-                    if not a.archivo and not ventana_reciente(epoch,ep,time.monotonic(),received):continue
+                    if not a.archivo and not ventana_reciente(epoch,ep,time.monotonic(),received,obj_max_edad):continue
                     if ep!=previous_epoch:
                         tracker.reiniciar();detecciones.clear()
                         if gate:gate.reiniciar()
                         with lock:obj_status["cruce_final"]=0.
                         previous_epoch=ep
+                    t_inferencia=time.monotonic()
                     r=model.predict(frame.copy(),imgsz=a.imgsz,conf=.30,device=device,verbose=False)[0]
-                    if not a.archivo and not ventana_reciente(epoch,ep,time.monotonic(),received):
+                    ms_inferencia=(time.monotonic()-t_inferencia)*1000
+                    if not a.archivo and not ventana_reciente(epoch,ep,time.monotonic(),received,obj_max_edad):
                         tracker.reiniciar()
                         if gate:gate.reiniciar()
                         continue
@@ -515,7 +543,7 @@ def main():
                             x,y,x2,y2=rect
                             cv2.rectangle(annotated,(round(x*aw),round(y*ah)),(round(x2*aw),round(y2*ah)),color,2)
                     # Nunca guardar si la fuente cambió durante la inferencia.
-                    if hits and ventana_reciente(epoch,ep,time.monotonic(),received) and not stop.is_set():
+                    if hits and ventana_reciente(epoch,ep,time.monotonic(),received,obj_max_edad) and not stop.is_set():
                         foto=None
                         if session and a.guardar_foto:
                             ok,buf=cv2.imencode(".jpg",frame,[cv2.IMWRITE_JPEG_QUALITY,80])
@@ -527,8 +555,8 @@ def main():
                     fps_ia=(len(detecciones)-1)/max(.001,detecciones[-1]-detecciones[0]) if len(detecciones)>1 else 0.
                     with lock:
                         obj_status.update(estado="deteccion activa",imagen=annotated,epoch=ep,seq=seq,final=received,
-                                          total=len(r.boxes),ids=len(tracks),fps=fps_ia,contexto=contexto_actual,acceso=acceso_actual)
-                        if hits and ventana_reciente(epoch,ep,time.monotonic(),received) and not stop.is_set():
+                                          total=len(r.boxes),ids=len(tracks),fps=fps_ia,contexto=contexto_actual,acceso=acceso_actual,inferencia_ms=ms_inferencia,latencia_s=time.monotonic()-received)
+                        if hits and ventana_reciente(epoch,ep,time.monotonic(),received,obj_max_edad) and not stop.is_set():
                             obj_status["cruces"]+=len(hits);obj_status["cruce_final"]=received
                 except Exception as exc:
                     with lock:obj_status.update(estado="ERROR DETECCION "+type(exc).__name__,imagen=None,final=0.)
@@ -539,6 +567,8 @@ def main():
             with lock:obj_status.update(estado="ERROR YOLO/SEGUIMIENTO "+type(exc).__name__,imagen=None)
             print("ERROR OBJETOS",type(exc).__name__,flush=True)
     threads=[]
+    if a.facial:
+        fthread=threading.Thread(target=facial_worker,daemon=True);fthread.start();threads.append(fthread)
     if temporales:
         th=threading.Thread(target=worker,daemon=True);th.start();threads.append(th)
     if not a.sin_objetos:
@@ -561,6 +591,7 @@ def main():
     episodios={k:SeguimientoEpisodio(k,max_gap=gap_temporal,max_edad=15.) for k in ("agresion","caidas") if k in a.etapas}
     if arma_vivo:episodios["armas"]=SeguimientoEpisodio("armas",max_gap=8.,max_edad=5.)
     if acceso:episodios["acceso"]=SeguimientoEpisodio("acceso",min_positivos=3,max_gap=8.,max_edad=3.)
+    last_facial=0.;last_face_seq=-1
     alertas=CentroAlertas();cruces_vistos=0;video_previo=None
     def registrar_aviso(item):
         if item:
@@ -606,6 +637,8 @@ def main():
                     samples.clear();dibujados.clear();epoch+=1;last_preview_seq=-1
                 last_rec=source.reconexiones
             if good:
+                if a.facial and seq!=last_face_seq and now-last_facial>=1.:
+                    ofrecer_reciente(facial_tasks,(epoch,received,frame));last_face_seq=seq;last_facial=now
                 if temporales and seq!=last_seq and received-last_time>=.065:
                     if samples and received-samples[-1][1]>1.5:
                         samples.clear();epoch+=1
@@ -638,7 +671,7 @@ def main():
                         except Full:pass
             with lock:
                 current=dict(status);current["resultados"]=dict(status["resultados"])
-                objects=dict(obj_status);mic=dict(audio_status);general=dict(general_status);arma_estado=estado_arma
+                objects=dict(obj_status);mic=dict(audio_status);general=dict(general_status);arma_estado=estado_arma;facial_actual=dict(facial_status)
             alertas.cambiar_fuente(epoch)
             # Solo consumir cada ventana de inferencia una vez; no confundir los fotogramas del visor con evidencia.
             if not a.archivo:
@@ -651,13 +684,13 @@ def main():
                     if r and r["epoch"]==epoch:
                         item=r["item"];positivo=item.get("indicio") if not item.get("error") else None
                         emitir_episodios(ep_track.observar(epoch,r.get("inicio",r["final"]),r["final"],positivo,now))
-            contexto_actual=objects.get("contexto") if good and objects["epoch"]==epoch and 0<=now-objects["final"]<=3 else None
+            contexto_actual=objects.get("contexto") if good and objects["epoch"]==epoch and 0<=now-objects["final"]<=obj_max_edad else None
             fps_video=0.;fps_reciente=0.;texto=""
             vivo_view=None;analizado_view=None;edad_analisis=None
             if good:
                 while dibujados and now-dibujados[0]>3:dibujados.popleft()
                 fps_video=(len(dibujados)-1)/max(.001,dibujados[-1]-dibujados[0]) if len(dibujados)>1 else 0.
-                fps_reciente=objects["fps"] if objects["epoch"]==epoch and now-objects["final"]<=3 else 0.
+                fps_reciente=objects["fps"] if objects["epoch"]==epoch and now-objects["final"]<=obj_max_edad else 0.
                 clave=(epoch,seq)
                 if clave!=clave_previa:
                     h,w=frame.shape[:2];scale=min(1.,960/max(h,w))
@@ -667,7 +700,7 @@ def main():
                         cv2.rectangle(vista_previa,(round(x1*w),round(y1*h)),(round(x2*w),round(y2*h)),(255,190,60),2)
                     clave_previa=clave
                 vivo_view=vista_previa
-                if objects["epoch"]==epoch and objects["imagen"] is not None and 0<=now-objects["final"]<=3:
+                if objects["epoch"]==epoch and objects["imagen"] is not None and 0<=now-objects["final"]<=obj_max_edad:
                     analizado_view=objects["imagen"];edad_analisis=max(0,now-objects["final"])
                 if contexto_actual:
                     ctx=contexto_actual
@@ -783,6 +816,8 @@ def main():
                    "edad_analisis":edad_analisis,"edad_vivo":max(0,now-received) if good else None,"episodios":tarjetas,"ultimos":ultimos,"riesgo":riesgo,
                    "audio":top["etiqueta"] if top else ("SESA" if s_sound else "sin audio reciente"),
                    "cards":cards,"notificaciones":alertas.recientes(),
+                   "facial":estado_facial(a.facial,facial_actual,epoch,now,good),
+                   "rendimiento":{"inferencia_ms":round(objects["inferencia_ms"],1),"latencia_s":round(objects["latencia_s"],3)} if edad_analisis is not None and "inferencia_ms" in objects else None,
                    "aviso":"Experimental: revisar; no confirma delitos ni emergencias"}
             ui_now=time.monotonic()
             canvas=tablero.render(datos,vivo_view,analizado_view,datos["notificaciones"],alertas.toast(ui_now),ui_now)

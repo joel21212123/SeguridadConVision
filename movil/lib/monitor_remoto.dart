@@ -271,6 +271,7 @@ class _MonitorRemotoState extends State<MonitorRemoto>
     final cards = _datos['cards'];
     final avisos = _datos['notificaciones'];
     final edad = _datos['edad_analisis'];
+    final rendimiento = _datos['rendimiento'];
     final edadEtiqueta = edad is num ? 'Analizado hace ${edad.toStringAsFixed(1)} s' : 'Análisis sin cobertura';
     if (_ampliado) {
       final bytes = _vistaAmpliada == 'analizado' && _modo == 'comparar' ? _imagen2 : _imagen;
@@ -297,6 +298,8 @@ class _MonitorRemotoState extends State<MonitorRemoto>
             const SizedBox(width: 10), Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Text(_estado, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.bold)),
               Text('Video ${_datos['fps_video'] ?? 0} FPS  ·  IA ${_datos['fps_ia'] ?? 0} FPS', style: const TextStyle(color: Colors.white60)),
+              if (rendimiento is Map && rendimiento['inferencia_ms'] is num && rendimiento['latencia_s'] is num)
+                Text('IA ${(rendimiento['inferencia_ms'] as num).toStringAsFixed(0)} ms · recepción→resultado ${(rendimiento['latencia_s'] as num).toStringAsFixed(2)} s', style: const TextStyle(color: Colors.white60)),
             ])),
             const Icon(Icons.shield_outlined, color: Color(0xFF62D7C7)),
           ])),

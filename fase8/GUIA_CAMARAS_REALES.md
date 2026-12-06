@@ -283,3 +283,7 @@ Añadir `--fotografias` a la prevalidación y envío exclusivamente si las imág
 - La app móvil original, notificaciones y despliegue integral siguen pendientes. Una cámara por proceso; probar rendimiento antes de usar varias.
 
 [Informe técnico y pruebas de esta integración](INFORME_FASE8_INTEGRACION_GENERAL.md).
+
+## Ampliación del 5 de diciembre de 2026
+
+[Detección rápida y verificación facial voluntaria](FACIAL_Y_RENDIMIENTO.md): perfil rápido, medidores de inferencia y latencia de recepción; módulo facial local privado y opcional. No usar reconocimiento en cámaras de calle.

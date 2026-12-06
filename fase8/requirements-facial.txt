@@ -1,0 +1,2 @@
+# Usar junto al entorno de visión ya instalado; no instalar opencv-headless.
+cryptography>=45,<51

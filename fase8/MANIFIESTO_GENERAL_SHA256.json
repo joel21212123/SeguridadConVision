@@ -3,8 +3,13 @@
   "archivos": [
     {
       "ruta": "INFORME_TECNICO_CONSOLIDADO.md",
-      "sha256": "c9ccb1ac2aa2a2fcea789b334f095a7442e4e94c7d0a1a80c9502b99a908a25d",
-      "bytes": 26441
+      "sha256": "2ea8469232d2d5330c1f0ee04690599d9f4e0c958a55b86a944cefac8048e4e6",
+      "bytes": 229510
+    },
+    {
+      "ruta": "README.md",
+      "sha256": "927bafa2a5a350d5e80c04847d90f8943c40397758b5518b81c2610f9baa649b",
+      "bytes": 41932
     },
     {
       "ruta": "backend/etapa_02_deteccion.py",
@@ -37,14 +42,19 @@
       "bytes": 59
     },
     {
+      "ruta": "fase8/FACIAL_Y_RENDIMIENTO.md",
+      "sha256": "75549200322388c9049c55f5e5c46619d1ac4ec8fbba231d15ef576d4c2b1f3b",
+      "bytes": 9295
+    },
+    {
       "ruta": "fase8/GUIA_CAMARAS_REALES.md",
-      "sha256": "3f330a4e3654ace31892b26e14639207b4402f01337d961d31a70b63088b02cd",
-      "bytes": 24421
+      "sha256": "c6faa6523f8c42446d0a37755c1f9ef3426c07d7f82db5f37d6622741102f40f",
+      "bytes": 24698
     },
     {
       "ruta": "fase8/INFORME_FASE8_INTEGRACION_GENERAL.md",
-      "sha256": "9126a6fea77d17f62183f3dfde773977ade1cf05175d808b74e17000cf38ec36",
-      "bytes": 10886
+      "sha256": "9f762cb79cbed13f30bf719ccede939665ecd8a3adda8cda4d1427f8b7179950",
+      "bytes": 11524
     },
     {
       "ruta": "fase8/alertas_ui.py",
@@ -77,14 +87,19 @@
       "bytes": 9036
     },
     {
+      "ruta": "fase8/facial.py",
+      "sha256": "e0fb70dd70bfe84d842373fd484fb1732b0caf53777c817604fdddefa40ab0c4",
+      "bytes": 12667
+    },
+    {
       "ruta": "fase8/monitor_camaras.py",
       "sha256": "4725d91f628c8b1eb82a9ca3a870ced36ec2cc84b1d068193db550c8ad38146c",
       "bytes": 10938
     },
     {
       "ruta": "fase8/monitor_experimental.py",
-      "sha256": "5e454805e97c7824371422776246b3032ba9e08e85e59bb07777e15641c9c971",
-      "bytes": 53714
+      "sha256": "fb8f88cabcb863a885d4cb79587125e93e926302047ac9f45ad76672d995bbe2",
+      "bytes": 56368
     },
     {
       "ruta": "fase8/monitor_integral.py",
@@ -105,6 +120,11 @@
       "ruta": "fase8/pruebas_correlacion_general.txt",
       "sha256": "751a1b4092c1a85f4423d8529a614a89e2cdaf2ce8f5ccb22d521f08b7d1d3f1",
       "bytes": 1131
+    },
+    {
+      "ruta": "fase8/pruebas_facial_rapido.txt",
+      "sha256": "9908c8abb1e12203e57301b7e47042fb462cd57a7d903a895bd4af6c743e49bb",
+      "bytes": 11954
     },
     {
       "ruta": "fase8/pruebas_gabriel_general.txt",
@@ -138,13 +158,18 @@
     },
     {
       "ruta": "fase8/rendimiento.py",
-      "sha256": "5b271ec548d35d4635ebc99b36fbf98b72831e27daec31fb0eb30bb15d227371",
-      "bytes": 2212
+      "sha256": "fff28f83a76ed3c62297ab103ca922ea656405b3268d30872788beba634cef42",
+      "bytes": 2318
     },
     {
       "ruta": "fase8/requirements-experimental.txt",
       "sha256": "6b01d955364cd7abfc164a0cf100ca7c95cd82c07b6d5086eb7267aa6c5c80a9",
       "bytes": 72
+    },
+    {
+      "ruta": "fase8/requirements-facial.txt",
+      "sha256": "67a04a37b2f63239ac71ad980ab1842351fba11d70b907be2f827ba8d3bc2349",
+      "bytes": 99
     },
     {
       "ruta": "fase8/requirements-movil.txt",
@@ -178,8 +203,8 @@
     },
     {
       "ruta": "fase8/tablero.py",
-      "sha256": "d1a932cb4ce4e3ed53d32e411f0bf22b10b25bc69fb3b76bf83d8a88c5ce3f85",
-      "bytes": 11550
+      "sha256": "01cb954be1dd844b75e6841042dcd16f36fdf755a36e211c20aca239bdfcea83",
+      "bytes": 12042
     },
     {
       "ruta": "fase8/tests/test_camaras_reales.py",
@@ -190,6 +215,11 @@
       "ruta": "fase8/tests/test_contexto_movil.py",
       "sha256": "9bf638df0fb29982519055b58a039984440ef34675438908900da5e8d562f306",
       "bytes": 7407
+    },
+    {
+      "ruta": "fase8/tests/test_facial.py",
+      "sha256": "17d46a4404d85b1fc918d63f30248f45ffb8cb5a3051e887d0a33d687306b8c1",
+      "bytes": 3548
     },
     {
       "ruta": "fase8/tests/test_interfaz.py",
@@ -233,8 +263,8 @@
     },
     {
       "ruta": "movil/lib/monitor_remoto.dart",
-      "sha256": "a5c8242e96b19306ecc01be80313027052332ac1e20b8b1ed4cdda513529c1ee",
-      "bytes": 15767
+      "sha256": "30d777a083a37b022d2b71f455be053a5bbe2b418762826bca681257faa424e4",
+      "bytes": 16150
     },
     {
       "ruta": "movil/pubspec.yaml",

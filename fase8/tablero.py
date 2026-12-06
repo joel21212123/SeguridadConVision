@@ -113,6 +113,11 @@ class Tablero:
         self._rect(d,(1095,18,1260,51),"#183F39" if datos["video"] else "#49352A",radius=8)
         self._texto(d,(1105,27),"● "+("EN DIRECTO" if datos["video"] and not datos.get("archivo") else "CLIP" if datos["video"] else "SIN SEÑAL"),13,"#76E5BC" if datos["video"] else "#FFCB72",True,max_w=145)
         self._texto(d,(24,64),f"Video {datos.get('fps_video',0):.1f} FPS  ·  IA {datos.get('fps_ia',0):.1f} FPS  ·  Perfil {datos.get('perfil','')}",13,MUTED)
+        f=datos.get("facial") or {}
+        rend=datos.get("rendimiento") or {}
+        info=(f"Rostros (anónimo): {f['rostros']}" if f.get("rostros") is not None else "Facial: "+f.get("estado","desactivado")) if f.get("estado") not in (None,"desactivado") else ""
+        if rend.get("inferencia_ms") is not None:info+=("  ·  " if info else "")+f"IA {rend['inferencia_ms']:.0f} ms | recepción→resultado {rend['latencia_s']:.2f}s"
+        self._texto(d,(400,64),info,12,MUTED,max_w=465)
         self._texto(d,(890,64),"ESTADO DE DETECCIÓN",14,TXT,True)
         self._rect(d,(20,84,866,564),PANEL,LINE,13)
         # Los marcos de video se rellenan después, sin volver a dibujar el panel por cada cuadro.

@@ -4,11 +4,12 @@
 
 Sistema de videovigilancia asistida por inteligencia artificial para viviendas y lugares de trabajo. Reúne captura de cámaras locales y remotas autorizadas, detección de objetos con **YOLO26**, seguimiento, reglas de zona, candidatos entrenados de análisis de riesgos, revisión humana y almacenamiento seguro de evidencias.
 
-**Actualización: 3 de diciembre de 2026 (Perú).** La rama oficial `main` reúne el código, informes, pruebas y entregas de todas las fases. Ya no es necesario cambiar de rama para acceder a ellas. Se conservan las ramas e historiales originales de trabajo.
+**Actualización: 5 de diciembre de 2026 (Perú).** La rama oficial `main` reúne el código, informes, pruebas y entregas de todas las fases. Ya no es necesario cambiar de rama para acceder a ellas. Se conservan las ramas e historiales originales de trabajo.
 
-> **Estado de la entrega:** integración técnica preparada para pruebas con cámaras reales; 183 pruebas seleccionadas aprobadas (128 de integración, 12 de rendimiento, 21 de riesgo/audio, 15 de contexto/móvil y 7 de interfaz). El backend de Fase 6 ya fue validado de extremo a extremo (7/7) en Windows con Supabase real. La inferencia y el visor integrados aún deben comprobarse en el equipo con cámaras autorizadas. Los candidatos de IA son experimentales: sus indicios requieren revisión humana, no confirman delitos ni diagnósticos, ni activan emergencias automáticamente.
+> **Estado de la entrega:** integración técnica preparada para pruebas con cámaras reales; 195 pruebas seleccionadas acumuladas (100 de Fase 8 ejecutadas en esta actualización y 95 de suites previas). El backend de Fase 6 ya fue validado de extremo a extremo (7/7) en Windows con Supabase real. La inferencia y el visor integrados aún deben comprobarse en el equipo con cámaras autorizadas. Los candidatos de IA son experimentales: sus indicios requieren revisión humana, no confirman delitos ni diagnósticos, ni activan emergencias automáticamente.
 
 - [Informe técnico consolidado (fases 1–8)](INFORME_TECNICO_CONSOLIDADO.md)
+- [Detección rápida y verificación facial voluntaria](fase8/FACIAL_Y_RENDIMIENTO.md)
 - [Arranque rápido en Windows (Fase 8)](#arranque-rápido-en-windows-fase-8)
 - [Guía completa de cámaras reales, IA y API](fase8/GUIA_CAMARAS_REALES.md)
 - [Estado de las fases](#estado-de-las-fases)
@@ -123,6 +124,16 @@ Los candidatos de caída y agresión en vivo necesitan una ventana de unos seis 
 Luego activar objetos y armas si el equipo lo permite. La opción `--guardar-resultados` guarda scores locales, no imágenes. El visor actual no envía notificaciones push.
 
 
+
+### Ampliación: detección rápida y verificación facial voluntaria
+
+El nuevo perfil `rapido` usa YOLO26 con límite de 4 FPS en CPU (320 px) y 8 FPS en CUDA (416 px), con descarte a 1,5 s. El panel PC y el visor móvil muestran el tiempo real de inferencia y recepción a resultado. Los valores son objetivos, no mediciones de hardware.
+
+~~~powershell
+& $py .\fase8\monitor_integral.py --source 0 --solo-objetos --perfil rapido --duracion 180
+~~~
+
+El módulo facial es opcional: conteo anónimo en una cámara privada con consentimiento y verificación individual 1:1 voluntaria por alias, en sesión separada, con bóveda cifrada local. No reconoce ni identifica transeúntes, no se vincula a riesgos o alertas, y no controla acceso. Ver [instalación, comandos, seguridad y protocolo](fase8/FACIAL_Y_RENDIMIENTO.md). Aún falta probar los ONNX y la webcam física; no se anuncian métricas de reconocimiento ni FPS conseguidos.
 
 ### Rendimiento en vivo (Dell / equipo con GPU)
 
@@ -272,7 +283,7 @@ Si faltara Pillow, instalar `& $py -m pip install "Pillow>=10,<14"`. Ejecutar el
 | 05 — Riesgos complejos | **Entrega preliminar de Gabriel** | SQLite de eventos simulados y revisión; 25 pruebas propias y 17 originales seleccionadas. Los candidatos de Fase 7 siguen experimentales. Falta aceptación operativa. |
 | 06 — Backend y base de datos | **Cierre funcional verificado (7/7)** | FastAPI, Supabase Auth, seis tablas, veinte políticas RLS, Storage privado, roles y auditoría. Verificado desde Windows. |
 | 07 — Entrenamiento de IA | **Cierre académico** | Colab CPU/GPU, candidatos, métricas, evidencias y 32 gráficas. No habilitados para vigilancia real. |
-| 08 — Integración general | **Código reunido, 183 pruebas seleccionadas aprobadas (128 de integración, 12 de rendimiento, 21 de riesgo/audio, 15 de contexto/móvil y 7 de interfaz)** | Visor integral, YOLO26, ByteTrack, zona, candidatos congelados y puente de revisión. Prueba física, rendimiento, app y validación operativa pendientes. |
+| 08 — Integración general | **Código reunido, 195 pruebas seleccionadas acumuladas (100 de Fase 8 ejecutadas en esta actualización y 95 de suites previas)** | Visor integral, YOLO26, ByteTrack, zona, candidatos congelados y puente de revisión. Prueba física, rendimiento, app y validación operativa pendientes. |
 | App móvil Flutter | Captura Android parcial en `movil/` | Existe una app que transmite al receptor Python. Ahora incluye un visor de solo lectura HTTPS local del monitor PC; compilación y prueba Android–Windows pendientes. El cliente completo con Auth de Fase 6 y notificaciones push siguen pendientes. `mobile/` es un marcador del plan anterior. |
 
 **Numeración:** la Fase 7 de los entregables actuales corresponde al entrenamiento. La etapa 07 del plan original del monitor correspondía a Flutter; se distinguen ambas actividades para no dar por terminada la app.
@@ -453,8 +464,8 @@ La evaluación final procesó 215 archivos en 238,04 s de GPU; el informe contie
 | Fase 6 (backend) | 58/58 |
 | Fase 7 (correlación) | 12/12 |
 | Fases 4–5 (Gabriel, simulaciones locales) | 25/25 |
-| Fase 8 (integración, rendimiento, riesgo/audio, contexto y móvil) | 88/88 |
-| **Total seleccionado** | **183/183** |
+| Fase 8 (integración, rendimiento, riesgo/audio, contexto, móvil y facial) | 100/100 |
+| **Total seleccionado** | **195/195** |
 
 Los registros de pruebas se conservan en [fase8/](fase8/) junto al [informe de integración](fase8/INFORME_FASE8_INTEGRACION_GENERAL.md). No equivalen a una prueba física de cámaras ni a un 100 % de precisión. La comprobación histórica de la Fase 6 (7/7) es una prueba separada sobre Supabase real.
 

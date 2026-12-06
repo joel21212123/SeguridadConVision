@@ -23,6 +23,7 @@ def perfil(nombre, dispositivo, imgsz=None, fps_objetos=None, fps_visor=None,
         "ligero": (320, 1.5, 14., 8., 2, True),
         "equilibrado": (416, 3., 20., 6., 2, False),
         "potente": (640, 5., 24., 6., 4, False),
+        "rapido": (416, 8., 26., 6., 3, False) if dispositivo == "cuda" else (320, 4., 20., 8., 2, True),
     }[nombre]
     v = tuple(d if o is None else o for o, d in zip(
         (imgsz, fps_objetos, fps_visor, intervalo_modelos, hilos), base[:5]))
